@@ -1,18 +1,19 @@
 // Main orchestrator for game_antigravity:
 // Warm storybook title screen + background 2.5D preload + high-contrast cutscenes +
 // live 2.5D continuous world + live overlay 78-event mainline story & ending.
-import './webp-accel.js';
+import './webp-accel.js?v=game-four-languages-20261212-1';
 import { store } from '../play/collection/store.js?v=joy-walk-game-1';
 import { TRAIN_SCENE_IDS } from '../play/opening/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { exportJourneyBackup, restoreJourneyBackup, resetJourney } from '../play/journey-save.js?v=joy-walk-game-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=music-ending-20261212-1';
-import { createWorldController } from './world.js?v=music-ending-20261212-1';
-import { createStoryOverlay } from './story-overlay.js?v=music-ending-20261212-1';
-import { createCutsceneController } from './cutscenes.js?v=music-ending-20261212-1';
-import { audioFx } from './audio-fx.js';
-import { loadPrefs, savePrefs } from './prefs.js';
-import { createReaderHost } from './reader-host.js?v=music-ending-20261212-1';
+import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
+import { createWorldController } from './world.js?v=game-four-languages-20261212-1';
+import { createStoryOverlay } from './story-overlay.js?v=game-four-languages-20261212-1';
+import { createCutsceneController } from './cutscenes.js?v=game-four-languages-20261212-1';
+import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
+import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
+import { createReaderHost } from './reader-host.js?v=game-four-languages-20261212-1';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=game-four-languages-20261212-1';
 
 const $ = sel => document.querySelector(sel);
 
@@ -28,6 +29,14 @@ const storyHost = $('#ag-story-host');
 const doubtHost = $('#ag-doubt-layer');
 const settingsDialog = $('#ag-settings-dialog');
 const settingsStatus = $('#ag-settings-status');
+let settingsStatusMessage = null;
+
+function setSettingsStatus(source, vars = {}) {
+  settingsStatusMessage = { source, vars };
+  if (!settingsStatus) return;
+  settingsStatus.textContent = t(source, vars);
+  settingsStatus.hidden = false;
+}
 
 const params = new URLSearchParams(location.search);
 const completedParam = params.get('completed');
@@ -40,11 +49,15 @@ let musicInstance = null;
 const viewHost = createReaderHost({
   store,
   storyStore,
-  getMusic: () => musicInstance || (musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog })),
+  getMusic: () => musicInstance || (musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t })),
   onOpen: ({ kind }) => {
     inWorld = false;
     world.savePosition();
     world.setInteractive(false);
+    // A parent modal lives in the top layer above the hosted city/reader.
+    // Close it through its normal cleanup before handing interaction over.
+    const overviewDialog = $('#ag-overview-dialog');
+    if (overviewDialog?.open) overviewDialog.close();
     storyOverlay.closeAll();
     hudRoot.hidden = true;
     document.body.dataset.agScreen = kind;
@@ -69,7 +82,7 @@ function refreshTitleCopy() {
   const hasProgress = saved.completed.length > 0 || Object.keys(saved.positions || {}).length > 0;
   const trainDone = TRAIN_SCENE_IDS.every(id => storyStore.hasSeen(id));
   if (titleStartBtn) {
-    titleStartBtn.textContent = hasProgress || trainDone ? '繼續旅程' : '踏上解憂旅程';
+    titleStartBtn.textContent = t(hasProgress || trainDone ? '繼續旅程' : '踏上解憂旅程');
   }
   if (titleReplayBtn) {
     titleReplayBtn.hidden = !(hasProgress || trainDone);
@@ -77,10 +90,10 @@ function refreshTitleCopy() {
   if (titleProgressBadge) {
     titleProgressBadge.textContent =
       saved.completed.length > 0
-        ? `已點亮 ${saved.completed.length} / 14 本佛法繪本`
+        ? t('已點亮 {count} / 14 本佛法繪本', { count: saved.completed.length })
         : trainDone
-          ? '小貓已在智慧王都等候探索'
-          : '14 本阿含繪本・繪本世界';
+          ? t('小貓已在智慧王都等候探索')
+          : t('14 本阿含繪本・繪本世界');
   }
 }
 
@@ -127,7 +140,7 @@ function flushCelebrationBanner() {
   const bookId = pendingCelebrateBookId;
   pendingCelebrateBookId = null;
   const completedCount = store.get().completed.length;
-  celebrateText.textContent = `已點亮第 ${completedCount} / 14 本・書架地圖亮起新燈`;
+  celebrateText.textContent = t('已點亮第 {count} / 14 本・書架地圖亮起新燈', { count: completedCount });
   celebrateBanner.hidden = false;
   celebrateBanner.classList.remove('is-active');
   void celebrateBanner.offsetWidth;
@@ -151,25 +164,46 @@ const loadingPct = $('#ag-loading-pct');
 const loadingCopy = $('#ag-loading-copy');
 const loadingTrack = $('#wisdom-loading .ag-progress-track');
 const preloadFill = $('#ag-preload-fill');
+let loadProgressMessage = { pct: 5, source: '正在準備地圖與小貓……', vars: {} };
+let loadErrorMessage = null;
 
-function updateLoadProgressUI(pct, message) {
+function updateLoadProgressUI(pct, message, vars = {}) {
+  loadProgressMessage = { pct, source: message || loadProgressMessage.source, vars };
   const clamped = Math.max(5, Math.min(100, Math.round(pct)));
   if (loadingFill) loadingFill.style.width = `${clamped}%`;
   if (loadingPct) loadingPct.textContent = `${clamped}%`;
-  if (loadingCopy && message) loadingCopy.textContent = message;
+  if (loadingCopy && message) loadingCopy.textContent = t(message, vars);
   if (loadingTrack) loadingTrack.setAttribute('aria-valuenow', String(clamped));
   if (preloadFill) preloadFill.style.width = `${clamped}%`;
   if (preloadLabel) {
     preloadLabel.textContent = clamped >= 100
-      ? '繪本世界已就緒 ✦'
-      : `正在背景預載繪本世界（${clamped}%）…`;
+      ? t('繪本世界已就緒 ✦')
+      : t('正在背景預載繪本世界（{percent}%）…', { percent: clamped });
   }
 }
 
+function renderLoadError() {
+  if (!loadErrorMessage) return;
+  if (preloadLabel) preloadLabel.textContent = t(loadErrorMessage);
+  const loadingBox = $('#wisdom-loading');
+  if (!loadingBox) return;
+  loadingBox.hidden = false;
+  const heading = document.createElement('h2');
+  heading.textContent = t(loadErrorMessage);
+  const paragraph = document.createElement('p');
+  const retry = document.createElement('button');
+  retry.type = 'button';
+  retry.className = 'ag-gold-btn';
+  retry.textContent = t('重新載入');
+  retry.addEventListener('click', () => location.reload());
+  paragraph.append(retry);
+  loadingBox.replaceChildren(heading, paragraph);
+}
+
 const world = createWorldController({
-  onLoadProgress: (loaded, total, label) => {
+  onLoadProgress: (loaded, total, label, vars = {}) => {
     const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;
-    updateLoadProgressUI(pct, label || `正在準備地景與海面（${loaded} / ${total}）…`);
+    updateLoadProgressUI(pct, label || '正在準備地景與海面（{loaded} / {total}）…', label ? vars : { loaded, total });
   },
   onReady: () => {
     titleScreen?.classList.add('is-world-preloaded');
@@ -180,12 +214,8 @@ const world = createWorldController({
     }
   },
   onError: message => {
-    if (preloadLabel) preloadLabel.textContent = message;
-    const loadingBox = $('#wisdom-loading');
-    if (loadingBox) {
-      loadingBox.hidden = false;
-      loadingBox.innerHTML = `<h2>${message}</h2><p><button type="button" class="ag-gold-btn" onclick="location.reload()">重新載入</button></p>`;
-    }
+    loadErrorMessage = message;
+    renderLoadError();
   },
   onEnterBook: bookId => {
     storyOverlay.enterBook(bookId);
@@ -247,7 +277,7 @@ function enterLiveWorld({ updateHash = true } = {}) {
   hudRoot.hidden = false;
   document.body.dataset.agScreen = 'world';
   try {
-    musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog });
+    musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t });
     musicInstance?.syncScene?.();
   } catch {}
   if (world.isReady) {
@@ -268,7 +298,7 @@ function showTitleScreen() {
   hudRoot.hidden = true;
   document.body.dataset.agScreen = 'title';
   try {
-    musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog });
+    musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t });
     musicInstance?.syncScene?.();
   } catch {}
   titleStartBtn?.focus({ preventScroll: true });
@@ -303,12 +333,12 @@ titleStartBtn?.addEventListener('click', () => {
       onComplete: () => enterLiveWorld(),
     });
     try {
-      musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog });
+      musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t });
       musicInstance?.startFromGesture?.();
     } catch {}
   } else {
     try {
-      musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog });
+      musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t });
       musicInstance?.startFromGesture?.();
     } catch {}
     enterLiveWorld();
@@ -381,7 +411,7 @@ function openSettings() {
   syncSettingsUI();
   if (!musicInstance) {
     try {
-      musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog });
+      musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t });
     } catch {}
   }
   if (settingsStatus) settingsStatus.hidden = true;
@@ -398,10 +428,7 @@ for (const btn of document.querySelectorAll('.ag-lang-btn')) {
     savePrefs({ lang });
     syncSettingsUI();
     audioFx.playSoftUi();
-    if (settingsStatus) {
-      settingsStatus.textContent = `已切換語言為：${LANG_LABELS[lang] || lang}（打開《四聖諦》《五陰》《六處》《十二因緣》《八正道與十善業道》《四不壞淨與六念》《四念處與四顛倒》《四向四果與十結》《四正勤》《安那般那與止觀》《四如意足》《四禪》《五根五力》《七覺支》繪本立即生效）`;
-      settingsStatus.hidden = false;
-    }
+    setSettingsStatus('已切換語言為：{language}', { language: LANG_LABELS[lang] || lang });
   });
 }
 
@@ -423,7 +450,7 @@ $('#ag-settings-replay')?.addEventListener('click', () => {
   cutscenes.startPrologue({ chainTrain: true, replay: true, onComplete: () => enterLiveWorld() });
 });
 
-$('#ag-settings-title')?.addEventListener('click', () => {
+$('#ag-settings-return-title')?.addEventListener('click', () => {
   settingsDialog.close();
   const url = new URL(location.href);
   url.searchParams.set('screen', 'title');
@@ -439,10 +466,7 @@ $('#ag-settings-backup')?.addEventListener('click', () => {
   a.download = 'sutrazen-journey-v3.json';
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
-  if (settingsStatus) {
-    settingsStatus.textContent = '已匯出本機存檔備份。';
-    settingsStatus.hidden = false;
-  }
+  setSettingsStatus('已匯出本機存檔備份。');
 });
 
 $('#ag-settings-import')?.addEventListener('change', async e => {
@@ -451,24 +475,18 @@ $('#ag-settings-import')?.addEventListener('change', async e => {
   if (!file) return;
   try {
     const result = restoreJourneyBackup(await file.text());
-    if (settingsStatus) {
-      settingsStatus.textContent = result.ok ? '已還原旅程進度。' : '備份檔案格式不正確，未能還原。';
-      settingsStatus.hidden = false;
-    }
+    setSettingsStatus(result.ok ? '已還原旅程進度。' : '備份檔案格式不正確，未能還原。');
     refreshTitleCopy();
     world.refreshProgress();
   } catch {
-    if (settingsStatus) {
-      settingsStatus.textContent = '讀取備份檔案時發生錯誤。';
-      settingsStatus.hidden = false;
-    }
+    setSettingsStatus('讀取備份檔案時發生錯誤。');
   } finally {
     input.value = '';
   }
 });
 
 $('#ag-settings-reset')?.addEventListener('click', () => {
-  if (!window.confirm('確定要清除所有閱讀進度、對話紀錄與城池擺設，重新開始旅程嗎？')) return;
+  if (!window.confirm(t('確定要清除所有閱讀進度、對話紀錄與城池擺設，重新開始旅程嗎？'))) return;
   resetJourney();
   refreshTitleCopy();
   world.refreshProgress();
@@ -484,12 +502,32 @@ window.addEventListener('pageshow', event => {
   }
 });
 
+// Relabel existing controls without restarting the world, audio, or a story.
+function refreshAppLanguage() {
+  document.documentElement.lang = getLanguage();
+  document.title = t('佛陀的解憂之旅｜SutraZen 繪本世界');
+  const appTitle = document.querySelector('meta[name="apple-mobile-web-app-title"]');
+  if (appTitle) appTitle.content = t('解憂之旅');
+  refreshTitleCopy();
+  syncSettingsUI();
+  if (settingsStatusMessage && settingsStatus) {
+    settingsStatus.textContent = t(settingsStatusMessage.source, settingsStatusMessage.vars);
+  }
+  if (celebrateBanner && !celebrateBanner.hidden && celebrateText) {
+    celebrateText.textContent = t('已點亮第 {count} / 14 本・書架地圖亮起新燈', { count: store.get().completed.length });
+  }
+  if (loadErrorMessage) renderLoadError();
+  else updateLoadProgressUI(loadProgressMessage.pct, loadProgressMessage.source, loadProgressMessage.vars);
+  musicInstance?.refreshLanguage?.();
+}
+onLocaleChange(refreshAppLanguage);
+
 // Initial screen boot:
 // - Returning from reader/city/shelf (#map or ?completed=) enters map directly.
 // - Explicit ?screen=title shows Title Screen directly.
 // - Every normal launch (including PWA Home Screen) always plays 阿含歷史跑馬燈 first!
-refreshTitleCopy();
-syncSettingsUI();
+translateStatic(document);
+refreshAppLanguage();
 if (screenParam !== 'title' && (initialHash === 'map' || Boolean(completedParam))) {
   enterLiveWorld({ updateHash: false });
 } else if (screenParam === 'title') {

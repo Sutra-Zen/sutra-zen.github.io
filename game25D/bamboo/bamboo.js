@@ -1,5 +1,5 @@
 import {earthRoadSource} from '../earth-roads/material.js?v=title-north-books-1';
-import {startRegionScene} from '../region-scene.js?v=title-north-books-1';
+import {startRegionScene} from '../region-scene.js?v=game-four-languages-20261212-1';
 import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=title-north-books-1';
 import {BAMBOO_LANDMARKS,selectBambooEntry} from './routes.js?v=peninsula-journey-1';
 import {BAMBOO_SCENE,createBambooTerrain} from './terrain.js?v=peninsula-journey-1';

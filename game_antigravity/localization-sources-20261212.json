@@ -1,0 +1,414 @@
+{
+  "schema": 1,
+  "date": "2026-12-12",
+  "scope": "Exact official editions for eight city canonical excerpts and one closing quoted passage. Creative story and UI translations are SutraZen editorial translations, never attributed to scripture translators.",
+  "originalHantPolicy": "Every original Traditional Chinese field, original source URL, and canonical source metadata remain unchanged. Translated scripture has separate edition URLs/credits. UI titles and fictional dialogue are editorial translations, not canonical scripture.",
+  "bindingSnapshotSHA256": "1ca643c5f954b483ce518abe86b85520da0a2e9f96360d871d25b125b7a16177",
+  "ending": {
+    "eventId": "four-fruits-ten-fetters.ending-verse.01",
+    "sourceHant": "如實正觀世間集者，則不生世間無見；如實正觀世間滅，則不生世間有見。",
+    "originalSourceUrl": "https://agama.buddhason.org/SA/SA0262.htm",
+    "originalCitation": "《雜阿含經》卷十・第262經",
+    "parallelUid": "sn12.15",
+    "parallelTitle": "Kaccānagotta / カッチャーナ・ゴッタの経",
+    "parallelFinding": "The two actual clauses concern arising/cessation of the world and the non-existence/existence views. They match SN12.15:2.2–2.3 exactly in subject and sequence, not SN22.95. Never infer a Pali number from the Chinese sutra number.",
+    "en": {
+      "text": "But for one who truly sees the origin of the world with right understanding, the concept of non-existence regarding the world does not occur. And for one who truly sees the cessation of the world with right understanding, the concept of existence regarding the world does not occur.",
+      "segmentIds": [
+        "sn12.15:2.2",
+        "sn12.15:2.3"
+      ],
+      "rawSegments": {
+        "sn12.15:2.2": "But for one who truly sees the origin of the world with right understanding, the concept of non-existence regarding the world does not occur. ",
+        "sn12.15:2.3": "And for one who truly sees the cessation of the world with right understanding, the concept of existence regarding the world does not occur. "
+      },
+      "sourceUrl": "https://suttacentral.net/sn12.15/en/sujato",
+      "credits": {
+        "translator": "Bhikkhu Sujato",
+        "provider": "SuttaCentral",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    "ja": {
+      "text": "カッチャーナよ、世の集起を、まさに、事実のとおりに、正しい智慧によって見ている者には、すなわち、世において存在なきことは、それは有りません。カッチャーナよ、世の止滅を、まさに、事実のとおりに、正しい智慧によって見ている者には、すなわち、世において存在あることは、それは有りません。",
+      "sourceUrl": "https://suttacentral.net/sn12.15/jpn/kansai",
+      "credits": {
+        "translator": "関西パーリ語実習会（Kansai Pāli Language Practice Group）",
+        "provider": "SuttaCentral",
+        "year": "2023",
+        "copyright": "© 関西パーリ語実習会 (Kansai Pāli Language Practice Group), 2023",
+        "license": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported (CC BY-NC-ND 3.0)",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "preparedBy": "Prepared for SuttaCentral by volunteers.",
+        "editionNote": "Verbatim excerpt; no wording edits. Authorial brackets / parenthetic glosses remain. No added ruby inside copyrighted scripture."
+      }
+    },
+    "licenseImplementation": "Include intact wording, source link and full attribution with the quotation. The 2-sentence excerpt is copied verbatim; punctuation, vocative and translator terminology stay. SAT fallback unnecessary because authoritative Kansai is available."
+  },
+  "city": [
+    {
+      "id": "city-body",
+      "kind": "scripture-excerpt",
+      "sourceHant": "『城市』，這是對於這父母生成、米粥積聚、無常削減、磨滅、破壞、分散法之四大身的同義語；",
+      "hantDisplayTitle": "相應部35相應245經／如緊叔迦經",
+      "hantSourceUrl": "https://suttacentral.net/sn35.245/zh/zhuang",
+      "parallelUid": "sn35.245",
+      "en": {
+        "text": "‘City’ is a term for this body made up of the four principal states, produced by mother and father, built up from rice and porridge, liable to impermanence, to wearing away and erosion, to breaking up and destruction.",
+        "segmentIds": [
+          "sn35.245:9.3"
+        ],
+        "rawSegments": {
+          "sn35.245:9.3": "‘City’ is a term for this body made up of the four principal states, produced by mother and father, built up from rice and porridge, liable to impermanence, to wearing away and erosion, to breaking up and destruction. "
+        },
+        "sourceUrl": "https://suttacentral.net/sn35.245/en/sujato",
+        "credits": {
+          "translator": "Bhikkhu Sujato",
+          "provider": "SuttaCentral",
+          "license": "CC0 1.0 Universal",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      },
+      "ja": {
+        "text": "比丘よ、『城市』とは、まさに、これは、四つの大いなる元素からなり、母と父を発生とし、飯と粥の蓄積にして、無常と捻転と圧搾と破壊と砕破の法（性質）ある、この身体の同義語です。",
+        "sourceUrl": "https://suttacentral.net/sn35.245/jpn/kansai",
+        "credits": {
+          "translator": "関西パーリ語実習会（Kansai Pāli Language Practice Group）",
+          "provider": "SuttaCentral",
+          "year": "2023",
+          "copyright": "© 関西パーリ語実習会 (Kansai Pāli Language Practice Group), 2023",
+          "license": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported (CC BY-NC-ND 3.0)",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+          "preparedBy": "Prepared for SuttaCentral by volunteers.",
+          "editionNote": "Verbatim excerpt; no wording edits. Authorial brackets / parenthetic glosses remain. No added ruby inside copyrighted scripture."
+        }
+      },
+      "note": "Different-language edition excerpt, not a claimed literal translation of the preserved Chinese; canonical text must not pass through ordinary editorial message conversion."
+    },
+    {
+      "id": "six-doors",
+      "kind": "scripture-excerpt",
+      "sourceHant": "『六道門』，這是對於六內處的同義語；",
+      "hantDisplayTitle": "相應部35相應245經／如緊叔迦經",
+      "hantSourceUrl": "https://suttacentral.net/sn35.245/zh/zhuang",
+      "parallelUid": "sn35.245",
+      "en": {
+        "text": "‘Six gates’ is a term for the six interior sense fields.",
+        "segmentIds": [
+          "sn35.245:9.4"
+        ],
+        "rawSegments": {
+          "sn35.245:9.4": "‘Six gates’ is a term for the six interior sense fields. "
+        },
+        "sourceUrl": "https://suttacentral.net/sn35.245/en/sujato",
+        "credits": {
+          "translator": "Bhikkhu Sujato",
+          "provider": "SuttaCentral",
+          "license": "CC0 1.0 Universal",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      },
+      "ja": {
+        "text": "比丘よ、『六つの門』とは、まさに、これは、六つの内なる〔認識の〕場所の同義語です。",
+        "sourceUrl": "https://suttacentral.net/sn35.245/jpn/kansai",
+        "credits": {
+          "translator": "関西パーリ語実習会（Kansai Pāli Language Practice Group）",
+          "provider": "SuttaCentral",
+          "year": "2023",
+          "copyright": "© 関西パーリ語実習会 (Kansai Pāli Language Practice Group), 2023",
+          "license": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported (CC BY-NC-ND 3.0)",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+          "preparedBy": "Prepared for SuttaCentral by volunteers.",
+          "editionNote": "Verbatim excerpt; no wording edits. Authorial brackets / parenthetic glosses remain. No added ruby inside copyrighted scripture."
+        }
+      },
+      "note": "Different-language edition excerpt, not a claimed literal translation of the preserved Chinese; canonical text must not pass through ordinary editorial message conversion."
+    },
+    {
+      "id": "guard",
+      "kind": "scripture-excerpt",
+      "sourceHant": "『守門人』，這是對於念的同義語；",
+      "hantDisplayTitle": "相應部35相應245經／如緊叔迦經",
+      "hantSourceUrl": "https://suttacentral.net/sn35.245/zh/zhuang",
+      "parallelUid": "sn35.245",
+      "en": {
+        "text": "‘Gatekeeper’ is a term for mindfulness.",
+        "segmentIds": [
+          "sn35.245:9.5"
+        ],
+        "rawSegments": {
+          "sn35.245:9.5": "‘Gatekeeper’ is a term for mindfulness. "
+        },
+        "sourceUrl": "https://suttacentral.net/sn35.245/en/sujato",
+        "credits": {
+          "translator": "Bhikkhu Sujato",
+          "provider": "SuttaCentral",
+          "license": "CC0 1.0 Universal",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      },
+      "ja": {
+        "text": "比丘よ、『門番』とは、まさに、これは、気づき（念）の同義語です。",
+        "sourceUrl": "https://suttacentral.net/sn35.245/jpn/kansai",
+        "credits": {
+          "translator": "関西パーリ語実習会（Kansai Pāli Language Practice Group）",
+          "provider": "SuttaCentral",
+          "year": "2023",
+          "copyright": "© 関西パーリ語実習会 (Kansai Pāli Language Practice Group), 2023",
+          "license": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported (CC BY-NC-ND 3.0)",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+          "preparedBy": "Prepared for SuttaCentral by volunteers.",
+          "editionNote": "Verbatim excerpt; no wording edits. Authorial brackets / parenthetic glosses remain. No added ruby inside copyrighted scripture."
+        }
+      },
+      "note": "Different-language edition excerpt, not a claimed literal translation of the preserved Chinese; canonical text must not pass through ordinary editorial message conversion."
+    },
+    {
+      "id": "messengers",
+      "kind": "scripture-excerpt",
+      "sourceHant": "『一對快速使者』，這是對於止觀的同義語；",
+      "hantDisplayTitle": "相應部35相應245經／如緊叔迦經",
+      "hantSourceUrl": "https://suttacentral.net/sn35.245/zh/zhuang",
+      "parallelUid": "sn35.245",
+      "en": {
+        "text": "‘A swift pair of messengers’ is a term for serenity and discernment.",
+        "segmentIds": [
+          "sn35.245:9.6"
+        ],
+        "rawSegments": {
+          "sn35.245:9.6": "‘A swift pair of messengers’ is a term for serenity and discernment. "
+        },
+        "sourceUrl": "https://suttacentral.net/sn35.245/en/sujato",
+        "credits": {
+          "translator": "Bhikkhu Sujato",
+          "provider": "SuttaCentral",
+          "license": "CC0 1.0 Universal",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      },
+      "ja": {
+        "text": "比丘よ、『ひと組の急ぎの使者』とは、まさに、これは、〔心の〕止寂（奢摩他・止：集中瞑想）と〔あるがままの〕観察（毘鉢舎那・観：観察瞑想）の同義語です。",
+        "sourceUrl": "https://suttacentral.net/sn35.245/jpn/kansai",
+        "credits": {
+          "translator": "関西パーリ語実習会（Kansai Pāli Language Practice Group）",
+          "provider": "SuttaCentral",
+          "year": "2023",
+          "copyright": "© 関西パーリ語実習会 (Kansai Pāli Language Practice Group), 2023",
+          "license": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported (CC BY-NC-ND 3.0)",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+          "preparedBy": "Prepared for SuttaCentral by volunteers.",
+          "editionNote": "Verbatim excerpt; no wording edits. Authorial brackets / parenthetic glosses remain. No added ruby inside copyrighted scripture."
+        }
+      },
+      "note": "Different-language edition excerpt, not a claimed literal translation of the preserved Chinese; canonical text must not pass through ordinary editorial message conversion."
+    },
+    {
+      "id": "lord",
+      "kind": "scripture-excerpt",
+      "sourceHant": "『城主』，這是對於識的同義語；",
+      "hantDisplayTitle": "相應部35相應245經／如緊叔迦經",
+      "hantSourceUrl": "https://suttacentral.net/sn35.245/zh/zhuang",
+      "parallelUid": "sn35.245",
+      "en": {
+        "text": "‘The lord of the city’ is a term for consciousness.",
+        "segmentIds": [
+          "sn35.245:9.7"
+        ],
+        "rawSegments": {
+          "sn35.245:9.7": "‘The lord of the city’ is a term for consciousness. "
+        },
+        "sourceUrl": "https://suttacentral.net/sn35.245/en/sujato",
+        "credits": {
+          "translator": "Bhikkhu Sujato",
+          "provider": "SuttaCentral",
+          "license": "CC0 1.0 Universal",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      },
+      "ja": {
+        "text": "比丘よ、『城主』とは、まさに、これは、識知〔作用〕の同義語です。",
+        "sourceUrl": "https://suttacentral.net/sn35.245/jpn/kansai",
+        "credits": {
+          "translator": "関西パーリ語実習会（Kansai Pāli Language Practice Group）",
+          "provider": "SuttaCentral",
+          "year": "2023",
+          "copyright": "© 関西パーリ語実習会 (Kansai Pāli Language Practice Group), 2023",
+          "license": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported (CC BY-NC-ND 3.0)",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+          "preparedBy": "Prepared for SuttaCentral by volunteers.",
+          "editionNote": "Verbatim excerpt; no wording edits. Authorial brackets / parenthetic glosses remain. No added ruby inside copyrighted scripture."
+        }
+      },
+      "note": "Different-language edition excerpt, not a claimed literal translation of the preserved Chinese; canonical text must not pass through ordinary editorial message conversion."
+    },
+    {
+      "id": "plaza",
+      "kind": "scripture-excerpt",
+      "sourceHant": "『在中央四衢街道』，這是四大的同義語，即：地界的、水界的、火界的、風界的。",
+      "hantDisplayTitle": "相應部35相應245經／如緊叔迦經",
+      "hantSourceUrl": "https://suttacentral.net/sn35.245/zh/zhuang",
+      "parallelUid": "sn35.245",
+      "en": {
+        "text": "‘The central square’ is a term for the four principal states: the elements of earth, water, fire, and air.",
+        "segmentIds": [
+          "sn35.245:9.8",
+          "sn35.245:9.9"
+        ],
+        "rawSegments": {
+          "sn35.245:9.8": "‘The central square’ is a term for the four principal states: ",
+          "sn35.245:9.9": "the elements of earth, water, fire, and air. "
+        },
+        "sourceUrl": "https://suttacentral.net/sn35.245/en/sujato",
+        "credits": {
+          "translator": "Bhikkhu Sujato",
+          "provider": "SuttaCentral",
+          "license": "CC0 1.0 Universal",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      },
+      "ja": {
+        "text": "比丘よ、『中央にある十字路』とは、まさに、これは、四つの大いなる元素の⸺地の界域の、水の界域の、火の界域の、風の界域の⸺同義語です。",
+        "sourceUrl": "https://suttacentral.net/sn35.245/jpn/kansai",
+        "credits": {
+          "translator": "関西パーリ語実習会（Kansai Pāli Language Practice Group）",
+          "provider": "SuttaCentral",
+          "year": "2023",
+          "copyright": "© 関西パーリ語実習会 (Kansai Pāli Language Practice Group), 2023",
+          "license": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported (CC BY-NC-ND 3.0)",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+          "preparedBy": "Prepared for SuttaCentral by volunteers.",
+          "editionNote": "Verbatim excerpt; no wording edits. Authorial brackets / parenthetic glosses remain. No added ruby inside copyrighted scripture."
+        }
+      },
+      "note": "Different-language edition excerpt, not a claimed literal translation of the preserved Chinese; canonical text must not pass through ordinary editorial message conversion. Existing Hant plaza is the author-supplied variant explicitly recorded in explanations.js. Preserve it; EN/JA keep their own exact authoritative phrases."
+    },
+    {
+      "id": "message",
+      "kind": "scripture-excerpt",
+      "sourceHant": "『如實話語』，這是對於涅槃的同義語；",
+      "hantDisplayTitle": "相應部35相應245經／如緊叔迦經",
+      "hantSourceUrl": "https://suttacentral.net/sn35.245/zh/zhuang",
+      "parallelUid": "sn35.245",
+      "en": {
+        "text": "‘A message of truth’ is a term for extinguishment.",
+        "segmentIds": [
+          "sn35.245:9.10"
+        ],
+        "rawSegments": {
+          "sn35.245:9.10": "‘A message of truth’ is a term for extinguishment. "
+        },
+        "sourceUrl": "https://suttacentral.net/sn35.245/en/sujato",
+        "credits": {
+          "translator": "Bhikkhu Sujato",
+          "provider": "SuttaCentral",
+          "license": "CC0 1.0 Universal",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      },
+      "ja": {
+        "text": "比丘よ、『事実のとおりの言葉』とは、まさに、これは、涅槃の同義語です。",
+        "sourceUrl": "https://suttacentral.net/sn35.245/jpn/kansai",
+        "credits": {
+          "translator": "関西パーリ語実習会（Kansai Pāli Language Practice Group）",
+          "provider": "SuttaCentral",
+          "year": "2023",
+          "copyright": "© 関西パーリ語実習会 (Kansai Pāli Language Practice Group), 2023",
+          "license": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported (CC BY-NC-ND 3.0)",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+          "preparedBy": "Prepared for SuttaCentral by volunteers.",
+          "editionNote": "Verbatim excerpt; no wording edits. Authorial brackets / parenthetic glosses remain. No added ruby inside copyrighted scripture."
+        }
+      },
+      "note": "Different-language edition excerpt, not a claimed literal translation of the preserved Chinese; canonical text must not pass through ordinary editorial message conversion."
+    },
+    {
+      "id": "road",
+      "kind": "scripture-excerpt",
+      "sourceHant": "『來時路』，這是對於八支聖道的同義語，即：對於正見、……（中略）對於正定。",
+      "hantDisplayTitle": "相應部35相應245經／如緊叔迦經",
+      "hantSourceUrl": "https://suttacentral.net/sn35.245/zh/zhuang",
+      "parallelUid": "sn35.245",
+      "en": {
+        "text": "‘The way they came’ is a term for the noble eightfold path, that is, right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion.”",
+        "segmentIds": [
+          "sn35.245:9.11",
+          "sn35.245:9.12"
+        ],
+        "rawSegments": {
+          "sn35.245:9.11": "‘The way they came’ is a term for the noble eightfold path, that is, ",
+          "sn35.245:9.12": "right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion.” "
+        },
+        "sourceUrl": "https://suttacentral.net/sn35.245/en/sujato",
+        "credits": {
+          "translator": "Bhikkhu Sujato",
+          "provider": "SuttaCentral",
+          "license": "CC0 1.0 Universal",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      },
+      "ja": {
+        "text": "比丘よ、『やってきたとおりの道』とは、まさに、これは、聖なる八つの支分ある道（八正道・八聖道）の⸺それは、すなわち、この、正しい見解の……略……正しい禅定の⸺同義語です",
+        "sourceUrl": "https://suttacentral.net/sn35.245/jpn/kansai",
+        "credits": {
+          "translator": "関西パーリ語実習会（Kansai Pāli Language Practice Group）",
+          "provider": "SuttaCentral",
+          "year": "2023",
+          "copyright": "© 関西パーリ語実習会 (Kansai Pāli Language Practice Group), 2023",
+          "license": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported (CC BY-NC-ND 3.0)",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+          "preparedBy": "Prepared for SuttaCentral by volunteers.",
+          "editionNote": "Verbatim excerpt; no wording edits. Authorial brackets / parenthetic glosses remain. No added ruby inside copyrighted scripture."
+        }
+      },
+      "note": "Different-language edition excerpt, not a claimed literal translation of the preserved Chinese; canonical text must not pass through ordinary editorial message conversion. English edition spells out all eight factors; do not reinsert the Chinese ellipsis or rewrite Sujato."
+    }
+  ],
+  "pinnedSources": [
+    {
+      "repository": "suttacentral/bilara-data",
+      "branch": "published",
+      "commit": "b2eb2fba421f5c6f9b14199af15a7460963bb433",
+      "files": [
+        {
+          "file": "sn12.15-en.json",
+          "immutableUrl": "https://raw.githubusercontent.com/suttacentral/bilara-data/b2eb2fba421f5c6f9b14199af15a7460963bb433/translation/en/sujato/sutta/sn/sn12/sn12.15_translation-en-sujato.json",
+          "matchesDownloaded": true,
+          "sha256": "92f8c5a024f7517d5c37e31a74a6f458532f6f4af8e582c12993d0c856b7c51e"
+        },
+        {
+          "file": "sn35.245-en.json",
+          "immutableUrl": "https://raw.githubusercontent.com/suttacentral/bilara-data/b2eb2fba421f5c6f9b14199af15a7460963bb433/translation/en/sujato/sutta/sn/sn35/sn35.245_translation-en-sujato.json",
+          "matchesDownloaded": true,
+          "sha256": "e37dce0bbb6d4a5a0a0e5fc8d2c2036971ca3427598813578191621619377bac"
+        }
+      ]
+    },
+    {
+      "repository": "suttacentral/sc-data",
+      "branch": "main",
+      "commit": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "files": [
+        {
+          "file": "sn12.15-ja.html",
+          "immutableUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/jpn/pli/sutta/sn/sn12/sn12.15.html",
+          "matchesDownloaded": true,
+          "sha256": "c1b3a8d0b86a639f2c55b4de03e5a16fc06226f612a6089ef2597282d5db2fa2"
+        },
+        {
+          "file": "sn35.245-ja.html",
+          "immutableUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/jpn/pli/sutta/sn/sn35/sn35.245.html",
+          "matchesDownloaded": true,
+          "sha256": "a27a6fb93e4e1de096070e17bb65ff6afa9c57788f2aa59085bdd307bcf0a410"
+        }
+      ]
+    }
+  ],
+  "endingParallelClarification": {
+    "wholeSA262MainParallel": "SN22.90",
+    "relatedQuotedPassage": "SN12.15:2.2–2.3",
+    "displayLabel": "Related Pali scripture / 関連パーリ経典",
+    "note": "SN12.15 corresponds to these quoted clauses; it is not presented as an exact whole-sutta parallel of SA262.",
+    "officialAuditSHA256": "43f8f6c265a48322a1c6d992193b57f2527d75e46df86991813ecd3520ae4dee"
+  }
+}

@@ -1,4 +1,4 @@
-import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=title-north-books-1';
+import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=game-four-languages-20261212-1';
 import {store} from '../collection/store.js?v=joy-walk-game-1';
 import {routeMetadata} from '../route/metadata.js?v=joy-walk-game-1';
 import {routeStatus,routeBooks} from '../route/selectors.js?v=joy-walk-game-1';
@@ -6,8 +6,8 @@ import {canStartGameBook,canReviewGameBook} from '../route/eligibility.js?v=joy-
 import {CANONICAL_EXPLANATIONS,MODULE_EXPLANATIONS} from './explanations.js?v=joy-walk-game-1';
 import {cityStore,CITY_LAYOUT_EVENT} from './modules/store.js?v=joy-walk-game-1';
 import {MODULE_UI as U} from './modules/text.js?v=joy-walk-game-1';
-import {initializeModularCity} from './modules/scene.js?v=joy-walk-game-1';
-import {initializeCityThoughts} from './thoughts.js?v=joy-walk-game-1';
+import {initializeModularCity} from './modules/scene.js?v=game-four-languages-20261212-1';
+import {initializeCityThoughts} from './thoughts.js?v=game-four-languages-20261212-1';
 import {T} from './text.js?v=peninsula-journey-1';
 
 const main=document.querySelector('#city-main'),dialog=document.querySelector('#city-dialog'),content=document.querySelector('#city-dialog-content');

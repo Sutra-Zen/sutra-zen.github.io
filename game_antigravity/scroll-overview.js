@@ -3,11 +3,12 @@
 // owned by world.js. This module never reads/writes saves or plans a route.
 import { CONTINUOUS_SCENE, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { NORTHSEA_ISLAND_LAYOUT } from '../game25D/northsea/layout.js?v=northern-sea-row-2';
+import { t, onLocaleChange } from './i18n.js?v=game-four-languages-20261212-1';
 
 export const SCROLL_OVERVIEW_VERSION = 'parchment-overview-20261212-1';
 export const SCROLL_OVERVIEW_SIZE = Object.freeze({ width: CONTINUOUS_SCENE.width, height: CONTINUOUS_SCENE.height });
 const PAPER_URL = new URL('./assets/scroll-overview-paper-transparent-v2.png', import.meta.url);
-const STYLE_URL = new URL('./scroll-overview.css?v=music-ending-20261212-1', import.meta.url);
+const STYLE_URL = new URL('./scroll-overview.css?v=game-four-languages-20261212-1', import.meta.url);
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const mounted = new WeakMap();
 let sequence = 0;
@@ -34,7 +35,8 @@ function svgElement(doc, name, attributes = {}) {
 
 function addText(doc, parent, text, x, y, className) {
   const node = svgElement(doc, 'text', { x, y, class: className, 'text-anchor': 'middle' });
-  node.textContent = text;
+  node.dataset.sourceLabel = text;
+  node.textContent = t(text);
   parent.append(node);
   return node;
 }
@@ -171,6 +173,9 @@ export function createScrollOverview({ host = globalThis.document?.querySelector
     wrap.style.setProperty('--ag-scroll-paper', `url("${url}")`);
   }
   let disposed = false;
+  const stopLocale = onLocaleChange(() => {
+    if (!disposed) for (const node of art.querySelectorAll('[data-source-label]')) node.textContent = t(node.dataset.sourceLabel);
+  });
   const pinPresentation = new WeakMap();
   const refresh = () => {
     if (disposed) return;
@@ -194,6 +199,7 @@ export function createScrollOverview({ host = globalThis.document?.querySelector
     destroy() {
       if (disposed) return;
       disposed = true;
+      stopLocale();
       observer.disconnect();
       art.remove();
       for (const pin of host.querySelectorAll('#map-marks .ag-map-pin')) {

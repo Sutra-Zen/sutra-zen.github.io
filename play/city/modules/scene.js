@@ -8,7 +8,7 @@ const escape = value => String(value ?? '').replace(/[&<>"']/g, character =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[character]));
 const artwork = key => CITY_MODULE_ART.sprites?.[key] || CITY_MODULE_ART[key];
 const titleOf = module => module?.title || '';
-const format = (key, ...args) => typeof T[key] === 'function' ? T[key](...args) : T[key] || '';
+const sourceFormat = (key, ...args) => typeof T[key] === 'function' ? T[key](...args) : T[key] || '';
 let spriteSequence = 0;
 function croppedImage(art) {
   const x = art.x || 0, y = art.y || 0, width = art.w || art.width, height = art.h || art.height;
@@ -34,16 +34,20 @@ export function renderSprite(assetKey, { className = '', style = '', label = '',
   return `<svg class="${escape(className)}" style="${escape(style)}" viewBox="${x} ${y} ${width} ${height}" preserveAspectRatio="xMidYMid meet" ${label ? `role="img" aria-label="${escape(label)}"` : 'aria-hidden="true"'} focusable="false">${croppedImage(art)}${attached}</svg>`;
 }
 
-export function initializeModularCity({ host, getState, getInsets, onThought, onInspect, onChange } = {}) {
+export function initializeModularCity({ host, getState, getInsets, onThought, onInspect, onChange, translate = value => value, getLanguage = () => 'zh-Hant' } = {}) {
   if (!host || typeof getState !== 'function') throw new TypeError('A city host and getState are required.');
+  // Translation is an opt-in presentation adapter; saved IDs and the shared
+  // catalogue remain in their original language for legacy city callers.
+  const format = (key, ...args) => translate(sourceFormat(key, ...args));
   const root = document.createElement('section'); root.className = 'mod-city';
   root.innerHTML = `<div class="mod-city__viewport" tabindex="0" aria-label="${escape(format('exploreHint'))}"><div class="mod-city__world" data-city-world="1600x900"><img class="mod-city__ground" alt="" draggable="false"><div class="mod-city__art-layer"></div><div class="mod-city__npc-layer"></div></div></div><div class="mod-city__art-notice" role="status" hidden><span></span><button type="button" data-city-art-retry></button></div>`;
   host.append(root);
   const $ = selector => root.querySelector(selector), viewport = $('.mod-city__viewport');
   const world = $('.mod-city__world'), ground = $('.mod-city__ground');
   const artLayer = $('.mod-city__art-layer'), npcLayer = $('.mod-city__npc-layer');
-  let destroyed = false, worldSignature = '', state = null, artFailed = false;
+  let destroyed = false, worldSignature = '', geometrySignature = '', state = null, artFailed = false;
   const listeners = [];
+  const textSources = new WeakMap();
   const groundArt = CITY_MODULE_ART.ground; ground.src = groundArt.src || groundArt.url;
   ground.width = WORLD.width; ground.height = WORLD.height;
   $('[data-city-art-retry]').textContent = format('retryArt');
@@ -74,6 +78,13 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
   }
   function artError() { artFailed = true; $('.mod-city__art-notice').hidden = false; }
   function attachArtErrors(parent) { parent.querySelectorAll('image').forEach(image => image.addEventListener('error', artError)); }
+  function refreshArtText(node) {
+    const source = textSources.get(node);
+    if (!source) return;
+    node.setAttribute('aria-label', translate(source.aria));
+    const caption = node.querySelector('.mod-city__world-label');
+    if (caption) caption.textContent = translate(source.label);
+  }
   function artNode(slot, module, { base = false, primary = false } = {}) {
     if (slot.effect) {
       const glow = document.createElement('span'); glow.className = 'mod-city__effect';
@@ -96,19 +107,30 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
     Object.assign(node.style, { left: slot.x + 'px', top: slot.y + 'px', width: width + 'px', height: height + 'px',
       zIndex: String(slot.z ?? (base ? 5 : Math.round(slot.y / 10) + 10)) });
     const label = slot.label || (primary ? titleOf(module) : '');
-    node.setAttribute('aria-label', label || (actor ? format('actorLabel', actor) : titleOf(module)) || format('inventoryTitle'));
+    textSources.set(node, { label, aria: label || (actor ? sourceFormat('actorLabel', actor) : titleOf(module)) || sourceFormat('inventoryTitle') });
     node.innerHTML = renderSprite(slot.assetKey, { className: 'mod-city__sprite mod-city__actor-art', attachments: slot.assetKey !== 'messengers' });
     if (label) {
-      const caption = document.createElement('span'); caption.className = 'mod-city__world-label'; caption.textContent = label;
+      const caption = document.createElement('span'); caption.className = 'mod-city__world-label';
       node.append(caption);
     }
+    refreshArtText(node);
     return node;
   }
   function renderWorld() {
-    const signature = JSON.stringify({ base: state.baseVisible, placed: state.modules.filter(module => module.placed).map(module => [module.id, module.slots.filter(slot => slot.visible !== false).map(slot => slot.id)]),
+    const geometry = JSON.stringify({ base: state.baseVisible, placed: state.modules.filter(module => module.placed).map(module => [module.id, module.slots.filter(slot => slot.visible !== false).map(slot => slot.id)]),
       stage: cityGrowthStage(state) });
+    const signature = JSON.stringify({ geometry, locale: getLanguage() });
     if (signature === worldSignature) return;
-    worldSignature = signature; artLayer.replaceChildren();
+    worldSignature = signature;
+    if (geometry === geometrySignature) {
+      // A language change keeps artwork, animation and dialog opener buttons
+      // alive. Only their presentation strings need refreshing.
+      for (const node of root.querySelectorAll('[data-city-slot]')) refreshArtText(node);
+      return;
+    }
+    geometrySignature = geometry;
+    const focusedSlot = artLayer.contains(document.activeElement) ? document.activeElement.closest('[data-city-slot]')?.dataset.citySlot : null;
+    artLayer.replaceChildren();
     const stage=cityGrowthStage(state);root.dataset.cityGrowthStage=String(stage);
     if(!state.baseVisible)npcLayer.replaceChildren();
     if (state.baseVisible) for (const slot of BASE_PLINTH.slots) {
@@ -120,7 +142,7 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
         if (slot.assetKey === 'messengers' && artwork('scroll')) {
           const scroll = artNode({ id: 'truthful-scroll', x: slot.x, y: slot.y + (slot.height || 170) * .05,
             width: slot.width * .8, height: (slot.height || 170) * .26, assetKey: 'scroll', z: (slot.z || 46) + 1,
-            inspectId: 'message', label: format('messageLabel') }, module);
+            inspectId: 'message', label: sourceFormat('messageLabel') }, module);
           if (scroll) artLayer.append(scroll);
         }
       });
@@ -130,11 +152,14 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
       const position=cityNpcPosition(npc,stage),{x,y}=position;
       let node=npcLayer.querySelector('[data-city-npc="'+npc.id+'"]');
       if(!node){
-        const label=format('actorLabel',npc.id)||npc.id;
+        const label=sourceFormat('actorLabel',npc.id)||npc.id;
         node=artNode({id:'npc-'+npc.id,x,y,width:npc.width,height:npc.height,assetKey,actorId:npc.id,label,z:85},null);
         if(!node)continue;
         node.classList.add('mod-city__npc');node.dataset.cityNpc=npc.id;npcLayer.append(node);
       }
+      // NPC buttons persist as the city grows; update their words as well as
+      // newly created art when an opted-in host switches language.
+      refreshArtText(node);
       // Keep the same buttons and animation nodes while the next earned stage
       // moves them along their own outward path. Keyboard focus stays attached.
       node.style.left=x+'px';node.style.top=y+'px';
@@ -142,9 +167,14 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
       node.dataset.cityDistance=String(position.distance);
     }
     attachArtErrors(artLayer); attachArtErrors(npcLayer);
+    if (focusedSlot) artLayer.querySelector('[data-city-slot="' + focusedSlot + '"]')?.focus({ preventScroll: true });
   }
   function render() {
     if (destroyed) return;
+    root.dataset.cityLocale = getLanguage();
+    viewport.setAttribute('aria-label', format('exploreHint'));
+    $('[data-city-art-retry]').textContent = format('retryArt');
+    $('.mod-city__art-notice span').textContent = format('artFailed');
     state = readState(); renderWorld(); camera.refresh();
   }
   listen(root, 'click', event => {

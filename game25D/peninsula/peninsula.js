@@ -1,5 +1,5 @@
 import {earthRoadSource} from '../earth-roads/material.js?v=title-north-books-1';
-import {startRegionScene} from '../region-scene.js?v=title-north-books-1';
+import {startRegionScene} from '../region-scene.js?v=game-four-languages-20261212-1';
 import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=title-north-books-1';
 import {PENINSULA_LANDMARKS,selectPeninsulaEntry} from './routes.js?v=peninsula-journey-1';
 import {PENINSULA_SCENE,createPeninsulaTerrain} from './terrain.js?v=peninsula-journey-1';

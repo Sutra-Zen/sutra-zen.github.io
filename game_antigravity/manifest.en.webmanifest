@@ -1,0 +1,31 @@
+{
+  "id": "/game_antigravity/",
+  "name": "The Buddha’s Journey Beyond Worry | SutraZen",
+  "short_name": "Journey Beyond Worry",
+  "lang": "en",
+  "start_url": "/game_antigravity/?source=pwa",
+  "scope": "/game_antigravity/",
+  "display": "standalone",
+  "background_color": "#0d161e",
+  "theme_color": "#0d161e",
+  "icons": [
+    {
+      "src": "../game/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../game/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../game/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

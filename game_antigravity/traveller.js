@@ -3,7 +3,7 @@
 // foot tracking stay 100% identical while rendering the Storybook 3D v2
 // Kitten & Painted Wooden Boat models.
 import { createPaintedTraveller } from '../game25D/painted-traveller.js?v=title-north-books-1';
-import { createStorybookKittenV2, createStorybookBoatV2, createStorybookChariotV2 } from './storybook-models.js';
+import { createStorybookKittenV2, createStorybookBoatV2, createStorybookChariotV2 } from './storybook-models.js?v=game-four-languages-20261212-1';
 
 export function createStorybookTraveller(THREE, options, { terrain } = {}) {
   if (!terrain) throw new TypeError('Storybook traveller requires terrain');

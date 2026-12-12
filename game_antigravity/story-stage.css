@@ -287,6 +287,24 @@
 .ag-door-5 { right: 27%; top: 10%; animation-delay: 1.2s; }
 .ag-door-6 { right: 16%; top: 24%; animation-delay: 1.5s; }
 
+/* English sense names keep their full words and the original type size.
+ * Wider pills use an even arc; native CJK badges retain their authored boxes. */
+.ag-story-stage[data-language="en"] .ag-door-badge {
+  width: max-content;
+  min-width: 38px;
+  padding-inline: .35em;
+  border-radius: 999px;
+  left: var(--ag-door-english-x);
+  right: auto;
+  translate: -50% 0;
+}
+.ag-story-stage[data-language="en"] .ag-door-1 { --ag-door-english-x: 14%; }
+.ag-story-stage[data-language="en"] .ag-door-2 { --ag-door-english-x: 26%; }
+.ag-story-stage[data-language="en"] .ag-door-3 { --ag-door-english-x: 42%; top: max(20px, 2%); }
+.ag-story-stage[data-language="en"] .ag-door-4 { --ag-door-english-x: 58%; top: max(20px, 2%); }
+.ag-story-stage[data-language="en"] .ag-door-5 { --ag-door-english-x: 74%; }
+.ag-story-stage[data-language="en"] .ag-door-6 { --ag-door-english-x: 86%; }
+
 /* State 1: Desire reaches excitedly toward the strawberry cake */
 .ag-stage-act--picnic[data-state="desire-reach"] .ag-picnic-desire {
   opacity: 1;
@@ -714,6 +732,7 @@
     height: 32px;
     font-size: 14px;
   }
+  .ag-story-stage[data-language="en"] .ag-door-badge { min-width: 32px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,15 +1,30 @@
 import {STORY_ACTORS,STORY_SCENES,STORY_UI as T,canonicalStoryId} from './data.js?v=reader-corrections-20261212-1';
 import {storyStore} from './store.js?v=joy-walk-game-1';
 import {pendingStory} from './pending.js?v=joy-walk-game-1';
-import {renderSprite} from '../city/modules/scene.js?v=joy-walk-game-1';
+import {renderSprite} from '../city/modules/scene.js?v=game-four-languages-20261212-1';
 
-export function initializeStoryDialogue({host,onAction,onClose,onDismiss,onScene,getCompletionFeedback}={}){
+export function initializeStoryDialogue({host,onAction,onClose,onDismiss,onScene,getCompletionFeedback,t=source=>source,eventText=(id,source)=>source,actorName=(id,source)=>source}={}){
  if(!host)throw Error('Missing story dialogue host.');
  const panel=document.createElement('section');panel.className='story-dialogue';panel.hidden=true;panel.setAttribute('role','dialog');panel.setAttribute('aria-modal','true');panel.setAttribute('aria-label',T.dialogue);
  panel.innerHTML='<div class="story-dialogue__portrait"><img alt="" width="1254" height="1254"><span class="story-dialogue__sprite"></span>'+Array.from({length:6},()=>'<span class="story-doubt-mark" data-doubt-portrait-mark aria-hidden="true">？</span>').join('')+'</div><div class="story-dialogue__body"><h2 id="story-speaker"></h2><p id="story-line" class="story-dialogue__line"></p><section class="story-dialogue__completion" hidden><h3 id="story-completion-title"></h3><div id="story-completion-content"></div></section><p class="story-dialogue__notice" role="status" hidden></p></div><div class="story-dialogue__actions"><button class="story-dialogue__skip">回到地圖</button><button class="story-dialogue__next" aria-describedby="story-line"></button></div>';
  host.append(panel);
  const image=panel.querySelector('img'),sprite=panel.querySelector('.story-dialogue__sprite'),portrait=panel.querySelector('.story-dialogue__portrait'),line=panel.querySelector('#story-line'),completion=panel.querySelector('.story-dialogue__completion'),secondary=panel.querySelector('.story-dialogue__skip'),primary=panel.querySelector('.story-dialogue__next');
  let current=null,currentId=null,replay=false,context=null,previousFocus=null,locked=[];
+ function refresh(){
+  if(!current||panel.hidden)return false;
+  const scene=current,reward=scene.phase==='reward',actor=STORY_ACTORS[scene.actorId];
+  const beforeReward=STORY_SCENES[scene.nextSceneId]?.phase==='reward';
+  const terminal=!scene.nextSceneId||(replay&&beforeReward);
+  panel.setAttribute('aria-label',t(reward?'新增模組通知':T.dialogue));
+  panel.querySelector('h2').textContent=actorName(scene.actorId,actor?.name||'');
+  line.textContent=eventText(scene.id,scene.text);
+  secondary.textContent=t(T.returnToMap);
+  primary.textContent=t(reward?T.returnToMap:!terminal?(scene.button||T.next):replay?T.returnToMap:scene.nextLabel||T.readNext);
+  const feedback=reward?getCompletionFeedback?.(scene,{context}):null;
+  completion.hidden=!feedback;panel.classList.remove('has-inline-completion');panel.querySelector('#story-completion-title').textContent=feedback?.title||'';panel.querySelector('#story-completion-content').innerHTML=feedback?.html||'';
+  const notice=panel.querySelector('.story-dialogue__notice');notice.textContent=storyStore.issue||pendingStory.issue?t(T.storageUnavailable):'';notice.hidden=!notice.textContent;
+  return true;
+ }
  function lock(){if(locked.length)return;locked=[...document.querySelectorAll('.wm-viewport,.game-dock')].map(n=>({n,inert:n.inert}));for(const {n} of locked)n.inert=true;}
  function unlock(){for(const {n,inert} of locked)n.inert=inert;locked=[];}
  function close({restoreFocus=true}={}){panel.hidden=true;current=null;currentId=null;context=null;host.classList.remove('has-story-dialogue');unlock();onScene?.(null);if(restoreFocus){if(previousFocus?.isConnected&&!previousFocus.inert)previousFocus.focus({preventScroll:true});else onClose?.();}}
@@ -21,19 +36,15 @@ export function initializeStoryDialogue({host,onAction,onClose,onDismiss,onScene
   const reward=scene.phase==='reward',actor=STORY_ACTORS[scene.actorId];if(!reward&&!actor)return false;
   if(panel.hidden)previousFocus=document.activeElement;
   current=scene;currentId=id;replay=reviewing;context=flow||scene.group;panel.dataset.scene=id;panel.dataset.actor=reward?'':scene.actorId;panel.dataset.context=context;panel.dataset.doubtState=scene.doubtState||'';portrait.dataset.storyActor=reward?'':scene.actorId;
-  panel.classList.toggle('story-dialogue--reward',reward);panel.toggleAttribute('data-completion-notice',reward);primary.toggleAttribute('data-completion-notice-map',reward);panel.setAttribute('aria-label',reward?'新增模組通知':T.dialogue);
-  portrait.hidden=reward;panel.querySelector('h2').hidden=reward;panel.querySelector('h2').textContent=actor?.name||'';line.hidden=reward;line.textContent=scene.text;
+  panel.classList.toggle('story-dialogue--reward',reward);panel.toggleAttribute('data-completion-notice',reward);primary.toggleAttribute('data-completion-notice-map',reward);
+  portrait.hidden=reward;panel.querySelector('h2').hidden=reward;line.hidden=reward;
   const beforeReward=STORY_SCENES[scene.nextSceneId]?.phase==='reward';
   const terminal=!scene.nextSceneId||(reviewing&&beforeReward);
   secondary.hidden=!terminal||scene.allowMapReturn===false||reviewing||reward;
-  primary.textContent=reward?T.returnToMap:!terminal?(scene.button||T.next):reviewing?T.returnToMap:scene.nextLabel||T.readNext;
-  const feedback=reward?getCompletionFeedback?.(scene,{context}):null;
-  completion.hidden=!feedback;panel.classList.remove('has-inline-completion');panel.querySelector('#story-completion-title').textContent=feedback?.title||'';panel.querySelector('#story-completion-content').innerHTML=feedback?.html||'';
   image.hidden=reward||!actor?.portrait;sprite.hidden=reward||!actor?.spriteKey;sprite.innerHTML=!reward&&actor.spriteKey?renderSprite(actor.spriteKey):'';if(!reward&&actor.portrait)image.src=actor.portrait;else image.removeAttribute('src');
   image.onerror=()=>{image.hidden=true;};
   if(!reviewing)pendingStory.set(id,context);
-  const notice=panel.querySelector('.story-dialogue__notice');notice.textContent=storyStore.issue||pendingStory.issue?T.storageUnavailable:'';notice.hidden=!notice.textContent;
-  panel.hidden=false;host.classList.add('has-story-dialogue');lock();panel.scrollTop=0;onScene?.(scene,{replay,context});if(focus)primary.focus({preventScroll:true});return true;
+  panel.hidden=false;refresh();host.classList.add('has-story-dialogue');lock();panel.scrollTop=0;onScene?.(scene,{replay,context});if(focus)primary.focus({preventScroll:true});return true;
  }
  secondary.addEventListener('click',dismiss);
  primary.addEventListener('click',()=>{
@@ -49,5 +60,5 @@ export function initializeStoryDialogue({host,onAction,onClose,onDismiss,onScene
   if(event.key==='Escape'){event.preventDefault();event.stopPropagation();dismiss();return;}
   if(event.key==='Tab'){const items=[...panel.querySelectorAll('button,a[href]')].filter(n=>!n.hidden&&n.getClientRects().length),at=items.indexOf(document.activeElement);if(event.shiftKey&&at<=0){event.preventDefault();items.at(-1)?.focus();}else if(!event.shiftKey&&(at<0||at===items.length-1)){event.preventDefault();items[0]?.focus();}}
  });
- return {show,close,get isOpen(){return !panel.hidden;},get currentSceneId(){return currentId;}};
+ return {show,close,refresh,get isOpen(){return !panel.hidden;},get currentSceneId(){return currentId;}};
 }

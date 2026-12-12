@@ -1,5 +1,7 @@
 // Local UI preferences for game_antigravity (separate from canonical game saves).
 const PREFS_KEY = 'sutrazen.ag.prefs.v1';
+let memoryPrefs = null;
+if (typeof window !== 'undefined') window.addEventListener('storage', event => { if (event.key === PREFS_KEY) memoryPrefs = null; });
 
 export function isTouchPrimaryDevice() {
   if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return false;
@@ -28,6 +30,7 @@ const defaults = () => ({
 
 export function loadPrefs() {
   const base = defaults();
+  if (memoryPrefs) return { ...base, ...memoryPrefs };
   try {
     const raw = JSON.parse(localStorage.getItem(PREFS_KEY) || 'null');
     if (!raw || typeof raw !== 'object') return base;
@@ -44,6 +47,8 @@ export function loadPrefs() {
 
 export function savePrefs(patch) {
   const next = { ...loadPrefs(), ...patch };
+  next.lang = normalizeLang(next.lang);
+  memoryPrefs = next;
   try {
     localStorage.setItem(PREFS_KEY, JSON.stringify(next));
   } catch {}

@@ -29,9 +29,10 @@ function detectSeamlessBounds(buffer,expectedSeconds){
  return {buffer,loopStart,loopEnd,loopDuration:Math.max(.1,loopEnd-loopStart)};
 }
 
-export function initializeGameMusic({scene='explore',settingsHost=null}={}){
+export function initializeGameMusic({scene='explore',settingsHost=null,translate=null}={}){
  if(window.SutraZenGameMusic){
   const existing=window.SutraZenGameMusic;
+  existing.refreshLanguage?.(translate);
   if(settingsHost)existing.attachSettings(settingsHost);
   existing.syncScene?.();
   return existing;
@@ -47,7 +48,9 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
  let pendingSeek=null,requestId=0,pendingPlay=false,pendingGesture=false,playPromise=null,fadeFrame=0,lastSaved=0,syncQueued=false;
  let audioCtx=null,gainNode=null,sourceNode=null,waPlaying=false,waStartCtxTime=0,waStartOffset=0,waSaveTimer=0,needsCtxRecreate=false;
  const rawBuffers=Object.create(null),decodedBuffers=Object.create(null),decodingPromises=Object.create(null);
- const toggles=new Set(),listeners=[];
+ let translateText=typeof translate==='function'?translate:value=>value;
+ const localized=value=>{try{return String(translateText(value));}catch{return value;}};
+ const toggles=new Set(),headings=new Set(),listeners=[];
  const listen=(target,type,handler,options)=>{target.addEventListener(type,handler,options);listeners.push(()=>target.removeEventListener(type,handler,options));};
  const awaitingStart=()=>Boolean(document.querySelector('[data-prologue-awaiting-start]'));
  const canPlay=()=>enabled&&!document.hidden&&!leaving&&!destroyed&&!awaitingStart();
@@ -203,7 +206,7 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
   };
  }
  function updateControls(){
-  const text=enabled?T.musicOff:T.musicOn;
+  const text=localized(enabled?T.musicOff:T.musicOn);
   for(const button of toggles){
    if(!button.isConnected){toggles.delete(button);continue;}
    if(button.textContent!==text)button.textContent=text;
@@ -379,8 +382,14 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
  function attachSettings(container){
   if(!container)return;
   let section=container.querySelector('[data-game-music-settings]');
-  if(!section){section=document.createElement('section');section.dataset.gameMusicSettings='';const heading=document.createElement('h3');heading.textContent=T.music;section.append(heading);container.append(section);}
+  if(!section){section=document.createElement('section');section.dataset.gameMusicSettings='';const heading=document.createElement('h3');section.append(heading);container.append(section);}
+  const heading=section.querySelector('h3');if(heading){headings.add(heading);heading.textContent=localized(T.music);}
   attachToggle(section);
+ }
+ function refreshLanguage(nextTranslate){
+  if(typeof nextTranslate==='function')translateText=nextTranslate;
+  updateControls();
+  for(const heading of headings){if(!heading.isConnected)headings.delete(heading);else heading.textContent=localized(T.music);}
  }
  listen(media,'loadedmetadata',restoreTime);listen(media,'canplay',restoreTime);
  listen(media,'timeupdate',()=>{if(!waPlaying&&Date.now()-lastSaved>2000)save();});
@@ -411,7 +420,7 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
  });
  listen(window,'storage',event=>{if(event.key!==MUSIC_SETTINGS_KEY)return;const value=read('localStorage',MUSIC_SETTINGS_KEY);if(typeof value?.enabled==='boolean'){enabled=value.enabled;if(enabled)play();else{save();pause();}updateControls();}});
  const observer=new MutationObserver(schedule);observer.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
- const api={getState:snapshot,setEnabled,toggle:()=>setEnabled(!enabled),attachSettings,syncScene:sync,startFromGesture,prepareNavigation(){leaving=true;save();pause();},destroy(){if(destroyed)return;save();pause();destroyed=true;observer.disconnect();for(const off of listeners)off();for(const button of toggles)button.remove();media.remove();style.remove();if(audioCtx){try{audioCtx.close();}catch{}audioCtx=null;gainNode=null;}delete document.body.dataset.gameMusic;delete window.SutraZenGameMusic;}};
+ const api={getState:snapshot,setEnabled,toggle:()=>setEnabled(!enabled),attachSettings,refreshLanguage,syncScene:sync,startFromGesture,prepareNavigation(){leaving=true;save();pause();},destroy(){if(destroyed)return;save();pause();destroyed=true;observer.disconnect();for(const off of listeners)off();for(const button of toggles)button.remove();media.remove();style.remove();if(audioCtx){try{audioCtx.close();}catch{}audioCtx=null;gainNode=null;}delete document.body.dataset.gameMusic;delete window.SutraZenGameMusic;}};
  window.SutraZenGameMusic=api;
  if(settingsHost)attachSettings(settingsHost);
  if(enabled&&canUseWebAudio())loadSeamlessBuffer('explore');

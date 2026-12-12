@@ -82,7 +82,7 @@ async function initializeCollection() {
   document.body.dataset.collectionBook = bookId;
   document.body.dataset.collectionMode = reviewing ? 'review' : 'mainline';
   // Optional soundtrack only for an eligible game reader, never the public book.
-  import('../audio/music.js?v=painted-world-game-1').then(({initializeGameMusic})=>{
+  import('../audio/music.js?v=game-four-languages-20261212-1').then(({initializeGameMusic})=>{
     initializeGameMusic({scene:'reader'});
   }).catch(()=>{});
   // Return hints never grant access. All game readers now share the same shell.

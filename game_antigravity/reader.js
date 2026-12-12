@@ -10,10 +10,11 @@ import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk
 import { entryComplete } from '../play/story/flow.js?v=joy-walk-game-1';
 import { issueFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
 import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/migrations.js?v=joy-walk-game-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=music-ending-20261212-1';
-import { audioFx } from './audio-fx.js';
-import { loadPrefs, normalizeLang } from './prefs.js';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=music-ending-20261212-1';
+import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
+import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
+import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=game-four-languages-20261212-1';
+import { t, getLanguage } from './i18n.js?v=game-four-languages-20261212-1';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;
@@ -25,9 +26,10 @@ const bookId = params.get('book');
 const from = params.get('from') || 'map';
 const booksById = new Map(CATALOG.map(b => [b.id, b]));
 const catalogBase = new URL('../play/collection/catalog.js', import.meta.url);
-const prefLang = params.get('lang') ? normalizeLang(params.get('lang')) : loadPrefs().lang;
+const prefLang = params.get('lang') ? normalizeLang(params.get('lang')) : getLanguage();
 const MULTILINGUAL_BOOKS = new Set(['four-truths', 'five-aggregates', 'six-senses', 'twelve-links', 'eightfold-path', 'four-purities-six-recollections', 'mindfulness', 'four-fruits-ten-fetters', 'right-effort', 'anapana', 'iddhipada', 'four-jhanas', 'five-roots-powers', 'seven-factors']);
 const activeLang = MULTILINGUAL_BOOKS.has(bookId) ? prefLang : 'zh-Hant';
+const readerT = (source, vars = {}) => t(source, vars, activeLang);
 
 const READER_UI = {
   'zh-Hant': {
@@ -225,7 +227,7 @@ prevBtn?.setAttribute('aria-label', ui.prev);
 
 // Optional reader background music
 try {
-  if (!hostedSession) initializeGameMusic({ scene: 'reader' });
+  if (!hostedSession) initializeGameMusic({ scene: 'reader', translate: readerT });
 } catch {}
 
 // Always render complete uncropped artwork (full 4:3 or 16:9 contained as large as viewport allows)
@@ -1358,7 +1360,7 @@ function syncFromIframe() {
     const src = art?.getAttribute('src') || '';
     if (src.endsWith('related.jpg')) {
       art.setAttribute('src', 'images/path.jpg');
-      art.alt = '大象醫生拿著卷軸，小貓站在一旁，右側有通往山頂的蓮花階梯。';
+      art.alt = readerT('大象醫生拿著卷軸，小貓站在一旁，右側有通往山頂的蓮花階梯。');
     }
   }
   const pos = readInnerPosition();
@@ -1676,7 +1678,8 @@ frameEl.addEventListener('load', () => {
     });
   } catch (err) {
     console.error(err);
-    loadingEl.innerHTML = `<p>繪本載入失敗，請<a href="${returnHref()}" style="color:#ffe294">返回旅程</a>。</p>`;
+    const link = `<a href="${returnHref()}" style="color:#ffe294">${readerT('返回旅程')}</a>`;
+    loadingEl.innerHTML = `<p>${readerT('繪本載入失敗，請{link}。', { link })}</p>`;
   }
 });
 

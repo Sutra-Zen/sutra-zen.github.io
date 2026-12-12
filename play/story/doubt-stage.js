@@ -8,13 +8,14 @@ const MARKS = Object.freeze([
   [97, 23, 18, .9], [6, 65, -14, .85], [98, 72, 14, .9], [55, -10, -5, .85],
 ]);
 
-export function initializeDoubtStage({ world, anchor = { x: 1248, y: 566 } } = {}) {
-  if (!world?.append) return { update() {}, destroy() {} };
+export function initializeDoubtStage({ world, anchor = { x: 1248, y: 566 }, t = source => source } = {}) {
+  if (!world?.append) return { update() {}, refresh() {}, destroy() {} };
   const element = document.createElement('div');
   element.className = 'doubt-stage'; element.dataset.doubtStage = '';
   element.dataset.doubtState = 'hidden'; element.hidden = true;
   element.setAttribute('role', 'img');
-  element.setAttribute('aria-label', STORY_UI.doubtStageLabel);
+  const refresh = () => element.setAttribute('aria-label', t(STORY_UI.doubtStageLabel));
+  refresh();
   element.style.left = (Number.isFinite(anchor.x) ? anchor.x : 1248) + 'px';
   element.style.top = (Number.isFinite(anchor.y) ? anchor.y : 566) + 'px';
 
@@ -38,6 +39,7 @@ export function initializeDoubtStage({ world, anchor = { x: 1248, y: 566 } } = {
   world.append(element);
   let state = 'hidden', destroyed = false;
   return {
+    refresh,
     update({ state: next } = {}) {
       if (destroyed || !STATES.has(next) || next === state) return;
       state = next; element.dataset.doubtState = next; element.hidden = next === 'hidden' || artFailed;

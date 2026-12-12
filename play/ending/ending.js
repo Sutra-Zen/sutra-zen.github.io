@@ -15,9 +15,7 @@ const ART = Object.freeze([
 const PARAGRAPH_RATE = 35;
 const clamp = (n,min,max) => Math.max(min,Math.min(max,n));
 const getEvent = id => EVENT_BY_ID instanceof Map ? EVENT_BY_ID.get(id) : EVENT_BY_ID[id];
-const paragraphList = id => String(getEvent(id)?.text || '').split(/\n[ \t]*\n/).filter(Boolean);
-
-export function initializeJourneyEnding({host=document.body,onCheckpoint,onComplete,onShelf}={}) {
+export function initializeJourneyEnding({host=document.body,onCheckpoint,onComplete,onShelf,t,eventText,eventSource,onLocaleChange}={}) {
  const styleURL=new URL('./ending.css?v=joy-walk-game-1',import.meta.url).href;
  if(![...document.querySelectorAll('link[rel=stylesheet]')].some(n=>n.href===styleURL)) {
   const link=document.createElement('link');link.rel='stylesheet';link.href=styleURL;document.head.append(link);
@@ -29,6 +27,17 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
  let staticNeedsEndExposure=false,bottomElapsed=0,bottomStartedAt=0;
  let listeners=[],underlay=[],observer=null;
  const staticMode=()=>reduced.matches||typeof Element.prototype.animate!=='function';
+ const text=(source,vars={})=>typeof t==='function'?t(source,vars):source;
+ const storyText=id=>{
+  const original=String(getEvent(id)?.text||'');
+  return typeof eventText==='function'?String(eventText(id,original)??original):original;
+ };
+ const paragraphList=id=>{
+  const original=String(getEvent(id)?.text||'').split(/\n[ \t]*\n/).filter(Boolean);
+  const localized=storyText(id).split(/\n[ \t]*\n/).filter(Boolean);
+  // Durable checkpoints use the authored paragraph index in every language.
+  return localized.length===original.length?localized:original;
+ };
  const listen=(target,type,handler,options)=>{target.addEventListener(type,handler,options);listeners.push(()=>target.removeEventListener(type,handler,options));};
  const checkpoint=()=>onCheckpoint?.({eventId:phase==='verse'?ENDING_VERSE_ID:ENDING_CRAWL_IDS[sceneIndex],paragraphIndex});
  const eat=event=>{event.preventDefault();event.stopImmediatePropagation();};
@@ -94,7 +103,7 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   overlay.style.setProperty('--ending-art-top',(b.height-height)/2+'px');
   overlay.style.setProperty('--ending-art-width',width+'px');overlay.style.setProperty('--ending-art-height',height+'px');
  }
- function setPauseLabel(){pauseButton.textContent=paused?'繼續字幕':'暫停字幕';pauseButton.setAttribute('aria-pressed',String(paused));}
+ function setPauseLabel(){pauseButton.textContent=text(paused?'繼續字幕':'暫停字幕');pauseButton.setAttribute('aria-pressed',String(paused));}
  function layoutCrawl(){
   layoutFrame=0;if(!overlay)return;setArtGeometry();
   if(phase!=='crawl'||!imageReady)return;
@@ -123,7 +132,7 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   const moveFocus=focus||controls.contains(document.activeElement)||viewport.contains(document.activeElement);
   stopAnimation();phase='page-complete';paragraphIndex=paragraphs.length;overlay.dataset.phase=phase;overlay.dataset.paragraph=String(paragraphIndex);
   copy.textContent='';viewport.hidden=true;controls.hidden=true;pageButton.hidden=false;
-  pageButton.textContent=sceneIndex===2?'點一下看片尾經文':'點一下看下一頁';
+  pageButton.textContent=text(sceneIndex===2?'點一下看片尾經文':'點一下看下一頁');
   homeSign.hidden=sceneIndex!==1;checkpoint();if(moveFocus)pageButton.focus({preventScroll:true});
  }
  function showParagraph(index,{focus=false}={}){
@@ -156,10 +165,10 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   stopAnimation();cancelAnimationFrame(layoutFrame);layoutFrame=0;cancelAnimationFrame(paintFrame);paintFrame=0;
   imageReady=false;decodedImageToken=0;overlay.dataset.phase='loading';overlay.dataset.artState='loading';
   art.style.visibility='hidden';copy.hidden=true;copy.textContent='';viewport.hidden=true;controls.hidden=true;pageButton.hidden=true;versePanel.hidden=true;homeSign.hidden=true;
-  showNotice('正在載入插畫……');retryButton.hidden=true;
+  showNotice(text('正在載入插畫……'));retryButton.hidden=true;
   const failed=()=>{
    if(!currentImage(token,source))return;
-   imageReady=false;overlay.dataset.artState='unavailable';art.style.visibility='hidden';showNotice('插畫暫時無法載入，請重試。');retryButton.hidden=false;retryButton.focus({preventScroll:true});
+   imageReady=false;overlay.dataset.artState='unavailable';art.style.visibility='hidden';showNotice(text('插畫暫時無法載入，請重試。'));retryButton.hidden=false;retryButton.focus({preventScroll:true});
   };
   art.onload=async()=>{
    if(!currentImage(token,source)||!art.complete||!art.naturalWidth)return;
@@ -167,7 +176,7 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
    if(!currentImage(token,source)||imageReady)return;
    decodedImageToken=token;overlay.dataset.artState='decoded';paintDecodedArt(token,source);
   };
-  art.onerror=failed;art.src=source;art.alt=ART[sceneIndex].alt;
+  art.onerror=failed;art.src=source;art.alt=text(ART[sceneIndex].alt);
   if(art.complete&&art.naturalWidth)queueMicrotask(()=>art.onload?.());
  }
  function showScene(index,startParagraph=0){
@@ -175,15 +184,45 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   const at=Number.isInteger(startParagraph)?clamp(startParagraph,0,paragraphs.length):0;
   phase='crawl';paragraphIndex=at;loadArt();
  }
+ function renderVerse(){
+  // Keep each clause in its original order and punctuation, as four horizontal lines.
+  const source=storyText(ENDING_VERSE_ID);
+  const clauses=source.match(/[^，；。]+[，；。]?/g)||[source];
+  const verseCopy=versePanel.querySelector('.journey-ending__verse-copy');verseCopy.replaceChildren(...clauses.map(text=>{const p=document.createElement('p');p.textContent=text;return p;}));
+  const sourceCopy=versePanel.querySelector('.journey-ending__source');
+  const details=typeof eventSource==='function'?eventSource(ENDING_VERSE_ID):null;
+  const link=document.createElement('a');
+  link.href=details?.href||'https://agama.buddhason.org/SA/SA0262.htm';link.target='_blank';link.rel='noopener';
+  link.textContent=details?.label||text('《雜阿含經》卷十・第262經');sourceCopy.replaceChildren(link);
+  overlay.classList.toggle('has-localized-source',Boolean(details?.credits||details?.originalHref));
+  if(details?.credits){const credits=document.createElement('span');credits.className='journey-ending__credits';credits.textContent=Array.isArray(details.credits)?details.credits.join('\n'):String(details.credits);sourceCopy.append(credits);}
+  if(details?.originalHref){const original=document.createElement('a');original.className='journey-ending__original-source';original.href=details.originalHref;original.target='_blank';original.rel='noopener';original.textContent=details.originalLabel||text('《雜阿含經》卷十・第262經');sourceCopy.append(original);}
+ }
  function revealVerse(){
   if(!imageReady||phase!=='verse')return;
   overlay.dataset.phase=phase;
   viewport.hidden=true;controls.hidden=true;pageButton.hidden=true;homeSign.hidden=true;versePanel.hidden=false;
-  // Keep each clause in its original order and punctuation, as four horizontal lines.
-  const source=String(getEvent(ENDING_VERSE_ID)?.text||'');
-  const clauses=source.match(/[^，；。]+[，；。]?/g)||[source];
-  const verseCopy=versePanel.querySelector('.journey-ending__verse-copy');verseCopy.replaceChildren(...clauses.map(text=>{const p=document.createElement('p');p.textContent=text;return p;}));
+  renderVerse();
   checkpoint();versePanel.querySelector('[data-ending-map]').focus({preventScroll:true});
+ }
+ function refreshLanguage(){
+  if(!overlay)return;
+  overlay.setAttribute('aria-label',text('旅程結尾'));viewport.setAttribute('aria-label',text('旅程結尾字幕'));
+  art.alt=text(ART[sceneIndex].alt);homeSign.textContent=text('回家 →');retryButton.textContent=text('重新載入插畫');
+  setPauseLabel();pageButton.textContent=text(sceneIndex===2?'點一下看片尾經文':'點一下看下一頁');
+  versePanel.setAttribute('aria-label',text('片尾經文'));
+  versePanel.querySelector('[data-ending-map]').textContent=text('回到地圖');versePanel.querySelector('[data-ending-shelf]').textContent=text('到書架複習');
+  if(overlay.dataset.artState==='unavailable')notice.textContent=text('插畫暫時無法載入，請重試。');
+  else if(!imageReady)notice.textContent=text('正在載入插畫……');
+  if(phase==='verse'){renderVerse();return;}
+  paragraphs=paragraphList(ENDING_CRAWL_IDS[sceneIndex]);
+  if(phase==='crawl'&&imageReady){
+   const scrollRange=viewport.scrollHeight-viewport.clientHeight;
+   const scrollFraction=scrollRange>0?viewport.scrollTop/scrollRange:0;
+   copy.textContent=paragraphs[paragraphIndex]||'';
+   if(staticMode())viewport.scrollTop=scrollFraction*Math.max(0,viewport.scrollHeight-viewport.clientHeight);
+   scheduleLayout();
+  }
  }
  function showVerse(){
   stopAnimation();phase='verse';paragraphIndex=0;sceneIndex=2;overlay.dataset.scene=ENDING_VERSE_ID;overlay.dataset.picture='3';overlay.dataset.paragraph='0';
@@ -209,6 +248,10 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   overlay.innerHTML='<img class="journey-ending__art" alt="" draggable="false"><div class="journey-ending__shade" aria-hidden="true"></div><div class="journey-ending__viewport" aria-label="旅程結尾字幕"><p class="journey-ending__copy" id="journey-ending-copy"></p></div><span class="journey-ending__home" hidden>回家 →</span><div class="journey-ending__footer"><p class="journey-ending__notice" role="status" hidden></p><button type="button" class="journey-ending__retry" hidden>重新載入插畫</button><div class="journey-ending__controls"><button type="button" data-ending-pause>暫停字幕</button></div><button type="button" class="journey-ending__page" hidden>點一下看下一頁</button></div><section class="journey-ending__verse" aria-label="片尾經文" hidden><div class="journey-ending__verse-card"><div class="journey-ending__verse-copy"></div><p class="journey-ending__source"><a href="https://agama.buddhason.org/SA/SA0262.htm" target="_blank" rel="noopener">《雜阿含經》卷十・第262經</a></p></div><div class="journey-ending__return"><button type="button" data-ending-map>回到地圖</button><button type="button" data-ending-shelf>到書架複習</button></div></section>';
   art=overlay.querySelector('.journey-ending__art');viewport=overlay.querySelector('.journey-ending__viewport');copy=overlay.querySelector('.journey-ending__copy');footer=overlay.querySelector('.journey-ending__footer');controls=overlay.querySelector('.journey-ending__controls');pauseButton=overlay.querySelector('[data-ending-pause]');pageButton=overlay.querySelector('.journey-ending__page');versePanel=overlay.querySelector('.journey-ending__verse');notice=overlay.querySelector('.journey-ending__notice');retryButton=overlay.querySelector('.journey-ending__retry');homeSign=overlay.querySelector('.journey-ending__home');
   host.append(overlay);lockUnderlay();
+  // Localization is opt-in for the 2.5D host. Other callers keep the original
+  // Traditional Chinese controls, sources, narration and playback lifecycle.
+  refreshLanguage();
+  if(typeof onLocaleChange==='function'){const off=onLocaleChange(refreshLanguage);if(typeof off==='function')listeners.push(off);}
   listen(pauseButton,'click',event=>{eat(event);if(phase!=='crawl'||!imageReady)return;paused=!paused;setPauseLabel();if(paused)pausePlayback();else resumePlayback();});
   listen(pageButton,'click',event=>{eat(event);if(phase!=='page-complete'||!imageReady)return;if(sceneIndex<2)showScene(sceneIndex+1);else showVerse();});
   listen(retryButton,'click',event=>{eat(event);loadArt();});
