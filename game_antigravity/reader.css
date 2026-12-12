@@ -503,6 +503,11 @@ body[data-pure="true"] .ag-auto-toggle:not([aria-pressed="true"]) {
   margin: 0;
 }
 
+.ag-sheet__verse a {
+  color: #f7db98;
+  text-underline-offset: .18em;
+}
+
 .ag-sheet__footer {
   display: flex;
   flex-wrap: wrap;

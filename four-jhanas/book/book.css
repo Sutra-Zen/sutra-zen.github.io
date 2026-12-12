@@ -365,3 +365,28 @@ html body.ag-inner-text-page .page.text-summary-scene .scene[data-summary-readin
 
 /* Same original central cqw coordinate frame; below the continuous panel mask. */
 #book-owned-teaching-frame{position:absolute;z-index:1;container-type:inline-size;pointer-events:none;}
+
+/* Keep the full overview diagram and its paper labels together while the
+   standard fixed footer and navigation keep the same shared presentation. */
+@media (orientation:landscape) and (max-height:520px) {
+ html body.ag-inner-illustrated[data-reader-fixed-navigation="true"] .page[data-scene="S10"] .scene[data-overview-art-fit] #art-frame {
+  top:var(--overview-center-y) !important;
+  width:var(--overview-core-width) !important;
+  height:var(--overview-plate-height) !important;
+ }
+ html body.ag-inner-illustrated[data-reader-fixed-navigation="true"] .page[data-scene="S10"] .scene[data-overview-art-fit] #wide-art {
+  top:var(--overview-center-y) !important;
+  width:var(--overview-wide-width) !important;
+  height:var(--overview-plate-height) !important;
+ }
+}
+
+/* The standalone reader uses the same coherent S10 diagram frame, leaving
+   its established bottom scripture band and side navigation untouched. */
+@media (orientation:landscape) and (max-height:520px) {
+ html body.reader-unified-controls:not(.ag-inner-illustrated)[data-reader-fixed-navigation="true"] .page.reader-stable-artwork[data-scene="S10"] .scene[data-overview-art-fit] #art-frame {
+  top:var(--overview-center-y) !important;
+  width:var(--overview-core-width) !important;
+  height:var(--overview-plate-height) !important;
+ }
+}

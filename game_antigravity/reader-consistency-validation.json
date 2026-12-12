@@ -1,0 +1,208 @@
+{
+  "schema": "reader-consistency-correction-20261212-1",
+  "createdAt": "2026-12-12T05:31:45.179532+00:00",
+  "baseCommit": "e5e9b97550b0afdbfada584b49466adba7a26b40",
+  "status": "Local correction accepted; exact merge-SHA Pages deployment and normal-TLS public verification are recorded in the release PR.",
+  "request": "Restore Four Jhānas/Five Faculties and Powers standard scripture/control presentation and fixed landscape side-center arrows; investigate the unresponsive Iddhipada full-scripture dialog.",
+  "implementation": {
+    "fixedNavigationOptIn": [
+      "four-jhanas",
+      "five-roots-powers"
+    ],
+    "policy": "Ordinary landscape previous/next controls stay at their side vertical centers with the shared filled paint. Native width/edge offsets still follow the unchanged shared gutter formula for the current original image ratio. Finish/restart controls and portrait document flow retain their existing behavior.",
+    "removed": "Book-local floating reading lanes, per-scene arrow movement/outline repaint/glyph-padding policies, and private summary-node/textContent-setter workarounds.",
+    "scripture": "Shared bottom reading band, natural text height and existing full source dialog; no book-local source lane.",
+    "fourJhanasS10": "On landscape height <=520, contain the full wide diagram, central frame and relative labels together above the standard source band on both native and AG surfaces. No image bytes/cropping or font-size override.",
+    "sharedSynchronization": "Coalesce iframe mutations/navigation synchronization into one requestAnimationFrame, read the latest frame state, and update HTML/text/attributes only when they differ. Preserve actual unchanged full-source link nodes and focus. Shared layout no longer rewrites identical summary/accessibility state or repeatedly overwrites localized labels.",
+    "sourceLinkPaint": "Readable gold scripture links in the existing dark AG source sheet; no dialog geometry change.",
+    "cacheCohort": "reader-consistency-20261212-1"
+  },
+  "productFilesSHA256": {
+    "five-roots-powers/book/book.css": "ba574c1d52e0809d1ebe5b0ba610a3a240641ed64843f609717c5ea008c8b805",
+    "five-roots-powers/book/book.js": "16f9b79951b08265848cbd751ffcb499952cc51cfc7a22017b39efdfbc009a6b",
+    "five-roots-powers/book/index.html": "a69c23532ba7f212515262c6227f36495cc51a8636ac1cf0a563bcbcf159379b",
+    "four-jhanas/book/book.css": "0b3cd31b398ffe78e0f25786c2faf42494a2fd120381ac7e4298e478d6ff2797",
+    "four-jhanas/book/book.js": "ce2538342503201e0fa90d05274058d249251d033ecc0fc049d44383f46cca50",
+    "four-jhanas/book/index.html": "e3a26c93aeba30aa6934928bc51e22dc50480f1042c5737e8953300bf266fc98",
+    "game_antigravity/reader.css": "981fde3712df29805902eab7a31b88cf60b1c33cea0b0b1f31fd851e497b6a8b",
+    "game_antigravity/reader.html": "8405479c95daae46d98c21186e4f9b24eec7d3bb240fd8e3a192c649dde122b9",
+    "game_antigravity/reader.js": "7d022e8673ebb2f60764742de720cb8b9c4ec754205b09813b8a5ccb91b793ae",
+    "iddhipada/book/index.html": "3841fec339f419af101ac94b85ada1a1658ddcbdf895d355e85b9951b6c8cc31",
+    "reader-layout.js": "f985bff311cdd3a6cb789965ae8f35fd8ee540ab32dc49227397c5e39f51cacb"
+  },
+  "preservation": {
+    "baselineTrackedFiles": 4116,
+    "modifiedExistingFiles": 14,
+    "newFiles": [
+      "game_antigravity/reader-consistency-validation.json"
+    ],
+    "scopeCheck": "git diff against base includes only 11 runtime/style/cache-reference files, AGENTS.md and two prepend-only handoffs. No deletions or renames.",
+    "unchanged": "All original/selected artwork, dimensions, book-data/i18n/source quotations, art-layout/panel metadata, page/cue counts, progression/catalog/store schemas, maps/models/music/other games/SEO and Book14 remain unchanged. Historical book provenance/validation files are not rewritten.",
+    "googleSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225"
+  },
+  "finalRenderedSource": {
+    "privateArtifact": "reader-consistency-20261212/final-freeze-r2.json",
+    "SHA256": "017a67429e706c73bfec19b56a63793adb247901d61db543942743df8ccbe6ba",
+    "files": 101,
+    "drift": []
+  },
+  "browserAcceptance": {
+    "matrix": {
+      "result": "pass",
+      "cases": 16,
+      "actualNextTappedPageStates": 1648,
+      "books": {
+        "four-jhanas": {
+          "pages": 131,
+          "states": 1048
+        },
+        "five-roots-powers": {
+          "pages": 75,
+          "states": 600
+        }
+      },
+      "locales": [
+        "zh-Hant",
+        "zh-Hans",
+        "en",
+        "ja"
+      ],
+      "viewports": [
+        [
+          852,
+          393
+        ],
+        [
+          1180,
+          820
+        ]
+      ]
+    },
+    "acceptanceBinding": {
+      "privateArtifact": "reader-consistency-20261212/qa/final-acceptance-receipt.json",
+      "SHA256": "f00fa253d0244e061253a183f400c24d92fd113af1509f043c2178eaf14d183b"
+    },
+    "r2Raw": {
+      "privateArtifact": "reader-consistency-20261212/qa/combined-final-r2/report.json",
+      "SHA256": "e71c026843cd686f6140767dca502a01a29193295329ac51a0047f2038c5d61e",
+      "result": "findings",
+      "cases": 42,
+      "reportedStates": 1776,
+      "acceptedCleanCases": 38,
+      "acceptedCleanStates": 1696,
+      "allContextsClosed": true,
+      "note": "Four Four-Jhanas native cases retain findings: the harness selected non-existent numeric scene options and compared image-dependent shared gutter widths against a single cross-scene baseline. Neither condition changed product source."
+    },
+    "nativeR3": {
+      "privateArtifact": "reader-consistency-20261212/qa/combined-native-r3/report.json",
+      "SHA256": "ec374efe5bdb1778011601b515507f84d6f3bc3a4b750085a73bba2cf599edd2",
+      "result": "pass",
+      "cases": 8,
+      "reportedStates": 100,
+      "allContextsClosed": true,
+      "scope": "Native-only targeted rerun under identical frozen product bytes: actual S10 scene TOC, per-state shared gutter formula, strict side-center/filled/font checks and actual source dismissal/next/prev. Four Five-Roots native cases deliberately duplicate clean R2 coverage; do not add duplicates as new coverage."
+    },
+    "methodDelta": {
+      "privateArtifact": "reader-consistency-20261212/qa/r2-to-r3-method-receipt.json",
+      "SHA256": "e58b16c30d40c244a555481477d4aa3642ba31814c81fb7e86dc00bd5e103fc9"
+    },
+    "otherR2Accepted": "8 four-language Iddhipada source cases; 6 portrait cases including actual unmodified autoplay advance and pause; 4 Six Senses/Right Effort comparator cases; 4 Five Roots native cases.",
+    "fourJhanasDiagram": {
+      "privateArtifact": "reader-consistency-20261212/four-jhanas/native-extension-completion.json",
+      "SHA256": "820b7a03ce90237b9a8512c477254a29119b4b847cae0bcb6a34b5f18413084c",
+      "nativeGeometryStates": 84,
+      "nativeRestorationChecks": 72,
+      "rawNativeResult": "findings, solely retained implicit favicon observation; geometry/restoration assertions completed",
+      "embeddedFocusedStates": 92,
+      "embeddedGeometryStates": 148,
+      "embeddedBeforeAfterNativeExtension": "148 states exactly equivalent"
+    },
+    "safeAreaAndLifecycle": {
+      "privateArtifact": "reader-consistency-20261212/safe-and-lifecycle-r2.json",
+      "SHA256": "54b354b709d9aab3a77afd6244234211e48ec6de289cf7aaf3e450ad46d85b72",
+      "result": "pass",
+      "cases": 9,
+      "states": 30,
+      "scope": "Additional simulated CSS env left/right59 and bottom21 plus actual Pure/orientation/scene restoration. Local scoped CSS response substitution only in this extra test, separate from the unmodified-resource R2/R3 matrices."
+    },
+    "expectedLegacyFavicon": {
+      "url": "http://127.0.0.1:3072/favicon.ico",
+      "status": 404,
+      "policy": "Only this exact pre-existing browser-initiated URL is allowed with matching CDP/log evidence; every other console/page/HTTP/request error remains a failure.",
+      "baselineEvidence": {
+        "privateArtifact": "reader-consistency-20261212/favicon-baseline-evidence.json",
+        "SHA256": "1ee6ad464d11aa6c733598be0fdd509c4a1ea152b989e716ec1de66098a403e4"
+      },
+      "actualNetworkEvidence": {
+        "privateArtifact": "reader-consistency-20261212/native-resource-probe.json",
+        "SHA256": "d6db8f322349ac9632e0b84cac4d01e191d9617a9edeec7d6ce922b7b9fec142"
+      }
+    },
+    "independentSourceReview": {
+      "privateArtifact": "reader-consistency-20261212/review/native-r2-review.json",
+      "SHA256": "f0311d65dc089e362e7f70ae5150221b63073d365d3ad17890e8fcd3da49afb2"
+    },
+    "distinctFinalCoverage": {
+      "R2NonNativeCases": 34,
+      "R2NonNativeStates": 1680,
+      "R3NativeCases": 8,
+      "R3NativeStates": 100,
+      "cases": 42,
+      "states": 1780,
+      "exhaustiveAGCases": 16,
+      "exhaustiveAGStates": 1648,
+      "description": "Use R3 for all native cases; the four Five Roots native cases also passed in R2 and are retained as duplicate evidence."
+    }
+  },
+  "modalInvestigation": {
+    "privateArtifact": "reader-consistency-20261212/modal/modal-fix-acceptance.json",
+    "SHA256": "6aea74152691c017c3fc6dbba4db7f44c6a5192090047fd2326c17fd8f95823c",
+    "actualScreenshotPage": "Iddhipada S09 zero-based69-74, Q10/SA561",
+    "reportedTotalFreezeReproduced": false,
+    "baselineObserved": {
+      "controlledOriginalSource": "Original main sharedreader/layout route replay, with current untouched Iddhipada source.",
+      "idleInnerMutationsIn600ms": 324,
+      "idleOpenSheetRebuilds": 36,
+      "unchangedSourceLinkAndFocusLost": true,
+      "sheetChildMutationsUnder6HarmlessIframeChanges": 20
+    },
+    "correctedFourLanguages": {
+      "eachIdleInnerAndSheetMutations": 0,
+      "unchangedOpenSourceRetainsLinkIdentityAndFocus": true,
+      "fullSourceMatchesNativeEveryCharacter": true,
+      "XContinueCycles": 3,
+      "nextPageSourceAndRotation": true,
+      "latestCoalescedNativeIndex75": true,
+      "rotationWhileModalOpen": true,
+      "wholeParentReload": true,
+      "actualIframeUnloadReload": true,
+      "allContextsClosed": true,
+      "unexpectedConsolePageHTTPRequestErrors": 0
+    }
+  },
+  "actualVisualInspection": [
+    "AG Four Jhānas/Five Roots Hant phone final-R2 representative screenshots",
+    "Native Four Jhānas S10 EN phone and JA short final-R2 screenshots",
+    "Corrected Five Roots EN phone/iPad screenshots",
+    "Iddhipada full source screenshot; later public gold-link sheet inspection is recorded separately in the release PR"
+  ],
+  "staticChecks": {
+    "nodeCheck": [
+      "reader-layout.js",
+      "game_antigravity/reader.js",
+      "four-jhanas/book/book.js",
+      "five-roots-powers/book/book.js"
+    ],
+    "seo": "python3 -B scripts/build-seo.py --check: 15 heads / 15 sitemap URLs / robots / original Google file pass",
+    "gitDiffCheck": "pass"
+  },
+  "history": "R1, R2 and earlier diagram/harness observations remain preserved under distinct artifact paths; raw findings were not rewritten as passes. Product changed after R1 only for the actual native S10 table overlap; R3 changes only the native test method.",
+  "limitations": [
+    "The customer-reported complete UI deadlock was not reproduced in normal or CPU-throttled Chromium; the verified focus/node-loss defect was fixed.",
+    "Touch/DPR/safe-area Chromium simulation is not a physical iPhone/iPad Safari or installed-App test.",
+    "Native S10 hidden-tab cleanup is not claimed to occur synchronously before the next visible layout.",
+    "Artifacts cited here are private workspace evidence with hashes, not public GitHub downloads.",
+    "Exact merge and live deployment are verified separately in the release PR; local acceptance is not proof of publication."
+  ],
+  "releasePolicy": "Existing main/root legacy managed GitHub Pages through a reviewable PR; verify exact merge build and normal-TLS bytes and public controls. No Pages source/workflow change."
+}

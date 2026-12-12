@@ -348,8 +348,3 @@ html body.ag-inner-text-page .page.text-summary-scene .scene[data-summary-readin
   margin-inline:calc((100% - min(100vw,1050px)) / 2);
  }
 }
-@media (orientation:landscape) {
- .controls :is(#previous,#next):not(.reader-restart):not(.restart):not(.collection-reader-finish) > .portrait-label {
-  visibility:hidden !important;
- }
-}
