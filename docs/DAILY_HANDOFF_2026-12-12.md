@@ -956,7 +956,7 @@ A	sutra-reader/sw.js
 
 ## 接手入口
 
-下一位AI先讀 [NEXT_AI_PROMPT.md](NEXT_AI_PROMPT.md)、[AGENTS.md](../AGENTS.md)、[PROJECT.md](PROJECT.md)、[HANDOFF.md](HANDOFF.md)、[GAME_ANTIGRAVITY_HANDOFF.md](GAME_ANTIGRAVITY_HANDOFF.md)、本日交接與讀經來源涵蓋。先verify main／工作區／實際路由與作者最新指示，再動手。舊段落是歷史，不是完成證據。私人artifact若不在新環境，只能引用其公開驗證索引與來源綁定，不宣稱已讀缺失私有檔。
+下一位AI先讀 [NEXT_AI_PROMPT_2026-12-12.md](NEXT_AI_PROMPT_2026-12-12.md)、[AGENTS.md](../AGENTS.md)、[PROJECT.md](PROJECT.md)、[HANDOFF.md](HANDOFF.md)、[GAME_ANTIGRAVITY_HANDOFF.md](GAME_ANTIGRAVITY_HANDOFF.md)、本日交接與讀經來源涵蓋。先verify main／工作區／實際路由與作者最新指示，再動手。舊段落是歷史，不是完成證據。私人artifact若不在新環境，只能引用其公開驗證索引與來源綁定，不宣稱已讀缺失私有檔。
 
 ## PR198 的精確改檔清單
 

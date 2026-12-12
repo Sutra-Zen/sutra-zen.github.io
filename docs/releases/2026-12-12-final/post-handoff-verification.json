@@ -1,0 +1,51 @@
+{
+  "result": "pass",
+  "scope": "PR203 documentation-only deployment receipt; game/reader runtime remains final product PR202. A separate old handoff filename link is corrected in the accompanying documentation commit.",
+  "PR": "https://github.com/Sutra-Zen/sutra-zen.github.io/pull/203",
+  "head": "c036d9b76818ca8a46bf141b4dd4af215257d482",
+  "merge": "f070fa11f519a2dd48dc8645bc94b7833e1c7332",
+  "equalHeadMergeTree": "e5e99d25539dd7236cb478200ab602f04797521c",
+  "pages": {
+    "status": "completed",
+    "conclusion": "success",
+    "headSha": "f070fa11f519a2dd48dc8645bc94b7833e1c7332",
+    "url": "https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/49007462388"
+  },
+  "runtimeUnchangedFrom": "e57e7ebc6a56fca0d629135ab53f7e79889a2eb0",
+  "runtimeBlobsChecked": 280,
+  "normalTLS": {
+    "files": 282,
+    "passed": 282,
+    "bypass": false,
+    "report": "handoff-live-bytes.json",
+    "reportSHA256": "36c1dfff8ea347ef4c7e7957e173510fb29af7b277b27db90c7891cc8ad97b9b"
+  },
+  "publicReaderEntry": {
+    "cases": 1,
+    "viewport": [
+      393,
+      852
+    ],
+    "actualTitleReaderTopicScriptureClicks": true,
+    "topicCards": 14,
+    "bodyReadable": true,
+    "gameStoresUnchanged": true,
+    "result": "pass",
+    "report": "handoff-public-entry.json",
+    "reportSHA256": "65cb1b19abe928be5bf9ed58a703d77073b26c083c0291304a7ad8a979518152",
+    "scriptSHA256": "2a9b1bb3f2c1d62e902fe9f0ec39d0c1c5c81772e78732d37812e4cfb8aec647",
+    "physicalSafari": false
+  },
+  "githubDocs": {
+    "files": 4,
+    "matchExactMerge": true,
+    "report": "handoff-github-and-scope.json",
+    "reportSHA256": "31804be94baebeeb3c30ed810aa385a2fdcdd0a05db4d630800517aeaf0d832d"
+  },
+  "relativeLinkCorrection": {
+    "oldTarget": "NEXT_AI_PROMPT.md",
+    "newTarget": "NEXT_AI_PROMPT_2026-12-12.md",
+    "source": "docs/DAILY_HANDOFF_2026-12-12.md",
+    "originalFailedReport": "relative-links-before-correction.json"
+  }
+}
