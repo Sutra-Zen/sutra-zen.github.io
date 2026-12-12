@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Preserve the exact original inline Six Senses guide cover before replacing only the displayed cover with the current approved game panorama.",
+  "topicId": "six-senses",
+  "source": {
+    "repository": "https://github.com/Sutra-Zen/sutra-zen.github.io",
+    "commit": "00ca93cf8cd888f2242a867fd4a1436e0b0799ce",
+    "path": "six-senses/index.html",
+    "fileSha256": "d50b6e4f9ce2ee60412ec4b382543936c4db7bc4d88f741db5da623f4ff2756d",
+    "locator": "(//img[@src])[1]",
+    "alt": "六扇窗下禪坐的小貓",
+    "mimeType": "image/webp",
+    "dataUriBytes": 240151,
+    "dataUriSha256": "a0972ca10746e5b1d5ab781bd0f433e03e9ec8bb2bcb8b5c0e124f84d2c5ad23"
+  },
+  "preserved": {
+    "path": "docs/guide-assets/legacy-covers/six-senses-original.webp",
+    "bytes": 180096,
+    "sha256": "1d0c366d964c80a29a0a2d372ad1a5eefab4802acf9d22061ebb5d7ccbacfeb5",
+    "width": 960,
+    "height": 640,
+    "method": "Strict base64 decoding only; exact decoded bytes, with no image decoding/re-encoding, resizing, resampling, color conversion or pixel editing."
+  },
+  "existingImageSearch": {
+    "filePatterns": [
+      "*.webp",
+      "*.png",
+      "*.jpg",
+      "*.jpeg",
+      "*.gif"
+    ],
+    "filesScanned": 2261,
+    "exactByteMatches": [],
+    "result": "No existing checked-out image file matched the decoded original cover SHA-256; preserved as a new legacy asset."
+  }
+}

@@ -262,10 +262,20 @@ def apply_guide_bilingual(document, source_path):
         return article
     result = ARTICLES.sub(inject, original)
     assets = f'<link rel="stylesheet" href="../scripture-bilingual/bilingual.css?v={VERSION}">\n<script src="../scripture-bilingual/bilingual.js?v={VERSION}" defer></script>'
-    result, count = re.subn(r'</head\s*>', lambda m: marked('ASSETS', slug, assets) + m[0], result, count=1, flags=re.I)
+    # Keep bilingual assets before the companion guide shell on regeneration.
+    # This ordering is the same as a first build, and retains the shell's exact
+    # surrounding whitespace for the reversible-insertion assertion below.
+    guide_assets = '\n<!-- SZ-GUIDE-READER:ASSETS:START -->'
+    if guide_assets in result:
+        result, count = re.subn(re.escape(guide_assets), lambda m: marked('ASSETS', slug, assets) + m[0], result, count=1)
+    else:
+        result, count = re.subn(r'</head\s*>', lambda m: marked('ASSETS', slug, assets) + m[0], result, count=1, flags=re.I)
     if count != 1: raise ValueError(f'Missing guide head: {slug}')
     if strip_guide_bilingual(result) != original: raise AssertionError(f'Bilingual insertion changed original guide content: {slug}')
-    return result
+    # The guide shell is applied only after the bilingual insertion's exact
+    # source-preservation assertion, keeping the two owned layers independent.
+    from guide_reader import apply_guide_reader
+    return apply_guide_reader(result, source_path)
 
 
 def attribution_document(manifest=None):

@@ -1,0 +1,42 @@
+{
+  "result": "pass",
+  "PR": "https://github.com/Sutra-Zen/sutra-zen.github.io/pull/197",
+  "head": "d5ff11f9a993db58a8ef1d5d4c4d6e2fbad15553",
+  "merge": "00ca93cf8cd888f2242a867fd4a1436e0b0799ce",
+  "equalHeadMergeTree": "e8b2b3823c0be25b39de09edfbff66cce3904a32",
+  "pages": {
+    "conclusion": "success",
+    "headSha": "00ca93cf8cd888f2242a867fd4a1436e0b0799ce",
+    "status": "completed",
+    "url": "https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/48992872859"
+  },
+  "managedPagesSource": {
+    "branch": "main",
+    "path": "/"
+  },
+  "build_type": "legacy",
+  "normalTLS": {
+    "files": 237,
+    "passed": 237,
+    "bypass": false,
+    "expected": "git show exact merge only",
+    "reportSHA256": "443bd0cb5bc3ea0515fd10c27fcf920c58386e0861326a3fbe99f5db8c63d214"
+  },
+  "publicBrowser": {
+    "cases": 4,
+    "languages": [
+      "zh-Hant",
+      "zh-Hans",
+      "en",
+      "ja"
+    ],
+    "realCoverEntryAndBack": true,
+    "all14CoversDecodedPerLanguage": true,
+    "cachedJapaneseOfflineReopen": true,
+    "gameStorageUnchanged": true,
+    "reportSHA256": "3f4fc1b39f5a6477362ab4655232f87385b5dabf36641906a611ee730b81a3f5",
+    "scriptSHA256": "33ec385008b8b4651a8764475144f6a6b636d6d8a6ba199be81f7e3888e624e0",
+    "physicalSafari": false
+  },
+  "dataVersion": "reader-4e9035b23d42e6a2"
+}

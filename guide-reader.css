@@ -1,0 +1,18 @@
+/* Guide controls share the approved book routes; no duplicate book renderer. */
+.guide-header .guide-header-inner{flex-wrap:wrap;justify-content:flex-start;column-gap:22px;row-gap:6px;padding-block:7px}
+.guide-header .guide-return{margin-left:auto;text-align:left}
+.guide-language-control{display:inline-flex;align-items:center;gap:7px;flex:none;font:400 12px/1.5 system-ui,-apple-system,"Noto Sans TC","Noto Sans JP",sans-serif;color:#4e6055;min-height:44px;margin:0}
+.guide-language-control select{font:inherit;font-size:13px;color:#234f41;background:#fffdf7;border:1px solid #aebbad;border-radius:7px;min-height:44px;padding:8px 30px 8px 11px;max-width:150px;touch-action:manipulation}
+.guide-language-control select:focus-visible{outline:3px solid #895927;outline-offset:3px}
+.topic-guide .book-preview{max-width:960px}
+.topic-guide .book-cover{display:block;aspect-ratio:auto;background:#fffdf7;color:#234f41;border:1px solid #c9d2c2;overflow:hidden}
+.topic-guide .book-cover img{display:block;width:100%;height:auto;aspect-ratio:2612/1080;object-fit:contain;background:#e8e9de}
+.topic-guide .book-cover .cover-title{display:none}
+.topic-guide .book-cover-action{position:static;inset:auto;display:flex;align-items:center;justify-content:center;padding:10px 14px;background:#fffdf7;border-top:1px solid #d7dacc;color:#234f41}
+.topic-guide .book-cover-action>span{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:6px 22px;color:#fffdf7;background:#234f41;border-color:#234f41;border-radius:999px;font:600 14px/1.5 system-ui,-apple-system,"Noto Sans TC","Noto Sans JP",sans-serif;text-align:center}
+.topic-guide .book-cover-action>span::after{content:'→';font-weight:400}
+.guide-original-language-note{max-width:65em!important;margin:0 0 24px!important;padding:11px 14px;border-left:3px solid #97a98e;border-radius:0 5px 5px 0;background:#eeeee2;color:#435447;font:400 13px/1.8 system-ui,-apple-system,"Noto Sans TC","Noto Sans JP",sans-serif;letter-spacing:0}
+.guide-original-language-note[hidden]{display:none!important}
+.guide-header [lang="en"],.guide-header [lang="ja"],.book-preview [lang="en"],.book-preview [lang="ja"]{overflow-wrap:anywhere}
+@media(max-width:600px){.guide-header .guide-header-inner{column-gap:12px}.guide-header .guide-brand{font-size:18px}.guide-header .guide-return{font-size:12px;margin-left:auto;max-width:calc(100% - 105px)}.guide-language-control{margin-left:auto}.guide-language-control>span{font-size:11px}.guide-language-control select{min-height:44px}.topic-guide .book-cover-action{padding:7px 10px}.topic-guide .book-cover-action>span{font-size:13px;min-height:44px}.guide-original-language-note{font-size:12px}}
+@media(max-width:350px){.guide-header .guide-header-inner{width:calc(100% - 28px)}.guide-header .guide-return{max-width:calc(100% - 96px)}.guide-language-control select{max-width:140px}}

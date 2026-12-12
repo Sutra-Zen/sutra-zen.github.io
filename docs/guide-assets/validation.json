@@ -1,0 +1,30 @@
+{
+  "scope": "Guide interface and current approved book artwork; authored explanations/Chinese scripture are explicitly kept in their original language",
+  "dataVersion": "reader-f7f5873b3f206cad",
+  "all56GuideLocaleCases": true,
+  "all56NativeBookLocaleCases": true,
+  "originalParagraphsPreserved": 5547,
+  "canonicalBlockquotesPreserved": 154,
+  "imagePolicy": "Use current native getWideSrc output and web overlays; no redraw/recompression/deletion",
+  "readerDataAll212IDsAnd3690ParagraphObjectsUnchanged": true,
+  "fullMatrixVsFinalCSS": "Full behavior matrices plus separately verified exact two-declaration 42px→44px mobile target change; no claim of a full second run for that CSS-only delta",
+  "evidence": {
+    "guide-browser.json": "443c4b0ca63b5458e1c1259c0d961c58ebcb34f830ac95b7032082fe3356c21e",
+    "book-browser.json": "a36099bb9649dc0ac8234bb5a12849765459a945e93eecc9d2dc1df16789107f",
+    "book-source-protection.json": "4c862e2c21f5744041f1b3a1236e548e30cedb62540491dde0c5e12481c5814f",
+    "focused-ui.json": "9db43e52c4a4fee522ff53f7ca4acf4b52dad8a4550127309d051cbf5c75941f",
+    "corpus-preservation.json": "b2cf34e41efc9323bae3f0462972e8bce4474a887d0cd78ba5499bcbb921d7f6",
+    "css44-delta.json": "838ee56a218e4d3101e13099769db60e8668c4bb81fcbb7074eaf19be9e0c7e5"
+  },
+  "runtimeSha256": {
+    "guide-reader.js": "d72e22b40318345366a85eb3d57358ce82208cbfea1d4467a8fb97349f7589ca",
+    "guide-reader.css": "e23464c4181cdc2bbed2a9fd5c9975f9ee98c18dfec09d78e79b755aa04c9659",
+    "guide-book-assets.json": "f12b5f27a591dda0bbf44c04c2a400b468a745386e80333cdbf67cb040f07157",
+    "reader-layout.js": "60ff1ea14a3e27361a5bf702f8ff1aa966260ca0ef20a6865ca12cff53a9bcf1"
+  },
+  "limitations": [
+    "Chromium dimensions/touch/zoom-layout simulation only; not physical iPhone/iPad Safari",
+    "Guide authored analysis/canonical sources are not newly translated; only interface and existing approved picture books change language",
+    "Private original failures preserved; no historical failure rewritten to pass"
+  ]
+}

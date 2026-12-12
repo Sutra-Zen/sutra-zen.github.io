@@ -5,6 +5,7 @@ import argparse
 import html
 import json
 import re
+from guide_reader import apply_guide_reader
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / 'four-truths/index.html'
@@ -64,7 +65,7 @@ def render(page):
         for colophon in data.get('paratext', {}).get('colophons', []):
             units.append(f'<p class="bilingual-zh bilingual-colophon" lang="zh-Hant" id="{escape(colophon["id"])}">{escape(colophon["text"])}</p>')
         page = replace_block(page, uid, 'CONTENT', '\n'.join(units))
-    return page
+    return apply_guide_reader(page, 'four-truths/index.html')
 
 
 def main():
