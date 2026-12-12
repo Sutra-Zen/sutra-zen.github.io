@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-12-12T15:30:06.001Z",
+  "checks": [
+    {
+      "name": "next moves viewport minus chrome and one text line",
+      "delta": 673
+    },
+    {
+      "name": "rapid next stops at same article end"
+    },
+    {
+      "name": "MN10 preserves all 18 readable colophons and all 32 DN22 supplement labels",
+      "total": 77,
+      "colophons": 18
+    },
+    {
+      "name": "Heart Sutra original translator and edition visible in sources"
+    },
+    {
+      "name": "official Japanese footer remains accessible in sources"
+    },
+    {
+      "name": "extra-large body fits 196 CSS px viewport (phone at 200% layout width)",
+      "doc": 196,
+      "width": 196,
+      "content": 181,
+      "host": 181
+    },
+    {
+      "name": "library and resume fit 196 CSS px viewport",
+      "doc": 196,
+      "width": 196,
+      "content": 181,
+      "host": 181
+    },
+    {
+      "name": "page buttons preserve manipulation touch action; viewport permits pinch zoom"
+    }
+  ],
+  "limitation": "196 CSS px tests effective layout width; not a physical browser pinch-zoom or Safari gesture test."
+}

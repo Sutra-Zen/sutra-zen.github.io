@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 1,
+  "version": "book-covers-91ad74ccde47b363",
+  "books": {
+    "four-truths": {
+      "topicId": "four-truths",
+      "title": {
+        "zh-Hant": "四聖諦",
+        "zh-Hans": "四圣谛",
+        "en": "The Four Noble Truths",
+        "ja": "四聖諦"
+      },
+      "image": "/four-truths/book/images/wide/footprints.jpg",
+      "width": 2612,
+      "height": 1080,
+      "reader": "/four-truths/book/",
+      "guide": "/four-truths/",
+      "sceneId": "1",
+      "sceneTitle": "森林與象足印",
+      "originalImage": "footprints.jpg",
+      "i18nGlobal": "FOUR_TRUTHS_I18N",
+      "provenance": {
+        "selection": "first illustrated reading scene",
+        "bookPath": "four-truths/book/scenes.js",
+        "i18nPath": "four-truths/book/i18n.js",
+        "rendererPath": "four-truths/book/book.js",
+        "resolver": "book.js WIDE_IMAGES + images/wide/<image>",
+        "imagePath": "four-truths/book/images/wide/footprints.jpg",
+        "imageSha256": "458da56b5104b5c8c491927038768d8047bcfc03233685537c01048a7e1ac613"
+      }
+    },
+    "five-aggregates": {
+      "topicId": "five-aggregates",
+      "title": {
+        "zh-Hant": "五陰",
+        "zh-Hans": "五阴",
+        "en": "The Five Aggregates",
+        "ja": "五蘊"
+      },
+      "image": "/five-aggregates/book/images/wide/a10-tone-v2.png?v=aggregates-labels-tone-1",
+      "width": 2612,
+      "height": 1080,
+      "reader": "/five-aggregates/book/",
+      "guide": "/five-aggregates/",
+      "sceneId": "2",
+      "sceneTitle": "樹下說法・五受陰",
+      "originalImage": "a10.webp",
+      "i18nGlobal": "FIVE_AGGREGATES_I18N",
+      "provenance": {
+        "selection": "first illustrated reading scene",
+        "bookPath": "five-aggregates/book/index.html",
+        "i18nPath": "five-aggregates/book/i18n.js",
+        "rendererPath": "five-aggregates/book/index.html",
+        "resolver": "current i18n.getWideSrc(originalImage)",
+        "imagePath": "five-aggregates/book/images/wide/a10-tone-v2.png",
+        "imageSha256": "d12912fc4ac9338aafd2a7d99dfcb1e5d4beb961c63d17b49c281d00c6c55425"
+      }
+    },
+    "six-senses": {
+      "topicId": "six-senses",
+      "title": {
+        "zh-Hant": "六處",
+        "zh-Hans": "六处",
+        "en": "The Six Sense Fields",
+        "ja": "六処"
+      },
+      "image": "/six-senses/book/images/wide/six-wide.jpg?v=six-wide-1",
+      "width": 2612,
+      "height": 1080,
+      "reader": "/six-senses/book/",
+      "guide": "/six-senses/",
+      "sceneId": "2",
+      "sceneTitle": "六根、六境與六識",
+      "originalImage": "six",
+      "i18nGlobal": "SIX_SENSES_I18N",
+      "provenance": {
+        "selection": "first illustrated reading scene",
+        "bookPath": "six-senses/book/index.html",
+        "i18nPath": "six-senses/book/i18n.js",
+        "rendererPath": "six-senses/book/book.js",
+        "resolver": "current i18n.getWideSrc(originalImage)",
+        "imagePath": "six-senses/book/images/wide/six-wide.jpg",
+        "imageSha256": "52ef34d27705708b70b8add72ca0c4179d4924b79f1d65d95204a7f6608ee618"
+      }
+    },
+    "twelve-links": {
+      "topicId": "twelve-links",
+      "title": {
+        "zh-Hant": "十二因緣",
+        "zh-Hans": "十二因缘",
+        "en": "Dependent Origination",
+        "ja": "十二縁起"
+      },
+      "image": "/twelve-links/book/images/wide/scene-01-wide.jpg?v=twelve-wide-1",
+      "width": 2612,
+      "height": 1080,
+      "reader": "/twelve-links/book/",
+      "guide": "/twelve-links/",
+      "sceneId": "1",
+      "sceneTitle": "生老病死總覽",
+      "originalImage": "../assets/scene-01.webp",
+      "i18nGlobal": "TWELVE_LINKS_I18N",
+      "provenance": {
+        "selection": "first illustrated reading scene",
+        "bookPath": "twelve-links/book/book-data.js",
+        "i18nPath": "twelve-links/book/i18n.js",
+        "rendererPath": "twelve-links/book/book.js",
+        "resolver": "current i18n.getWideSrc(originalImage)",
+        "imagePath": "twelve-links/book/images/wide/scene-01-wide.jpg",
+        "imageSha256": "8c4d659e466e0377e3b26e419bab6347f82a5fdcd1d79f9a9c60d6614ce8fe46"
+      }
+    },
+    "eightfold-path": {
+      "topicId": "eightfold-path",
+      "title": {
+        "zh-Hant": "八正道與十善業道",
+        "zh-Hans": "八正道与十善业道",
+        "en": "The Noble Eightfold Path and Ten Skillful Actions",
+        "ja": "八正道と十善業道"
+      },
+      "image": "/eightfold-path/book/images/wide/01-darkness-wide.jpg?v=eightfold-wide-1",
+      "width": 2612,
+      "height": 1080,
+      "reader": "/eightfold-path/book/",
+      "guide": "/eightfold-path/",
+      "sceneId": "1",
+      "sceneTitle": "片頭｜黑暗中摸索",
+      "originalImage": "../../docs/eightfold-path/assets/01-darkness.webp",
+      "i18nGlobal": "EIGHTFOLD_PATH_I18N",
+      "provenance": {
+        "selection": "first illustrated reading scene",
+        "bookPath": "eightfold-path/book/book-data.js",
+        "i18nPath": "eightfold-path/book/i18n.js",
+        "rendererPath": "eightfold-path/book/book.js",
+        "resolver": "current i18n.getWideSrc(originalImage)",
+        "imagePath": "eightfold-path/book/images/wide/01-darkness-wide.jpg",
+        "imageSha256": "f75d193478008c02a89e9e48159f2fe4b7e8e3d244f2d064e05f490f304f8b43"
+      }
+    },
+    "four-fruits-ten-fetters": {
+      "topicId": "four-fruits-ten-fetters",
+      "title": {
+        "zh-Hant": "四向四果與十結",
+        "zh-Hans": "四向四果与十结",
+        "en": "Four Paths, Four Fruits, and Ten Fetters",
+        "ja": "四向四果と十結"
+      },
+      "image": "/four-fruits-ten-fetters/book/images/wide/S01-wide.jpg?v=four-fruits-ten-fetters-wide-1",
+      "width": 2612,
+      "height": 1080,
+      "reader": "/four-fruits-ten-fetters/book/",
+      "guide": "/four-fruits-ten-fetters/",
+      "sceneId": "S01",
+      "sceneTitle": "彼岸是什麼",
+      "originalImage": "../../docs/four-fruits-ten-fetters/assets/s01.webp",
+      "i18nGlobal": "FOUR_FRUITS_I18N",
+      "provenance": {
+        "selection": "first illustrated reading scene",
+        "bookPath": "four-fruits-ten-fetters/book/book-data.js",
+        "i18nPath": "four-fruits-ten-fetters/book/i18n.js",
+        "rendererPath": "four-fruits-ten-fetters/book/book.js",
+        "resolver": "current i18n.getWideSrc(originalImage)",
+        "imagePath": "four-fruits-ten-fetters/book/images/wide/S01-wide.jpg",
+        "imageSha256": "084a12bf1f008f95a328e2d692712234f8a2f3ea67dd09374bb4e4b0a1f885ac"
+      }
+    },
+    "four-purities-six-recollections": {
+      "topicId": "four-purities-six-recollections",
+      "title": {
+        "zh-Hant": "四不壞淨與六念",
+        "zh-Hans": "四不坏净与六念",
+        "en": "Four Unshakable Purities and Six Recollections",
+        "ja": "四不壊浄と六念"
+      },
+      "image": "/four-purities-six-recollections/book/images/wide/S01-tone-v3.png?v=purities-tone-20261212-1",
+      "width": 2612,
+      "height": 1080,
+      "reader": "/four-purities-six-recollections/book/",
+      "guide": "/four-purities-six-recollections/",
+      "sceneId": "S01",
+      "sceneTitle": "隨法行與隨信行",
+      "originalImage": "../../docs/four-purities-six-recollections/assets/S01-corrected.png",
+      "i18nGlobal": "FOUR_PURITIES_I18N",
+      "provenance": {
+        "selection": "first illustrated reading scene",
+        "bookPath": "four-purities-six-recollections/book/book-data.js",
+        "i18nPath": "four-purities-six-recollections/book/i18n.js",
+        "rendererPath": "four-purities-six-recollections/book/book.js",
+        "resolver": "current i18n.getWideSrc(originalImage)",
+        "imagePath": "four-purities-six-recollections/book/images/wide/S01-tone-v3.png",
+        "imageSha256": "bbdb2fbb663095f1662bb7edf33899f0d29d6a882501ab2f466f986141d1144f"
+      }
+    },
+    "mindfulness": {
+      "topicId": "mindfulness",
+      "title": {
+        "zh-Hant": "四念處與四顛倒",
+        "zh-Hans": "四念处与四颠倒",
+        "en": "Four Kinds of Mindfulness Meditation and Four Distortions",
+        "ja": "四念処と四顛倒"
+      },
+      "image": "/mindfulness/book/images/wide/S01-wide.jpg?v=mindfulness-wide-20261208-1-949a4e706f8a",
+      "width": 2612,
+      "height": 1080,
+      "reader": "/mindfulness/book/",
+      "guide": "/mindfulness/",
+      "sceneId": "S01",
+      "sceneTitle": "研究引子",
+      "originalImage": "../../docs/mindfulness/assets/76AE6FE5-595C-4432-8012-5F6F3C5F23F2.png",
+      "i18nGlobal": "MINDFULNESS_I18N",
+      "provenance": {
+        "selection": "first illustrated reading scene",
+        "bookPath": "mindfulness/book/book-data.js",
+        "i18nPath": "mindfulness/book/i18n.js",
+        "rendererPath": "mindfulness/book/book.js",
+        "resolver": "current i18n.getWideSrc(originalImage)",
+        "imagePath": "mindfulness/book/images/wide/S01-wide.jpg",
+        "imageSha256": "949a4e706f8a6751f5acaff0948b6d49fbfd6342bb753a623f932daf64a79985"
+      }
+    },
+    "right-effort": {
+      "topicId": "right-effort",
+      "title": {
+        "zh-Hant": "四正勤",
+        "zh-Hans": "四正勤",
+        "en": "The Four Right Efforts",
+        "ja": "四正勤"
+      },
+      "image": "/right-effort/book/images/wide/S01-wide.jpg?v=right-effort-wide-20261208-1-4c1af02aad98",
+      "width": 2612,
+      "height": 1080,
+      "reader": "/right-effort/book/",
+      "guide": "/right-effort/",
+      "sceneId": "S01",
+      "sceneTitle": "精進之帆",
+      "originalImage": "../../docs/right-effort/assets/6FEE22D5-C7AA-476E-810C-DDE063530A82.png",
+      "i18nGlobal": "RIGHT_EFFORT_I18N",
+      "provenance": {
+        "selection": "first illustrated reading scene",
+        "bookPath": "right-effort/book/book-data.js",
+        "i18nPath": "right-effort/book/i18n.js",
+        "rendererPath": "right-effort/book/book.js",
+        "resolver": "current i18n.getWideSrc(originalImage)",
+        "imagePath": "right-effort/book/images/wide/S01-wide.jpg",
+        "imageSha256": "4c1af02aad989364827e14b1303272f0c5340beb4d57d035ee6eada2a83962f6"
+      }
+    },
+    "anapana": {
+      "topicId": "anapana",
+      "title": {
+        "zh-Hant": "安那般那與止觀",
+        "zh-Hans": "安那般那与止观",
+        "en": "Mindfulness of Breathing, Serenity, and Insight",
+        "ja": "安那般那と止観"
+      },
+      "image": "/anapana/book/images/wide/S01-wide.jpg?v=anapana-wide-20261208-1-4413a2c5cf07",
+      "width": 2612,
+      "height": 1080,
+      "reader": "/anapana/book/",
+      "guide": "/anapana/",
+      "sceneId": "S01",
+      "sceneTitle": "安那般那・入息與出息",
+      "originalImage": "../assets/S01.webp",
+      "i18nGlobal": "ANAPANA_I18N",
+      "provenance": {
+        "selection": "first illustrated reading scene",
+        "bookPath": "anapana/book/book-data.js",
+        "i18nPath": "anapana/book/i18n.js",
+        "rendererPath": "anapana/book/book.js",
+        "resolver": "current i18n.getWideSrc(originalImage)",
+        "imagePath": "anapana/book/images/wide/S01-wide.jpg",
+        "imageSha256": "4413a2c5cf0773b50cd5dfe0f9c96f6dcaa590dc055da1acec7faf2efc266c0b"
+      }
+    },
+    "iddhipada": {
+      "topicId": "iddhipada",
+      "title": {
+        "zh-Hant": "四如意足",
+        "zh-Hans": "四如意足",
+        "en": "Four Bases of Psychic Power",
+        "ja": "四如意足"
+      },
+      "image": "/iddhipada/book/images/wide/S01-wide-v3.jpg?v=iddhipada-20261209-38a0fe5386e9",
+      "width": 2612,
+      "height": 1080,
+      "reader": "/iddhipada/book/",
+      "guide": "/iddhipada/",
+      "sceneId": "S01",
+      "sceneTitle": "鐵球與木棉・四如意足的轉化",
+      "originalImage": "../assets/S01.webp",
+      "i18nGlobal": "IDDHIPADA_I18N",
+      "provenance": {
+        "selection": "first illustrated reading scene",
+        "bookPath": "iddhipada/book/book-data.js",
+        "i18nPath": "iddhipada/book/i18n.js",
+        "rendererPath": "iddhipada/book/book.js",
+        "resolver": "current i18n.getWideSrc(originalImage)",
+        "imagePath": "iddhipada/book/images/wide/S01-wide-v3.jpg",
+        "imageSha256": "38a0fe5386e9ebaf1c78d29cfd8256771e0014137b841d29ce3ba60ae339ebe8"
+      }
+    },
+    "four-jhanas": {
+      "topicId": "four-jhanas",
+      "title": {
+        "zh-Hant": "四禪",
+        "zh-Hans": "四禅",
+        "en": "Four Absorptions (Jhānas)",
+        "ja": "四禅"
+      },
+      "image": "/four-jhanas/book/images/wide/S01-wide.jpg?v=d93db3be7ef7",
+      "width": 2612,
+      "height": 1080,
+      "reader": "/four-jhanas/book/",
+      "guide": "/four-jhanas/",
+      "sceneId": "S01",
+      "sceneTitle": "戒・由戒生定",
+      "originalImage": "../assets/S01.webp",
+      "i18nGlobal": "FOUR_JHANAS_I18N",
+      "provenance": {
+        "selection": "first illustrated reading scene",
+        "bookPath": "four-jhanas/book/book-data.js",
+        "i18nPath": "four-jhanas/book/i18n.js",
+        "rendererPath": "four-jhanas/book/book.js",
+        "resolver": "current i18n.getWideSrc(originalImage)",
+        "imagePath": "four-jhanas/book/images/wide/S01-wide.jpg",
+        "imageSha256": "d93db3be7ef74a3bb5f8dd6d1015b7e3cb932e44359abbe54845e8bd015144b5"
+      }
+    },
+    "five-roots-powers": {
+      "topicId": "five-roots-powers",
+      "title": {
+        "zh-Hant": "五根五力",
+        "zh-Hans": "五根五力",
+        "en": "Five Faculties and Five Powers",
+        "ja": "五根五力"
+      },
+      "image": "/five-roots-powers/book/images/wide/S01-river-v2.png?v=roots-river-20261212-1",
+      "width": 2612,
+      "height": 1080,
+      "reader": "/five-roots-powers/book/",
+      "guide": "/five-roots-powers/",
+      "sceneId": "S01",
+      "sceneTitle": "中央島與兩道水流",
+      "originalImage": "../assets/S01.webp",
+      "i18nGlobal": "FIVE_ROOTS_POWERS_I18N",
+      "provenance": {
+        "selection": "first illustrated reading scene",
+        "bookPath": "five-roots-powers/book/book-data.js",
+        "i18nPath": "five-roots-powers/book/i18n.js",
+        "rendererPath": "five-roots-powers/book/book.js",
+        "resolver": "current i18n.getWideSrc(originalImage)",
+        "imagePath": "five-roots-powers/book/images/wide/S01-river-v2.png",
+        "imageSha256": "0eb79eae52a742a86e1d830ffb7a0303c63ce76e379551d34171e92e231561a6"
+      }
+    },
+    "seven-factors": {
+      "topicId": "seven-factors",
+      "title": {
+        "zh-Hant": "七覺支",
+        "zh-Hans": "七觉支",
+        "en": "Seven Awakening Factors",
+        "ja": "七覚支"
+      },
+      "image": "/seven-factors/book/images/wide/S01-wide.jpg?v=seven-factors-wide-1",
+      "width": 2612,
+      "height": 1080,
+      "reader": "/seven-factors/book/",
+      "guide": "/seven-factors/",
+      "sceneId": "S01",
+      "sceneTitle": "浮動",
+      "originalImage": "../assets/01.webp",
+      "i18nGlobal": "SEVEN_FACTORS_I18N",
+      "provenance": {
+        "selection": "first illustrated reading scene",
+        "bookPath": "seven-factors/book/book-data.js",
+        "i18nPath": "seven-factors/book/i18n.js",
+        "rendererPath": "seven-factors/book/book.js",
+        "resolver": "current i18n.getWideSrc(originalImage)",
+        "imagePath": "seven-factors/book/images/wide/S01-wide.jpg",
+        "imageSha256": "58e4e661141d646060ef4885657fd57a6d412327b56ee537f48ff8ecda0e2d9f"
+      }
+    }
+  },
+  "sourceManifest": {
+    "play/collection/catalog.js": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+    "game_antigravity/ui-translations.js": "3d453f084b502029379784bbf41d5f82a4d65715f1c4802fcb37a2d37e040714",
+    "four-truths/book/scenes.js": "7d95d06172875a3ebc042b34e97f97131264b4a8f9dbadf7140914403bf627a0",
+    "four-truths/book/i18n.js": "d7e67718aba3f74702bb0d698efafa41f704e9e260e402532f9401892f80bfbf",
+    "four-truths/book/book.js": "fbd8dca51788918363ab0fd9fdc469211d75c7ea5935ac030fce0b88d9f0d61a",
+    "five-aggregates/book/index.html": "e5c3f117328cfb63dd8db49ac02fc35e1e8dc1ccd032ea83198d3afa20e920d4",
+    "five-aggregates/book/i18n.js": "4ede22ee28eefcb2120323f2293470ae14e3dcad418bb3b630845c715893713d",
+    "six-senses/book/index.html": "55bdb11e3490bc89896a70afa35d4bba087d94a72555d086e4507c07554f4935",
+    "six-senses/book/i18n.js": "51c0a0040523963d8731b3f88238bc9106388cdc1eb6d1ee324470612a159fad",
+    "six-senses/book/book.js": "55960b8fffb623194325d5b3f11b47b23829f827ddfb240e7ec103f0520f4ff9",
+    "twelve-links/book/book-data.js": "e8c5cca8860b07b067f2f73a9669fbfa378c41bce4b97ffb7a6f7c39140e4582",
+    "twelve-links/book/i18n.js": "cfd01ee186bf2b331269010e58133d58645f5f163c7caf291982096a06735f1e",
+    "twelve-links/book/book.js": "51a77ad600bc4a1c976e4a5133947e25d9324b9ffeb042b891d89893f445d234",
+    "eightfold-path/book/book-data.js": "1d734f344ad31b38be9da7e53f340ee2f8c26cb0e0b3ca1bf5ea1c72948ea3c8",
+    "eightfold-path/book/i18n.js": "62dd436b5c1fe741c2b47cc4afa04989b7966e0e995b9769dd544180bcd8e1f3",
+    "eightfold-path/book/book.js": "18ef7468f1669fcbfff1840b4e58f257dccd88687b9f1f2d2917b4a43422263c",
+    "four-fruits-ten-fetters/book/book-data.js": "abdf5286fe0a174ffb687c72ed901a06fe13171546b1a42c20a8732c3e3aaf3c",
+    "four-fruits-ten-fetters/book/i18n.js": "c07ae2decfcc7b2f78181973794213e7c3c2180a08f485c7417a7a4b1c4bc70b",
+    "four-fruits-ten-fetters/book/book.js": "079df25ca3d1b5cbd03bab8e75eba8d886997654f7a05456dbc43fa4f1a26c25",
+    "four-purities-six-recollections/book/book-data.js": "950a158f0ac2c67697a8aace531399ac64d0637551bf5f1feb3c0753a35c16ce",
+    "four-purities-six-recollections/book/i18n.js": "c5a815a145ea2579ada1f3c889ddef2f6aa5890307f7e95d01c534492d022b44",
+    "four-purities-six-recollections/book/book.js": "2481fc3e26b060b1d0cd5fc3f297912d67c7a2f898ec172e1240acc927cf5a2f",
+    "mindfulness/book/book-data.js": "fb5da07846899eb0825958accf6569c1be2efcc6415dd601f65a010692d24c01",
+    "mindfulness/book/i18n.js": "41841ff53ee92262bd946305cd55afcbdae83525a6b8d1be20a875d4e47cdd54",
+    "mindfulness/book/book.js": "8f5f892ad11c0cd2d359da102f2ae0c8d9d11b11346e42726b9a95e6bc5d6111",
+    "right-effort/book/book-data.js": "7913fc95eba497b2ac36bbbea45ed5bac577d51325890b0728d72c18df5feec6",
+    "right-effort/book/i18n.js": "1131a69967ae321d92d61cc668b060cd9fbcaf8e678ab7ace240984f41a7ef2f",
+    "right-effort/book/book.js": "2030fd036f6bdb1381b88f7d1490ba463f42597a4de7028e77256b8785786994",
+    "anapana/book/book-data.js": "d3ad8fc7dfb35683ae5e64f1df3767da807d96d1d882d4ea5f4aa9c4f1aca941",
+    "anapana/book/i18n.js": "57afe8b724b4b6c326435fbe10c17fbeb32b3b572c2c98036bd405567547c26d",
+    "anapana/book/book.js": "329bd3d0476aaf1d666d1232fa69b4d1ec0497a0e9442a63ebb401f38a8ae125",
+    "iddhipada/book/book-data.js": "316f5ead74a4123855f26d606a2aacd898dd10486363faf2aa0ae5e83e755773",
+    "iddhipada/book/i18n.js": "af1a930443a5749cd138ea7e92b3891c4c7e03ef66c9d22d75ffbf4e196be67d",
+    "iddhipada/book/book.js": "a3c06c7d072d23cec1570e81a340646a1b114e10ed1acea0b19b91418a4d25b3",
+    "four-jhanas/book/book-data.js": "e191c0cb4231ed63b62640077e90266843fa83815701c2c64948a3bd5f111418",
+    "four-jhanas/book/i18n.js": "f747d9bd5c9f46aaaa22443009183d243c7d8ddf251947d40cfe13c35933a358",
+    "four-jhanas/book/book.js": "22ab0a8fbf6c6ac59e1673886763da349098b3774abf7a68123d8f2cb3d43f6c",
+    "five-roots-powers/book/book-data.js": "ee2021d479d9c2f98c0e75b98a73e40ceaf69ad23bfb01fad1d38c29fd2ed5ea",
+    "five-roots-powers/book/i18n.js": "61263244fb6f00d3ab2d246ac44ec2d8e677840c0072815d936bcb47b5514cac",
+    "five-roots-powers/book/book.js": "0e265857b959402f840eef5e84a7d78cc4876080704dcae64d01602cfe72cd27",
+    "seven-factors/book/book-data.js": "136dc707236dedc0e3a3a022c1df702d7bcbbc7e577eae41fad3b5788c3805cc",
+    "seven-factors/book/i18n.js": "3d2dbacbc27f6c02757523edda79bdf98f8a99a0e918fd907be3893dd80fa80f",
+    "seven-factors/book/book.js": "aa8005d565dd2e31419f53ad149a54e6c49e8450fb1f18e2720ad9a9b9f6e8de"
+  }
+}

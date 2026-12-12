@@ -1,0 +1,112 @@
+{
+  "id": "sa483-original",
+  "uid": "sa483",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第483經",
+    "zh-Hans": "《杂阿含经》第483经",
+    "en": "SA 483",
+    "ja": "SA 483"
+  },
+  "number": "SA 483",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa483-four-jhanas-q01-p001",
+      "zhHant": "「云何食念？謂五欲因緣生念。云何無食念？謂比丘離欲、離惡不善法，有覺有觀，離生喜樂，初禪具足住，是名無食念。云何無食無食念？謂比丘有覺有觀息，內淨一心，無覺無觀，定生喜樂，第二禪具足住，是名無食無食念。",
+      "sourceLocator": "four-jhanas/index.html#sa483 blockquote[1] p[1]",
+      "sourceCard": "four-jhanas#sa483",
+      "excerptGroup": "four-jhanas#sa483",
+      "zhHans": "「云何食念？谓五欲因缘生念。云何无食念？谓比丘离欲、离恶不善法，有觉有观，离生喜乐，初禅具足住，是名无食念。云何无食无食念？谓比丘有觉有观息，内净一心，无觉无观，定生喜乐，第二禅具足住，是名无食无食念。"
+    },
+    {
+      "id": "sa483-four-jhanas-q02-p001",
+      "zhHant": "「云何有食捨？謂五欲因緣生捨，是名有食捨。云何無食捨？謂彼比丘離喜貪，捨心住正念正知，安樂住彼聖說捨，第三禪具足住，是名無食捨。云何無食無食捨？謂比丘離苦息樂，憂喜先已離，不苦不樂捨，淨念一心，第四禪具足住，是名無食無食捨。",
+      "sourceLocator": "four-jhanas/index.html#sa483 blockquote[2] p[1]",
+      "sourceCard": "four-jhanas#sa483",
+      "excerptGroup": "four-jhanas#sa483",
+      "zhHans": "「云何有食舍？谓五欲因缘生舍，是名有食舍。云何无食舍？谓彼比丘离喜贪，舍心住正念正知，安乐住彼圣说舍，第三禅具足住，是名无食舍。云何无食无食舍？谓比丘离苦息乐，忧喜先已离，不苦不乐舍，净念一心，第四禅具足住，是名无食无食舍。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa483/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/483.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 四禪",
+      "url": "/four-jhanas/index.html#sa483",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "four-jhanas",
+        "cardId": "sa483",
+        "sourceUid": "sa483",
+        "title": "《雜阿含經》第483經",
+        "paragraphs": [
+          {
+            "id": "sa483-four-jhanas-q01-p001",
+            "zhHant": "「云何食念？謂五欲因緣生念。云何無食念？謂比丘離欲、離惡不善法，有覺有觀，離生喜樂，初禪具足住，是名無食念。云何無食無食念？謂比丘有覺有觀息，內淨一心，無覺無觀，定生喜樂，第二禪具足住，是名無食無食念。",
+            "sourceLocator": "four-jhanas/index.html#sa483 blockquote[1] p[1]"
+          },
+          {
+            "id": "sa483-four-jhanas-q02-p001",
+            "zhHant": "「云何有食捨？謂五欲因緣生捨，是名有食捨。云何無食捨？謂彼比丘離喜貪，捨心住正念正知，安樂住彼聖說捨，第三禪具足住，是名無食捨。云何無食無食捨？謂比丘離苦息樂，憂喜先已離，不苦不樂捨，淨念一心，第四禪具足住，是名無食無食捨。",
+            "sourceLocator": "four-jhanas/index.html#sa483 blockquote[2] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa483/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/483.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 四禪",
+            "url": "/four-jhanas/index.html#sa483",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "四禪 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99"
+        ],
+        "guidePath": "four-jhanas/index.html",
+        "guideSha256": "cd1a3b373c1520ba165e24b9c48d9917d7ea4928da5113f22badb7233dda1d93"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

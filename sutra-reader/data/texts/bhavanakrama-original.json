@@ -1,0 +1,89 @@
+{
+  "id": "bhavanakrama-original",
+  "uid": "bhavanakrama",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "蓮花戒大師《修次中編／下編》",
+    "zh-Hans": "莲花戒大师《修次中编／下编》",
+    "en": "bhavanakrama",
+    "ja": "bhavanakrama"
+  },
+  "number": "bhavanakrama",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "bhavanakrama-anapana-q01-p001",
+      "zhHant": "如《修次中編》、《下編》所說，於安樂具身具八法。足者，謂全跏趺，如毘盧遮那佛坐，或半跏趺。眼者，謂不應太開，亦非太閉，垂注鼻端。身者，謂非過後仰，莫太前屈，端身內念。肩者，謂平齊而住。頭者，莫揚，莫低，莫歪一方，自鼻至臍正直而住。齒與唇者，隨自然住。舌者，令抵上齒。息者，內外出入莫令有聲、粗猛急滑，必使出入無所知覺，全無功用徐徐而轉。",
+      "sourceLocator": "anapana/index.html#bhavanakrama blockquote[1] p[1]",
+      "sourceCard": "anapana#bhavanakrama",
+      "excerptGroup": "anapana#bhavanakrama",
+      "zhHans": "如《修次中编》、《下编》所说，于安乐具身具八法。足者，谓全跏趺，如毘卢遮那佛坐，或半跏趺。眼者，谓不应太开，亦非太闭，垂注鼻端。身者，谓非过后仰，莫太前屈，端身内念。肩者，谓平齐而住。头者，莫扬，莫低，莫歪一方，自鼻至脐正直而住。齿与唇者，随自然住。舌者，令抵上齿。息者，内外出入莫令有声、粗猛急滑，必使出入无所知觉，全无功用徐徐而转。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "閱讀原文",
+      "url": "https://cbetaonline.dila.edu.tw/zh-tw/B10n0067_p0715a13",
+      "role": "original"
+    },
+    {
+      "label": "SutraZen · 安那般那與止觀",
+      "url": "/anapana/index.html#bhavanakrama",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "anapana",
+        "cardId": "bhavanakrama",
+        "sourceUid": "bhavanakrama",
+        "title": "蓮花戒大師《修次中編／下編》",
+        "paragraphs": [
+          {
+            "id": "bhavanakrama-anapana-q01-p001",
+            "zhHant": "如《修次中編》、《下編》所說，於安樂具身具八法。足者，謂全跏趺，如毘盧遮那佛坐，或半跏趺。眼者，謂不應太開，亦非太閉，垂注鼻端。身者，謂非過後仰，莫太前屈，端身內念。肩者，謂平齊而住。頭者，莫揚，莫低，莫歪一方，自鼻至臍正直而住。齒與唇者，隨自然住。舌者，令抵上齒。息者，內外出入莫令有聲、粗猛急滑，必使出入無所知覺，全無功用徐徐而轉。",
+            "sourceLocator": "anapana/index.html#bhavanakrama blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "閱讀原文",
+            "url": "https://cbetaonline.dila.edu.tw/zh-tw/B10n0067_p0715a13",
+            "role": "original"
+          },
+          {
+            "label": "SutraZen · 安那般那與止觀",
+            "url": "/anapana/index.html#bhavanakrama",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "論師實修補充",
+          "《菩提道次第廣論》卷十四引述 · 宗喀巴大師造／法尊法師譯"
+        ],
+        "guidePath": "anapana/index.html",
+        "guideSha256": "3cca63f40dbb2b83225715be70ac2360826a5d8c59abeb9c48a4c605e0bd017d"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

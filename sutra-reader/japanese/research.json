@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "checkedUtc": "2026-12-12T15:15:23.914691+00:00",
+  "articleChecks": [
+    {
+      "uid": "sn46.51",
+      "url": "https://suttacentral.net/api/suttas/sn46.51",
+      "retrievedUtc": "2026-12-12T15:15:23.481442+00:00",
+      "sha256": "60259b5423f6c3c24dd4774b99389b09e54594f6e46683150b65a56584b69c25",
+      "evidenceFile": "sutra-reader/japanese/research/sn46.51-suttaplex.json",
+      "japaneseTranslations": [
+        {
+          "lang": "jpn",
+          "lang_name": "日本語",
+          "is_root": false,
+          "author": "関西パーリ語実習会",
+          "author_short": "関西パーリ語実習会",
+          "author_uid": "kansai",
+          "publication_date": "2023",
+          "id": "jpn_sn46.51_kansai",
+          "segmented": false,
+          "volpage": null,
+          "has_comment": false
+        }
+      ],
+      "finding": "SuttaCentral live edition catalogue lists an official Kansai modern Japanese translation for this exact sutta; authoritative complete HTML recovered from the official API despite its absence from the checked GitHub paths.",
+      "fulltextRecovery": {
+        "status": 200,
+        "rawUrl": "https://suttacentral.net/api/suttas/sn46.51/kansai?lang=jpn",
+        "sourceKind": "official-api-snapshot",
+        "repository": null,
+        "revision": null,
+        "repositoryPath": null,
+        "apiResponsePath": "sutra-reader/japanese/research/sn46.51-kansai-api.json",
+        "apiResponseSha256": "932e3936b62aa857cfba88a622c896b7deb059afd294e0629ce24b69434e667a",
+        "apiTextJsonPath": "root_text.text",
+        "bytes": 26619,
+        "sha256": "397db6cc38c5d46bc4ea397826011ef2b502837f180a850a95cad851b3398ce5",
+        "retrievedUtc": "2026-12-12T15:16:24.748686+00:00"
+      }
+    },
+    {
+      "uid": "sn46.52",
+      "url": "https://suttacentral.net/api/suttas/sn46.52",
+      "retrievedUtc": "2026-12-12T15:15:23.549908+00:00",
+      "sha256": "01e6e8625d0870e49210e4d15dd4340b2e6a468b4fe7f9d64de1b15b7f9bdf2c",
+      "evidenceFile": "sutra-reader/japanese/research/sn46.52-suttaplex.json",
+      "japaneseTranslations": [
+        {
+          "lang": "jpn",
+          "lang_name": "日本語",
+          "is_root": false,
+          "author": "関西パーリ語実習会",
+          "author_short": "関西パーリ語実習会",
+          "author_uid": "kansai",
+          "publication_date": "2023",
+          "id": "jpn_sn46.52_kansai",
+          "segmented": false,
+          "volpage": null,
+          "has_comment": false
+        }
+      ],
+      "finding": "SuttaCentral live edition catalogue lists an official Kansai modern Japanese translation for this exact sutta; authoritative complete HTML recovered from the official API despite its absence from the checked GitHub paths.",
+      "fulltextRecovery": {
+        "status": 200,
+        "rawUrl": "https://suttacentral.net/api/suttas/sn46.52/kansai?lang=jpn",
+        "sourceKind": "official-api-snapshot",
+        "repository": null,
+        "revision": null,
+        "repositoryPath": null,
+        "apiResponsePath": "sutra-reader/japanese/research/sn46.52-kansai-api.json",
+        "apiResponseSha256": "a9bfe68fc6232bc0dae9cdae0264ca4aa19057b10529b56314c38049d704ee68",
+        "apiTextJsonPath": "root_text.text",
+        "bytes": 18588,
+        "sha256": "e099227794b13d8a7b1b13c841310d38c0f9b0e513e3c72edeccd5cbf4be37d9",
+        "retrievedUtc": "2026-12-12T15:16:24.928115+00:00"
+      }
+    },
+    {
+      "uid": "sn46.53",
+      "url": "https://suttacentral.net/api/suttas/sn46.53",
+      "retrievedUtc": "2026-12-12T15:15:23.547710+00:00",
+      "sha256": "3ca979a913ef1566afeabe73f79c206bed3308d7e1ee6a473509da3dc1c755fa",
+      "evidenceFile": "sutra-reader/japanese/research/sn46.53-suttaplex.json",
+      "japaneseTranslations": [
+        {
+          "lang": "jpn",
+          "lang_name": "日本語",
+          "is_root": false,
+          "author": "関西パーリ語実習会",
+          "author_short": "関西パーリ語実習会",
+          "author_uid": "kansai",
+          "publication_date": "2023",
+          "id": "jpn_sn46.53_kansai",
+          "segmented": false,
+          "volpage": null,
+          "has_comment": false
+        }
+      ],
+      "finding": "SuttaCentral live edition catalogue lists an official Kansai modern Japanese translation for this exact sutta; authoritative complete HTML recovered from the official API despite its absence from the checked GitHub paths.",
+      "fulltextRecovery": {
+        "status": 200,
+        "rawUrl": "https://suttacentral.net/api/suttas/sn46.53/kansai?lang=jpn",
+        "sourceKind": "official-api-snapshot",
+        "repository": null,
+        "revision": null,
+        "repositoryPath": null,
+        "apiResponsePath": "sutra-reader/japanese/research/sn46.53-kansai-api.json",
+        "apiResponseSha256": "64b7ee97c4f935ce131c5346fc3d574b92ad684b57cbd961e986c963af052710",
+        "apiTextJsonPath": "root_text.text",
+        "bytes": 10832,
+        "sha256": "2ff450069495ba51e60ec05f2b6b1ca8d9894b2465d7fb485671c95473bdc85e",
+        "retrievedUtc": "2026-12-12T15:16:24.948791+00:00"
+      }
+    },
+    {
+      "uid": "sn46.55",
+      "url": "https://suttacentral.net/api/suttas/sn46.55",
+      "retrievedUtc": "2026-12-12T15:15:23.422531+00:00",
+      "sha256": "4fc1b48e4cb5c7848e4417be502a534b6264c901424723bcb9b68ad7395966ee",
+      "evidenceFile": "sutra-reader/japanese/research/sn46.55-suttaplex.json",
+      "japaneseTranslations": [
+        {
+          "lang": "jpn",
+          "lang_name": "日本語",
+          "is_root": false,
+          "author": "関西パーリ語実習会",
+          "author_short": "関西パーリ語実習会",
+          "author_uid": "kansai",
+          "publication_date": "2023",
+          "id": "jpn_sn46.55_kansai",
+          "segmented": false,
+          "volpage": null,
+          "has_comment": false
+        }
+      ],
+      "finding": "SuttaCentral live edition catalogue lists an official Kansai modern Japanese translation for this exact sutta; authoritative complete HTML recovered from the official API despite its absence from the checked GitHub paths.",
+      "fulltextRecovery": {
+        "status": 200,
+        "rawUrl": "https://suttacentral.net/api/suttas/sn46.55/kansai?lang=jpn",
+        "sourceKind": "official-api-snapshot",
+        "repository": null,
+        "revision": null,
+        "repositoryPath": null,
+        "apiResponsePath": "sutra-reader/japanese/research/sn46.55-kansai-api.json",
+        "apiResponseSha256": "7a02281a5263e2ffafafd432d463ad2ebd76e1d0de1feaabc03f35c2828bd773",
+        "apiTextJsonPath": "root_text.text",
+        "bytes": 29251,
+        "sha256": "175629290c4bf9fafbf5e886f3e4540d9a76c61a71c9bb409d8882bf14fb6c49",
+        "retrievedUtc": "2026-12-12T15:16:24.904250+00:00"
+      }
+    }
+  ],
+  "pinnedJapaneseSnDirectory": {
+    "url": "https://api.github.com/repos/suttacentral/sc-data/contents/html_text/jpn/pli/sutta/sn?ref=23faa2d0b212c8825e9dd6854556e02afe064a53",
+    "sha256": "7be7299d9a9fd356018bd17731723cbcf464e8593075342863a7b860ee9de9df",
+    "evidenceFile": "sutra-reader/japanese/research/sn-directory.json",
+    "directories": [
+      "sn1",
+      "sn10",
+      "sn11",
+      "sn12",
+      "sn13",
+      "sn14",
+      "sn15",
+      "sn16",
+      "sn17",
+      "sn18",
+      "sn19",
+      "sn2",
+      "sn20",
+      "sn21",
+      "sn22",
+      "sn23",
+      "sn24",
+      "sn25",
+      "sn26",
+      "sn27",
+      "sn28",
+      "sn29",
+      "sn3",
+      "sn30",
+      "sn31",
+      "sn32",
+      "sn33",
+      "sn34",
+      "sn35",
+      "sn36",
+      "sn37",
+      "sn38",
+      "sn39",
+      "sn4",
+      "sn40",
+      "sn41",
+      "sn42",
+      "sn43",
+      "sn44",
+      "sn45",
+      "sn47",
+      "sn48",
+      "sn49",
+      "sn5",
+      "sn50",
+      "sn51",
+      "sn52",
+      "sn53",
+      "sn54",
+      "sn55",
+      "sn56",
+      "sn6",
+      "sn7",
+      "sn8",
+      "sn9"
+    ],
+    "hasSn46": false
+  },
+  "otherAuthorityChecks": [
+    {
+      "url": "https://21dzk.l.u-tokyo.ac.jp/SAT/",
+      "status": "network-connect-403",
+      "finding": "Current execution network tunnel blocks SAT origin. SAT is an authoritative Chinese Taishō text service, not evidence of modern Japanese translation availability."
+    },
+    {
+      "url": "https://dhamma.to/",
+      "status": "network-connect-403",
+      "finding": "Publisher access blocked by current execution network tunnel; this is not evidence that translations are absent."
+    }
+  ],
+  "policy": "No copyright status is inferred from age of a book title. An edition without a verified redistribution grant is not copied into the reader."
+}

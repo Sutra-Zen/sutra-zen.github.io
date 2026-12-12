@@ -1,0 +1,112 @@
+{
+  "id": "sa715-original",
+  "uid": "sa715",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第715經",
+    "zh-Hans": "《杂阿含经》第715经",
+    "en": "SA 715",
+    "ja": "SA 715"
+  },
+  "number": "SA 715",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa715-seven-factors-q01-p001",
+      "zhHant": "「何等為念覺分食？謂四念處思惟已，未生念覺分令起，已生念覺分轉生令增廣，是名念覺分食。",
+      "sourceLocator": "seven-factors/index.html#sa715 blockquote[1] p[1]",
+      "sourceCard": "seven-factors#sa715",
+      "excerptGroup": "seven-factors#sa715",
+      "zhHans": "「何等为念觉分食？谓四念处思惟已，未生念觉分令起，已生念觉分转生令增广，是名念觉分食。"
+    },
+    {
+      "id": "sa715-seven-factors-q02-p001",
+      "zhHant": "「何等為精進覺分食？彼四正斷思惟，未生精進覺分令起，已生精進覺分重生令增廣，是名精進覺分食。",
+      "sourceLocator": "seven-factors/index.html#sa715 blockquote[2] p[1]",
+      "sourceCard": "seven-factors#sa715",
+      "excerptGroup": "seven-factors#sa715",
+      "zhHans": "「何等为精进觉分食？彼四正断思惟，未生精进觉分令起，已生精进觉分重生令增广，是名精进觉分食。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa715/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/715.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 七覺支",
+      "url": "/seven-factors/index.html#sa715",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "seven-factors",
+        "cardId": "sa715",
+        "sourceUid": "sa715",
+        "title": "《雜阿含經》第715經",
+        "paragraphs": [
+          {
+            "id": "sa715-seven-factors-q01-p001",
+            "zhHant": "「何等為念覺分食？謂四念處思惟已，未生念覺分令起，已生念覺分轉生令增廣，是名念覺分食。",
+            "sourceLocator": "seven-factors/index.html#sa715 blockquote[1] p[1]"
+          },
+          {
+            "id": "sa715-seven-factors-q02-p001",
+            "zhHant": "「何等為精進覺分食？彼四正斷思惟，未生精進覺分令起，已生精進覺分重生令增廣，是名精進覺分食。",
+            "sourceLocator": "seven-factors/index.html#sa715 blockquote[2] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa715/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/715.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 七覺支",
+            "url": "/seven-factors/index.html#sa715",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "七覺支 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99"
+        ],
+        "guidePath": "seven-factors/index.html",
+        "guideSha256": "dbc8132d638dda34214a738ce967c91c5830500b8ede3ada865c69fe051c6edb"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

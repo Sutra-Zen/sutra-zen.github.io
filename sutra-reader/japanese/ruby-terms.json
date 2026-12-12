@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "policy": "Display annotations only. Exact canonical Japanese remains in paragraph.ja. Longest term wins; no automatic kanji reading or machine generated readings.",
+  "terms": [
+    {"text":"五蘊","reading":"ごうん","source":"/workspace/artifacts/sutra-reader-20261212/SutraZen_Reader_Codex.md §4 (author supplied example)"},
+    {"text":"五取蘊","reading":"ごしゅうん","source":"mindfulness/book/i18n.js"},
+    {"text":"無明","reading":"むみょう","source":"twelve-links/book/i18n.js"},
+    {"text":"老死","reading":"ろうし","source":"twelve-links/book/i18n.js"},
+    {"text":"名色","reading":"みょうしき","source":"twelve-links/book/i18n.js"},
+    {"text":"涅槃","reading":"ねはん","source":"four-purities-six-recollections/book/i18n.js"},
+    {"text":"八正道","reading":"はっしょうどう","source":"eightfold-path/book/i18n.js"},
+    {"text":"正見","reading":"しょうけん","source":"eightfold-path/book/i18n.js"},
+    {"text":"正語","reading":"しょうご","source":"eightfold-path/book/i18n.js"},
+    {"text":"正業","reading":"しょうごう","source":"four-truths/book/i18n.js"},
+    {"text":"正命","reading":"しょうみょう","source":"four-truths/book/i18n.js"},
+    {"text":"正精進","reading":"しょうしょうじん","source":"four-truths/book/i18n.js"},
+    {"text":"正念","reading":"しょうねん","source":"four-truths/book/i18n.js"},
+    {"text":"正定","reading":"しょうじょう","source":"four-truths/book/i18n.js"},
+    {"text":"四正勤","reading":"ししょうごん","source":"right-effort/book/i18n.js"},
+    {"text":"精進","reading":"しょうじん","source":"five-roots-powers/book/i18n.js"},
+    {"text":"禅定","reading":"ぜんじょう","source":"iddhipada/book/i18n.js"},
+    {"text":"無常","reading":"むじょう","source":"anapana/book/i18n.js"},
+    {"text":"渇愛","reading":"かつあい","source":"twelve-links/book/i18n.js"},
+    {"text":"婆羅門","reading":"ばらもん","source":"mindfulness/book/i18n.js"},
+    {"text":"阿羅漢","reading":"あらかん","source":"mindfulness/book/i18n.js"},
+    {"text":"中道","reading":"ちゅうどう","source":"right-effort/book/i18n.js"},
+    {"text":"五蓋","reading":"ごがい","source":"four-jhanas/book/i18n.js"},
+    {"text":"貪欲","reading":"とんよく","source":"four-jhanas/book/i18n.js"},
+    {"text":"瞋恚","reading":"しんに","source":"four-jhanas/book/i18n.js"},
+    {"text":"如意足","reading":"にょいそく","source":"iddhipada/book/i18n.js"}
+  ]
+}

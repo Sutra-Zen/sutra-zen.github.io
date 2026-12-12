@@ -1,5 +1,5 @@
 // Main orchestrator for game_antigravity:
-// Warm storybook title screen + background 2.5D preload + high-contrast cutscenes +
+// Warm storybook title screen + optional standalone scripture reader + cutscenes +
 // live 2.5D continuous world + live overlay 78-event mainline story & ending.
 import './webp-accel.js?v=game-four-languages-20261212-1';
 import { store } from '../play/collection/store.js?v=joy-walk-game-1';
@@ -7,18 +7,19 @@ import { TRAIN_SCENE_IDS } from '../play/opening/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { exportJourneyBackup, restoreJourneyBackup, resetJourney } from '../play/journey-save.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
-import { createWorldController } from './world.js?v=game-four-languages-20261212-1';
 import { createStoryOverlay } from './story-overlay.js?v=game-four-languages-20261212-1';
-import { createCutsceneController } from './cutscenes.js?v=game-four-languages-20261212-1';
+import { createCutsceneController } from './cutscenes.js?v=sutra-reader-20261212-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
 import { createReaderHost } from './reader-host.js?v=game-four-languages-20261212-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=game-four-languages-20261212-1';
+import { readerEntryLabel, openSutraReader } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 
 const $ = sel => document.querySelector(sel);
 
 const titleScreen = $('#ag-title');
 const titleStartBtn = $('#ag-title-start');
+const titleReaderBtn = $('#ag-title-reader');
 const titleReplayBtn = $('#ag-title-replay');
 const titleSettingsBtn = $('#ag-title-settings');
 const preloadPill = $('#ag-preload-pill');
@@ -46,14 +47,17 @@ const initialHash = location.hash.slice(1).split('?')[0];
 let inWorld = false;
 let pendingCompletionId = completedParam || null;
 let musicInstance = null;
+let world = null;
+let worldPromise = null;
+let prologueBeforeJourney = false;
 const viewHost = createReaderHost({
   store,
   storyStore,
   getMusic: () => musicInstance || (musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t })),
   onOpen: ({ kind }) => {
     inWorld = false;
-    world.savePosition();
-    world.setInteractive(false);
+    world?.savePosition();
+    world?.setInteractive(false);
     // A parent modal lives in the top layer above the hosted city/reader.
     // Close it through its normal cleanup before handing interaction over.
     const overviewDialog = $('#ag-overview-dialog');
@@ -81,6 +85,7 @@ function refreshTitleCopy() {
   const saved = store.get();
   const hasProgress = saved.completed.length > 0 || Object.keys(saved.positions || {}).length > 0;
   const trainDone = TRAIN_SCENE_IDS.every(id => storyStore.hasSeen(id));
+  if (titleReaderBtn) titleReaderBtn.textContent = readerEntryLabel(getLanguage());
   if (titleStartBtn) {
     titleStartBtn.textContent = t(hasProgress || trainDone ? '繼續旅程' : '踏上解憂旅程');
   }
@@ -98,7 +103,7 @@ function refreshTitleCopy() {
 }
 
 function navigateTo(relativeUrl) {
-  world.savePosition();
+  world?.savePosition();
   if (viewHost.accepts(relativeUrl)) { viewHost.open(relativeUrl); return; }
   window.SutraZenGameMusic?.prepareNavigation?.();
   location.assign(relativeUrl);
@@ -108,7 +113,7 @@ const storyOverlay = createStoryOverlay({
   host: storyHost,
   doubtHost,
   onOpenStateChange: active => {
-    world.setInteractive(inWorld && !active && !cutscenes.isPlaying);
+    world?.setInteractive(inWorld && !active && !cutscenes.isPlaying);
     document.body.classList.toggle('ag-story-open', active);
   },
   onNavigateReader: ({ bookId, review }) => {
@@ -119,11 +124,11 @@ const storyOverlay = createStoryOverlay({
     navigateTo(url.href);
   },
   onNavigateShelf: () => {
-    world.openOverview();
+    world?.openOverview();
   },
   onReturnToMap: () => {
-    world.refreshProgress();
-    world.setInteractive(inWorld && !storyOverlay.isOpen && !cutscenes.isPlaying);
+    world?.refreshProgress();
+    world?.setInteractive(inWorld && !storyOverlay.isOpen && !cutscenes.isPlaying);
     flushCelebrationBanner();
   },
 });
@@ -200,31 +205,45 @@ function renderLoadError() {
   loadingBox.replaceChildren(heading, paragraph);
 }
 
-const world = createWorldController({
-  onLoadProgress: (loaded, total, label, vars = {}) => {
-    const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;
-    updateLoadProgressUI(pct, label || '正在準備地景與海面（{loaded} / {total}）…', label ? vars : { loaded, total });
-  },
-  onReady: () => {
-    titleScreen?.classList.add('is-world-preloaded');
-    if (preloadPill) preloadPill.dataset.state = 'ready';
-    updateLoadProgressUI(100, '繪本世界已就緒 ✦');
-    if (inWorld) {
-      revealWorldAfterReady();
-    }
-  },
-  onError: message => {
-    loadErrorMessage = message;
+function ensureWorld() {
+  if (worldPromise) return worldPromise;
+  document.body.dataset.agWorldState = 'loading';
+  if (preloadPill) preloadPill.hidden = false;
+  worldPromise = import('./world.js?v=game-four-languages-20261212-1').then(({ createWorldController }) => {
+    world = createWorldController({
+      onLoadProgress: (loaded, total, label, vars = {}) => {
+        const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;
+        updateLoadProgressUI(pct, label || '正在準備地景與海面（{loaded} / {total}）…', label ? vars : { loaded, total });
+      },
+      onReady: () => {
+        titleScreen?.classList.add('is-world-preloaded');
+        if (preloadPill) preloadPill.dataset.state = 'ready';
+        updateLoadProgressUI(100, '繪本世界已就緒 ✦');
+        if (inWorld) {
+          revealWorldAfterReady();
+        }
+      },
+      onError: message => {
+        loadErrorMessage = message;
+        renderLoadError();
+      },
+      onEnterBook: bookId => {
+        storyOverlay.enterBook(bookId);
+      },
+      onOpenCity: () => navigateTo('./city.html'),
+      onOpenShelf: () => world?.openOverview(),
+      onTriggerEnding: () => storyOverlay.triggerEndingGate(),
+      isOverlayActive: () => viewHost.getState().active || storyOverlay.isOpen || cutscenes.isPlaying || !inWorld,
+    });
+    return world;
+  }).catch(error => {
+    console.error(error);
+    loadErrorMessage = '繪本世界暫時無法載入，請重新整理再試。';
     renderLoadError();
-  },
-  onEnterBook: bookId => {
-    storyOverlay.enterBook(bookId);
-  },
-  onOpenCity: () => navigateTo('./city.html'),
-  onOpenShelf: () => world.openOverview(),
-  onTriggerEnding: () => storyOverlay.triggerEndingGate(),
-  isOverlayActive: () => viewHost.getState().active || storyOverlay.isOpen || cutscenes.isPlaying || !inWorld,
-});
+    return null;
+  });
+  return worldPromise;
+}
 
 const cutscenes = createCutsceneController({
   host: document.body,
@@ -280,18 +299,21 @@ function enterLiveWorld({ updateHash = true } = {}) {
     musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t });
     musicInstance?.syncScene?.();
   } catch {}
-  if (world.isReady) {
+  if (world?.isReady) {
     revealWorldAfterReady();
   } else {
     $('#wisdom-loading').hidden = false;
+    void ensureWorld();
   }
 }
 
-function showTitleScreen() {
+function showTitleScreen({ playPrologueOnStart = false } = {}) {
+  prologueBeforeJourney = playPrologueOnStart;
   inWorld = false;
   storyOverlay.closeAll();
   cutscenes.cancel();
-  world.setInteractive(false);
+  world?.setInteractive(false);
+  $('#wisdom-loading').hidden = true;
   refreshTitleCopy();
   titleScreen.hidden = false;
   titleScreen.setAttribute('data-prologue', 'title');
@@ -307,7 +329,7 @@ function showTitleScreen() {
 function startOpeningPrologue() {
   inWorld = false;
   storyOverlay.closeAll();
-  world.setInteractive(false);
+  world?.setInteractive(false);
   refreshTitleCopy();
   titleScreen.hidden = true;
   titleScreen.removeAttribute('data-prologue');
@@ -320,32 +342,42 @@ function startOpeningPrologue() {
   });
 }
 
-// Title actions: Train crawl plays ONLY on first-time journey; subsequent visits enter map directly.
+// The cover never starts the story or the world. Choosing the journey preserves
+// the existing normal-launch prologue and first-train eligibility.
 titleStartBtn?.addEventListener('click', () => {
+  if (cutscenes.isPlaying) return;
   audioFx.unlock();
   audioFx.playLandmarkUnlocked();
+  void ensureWorld();
   titleScreen.hidden = true;
   titleScreen.removeAttribute('data-prologue');
-  if (isFirstTrainNeeded()) {
-    document.body.dataset.agScreen = 'cutscene';
-    cutscenes.startTrain({
+  try {
+    musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t });
+    musicInstance?.startFromGesture?.();
+  } catch {}
+  const firstTrain = isFirstTrainNeeded();
+  if (prologueBeforeJourney) {
+    prologueBeforeJourney = false;
+    document.body.dataset.agScreen = 'prologue';
+    cutscenes.startPrologue({
+      chainTrain: firstTrain,
       replay: false,
+      primaryText: firstTrain ? '前往電車過場 →' : '略過並前往地圖',
       onComplete: () => enterLiveWorld(),
     });
-    try {
-      musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t });
-      musicInstance?.startFromGesture?.();
-    } catch {}
-  } else {
-    try {
-      musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t });
-      musicInstance?.startFromGesture?.();
-    } catch {}
-    enterLiveWorld();
-  }
+  } else if (firstTrain) {
+    document.body.dataset.agScreen = 'cutscene';
+    cutscenes.startTrain({ replay: false, onComplete: () => enterLiveWorld() });
+  } else enterLiveWorld();
+});
+
+titleReaderBtn?.addEventListener('click', () => {
+  world?.setInteractive(false);
+  openSutraReader({ lang: getLanguage(), returnTo: 'ag' });
 });
 
 titleReplayBtn?.addEventListener('click', () => {
+  void ensureWorld();
   audioFx.unlock();
   audioFx.playSoftUi();
   titleScreen.hidden = true;
@@ -361,7 +393,7 @@ titleReplayBtn?.addEventListener('click', () => {
 $('#ag-btn-overview')?.addEventListener('click', () => {
   audioFx.unlock();
   audioFx.playSoftUi();
-  world.openOverview();
+  world?.openOverview();
 });
 $('#ag-btn-city')?.addEventListener('click', () => {
   audioFx.unlock();
@@ -445,7 +477,8 @@ $('#ag-settings-replay')?.addEventListener('click', () => {
   settingsDialog.close();
   titleScreen.hidden = true;
   inWorld = false;
-  world.setInteractive(false);
+  world?.setInteractive(false);
+  void ensureWorld();
   document.body.dataset.agScreen = 'cutscene';
   cutscenes.startPrologue({ chainTrain: true, replay: true, onComplete: () => enterLiveWorld() });
 });
@@ -477,7 +510,7 @@ $('#ag-settings-import')?.addEventListener('change', async e => {
     const result = restoreJourneyBackup(await file.text());
     setSettingsStatus(result.ok ? '已還原旅程進度。' : '備份檔案格式不正確，未能還原。');
     refreshTitleCopy();
-    world.refreshProgress();
+    world?.refreshProgress();
   } catch {
     setSettingsStatus('讀取備份檔案時發生錯誤。');
   } finally {
@@ -489,7 +522,7 @@ $('#ag-settings-reset')?.addEventListener('click', () => {
   if (!window.confirm(t('確定要清除所有閱讀進度、對話紀錄與城池擺設，重新開始旅程嗎？'))) return;
   resetJourney();
   refreshTitleCopy();
-  world.refreshProgress();
+  world?.refreshProgress();
   settingsDialog.close();
   showTitleScreen();
 });
@@ -497,7 +530,7 @@ $('#ag-settings-reset')?.addEventListener('click', () => {
 window.addEventListener('sutrazen:collection-progress', refreshTitleCopy);
 window.addEventListener('pageshow', event => {
   if (event.persisted) {
-    world.refreshProgress();
+    world?.refreshProgress();
     musicInstance?.syncScene?.();
   }
 });
@@ -525,22 +558,20 @@ onLocaleChange(refreshAppLanguage);
 // Initial screen boot:
 // - Returning from reader/city/shelf (#map or ?completed=) enters map directly.
 // - Explicit ?screen=title shows Title Screen directly.
-// - Every normal launch (including PWA Home Screen) always plays 阿含歷史跑馬燈 first!
+// - Ordinary launches offer the cover first; Start retains the original intro.
 translateStatic(document);
 refreshAppLanguage();
 if (screenParam !== 'title' && (initialHash === 'map' || Boolean(completedParam))) {
   enterLiveWorld({ updateHash: false });
-} else if (screenParam === 'title') {
-  showTitleScreen();
 } else {
-  startOpeningPrologue();
+  showTitleScreen({ playPrologueOnStart: screenParam !== 'title' });
 }
 
 window.SutraZenAntigravityApp = Object.freeze({
   getState: () => ({
     screen: document.body.dataset.agScreen || 'prologue',
     inWorld,
-    worldReady: world.isReady,
+    worldReady: Boolean(world?.isReady),
     storyOpen: storyOverlay.isOpen,
     storyScene: storyOverlay.currentSceneId,
     cutscenePlaying: cutscenes.isPlaying,

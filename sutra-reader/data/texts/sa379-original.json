@@ -1,0 +1,113 @@
+{
+  "id": "sa379-original",
+  "uid": "sa379",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第 379 經",
+    "zh-Hans": "《杂阿含经》第 379 经",
+    "en": "SA 379",
+    "ja": "SA 379"
+  },
+  "number": "SA 379",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa379-four-truths-q01-p001",
+      "zhHant": "復次，苦聖諦知當復知，本所未聞法，當正思惟。時，生眼、智、明、覺。苦集聖諦已知當斷，本所未曾聞法，當正思惟。時，生眼、智、明、覺。",
+      "sourceLocator": "four-truths/index.html#sa379 blockquote[1] p[1]",
+      "sourceCard": "four-truths#sa379",
+      "excerptGroup": "four-truths#sa379",
+      "zhHans": "复次，苦圣谛知当复知，本所未闻法，当正思惟。时，生眼、智、明、觉。苦集圣谛已知当断，本所未曾闻法，当正思惟。时，生眼、智、明、觉。"
+    },
+    {
+      "id": "sa379-four-truths-q01-p002",
+      "zhHant": "復次，苦集滅，此苦滅聖諦已知當作證，本所未聞法，當正思惟。時，生眼、智、明、覺。復次，此苦滅道跡聖諦已知當修，本所未曾聞法，當正思惟。時，生眼、智、明、覺。",
+      "sourceLocator": "four-truths/index.html#sa379 blockquote[1] p[2]",
+      "sourceCard": "four-truths#sa379",
+      "excerptGroup": "four-truths#sa379",
+      "zhHans": "复次，苦集灭，此苦灭圣谛已知当作证，本所未闻法，当正思惟。时，生眼、智、明、觉。复次，此苦灭道迹圣谛已知当修，本所未曾闻法，当正思惟。时，生眼、智、明、觉。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa379/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/379.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 四聖諦",
+      "url": "/four-truths/index.html#sa379",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "four-truths",
+        "cardId": "sa379",
+        "sourceUid": "sa379",
+        "title": "《雜阿含經》第 379 經",
+        "paragraphs": [
+          {
+            "id": "sa379-four-truths-q01-p001",
+            "zhHant": "復次，苦聖諦知當復知，本所未聞法，當正思惟。時，生眼、智、明、覺。苦集聖諦已知當斷，本所未曾聞法，當正思惟。時，生眼、智、明、覺。",
+            "sourceLocator": "four-truths/index.html#sa379 blockquote[1] p[1]"
+          },
+          {
+            "id": "sa379-four-truths-q01-p002",
+            "zhHant": "復次，苦集滅，此苦滅聖諦已知當作證，本所未聞法，當正思惟。時，生眼、智、明、覺。復次，此苦滅道跡聖諦已知當修，本所未曾聞法，當正思惟。時，生眼、智、明、覺。",
+            "sourceLocator": "four-truths/index.html#sa379 blockquote[1] p[2]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa379/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/379.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 四聖諦",
+            "url": "/four-truths/index.html#sa379",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "大正藏 T99，第 103 頁 c 欄第 13 行起",
+          "可對照四諦的實修重點：知苦、斷集、證滅、修道。"
+        ],
+        "guidePath": "four-truths/index.html",
+        "guideSha256": "3332f0fb8ad741f1cdff5e43c081e13305746a00d80d6fd7c83b6f22ebd37513"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

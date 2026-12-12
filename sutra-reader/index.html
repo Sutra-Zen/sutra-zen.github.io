@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="warm">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f1e7">
+  <meta name="description" content="依 SutraZen 十四個主題，安靜閱讀經典與原經對照。">
+  <title>純粹讀經 · SutraZen</title>
+  <link rel="icon" href="../favicon.ico">
+  <link id="reader-manifest" rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./reader.css?v=sutra-reader-20261212-1">
+</head>
+<body>
+  <div id="reader-app" class="reader-app">
+    <header id="topbar" class="topbar chrome">
+      <button id="back-button" class="icon-button" type="button" aria-label="返回"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg></button>
+      <div class="topbar-title"><span class="brand">SUTRAZEN</span><span id="bar-title">純粹讀經</span></div>
+      <button id="toc-button" class="icon-button" type="button" aria-label="目錄"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12M3 6h.01M3 12h.01M3 18h.01"/></svg></button>
+      <button id="appearance-button" class="icon-button aa-button" type="button" aria-label="閱讀設定">Aa</button>
+    </header>
+    <main id="reading-scroll" class="reading-scroll" tabindex="-1" aria-label="純粹讀經">
+      <div id="content" class="content"><p class="initial-loading" role="status">載入中…</p></div>
+    </main>
+    <footer id="bottombar" class="bottombar chrome" hidden>
+      <button id="previous-button" class="page-button" type="button" aria-label="上一頁"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg><span id="previous-label">上一頁</span></button>
+      <div class="reading-progress"><span id="progress-label">本經進度 0%</span><div class="progress-track" aria-hidden="true"><span id="progress-fill"></span></div></div>
+      <button id="next-button" class="page-button" type="button" aria-label="下一頁"><span id="next-label">下一頁</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg></button>
+    </footer>
+  </div>
+  <dialog id="appearance-dialog" class="reader-dialog appearance-dialog" aria-labelledby="appearance-title"></dialog>
+  <dialog id="toc-dialog" class="reader-dialog toc-dialog" aria-labelledby="toc-title"></dialog>
+  <div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
+  <script type="module" src="./reader.js?v=sutra-reader-20261212-1"></script>
+  <script type="module" src="./offline.js?v=sutra-reader-20261212-1"></script>
+</body>
+</html>

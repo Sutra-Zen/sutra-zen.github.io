@@ -1,0 +1,92 @@
+{
+  "scope": "Standalone Sutra Reader; detailed suites are independent groups, not unique reading-state totals",
+  "dataVersion": "reader-4e9035b23d42e6a2",
+  "runtimeSha256": {
+    "sutra-reader/i18n.js": "1d0ad5f6624cb49328b6ad0aef66347e5e147f21aa67ef434668e7e2a261199d",
+    "sutra-reader/manifest.zh-Hans.webmanifest": "07d80e2825c76a734c67a73833f9e9bc36b2c106be40a9411ca1e1094c3d7bbf",
+    "sutra-reader/offline.js": "2840b56954c14c906f9b82197de3290b6cff0e0f86ab1aaea60a96f33e3f8cef",
+    "sutra-reader/sw.js": "d4cb7acd7164376db33a688fd36eff6ca32003a764b77b6f35d42292ea3e6852",
+    "sutra-reader/manifest.ja.webmanifest": "071cbe6816c2ac14791833313fcd41f58444bce1b7bc19e69dfa1121175952d9",
+    "sutra-reader/reader.css": "11ff95e8098146f92bc973f9e57c6c2a8b626cc615fa7995ed106fb3b5657c46",
+    "sutra-reader/manifest.en.webmanifest": "abb84d7ca2ed0cf7deaaf437b877c897c61106772707530cd4ebd61f12d34fc5",
+    "sutra-reader/state.js": "c091c5fcfdc7541074aea627173afd9f9b313c71d2ca76b423b20600210cd724",
+    "sutra-reader/index.html": "33ee2ccaec854fbbada63e251154279323979ef4ef126e9df71c23233aea5b31",
+    "sutra-reader/reader.js": "513afaffb45f8af9ea4f4608f3c7d70c224517f34af3f1ce89a5464e184e1a23",
+    "sutra-reader/manifest.webmanifest": "d9e910295069b3abb99335cd96d8edf669842bd63efcdeef6fb0354e523cd81e",
+    "sutra-reader/data/index.json": "7ef5a6a7d78562f51e79e25a410ec6dc877fc4b8e2f6cc64a1693f54ef213ab9",
+    "guide-book-assets.json": "024dc85885c347489e0a34349e0a99ba223e82fb5f6a85e4cfe9b86dc7e6bc20"
+  },
+  "sourceProtection": {
+    "base": "d214d9c463f76f1388d681ed8158df2e563b56ca",
+    "protectedTrackedPaths": 1415,
+    "changedProtectedPaths": [],
+    "deletedTrackedPaths": [],
+    "googleSha256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+    "archiveSha256": "4dad9cefeb64b32238afcebe7fb467fd7ba2d10ae7401825e77b8f9e7877699f",
+    "status": "pass",
+    "scope": "All tracked fourteen books/guides, canonical datasets, original game state/story/world/audio plus permanent Google verification; exact git baseline comparison."
+  },
+  "screenshots": {
+    "zh-Hant-phone.png": {
+      "source": "ui-tests/07-bilingual-warm-phone-portrait.png",
+      "SHA256": "b6938b4f5909c740eaabafdc507b301df39a42db872b045cc95c9214dab11289",
+      "type": "Actual Chromium rendering at stated viewport; not physical Safari",
+      "dimensions": [
+        393,
+        852
+      ]
+    },
+    "zh-Hans-desktop.png": {
+      "source": "ui-tests/10-simplified-white-desktop.png",
+      "SHA256": "76b3434b0f4e5f592851550e193b852118e1da14533e7a24db6055179c9a6844",
+      "type": "Actual Chromium rendering at stated viewport; not physical Safari",
+      "dimensions": [
+        1180,
+        820
+      ]
+    },
+    "en-phone-landscape.png": {
+      "source": "ui-tests/09-english-warm-phone-landscape.png",
+      "SHA256": "d2c0de353fe5a9ac9d24e3bac4b3f37be1eab9a021c02ea9ea64907c04c1573c",
+      "type": "Actual Chromium rendering at stated viewport; not physical Safari",
+      "dimensions": [
+        852,
+        393
+      ]
+    },
+    "ja-ipad.png": {
+      "source": "ui-tests/08-japanese-warm-ipad-portrait.png",
+      "SHA256": "a274e46e8ea2ebf86c38e6c4d4d3b89bb08347ec93bfcd64ecc2a34d6da0c996",
+      "type": "Actual Chromium rendering at stated viewport; not physical Safari",
+      "dimensions": [
+        820,
+        1180
+      ]
+    },
+    "topics-new-covers.png": {
+      "source": "cover-update/library-zh-Hant.png",
+      "SHA256": "f02bb11ae8b255bc7c6c598b214a46d87679455e1fde2b756d0957f984f93ca3",
+      "dimensions": [
+        393,
+        852
+      ],
+      "type": "Actual Chromium rendering after latest14approvedwidecovers"
+    }
+  },
+  "evidence": {
+    "entry-validation.json": "f488fb14d159bfaf92587b875dfb8f1b546bd394e73a1c276dc2cb0ab748f2c4",
+    "ui-validation.json": "d7cb75bfdf20374db228044ee645845a59a83080b09f09549cd4339cff0f64d1",
+    "layout-validation.json": "2d7ead953941d51b41b676bc0f7b42b82150a7183c60ba94e6b6f2a1eb55dcf9",
+    "independent-review.json": "fd38968eb6ff6205b1795d50bc5d60af0a3ed3e0481e70023745c9aa8c0e3711",
+    "offline-validation.json": "8cd6e4238403840347ef7bf0dc57a87c6e42d9459ae11abbf73d194f5bebe804",
+    "corpus-validation.json": "5d7ab38073afa8e1314b4035f86551cd1e3997fca818de5f06dc75b3dddd019d",
+    "cover-validation.json": "596918e13560c380d8d4bb50b48b0d6bda78f7e57f8e017520e02fa50bd72f96"
+  },
+  "limits": [
+    "Physical iPhone/iPad Safari and OS PWA installation not tested",
+    "200% coverage is CSS viewport reflow equivalence; actual native zoom gesture not verified",
+    "Japanese/English alignment exercised only with explicit independent synthetic fixtures; production verified aligned count is zero",
+    "Known inherited guards use obsolete archive/old-book baselines; see VALIDATION.md",
+    "Latest topic-cover-only data cohort is independently rechecked after previous full behavior suites; canonical text IDs/content unchanged"
+  ]
+}

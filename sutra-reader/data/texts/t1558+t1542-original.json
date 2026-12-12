@@ -1,0 +1,111 @@
+{
+  "id": "t1558+t1542-original",
+  "uid": "t1558+t1542",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《阿毘達磨俱舍論》與《阿毘達磨品類足論》",
+    "zh-Hans": "《阿毘达磨俱舍论》与《阿毘达磨品类足论》",
+    "en": "t1558+t1542",
+    "ja": "t1558+t1542"
+  },
+  "number": "t1558+t1542",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "t1558+t1542-five-aggregates-q01-p001",
+      "zhHant": "《俱舍論》：想謂於境取差別相。",
+      "sourceLocator": "five-aggregates/index.html#treatises blockquote[1] p[1]",
+      "sourceCard": "five-aggregates#treatises",
+      "excerptGroup": "five-aggregates#treatises",
+      "zhHans": "《俱舍论》：想谓于境取差别相。"
+    },
+    {
+      "id": "t1558+t1542-five-aggregates-q01-p002",
+      "zhHant": "《品類足論》：想云何？謂取像性。此有三種，謂小想、大想、無量想。",
+      "sourceLocator": "five-aggregates/index.html#treatises blockquote[1] p[2]",
+      "sourceCard": "five-aggregates#treatises",
+      "excerptGroup": "five-aggregates#treatises",
+      "zhHans": "《品类足论》：想云何？谓取像性。此有三种，谓小想、大想、无量想。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯論文 · 俱舍論",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T1558_004",
+      "role": "original"
+    },
+    {
+      "label": "漢譯論文 · 品類足論",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T1542_001",
+      "role": "original"
+    },
+    {
+      "label": "SutraZen · 五陰",
+      "url": "/five-aggregates/index.html#treatises",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "five-aggregates",
+        "cardId": "treatises",
+        "sourceUid": "t1558+t1542",
+        "title": "《阿毘達磨俱舍論》與《阿毘達磨品類足論》",
+        "paragraphs": [
+          {
+            "id": "t1558+t1542-five-aggregates-q01-p001",
+            "zhHant": "《俱舍論》：想謂於境取差別相。",
+            "sourceLocator": "five-aggregates/index.html#treatises blockquote[1] p[1]"
+          },
+          {
+            "id": "t1558+t1542-five-aggregates-q01-p002",
+            "zhHant": "《品類足論》：想云何？謂取像性。此有三種，謂小想、大想、無量想。",
+            "sourceLocator": "five-aggregates/index.html#treatises blockquote[1] p[2]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯論文 · 俱舍論",
+            "url": "https://cbetaonline.dila.edu.tw/zh/T1558_004",
+            "role": "original"
+          },
+          {
+            "label": "漢譯論文 · 品類足論",
+            "url": "https://cbetaonline.dila.edu.tw/zh/T1542_001",
+            "role": "original"
+          },
+          {
+            "label": "SutraZen · 五陰",
+            "url": "/five-aggregates/index.html#treatises",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "漢譯論典"
+        ],
+        "guidePath": "five-aggregates/index.html",
+        "guideSha256": "990ce438a3bc54edf27b6a88ba8ab8f8b8c1646c7557a4e98a17a4d1bd5ddd57"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

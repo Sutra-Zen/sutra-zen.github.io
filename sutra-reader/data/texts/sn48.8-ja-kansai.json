@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "sn48.8-ja-kansai",
+  "uid": "sn48.8",
+  "kind": "japanese",
+  "title": {
+    "zh-Hant": "48.8. 見られるべきものの経",
+    "zh-Hans": "48.8. 见られるべきものの経",
+    "en": "SN 48.8",
+    "ja": "48.8. 見られるべきものの経"
+  },
+  "availability": "full",
+  "languages": [
+    "ja"
+  ],
+  "contentKind": "complete-official-modern-japanese-edition",
+  "paragraphs": [
+    {
+      "id": "sn48.8-ja-p001",
+      "ja": "「比丘たちよ、五つのものがあります。これらの機能です。どのようなものが、五つのものなのですか。信の機能であり……略……智慧の機能です。比丘たちよ、では、どこにおいて、信の機能は見られるべきですか。四つの預流の支分（正なる人士に慣れ親しむこと・正なる法を聞くこと・根源のままに意を為すこと・法を法のままに実践すること）において、ここにおいて、信の力は見られるべきです。比丘たちよ、では、どこにおいて、精進の機能は見られるべきですか。四つの正しい精励（四正勤）において、ここにおいて、精進の機能は見られるべきです。比丘たちよ、では、どこにおいて、気づきの機能は見られるべきですか。四つの気づきの確立（四念処・四念住）において、ここにおいて、気づきの機能は見られるべきです。比丘たちよ、では、どこにおいて、禅定の機能は見られるべきですか。四つの瞑想（四禅）において、ここにおいて、禅定の機能は見られるべきです。比丘たちよ、では、どこにおいて、智慧の機能は見られるべきですか。四つの聖なる真理（四聖諦）において、ここにおいて、智慧の機能は見られるべきです。比丘たちよ、まさに、これらの五つの機能があります」と。〔以上が〕第八となる。",
+      "jaRuby": "「比丘たちよ、五つのものがあります。これらの機能です。どのようなものが、五つのものなのですか。信の機能であり……略……智慧の機能です。比丘たちよ、では、どこにおいて、信の機能は見られるべきですか。四つの預流の支分（正なる人士に慣れ親しむこと・正なる法を聞くこと・根源のままに意を為すこと・法を法のままに実践すること）において、ここにおいて、信の力は見られるべきです。比丘たちよ、では、どこにおいて、<ruby>精進<rt>しょうじん</rt></ruby>の機能は見られるべきですか。四つの正しい精励（<ruby>四正勤<rt>ししょうごん</rt></ruby>）において、ここにおいて、<ruby>精進<rt>しょうじん</rt></ruby>の機能は見られるべきです。比丘たちよ、では、どこにおいて、気づきの機能は見られるべきですか。四つの気づきの確立（四念処・四念住）において、ここにおいて、気づきの機能は見られるべきです。比丘たちよ、では、どこにおいて、<ruby>禅定<rt>ぜんじょう</rt></ruby>の機能は見られるべきですか。四つの瞑想（四禅）において、ここにおいて、<ruby>禅定<rt>ぜんじょう</rt></ruby>の機能は見られるべきです。比丘たちよ、では、どこにおいて、智慧の機能は見られるべきですか。四つの聖なる真理（四聖諦）において、ここにおいて、智慧の機能は見られるべきです。比丘たちよ、まさに、これらの五つの機能があります」と。〔以上が〕第八となる。",
+      "kind": "prose",
+      "sourceParagraphId": "sn48.8-ja-p001",
+      "sourceIdIsLocal": true,
+      "sourceParagraphIndex": 1,
+      "sourceTag": "p",
+      "sourceAnchors": [
+        "msdiv478"
+      ],
+      "sourceTextSha256": "5e65d6bbec526f6a34f38129825383e5e8e027138a0c22e8a75f06ab998a4cb3"
+    }
+  ],
+  "sources": [
+    {
+      "label": "関西パーリ語実習会（Kansai Pāli Language Practice Group）訳／SuttaCentral／© 2023／Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported（CC BY-NC-ND 3.0）",
+      "url": "https://suttacentral.net/sn48.8/jpn/kansai",
+      "translator": "関西パーリ語実習会（Kansai Pāli Language Practice Group）",
+      "license": "CC BY-NC-ND 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "provider": "SuttaCentral",
+      "copyright": "© 2023 関西パーリ語実習会",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/jpn/pli/sutta/sn/sn48/sn48.8.html",
+      "sourceKind": "pinned-repository",
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/jpn/pli/sutta/sn/sn48/sn48.8.html",
+      "sha256": "38baeab0c7da4c769085ce5359938ee1b70f689197c818a39095f8e77211fa78",
+      "rawSourcePath": "sutra-reader/japanese/sources/sn48.8.html"
+    }
+  ],
+  "alignment": {
+    "verified": false,
+    "reason": "Official Japanese HTML has local paragraphs and msdiv references, not shared Bilara segment IDs. No Japanese/English paragraph alignment is inferred from sequence, numbering, or theme."
+  },
+  "idPolicy": "Paragraph IDs ending ja-pNNN / ja-hNNN are stable local IDs within this pinned complete edition; original msdiv anchors are preserved separately. They are not Bilara segment IDs or cross-language alignment claims.",
+  "paratext": {
+    "title": "48.8. 見られるべきものの経",
+    "footer": [
+      "© 関西パーリ語実習会 (Kansai\nPāli Language Practice Group), 2023",
+      "This is licensed under a Creative Commons Attribution-NonCommercial-NoDerivs 3.0\nUnported License.",
+      "Prepared for SuttaCentral by volunteers."
+    ]
+  },
+  "coverage": {
+    "kind": "full",
+    "originalEllipsesRetained": true,
+    "editorialAdditions": false,
+    "bodyParagraphCount": 1,
+    "headingCount": 0
+  },
+  "number": "SN 48.8",
+  "japanese": {
+    "verified": true,
+    "alignedEnglish": false
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

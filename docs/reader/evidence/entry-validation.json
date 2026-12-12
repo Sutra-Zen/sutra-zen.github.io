@@ -1,0 +1,1553 @@
+{
+  "scope": "Chromium touch viewport emulation; optional music position excluded from game writes. No physical Safari/installed PWA claim.",
+  "sources": {
+    "game/index.html": "74f7e7886384e29bc97773e039baec0f886d68b632847a34b1f9443ca9f6b79d",
+    "game_antigravity/index.html": "0249fa96f1f76f99602d0c116d4390fb6da120e9c4bb3018444ef3e40c555d5e",
+    "game_antigravity/app.js": "822756972d77cbfdad0e5c5482b0bf3766f4485892f034fab06b72a516c2b18b",
+    "game_antigravity/cutscenes.js": "2ec3dace30266fb57770a981e83d3a15a965973d13df7fa298f37b8e9664770e",
+    "game_antigravity/styles.css": "92dfd8cb546613d3baf637a3bd85459bed7353f830b98287bd0f06f59ca906f2",
+    "play/title-screen.js": "a1fa85f54e3a57144986a9260d394608b3d719167d11bb87d2ff6f3213efc9b5",
+    "play/title-screen.css": "5125aabb8b13acfd3af7ede7bec342d16b046037108ea60196f6b4ee13dc86b5",
+    "play/journey/entry.js": "9548baa12360f3ee5a27eb7f86679a0344813d6c89c8e6ec376af20545c5c1b1",
+    "play/journey/journey.js": "81ab09afa9b22c97432fab345d07b397c3bf698722711bab7bb37f389cba3519",
+    "play/sutra-reader-entry.js": "a097c2e242978f9a1d80c3826ee12b626b7cc0f8851bd8753ed33eaa89d7fee5"
+  },
+  "cases": [
+    {
+      "name": "ag-new-zh-Hant-393x852",
+      "width": 393,
+      "height": 852,
+      "lang": "zh-Hant",
+      "save": null,
+      "actions": [
+        {
+          "text": "踏上解憂旅程",
+          "top": 445.609375,
+          "bottom": 501.609375,
+          "left": 41,
+          "right": 352,
+          "height": 56
+        },
+        {
+          "text": "純粹讀經",
+          "top": 513.609375,
+          "bottom": 561.609375,
+          "left": 41,
+          "right": 352,
+          "height": 48
+        },
+        {
+          "text": "設定與存檔",
+          "top": 573.609375,
+          "bottom": 621.609375,
+          "left": 41,
+          "right": 352,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=zh-Hant&return=ag",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "ag-new-zh-Hant-852x393",
+      "width": 852,
+      "height": 393,
+      "lang": "zh-Hant",
+      "save": null,
+      "actions": [
+        {
+          "text": "踏上解憂旅程",
+          "top": 102.5,
+          "bottom": 158.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 56
+        },
+        {
+          "text": "純粹讀經",
+          "top": 170.5,
+          "bottom": 218.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 48
+        },
+        {
+          "text": "設定與存檔",
+          "top": 230.5,
+          "bottom": 278.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=zh-Hant&return=ag",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "ag-new-zh-Hans-393x852",
+      "width": 393,
+      "height": 852,
+      "lang": "zh-Hans",
+      "save": null,
+      "actions": [
+        {
+          "text": "踏上解忧旅程",
+          "top": 445.609375,
+          "bottom": 501.609375,
+          "left": 41,
+          "right": 352,
+          "height": 56
+        },
+        {
+          "text": "纯粹读经",
+          "top": 513.609375,
+          "bottom": 561.609375,
+          "left": 41,
+          "right": 352,
+          "height": 48
+        },
+        {
+          "text": "设置与存档",
+          "top": 573.609375,
+          "bottom": 621.609375,
+          "left": 41,
+          "right": 352,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=zh-Hans&return=ag",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "ag-new-zh-Hans-852x393",
+      "width": 852,
+      "height": 393,
+      "lang": "zh-Hans",
+      "save": null,
+      "actions": [
+        {
+          "text": "踏上解忧旅程",
+          "top": 102.5,
+          "bottom": 158.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 56
+        },
+        {
+          "text": "纯粹读经",
+          "top": 170.5,
+          "bottom": 218.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 48
+        },
+        {
+          "text": "设置与存档",
+          "top": 230.5,
+          "bottom": 278.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=zh-Hans&return=ag",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "ag-new-en-393x852",
+      "width": 393,
+      "height": 852,
+      "lang": "en",
+      "save": null,
+      "actions": [
+        {
+          "text": "Begin the Journey Beyond Worry",
+          "top": 512.46875,
+          "bottom": 594.46875,
+          "left": 41,
+          "right": 352,
+          "height": 82
+        },
+        {
+          "text": "Sutra Reader",
+          "top": 606.46875,
+          "bottom": 654.46875,
+          "left": 41,
+          "right": 352,
+          "height": 48
+        },
+        {
+          "text": "Settings and Saves",
+          "top": 666.46875,
+          "bottom": 714.46875,
+          "left": 41,
+          "right": 352,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=en&return=ag",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "ag-new-en-852x393",
+      "width": 852,
+      "height": 393,
+      "lang": "en",
+      "save": null,
+      "actions": [
+        {
+          "text": "Begin the Journey Beyond Worry",
+          "top": 89.484375,
+          "bottom": 171.484375,
+          "left": 517.140625,
+          "right": 781,
+          "height": 82
+        },
+        {
+          "text": "Sutra Reader",
+          "top": 183.484375,
+          "bottom": 231.484375,
+          "left": 517.140625,
+          "right": 781,
+          "height": 48
+        },
+        {
+          "text": "Settings and Saves",
+          "top": 243.484375,
+          "bottom": 291.484375,
+          "left": 517.140625,
+          "right": 781,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=en&return=ag",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "ag-new-ja-393x852",
+      "width": 393,
+      "height": 852,
+      "lang": "ja",
+      "save": null,
+      "actions": [
+        {
+          "text": "心やすらぐ旅に出る",
+          "top": 465.453125,
+          "bottom": 521.453125,
+          "left": 41,
+          "right": 352,
+          "height": 56
+        },
+        {
+          "text": "経典を読む",
+          "top": 533.453125,
+          "bottom": 581.453125,
+          "left": 41,
+          "right": 352,
+          "height": 48
+        },
+        {
+          "text": "設定とセーブ",
+          "top": 593.453125,
+          "bottom": 641.453125,
+          "left": 41,
+          "right": 352,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=ja&return=ag",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "ag-new-ja-852x393",
+      "width": 852,
+      "height": 393,
+      "lang": "ja",
+      "save": null,
+      "actions": [
+        {
+          "text": "心やすらぐ旅に出る",
+          "top": 102.5,
+          "bottom": 158.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 56
+        },
+        {
+          "text": "経典を読む",
+          "top": 170.5,
+          "bottom": 218.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 48
+        },
+        {
+          "text": "設定とセーブ",
+          "top": 230.5,
+          "bottom": 278.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=ja&return=ag",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "ag-resume-zh-Hant-393x852",
+      "width": 393,
+      "height": 852,
+      "lang": "zh-Hant",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "actions": [
+        {
+          "text": "繼續旅程",
+          "top": 423.609375,
+          "bottom": 479.609375,
+          "left": 41,
+          "right": 352,
+          "height": 56
+        },
+        {
+          "text": "純粹讀經",
+          "top": 491.609375,
+          "bottom": 539.609375,
+          "left": 41,
+          "right": 352,
+          "height": 48
+        },
+        {
+          "text": "設定與存檔",
+          "top": 551.609375,
+          "bottom": 599.609375,
+          "left": 41,
+          "right": 352,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=zh-Hant&return=ag",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "ag-resume-zh-Hant-852x393",
+      "width": 852,
+      "height": 393,
+      "lang": "zh-Hant",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "actions": [
+        {
+          "text": "繼續旅程",
+          "top": 80.5,
+          "bottom": 136.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 56
+        },
+        {
+          "text": "純粹讀經",
+          "top": 148.5,
+          "bottom": 196.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 48
+        },
+        {
+          "text": "設定與存檔",
+          "top": 208.5,
+          "bottom": 256.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=zh-Hant&return=ag",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "ag-resume-zh-Hans-393x852",
+      "width": 393,
+      "height": 852,
+      "lang": "zh-Hans",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "actions": [
+        {
+          "text": "继续旅程",
+          "top": 423.609375,
+          "bottom": 479.609375,
+          "left": 41,
+          "right": 352,
+          "height": 56
+        },
+        {
+          "text": "纯粹读经",
+          "top": 491.609375,
+          "bottom": 539.609375,
+          "left": 41,
+          "right": 352,
+          "height": 48
+        },
+        {
+          "text": "设置与存档",
+          "top": 551.609375,
+          "bottom": 599.609375,
+          "left": 41,
+          "right": 352,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=zh-Hans&return=ag",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "ag-resume-zh-Hans-852x393",
+      "width": 852,
+      "height": 393,
+      "lang": "zh-Hans",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "actions": [
+        {
+          "text": "继续旅程",
+          "top": 80.5,
+          "bottom": 136.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 56
+        },
+        {
+          "text": "纯粹读经",
+          "top": 148.5,
+          "bottom": 196.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 48
+        },
+        {
+          "text": "设置与存档",
+          "top": 208.5,
+          "bottom": 256.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=zh-Hans&return=ag",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "ag-resume-en-393x852",
+      "width": 393,
+      "height": 852,
+      "lang": "en",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "actions": [
+        {
+          "text": "Continue the Journey",
+          "top": 493.46875,
+          "bottom": 549.46875,
+          "left": 41,
+          "right": 352,
+          "height": 56
+        },
+        {
+          "text": "Sutra Reader",
+          "top": 561.46875,
+          "bottom": 609.46875,
+          "left": 41,
+          "right": 352,
+          "height": 48
+        },
+        {
+          "text": "Settings and Saves",
+          "top": 621.46875,
+          "bottom": 669.46875,
+          "left": 41,
+          "right": 352,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=en&return=ag",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "ag-resume-en-852x393",
+      "width": 852,
+      "height": 393,
+      "lang": "en",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "actions": [
+        {
+          "text": "Continue the Journey",
+          "top": 57.5,
+          "bottom": 139.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 82
+        },
+        {
+          "text": "Sutra Reader",
+          "top": 151.5,
+          "bottom": 199.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 48
+        },
+        {
+          "text": "Settings and Saves",
+          "top": 211.5,
+          "bottom": 259.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=en&return=ag",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "ag-resume-ja-393x852",
+      "width": 393,
+      "height": 852,
+      "lang": "ja",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "actions": [
+        {
+          "text": "旅の続きを始める",
+          "top": 443.453125,
+          "bottom": 499.453125,
+          "left": 41,
+          "right": 352,
+          "height": 56
+        },
+        {
+          "text": "経典を読む",
+          "top": 511.453125,
+          "bottom": 559.453125,
+          "left": 41,
+          "right": 352,
+          "height": 48
+        },
+        {
+          "text": "設定とセーブ",
+          "top": 571.453125,
+          "bottom": 619.453125,
+          "left": 41,
+          "right": 352,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=ja&return=ag",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "ag-resume-ja-852x393",
+      "width": 852,
+      "height": 393,
+      "lang": "ja",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "actions": [
+        {
+          "text": "旅の続きを始める",
+          "top": 68.5,
+          "bottom": 124.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 56
+        },
+        {
+          "text": "経典を読む",
+          "top": 136.5,
+          "bottom": 184.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 48
+        },
+        {
+          "text": "設定とセーブ",
+          "top": 196.5,
+          "bottom": 244.5,
+          "left": 517.140625,
+          "right": 781,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=ja&return=ag",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-new-zh-Hant-393x852",
+      "width": 393,
+      "height": 852,
+      "lang": "zh-Hant",
+      "save": null,
+      "actions": [
+        {
+          "text": "進入遊戲",
+          "top": 392.1875,
+          "bottom": 450.1875,
+          "left": 42,
+          "right": 351,
+          "height": 58
+        },
+        {
+          "text": "純粹讀經",
+          "top": 458.1875,
+          "bottom": 506.1875,
+          "left": 42,
+          "right": 351,
+          "height": 48
+        },
+        {
+          "text": "設定",
+          "top": 514.1875,
+          "bottom": 562.1875,
+          "left": 148.5,
+          "right": 244.5,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=zh-Hant&return=legacy",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-new-zh-Hant-852x393",
+      "width": 852,
+      "height": 393,
+      "lang": "zh-Hant",
+      "save": null,
+      "actions": [
+        {
+          "text": "進入遊戲",
+          "top": 95.796875,
+          "bottom": 153.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 58
+        },
+        {
+          "text": "純粹讀經",
+          "top": 161.796875,
+          "bottom": 209.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 48
+        },
+        {
+          "text": "設定",
+          "top": 217.796875,
+          "bottom": 265.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=zh-Hant&return=legacy",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-new-zh-Hans-393x852",
+      "width": 393,
+      "height": 852,
+      "lang": "zh-Hans",
+      "save": null,
+      "actions": [
+        {
+          "text": "進入遊戲",
+          "top": 392.1875,
+          "bottom": 450.1875,
+          "left": 42,
+          "right": 351,
+          "height": 58
+        },
+        {
+          "text": "纯粹读经",
+          "top": 458.1875,
+          "bottom": 506.1875,
+          "left": 42,
+          "right": 351,
+          "height": 48
+        },
+        {
+          "text": "設定",
+          "top": 514.1875,
+          "bottom": 562.1875,
+          "left": 148.5,
+          "right": 244.5,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=zh-Hans&return=legacy",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-new-zh-Hans-852x393",
+      "width": 852,
+      "height": 393,
+      "lang": "zh-Hans",
+      "save": null,
+      "actions": [
+        {
+          "text": "進入遊戲",
+          "top": 95.796875,
+          "bottom": 153.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 58
+        },
+        {
+          "text": "纯粹读经",
+          "top": 161.796875,
+          "bottom": 209.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 48
+        },
+        {
+          "text": "設定",
+          "top": 217.796875,
+          "bottom": 265.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=zh-Hans&return=legacy",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-new-en-393x852",
+      "width": 393,
+      "height": 852,
+      "lang": "en",
+      "save": null,
+      "actions": [
+        {
+          "text": "進入遊戲",
+          "top": 392.1875,
+          "bottom": 450.1875,
+          "left": 42,
+          "right": 351,
+          "height": 58
+        },
+        {
+          "text": "Sutra Reader",
+          "top": 458.1875,
+          "bottom": 506.1875,
+          "left": 42,
+          "right": 351,
+          "height": 48
+        },
+        {
+          "text": "設定",
+          "top": 514.1875,
+          "bottom": 562.1875,
+          "left": 148.5,
+          "right": 244.5,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=en&return=legacy",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-new-en-852x393",
+      "width": 852,
+      "height": 393,
+      "lang": "en",
+      "save": null,
+      "actions": [
+        {
+          "text": "進入遊戲",
+          "top": 95.796875,
+          "bottom": 153.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 58
+        },
+        {
+          "text": "Sutra Reader",
+          "top": 161.796875,
+          "bottom": 209.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 48
+        },
+        {
+          "text": "設定",
+          "top": 217.796875,
+          "bottom": 265.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=en&return=legacy",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-new-ja-393x852",
+      "width": 393,
+      "height": 852,
+      "lang": "ja",
+      "save": null,
+      "actions": [
+        {
+          "text": "進入遊戲",
+          "top": 392.1875,
+          "bottom": 450.1875,
+          "left": 42,
+          "right": 351,
+          "height": 58
+        },
+        {
+          "text": "経典を読む",
+          "top": 458.1875,
+          "bottom": 506.1875,
+          "left": 42,
+          "right": 351,
+          "height": 48
+        },
+        {
+          "text": "設定",
+          "top": 514.1875,
+          "bottom": 562.1875,
+          "left": 148.5,
+          "right": 244.5,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=ja&return=legacy",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-new-ja-852x393",
+      "width": 852,
+      "height": 393,
+      "lang": "ja",
+      "save": null,
+      "actions": [
+        {
+          "text": "進入遊戲",
+          "top": 95.796875,
+          "bottom": 153.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 58
+        },
+        {
+          "text": "経典を読む",
+          "top": 161.796875,
+          "bottom": 209.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 48
+        },
+        {
+          "text": "設定",
+          "top": 217.796875,
+          "bottom": 265.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=ja&return=legacy",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-resume-zh-Hant-393x852",
+      "width": 393,
+      "height": 852,
+      "lang": "zh-Hant",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "actions": [
+        {
+          "text": "繼續遊戲",
+          "top": 392.1875,
+          "bottom": 450.1875,
+          "left": 42,
+          "right": 351,
+          "height": 58
+        },
+        {
+          "text": "純粹讀經",
+          "top": 458.1875,
+          "bottom": 506.1875,
+          "left": 42,
+          "right": 351,
+          "height": 48
+        },
+        {
+          "text": "設定",
+          "top": 514.1875,
+          "bottom": 562.1875,
+          "left": 148.5,
+          "right": 244.5,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=zh-Hant&return=legacy",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-resume-zh-Hant-852x393",
+      "width": 852,
+      "height": 393,
+      "lang": "zh-Hant",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "actions": [
+        {
+          "text": "繼續遊戲",
+          "top": 95.796875,
+          "bottom": 153.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 58
+        },
+        {
+          "text": "純粹讀經",
+          "top": 161.796875,
+          "bottom": 209.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 48
+        },
+        {
+          "text": "設定",
+          "top": 217.796875,
+          "bottom": 265.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=zh-Hant&return=legacy",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-resume-zh-Hans-393x852",
+      "width": 393,
+      "height": 852,
+      "lang": "zh-Hans",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "actions": [
+        {
+          "text": "繼續遊戲",
+          "top": 392.1875,
+          "bottom": 450.1875,
+          "left": 42,
+          "right": 351,
+          "height": 58
+        },
+        {
+          "text": "纯粹读经",
+          "top": 458.1875,
+          "bottom": 506.1875,
+          "left": 42,
+          "right": 351,
+          "height": 48
+        },
+        {
+          "text": "設定",
+          "top": 514.1875,
+          "bottom": 562.1875,
+          "left": 148.5,
+          "right": 244.5,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=zh-Hans&return=legacy",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-resume-zh-Hans-852x393",
+      "width": 852,
+      "height": 393,
+      "lang": "zh-Hans",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "actions": [
+        {
+          "text": "繼續遊戲",
+          "top": 95.796875,
+          "bottom": 153.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 58
+        },
+        {
+          "text": "纯粹读经",
+          "top": 161.796875,
+          "bottom": 209.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 48
+        },
+        {
+          "text": "設定",
+          "top": 217.796875,
+          "bottom": 265.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=zh-Hans&return=legacy",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-resume-en-393x852",
+      "width": 393,
+      "height": 852,
+      "lang": "en",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "actions": [
+        {
+          "text": "繼續遊戲",
+          "top": 392.1875,
+          "bottom": 450.1875,
+          "left": 42,
+          "right": 351,
+          "height": 58
+        },
+        {
+          "text": "Sutra Reader",
+          "top": 458.1875,
+          "bottom": 506.1875,
+          "left": 42,
+          "right": 351,
+          "height": 48
+        },
+        {
+          "text": "設定",
+          "top": 514.1875,
+          "bottom": 562.1875,
+          "left": 148.5,
+          "right": 244.5,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=en&return=legacy",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-resume-en-852x393",
+      "width": 852,
+      "height": 393,
+      "lang": "en",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "actions": [
+        {
+          "text": "繼續遊戲",
+          "top": 95.796875,
+          "bottom": 153.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 58
+        },
+        {
+          "text": "Sutra Reader",
+          "top": 161.796875,
+          "bottom": 209.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 48
+        },
+        {
+          "text": "設定",
+          "top": 217.796875,
+          "bottom": 265.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=en&return=legacy",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-resume-ja-393x852",
+      "width": 393,
+      "height": 852,
+      "lang": "ja",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "actions": [
+        {
+          "text": "繼續遊戲",
+          "top": 392.1875,
+          "bottom": 450.1875,
+          "left": 42,
+          "right": 351,
+          "height": 58
+        },
+        {
+          "text": "経典を読む",
+          "top": 458.1875,
+          "bottom": 506.1875,
+          "left": 42,
+          "right": 351,
+          "height": 48
+        },
+        {
+          "text": "設定",
+          "top": 514.1875,
+          "bottom": 562.1875,
+          "left": 148.5,
+          "right": 244.5,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=ja&return=legacy",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-resume-ja-852x393",
+      "width": 852,
+      "height": 393,
+      "lang": "ja",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "actions": [
+        {
+          "text": "繼續遊戲",
+          "top": 95.796875,
+          "bottom": 153.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 58
+        },
+        {
+          "text": "経典を読む",
+          "top": 161.796875,
+          "bottom": 209.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 48
+        },
+        {
+          "text": "設定",
+          "top": 217.796875,
+          "bottom": 265.796875,
+          "left": 460.859375,
+          "right": 778.984375,
+          "height": 48
+        }
+      ],
+      "readerURL": "/sutra-reader/?lang=ja&return=legacy",
+      "heavyRequestsBeforeChoice": [],
+      "gameStorageUnchanged": true,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "AG-new-Start-prologue-train-world",
+      "state": {
+        "screen": "world",
+        "inWorld": true,
+        "worldReady": true,
+        "storyOpen": false,
+        "storyScene": null,
+        "cutscenePlaying": false,
+        "cutsceneKind": null,
+        "completedCount": 0,
+        "trainSeen": true,
+        "hostedView": {
+          "active": false,
+          "kind": null,
+          "bookId": null,
+          "url": null
+        }
+      },
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "AG-resume-Start-prologue-world-no-train-grant",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "state": {
+        "screen": "world",
+        "inWorld": true,
+        "worldReady": true,
+        "storyOpen": false,
+        "storyScene": null,
+        "cutscenePlaying": false,
+        "cutsceneKind": null,
+        "completedCount": 0,
+        "trainSeen": false,
+        "hostedView": {
+          "active": false,
+          "kind": null,
+          "bookId": null,
+          "url": null
+        }
+      },
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "AG-map-bookmark-direct-world",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 6
+        },
+        "completed": [],
+        "activeBook": "four-truths"
+      },
+      "state": {
+        "screen": "world",
+        "inWorld": true,
+        "worldReady": true,
+        "storyOpen": false,
+        "storyScene": null,
+        "cutscenePlaying": false,
+        "cutsceneKind": null,
+        "completedCount": 0,
+        "trainSeen": false,
+        "hostedView": {
+          "active": false,
+          "kind": null,
+          "bookId": null,
+          "url": null
+        }
+      },
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "AG-completed-handoff-authored-outro",
+      "save": {
+        "version": 1,
+        "positionsRevision": 2,
+        "positions": {
+          "four-truths": 75
+        },
+        "completed": [
+          "four-truths"
+        ],
+        "activeBook": "five-aggregates"
+      },
+      "state": {
+        "screen": "world",
+        "inWorld": true,
+        "worldReady": true,
+        "storyOpen": true,
+        "storyScene": "four-truths.return-wisdom.01",
+        "cutscenePlaying": false,
+        "cutsceneKind": null,
+        "completedCount": 1,
+        "trainSeen": false,
+        "hostedView": {
+          "active": false,
+          "kind": null,
+          "bookId": null,
+          "url": null
+        }
+      },
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-new-Start-original-prologue-train",
+      "completed": [],
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-continuation-label-zh-Hant",
+      "lang": "zh-Hant",
+      "label": "接續旅程",
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-continuation-label-zh-Hans",
+      "lang": "zh-Hans",
+      "label": "接续旅程",
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-continuation-label-en",
+      "lang": "en",
+      "label": "Continue Journey",
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "legacy-continuation-label-ja",
+      "lang": "ja",
+      "label": "旅を続ける",
+      "result": "pass",
+      "errors": []
+    },
+    {
+      "name": "AG-settings-live-locale-before-world",
+      "worldReady": false,
+      "gameWrites": [],
+      "result": "pass",
+      "errors": []
+    }
+  ],
+  "base": "http://127.0.0.1:37641",
+  "result": "pass"
+}

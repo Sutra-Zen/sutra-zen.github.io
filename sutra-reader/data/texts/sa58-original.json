@@ -1,0 +1,100 @@
+{
+  "id": "sa58-original",
+  "uid": "sa58",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第 58 經〈陰即受〉",
+    "zh-Hans": "《杂阿含经》第 58 经〈阴即受〉",
+    "en": "SA 58",
+    "ja": "SA 58"
+  },
+  "number": "SA 58",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa58-five-aggregates-q01-p001",
+      "zhHant": "非五陰即受，亦非五陰異受；能於彼有欲貪者，是五受陰。",
+      "sourceLocator": "five-aggregates/index.html#sa58 blockquote[1] p[1]",
+      "sourceCard": "five-aggregates#sa58",
+      "excerptGroup": "five-aggregates#sa58",
+      "zhHans": "非五阴即受，亦非五阴异受；能于彼有欲贪者，是五受阴。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa58/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/58.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 五陰",
+      "url": "/five-aggregates/index.html#sa58",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "five-aggregates",
+        "cardId": "sa58",
+        "sourceUid": "sa58",
+        "title": "《雜阿含經》第 58 經〈陰即受〉",
+        "paragraphs": [
+          {
+            "id": "sa58-five-aggregates-q01-p001",
+            "zhHant": "非五陰即受，亦非五陰異受；能於彼有欲貪者，是五受陰。",
+            "sourceLocator": "five-aggregates/index.html#sa58 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa58/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/58.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 五陰",
+            "url": "/five-aggregates/index.html#sa58",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "大正藏 T99，第 14 頁 b 欄",
+          "比丘問陰與受陰的關係，佛陀從對五陰的欲貪說明。"
+        ],
+        "guidePath": "five-aggregates/index.html",
+        "guideSha256": "990ce438a3bc54edf27b6a88ba8ab8f8b8c1646c7557a4e98a17a4d1bd5ddd57"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

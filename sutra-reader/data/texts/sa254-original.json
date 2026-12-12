@@ -1,0 +1,100 @@
+{
+  "id": "sa254-original",
+  "uid": "sa254",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第254經",
+    "zh-Hans": "《杂阿含经》第254经",
+    "en": "SA 254",
+    "ja": "SA 254"
+  },
+  "number": "SA 254",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa254-right-effort-q01-p001",
+      "zhHant": "精進太急，增其掉悔，精進太緩，令人懈怠，是故汝當平等修習攝受，莫著、莫放逸、莫取相。",
+      "sourceLocator": "right-effort/index.html#sa254 blockquote[1] p[1]",
+      "sourceCard": "right-effort#sa254",
+      "excerptGroup": "right-effort#sa254",
+      "zhHans": "精进太急，增其掉悔，精进太缓，令人懈怠，是故汝当平等修习摄受，莫著、莫放逸、莫取相。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa254/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/254.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 四正勤",
+      "url": "/right-effort/index.html#sa254",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "right-effort",
+        "cardId": "sa254",
+        "sourceUid": "sa254",
+        "title": "《雜阿含經》第254經",
+        "paragraphs": [
+          {
+            "id": "sa254-right-effort-q01-p001",
+            "zhHant": "精進太急，增其掉悔，精進太緩，令人懈怠，是故汝當平等修習攝受，莫著、莫放逸、莫取相。",
+            "sourceLocator": "right-effort/index.html#sa254 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa254/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/254.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 四正勤",
+            "url": "/right-effort/index.html#sa254",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "四正勤 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "以調琴說明精進不宜過急或過緩，應平等修習攝受。"
+        ],
+        "guidePath": "right-effort/index.html",
+        "guideSha256": "6f277ec37a53eeae4a94f5ac98f1643542dccb6dfb87e72e6f7f656560452698"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

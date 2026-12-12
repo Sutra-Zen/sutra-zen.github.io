@@ -1,0 +1,147 @@
+{
+  "timestamp": "2026-12-12T15:28:21.523Z",
+  "browser": "Chromium /usr/bin/chromium via Playwright; touch and viewport simulation, not physical Safari",
+  "origin": "http://127.0.0.1:8772",
+  "checks": [
+    {
+      "name": "first visit lists all fourteen topics without resume",
+      "status": "pass"
+    },
+    {
+      "name": "SA46 starts actual Agama, two Chinese text choices",
+      "status": "pass"
+    },
+    {
+      "name": "SN22.79 bilingual preserves all 42 aligned units Chinese above English",
+      "status": "pass"
+    },
+    {
+      "name": "bilingual both, Chinese only, English only; final language remains visible",
+      "status": "pass"
+    },
+    {
+      "name": "paragraph and within-paragraph fraction survive font, rotation, reload",
+      "status": "pass",
+      "before": {
+        "id": "sn22.79-u013",
+        "fraction": 0.37050359712230213,
+        "top": 5208
+      },
+      "afterFont": {
+        "id": "sn22.79-u013",
+        "fraction": 0.3709913722936676,
+        "top": 6757
+      },
+      "afterRotation": {
+        "id": "sn22.79-u013",
+        "fraction": 0.37221641611061984,
+        "top": 3852
+      },
+      "afterReload": {
+        "id": "sn22.79-u013",
+        "fraction": 0.37221641611061984,
+        "top": 3852
+      }
+    },
+    {
+      "name": "actual texts store independent progress and first switch starts at beginning",
+      "status": "pass"
+    },
+    {
+      "name": "center hides controls; browser Back restores visible keyboard-operable chrome",
+      "status": "pass"
+    },
+    {
+      "name": "selection clearing, long press and drag do not hide controls or page",
+      "status": "pass"
+    },
+    {
+      "name": "28px layout 393x852 has no horizontal overflow",
+      "status": "pass",
+      "document": 393,
+      "width": 393,
+      "content": 378,
+      "host": 378
+    },
+    {
+      "name": "28px layout 852x393 has no horizontal overflow",
+      "status": "pass",
+      "document": 852,
+      "width": 852,
+      "content": 820,
+      "host": 837
+    },
+    {
+      "name": "28px layout 820x1180 has no horizontal overflow",
+      "status": "pass",
+      "document": 820,
+      "width": 820,
+      "content": 805,
+      "host": 805
+    },
+    {
+      "name": "28px layout 1180x820 has no horizontal overflow",
+      "status": "pass",
+      "document": 1180,
+      "width": 1180,
+      "content": 820,
+      "host": 1165
+    },
+    {
+      "name": "Simplified UI displays converted text and explicit original-character view",
+      "status": "pass"
+    },
+    {
+      "name": "English UI has English body and hides Chinese-version and comparison controls",
+      "status": "pass"
+    },
+    {
+      "name": "Japanese verified full text and reviewed ruby; unaligned real English stays a separate explicit action",
+      "status": "pass"
+    },
+    {
+      "name": "Japanese explicit English reading resumes the same actual English text rather than silently changing back to Japanese",
+      "status": "pass"
+    },
+    {
+      "name": "Han-only SA322 has honest Japanese preparation state, no invented English",
+      "status": "pass"
+    },
+    {
+      "name": "DN2 has a single bilingual version without redundant switch",
+      "status": "pass"
+    },
+    {
+      "name": "SA322 is Chinese only and retains excerpt label",
+      "status": "pass"
+    },
+    {
+      "name": "selected text and modified arrow keys keep native selection behavior without paging",
+      "status": "pass"
+    },
+    {
+      "name": "reader writes only its versioned storage key",
+      "status": "pass",
+      "keys": [
+        "sutrazen.reader.v1"
+      ]
+    },
+    {
+      "name": "independent exact-ID fixture verifies Japanese-English default-off, wide columns, narrow stack and extra-large stack",
+      "status": "pass"
+    },
+    {
+      "name": "checksum/version mismatch refuses stale or altered body with localized retry",
+      "status": "pass"
+    },
+    {
+      "name": "disabled localStorage still permits reading",
+      "status": "pass"
+    },
+    {
+      "name": "no uncaught browser errors",
+      "status": "pass",
+      "errors": []
+    }
+  ]
+}

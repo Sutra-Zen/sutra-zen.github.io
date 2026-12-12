@@ -21,7 +21,7 @@ import {compactCompletionFeedback} from '../worldmap-v4/completion-feedback.js?v
 import {getMapURL,setMapMode} from '../map-mode.js?v=title-north-books-1';
 import {GAME_URLS} from '../navigation.js?v=title-north-books-1';
 import {initializeGameShell} from '../game-shell.js?v=game-four-languages-20261212-1';
-import {initializeTitleScreen} from '../title-screen.js?v=game-four-languages-20261212-1';
+import {initializeTitleScreen} from '../title-screen.js?v=sutra-reader-20261212-1';
 
 const params=new URLSearchParams(location.search),host=document.querySelector('#game-content');
 const publicEntry=/^\/game(?:\/|$)/.test(location.pathname);
@@ -29,7 +29,6 @@ const books=new Map(CATALOG.map(b=>[b.id,b])),catalogURL=new URL('../collection/
 let navigating=false,endingEventId=null,prologue=null,doubt=null;
 const state=()=>{const s=store.get();return routeStatus(s.completed,s.positions,routeMetadata.get());};
 const currentBook=()=>books.get(state().nextBookId)||null;
-setMapMode('25d');
 function navigate(href,{replace=true}={}){if(navigating)return;navigating=true;window.SutraZenGameMusic?.prepareNavigation?.();location[replace?'replace':'assign'](href);}
 const opening=initializeTrainOpening();
 const ending=initializeJourneyEnding({
@@ -77,6 +76,7 @@ function openReader(id,{bypassStory=false}={}){
  navigate(url.href,{replace:false});
 }
 function beginStory(){
+ setMapMode('25d');
  host.hidden=false;
  consumeFirstCompletionReceipt();
  const completed=params.get('completed'),outro=BOOK_FLOWS[completed]?.outro||[];

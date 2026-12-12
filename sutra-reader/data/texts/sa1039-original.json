@@ -1,0 +1,100 @@
+{
+  "id": "sa1039-original",
+  "uid": "sa1039",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第1039經〈淳陀〉",
+    "zh-Hans": "《杂阿含经》第1039经〈淳陀〉",
+    "en": "SA 1039",
+    "ja": "SA 1039"
+  },
+  "number": "SA 1039",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa1039-eightfold-path-q01-p001",
+      "zhHant": "謂有人不殺生，離殺生，捨刀杖，慚愧，悲念一切眾生。不偷盜，遠離偷盜，與者取，不與不取，淨心不貪。離於邪婬，若父母護，乃至授一花鬘者，悉不強干起於邪婬，離於妄語，審諦實說，遠離兩舌，不傳此向彼，傳彼向此，共相破壞，離者令和，和者隨喜，遠離惡口，不剛強，多人樂其所說。離於壞語，諦說、時說、實說、義說、法說、見說。離於貪欲，不於他財、他眾具作己有想，而生貪著",
+      "sourceLocator": "eightfold-path/index.html#sa1039 blockquote[1] p[1]",
+      "sourceCard": "eightfold-path#sa1039",
+      "excerptGroup": "eightfold-path#sa1039",
+      "zhHans": "谓有人不杀生，离杀生，舍刀杖，惭愧，悲念一切众生。不偷盗，远离偷盗，与者取，不与不取，净心不贪。离于邪婬，若父母护，乃至授一花鬘者，悉不强干起于邪婬，离于妄语，审谛实说，远离两舌，不传此向彼，传彼向此，共相破坏，离者令和，和者随喜，远离恶口，不刚强，多人乐其所说。离于坏语，谛说、时说、实说、义说、法说、见说。离于贪欲，不于他财、他众具作己有想，而生贪著"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa1039/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/1039.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 八正道與十善業道",
+      "url": "/eightfold-path/index.html#sa1039",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "eightfold-path",
+        "cardId": "sa1039",
+        "sourceUid": "sa1039",
+        "title": "《雜阿含經》第1039經〈淳陀〉",
+        "paragraphs": [
+          {
+            "id": "sa1039-eightfold-path-q01-p001",
+            "zhHant": "謂有人不殺生，離殺生，捨刀杖，慚愧，悲念一切眾生。不偷盜，遠離偷盜，與者取，不與不取，淨心不貪。離於邪婬，若父母護，乃至授一花鬘者，悉不強干起於邪婬，離於妄語，審諦實說，遠離兩舌，不傳此向彼，傳彼向此，共相破壞，離者令和，和者隨喜，遠離惡口，不剛強，多人樂其所說。離於壞語，諦說、時說、實說、義說、法說、見說。離於貪欲，不於他財、他眾具作己有想，而生貪著",
+            "sourceLocator": "eightfold-path/index.html#sa1039 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa1039/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/1039.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 八正道與十善業道",
+            "url": "/eightfold-path/index.html#sa1039",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "八正道與十善業道 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "以離殺、盜、邪淫、口四惡行、貪欲、瞋恚、邪見，說明身口意的清淨。"
+        ],
+        "guidePath": "eightfold-path/index.html",
+        "guideSha256": "ce22458ac6b7561649afc4657d129e124d0db62121253563be205639261d9fff"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

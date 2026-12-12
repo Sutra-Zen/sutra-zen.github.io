@@ -1,0 +1,31 @@
+{
+  "id": "/sutra-reader/",
+  "name": "SutraZen｜純粹讀經",
+  "short_name": "純粹讀經",
+  "lang": "zh-Hant",
+  "start_url": "/sutra-reader/?lang=zh-Hant&source=pwa&return=ag",
+  "scope": "/sutra-reader/",
+  "display": "standalone",
+  "background_color": "#f6f1e7",
+  "theme_color": "#f6f1e7",
+  "icons": [
+    {
+      "src": "../game/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../game/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../game/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

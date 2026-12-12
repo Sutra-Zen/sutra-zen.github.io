@@ -1,0 +1,100 @@
+{
+  "id": "sa785-original",
+  "uid": "sa785",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第785經〈邪正〉",
+    "zh-Hans": "《杂阿含经》第785经〈邪正〉",
+    "en": "SA 785",
+    "ja": "SA 785"
+  },
+  "number": "SA 785",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa785-eightfold-path-q01-p001",
+      "zhHant": "何等為正見？謂正見有二種，有正見，是世、俗，有漏、有取，轉向善趣；有正見，是聖、出世間，無漏、無取，正盡苦，轉向苦邊。",
+      "sourceLocator": "eightfold-path/index.html#sa785 blockquote[1] p[1]",
+      "sourceCard": "eightfold-path#sa785",
+      "excerptGroup": "eightfold-path#sa785",
+      "zhHans": "何等为正见？谓正见有二种，有正见，是世、俗，有漏、有取，转向善趣；有正见，是圣、出世间，无漏、无取，正尽苦，转向苦边。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa785/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/785.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 八正道與十善業道",
+      "url": "/eightfold-path/index.html#sa785",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "eightfold-path",
+        "cardId": "sa785",
+        "sourceUid": "sa785",
+        "title": "《雜阿含經》第785經〈邪正〉",
+        "paragraphs": [
+          {
+            "id": "sa785-eightfold-path-q01-p001",
+            "zhHant": "何等為正見？謂正見有二種，有正見，是世、俗，有漏、有取，轉向善趣；有正見，是聖、出世間，無漏、無取，正盡苦，轉向苦邊。",
+            "sourceLocator": "eightfold-path/index.html#sa785 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa785/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/785.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 八正道與十善業道",
+            "url": "/eightfold-path/index.html#sa785",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "八正道與十善業道 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "分別說明世、俗、有漏、有取，以及聖、出世間、無漏、不取的正道。"
+        ],
+        "guidePath": "eightfold-path/index.html",
+        "guideSha256": "ce22458ac6b7561649afc4657d129e124d0db62121253563be205639261d9fff"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

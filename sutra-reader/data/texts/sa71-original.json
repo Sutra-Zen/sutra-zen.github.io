@@ -1,0 +1,100 @@
+{
+  "id": "sa71-original",
+  "uid": "sa71",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第71經",
+    "zh-Hans": "《杂阿含经》第71经",
+    "en": "SA 71",
+    "ja": "SA 71"
+  },
+  "number": "SA 71",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa71-four-fruits-ten-fetters-q01-p001",
+      "zhHant": "云何斷關？謂斷五下分結。",
+      "sourceLocator": "four-fruits-ten-fetters/index.html#sa71 blockquote[1] p[1]",
+      "sourceCard": "four-fruits-ten-fetters#sa71",
+      "excerptGroup": "four-fruits-ten-fetters#sa71",
+      "zhHans": "云何断关？谓断五下分结。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa71/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/71.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 四向四果與十結",
+      "url": "/four-fruits-ten-fetters/index.html#sa71",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "four-fruits-ten-fetters",
+        "cardId": "sa71",
+        "sourceUid": "sa71",
+        "title": "《雜阿含經》第71經",
+        "paragraphs": [
+          {
+            "id": "sa71-four-fruits-ten-fetters-q01-p001",
+            "zhHant": "云何斷關？謂斷五下分結。",
+            "sourceLocator": "four-fruits-ten-fetters/index.html#sa71 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa71/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/71.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 四向四果與十結",
+            "url": "/four-fruits-ten-fetters/index.html#sa71",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "四向四果與十結 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99 · 卷3",
+          "「斷關」指斷五下分結。此處節錄這一句；全經另有度塹、越境界等說明，並非把整段都限定為三果。"
+        ],
+        "guidePath": "four-fruits-ten-fetters/index.html",
+        "guideSha256": "16f13f9b3df30beba67ec1b82c981df8bc6802e3837d67e6691510a49943e118"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

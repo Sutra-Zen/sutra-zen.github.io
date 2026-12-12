@@ -1,0 +1,100 @@
+{
+  "id": "sa802-original",
+  "uid": "sa802",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第802經",
+    "zh-Hans": "《杂阿含经》第802经",
+    "en": "SA 802",
+    "ja": "SA 802"
+  },
+  "number": "SA 802",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa802-anapana-q01-p001",
+      "zhHant": "當修安那般那念。若比丘修習安那般那念多修習者，得身止息及心止息，有覺有觀，寂滅、純一，明分想修習滿足。",
+      "sourceLocator": "anapana/index.html#sa802 blockquote[1] p[1]",
+      "sourceCard": "anapana#sa802",
+      "excerptGroup": "anapana#sa802",
+      "zhHans": "当修安那般那念。若比丘修习安那般那念多修习者，得身止息及心止息，有觉有观，寂灭、纯一，明分想修习满足。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa802/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/802.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 安那般那與止觀",
+      "url": "/anapana/index.html#sa802",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "anapana",
+        "cardId": "sa802",
+        "sourceUid": "sa802",
+        "title": "《雜阿含經》第802經",
+        "paragraphs": [
+          {
+            "id": "sa802-anapana-q01-p001",
+            "zhHant": "當修安那般那念。若比丘修習安那般那念多修習者，得身止息及心止息，有覺有觀，寂滅、純一，明分想修習滿足。",
+            "sourceLocator": "anapana/index.html#sa802 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa802/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/802.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 安那般那與止觀",
+            "url": "/anapana/index.html#sa802",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "安那般那與止觀 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "說明修習安那般那念的身、心止息。"
+        ],
+        "guidePath": "anapana/index.html",
+        "guideSha256": "3cca63f40dbb2b83225715be70ac2360826a5d8c59abeb9c48a4c605e0bd017d"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

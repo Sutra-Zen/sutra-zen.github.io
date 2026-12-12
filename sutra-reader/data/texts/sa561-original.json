@@ -1,0 +1,112 @@
+{
+  "id": "sa561-original",
+  "uid": "sa561",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第561經",
+    "zh-Hans": "《杂阿含经》第561经",
+    "en": "SA 561",
+    "ja": "SA 561"
+  },
+  "number": "SA 561",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa561-iddhipada-q01-p001",
+      "zhHant": "婆羅門！於意云何？汝先有欲來詣精舍不？」婆羅門答言：「如是，阿難！」「如是，婆羅門！來至精舍已，彼欲息不？",
+      "sourceLocator": "iddhipada/index.html#sa561 blockquote[1] p[1]",
+      "sourceCard": "iddhipada#sa561",
+      "excerptGroup": "iddhipada#sa561",
+      "zhHans": "婆罗门！于意云何？汝先有欲来诣精舍不？」婆罗门答言：「如是，阿难！」「如是，婆罗门！来至精舍已，彼欲息不？"
+    },
+    {
+      "id": "sa561-iddhipada-q01-p002",
+      "zhHant": "聖弟子修欲定斷行成就如意足，依離、依無欲、依出要、依滅、向於捨，乃至斷愛，愛斷已，彼欲亦息。修精進定、心定、思惟定斷行成就，依離、依無欲、依出要、依滅、向於捨，乃至愛盡，愛盡已，思惟則息。",
+      "sourceLocator": "iddhipada/index.html#sa561 blockquote[1] p[2]",
+      "sourceCard": "iddhipada#sa561",
+      "excerptGroup": "iddhipada#sa561",
+      "zhHans": "圣弟子修欲定断行成就如意足，依离、依无欲、依出要、依灭、向于舍，乃至断爱，爱断已，彼欲亦息。修精进定、心定、思惟定断行成就，依离、依无欲、依出要、依灭、向于舍，乃至爱尽，爱尽已，思惟则息。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa561/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/561.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 四如意足",
+      "url": "/iddhipada/index.html#sa561",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "iddhipada",
+        "cardId": "sa561",
+        "sourceUid": "sa561",
+        "title": "《雜阿含經》第561經",
+        "paragraphs": [
+          {
+            "id": "sa561-iddhipada-q01-p001",
+            "zhHant": "婆羅門！於意云何？汝先有欲來詣精舍不？」婆羅門答言：「如是，阿難！」「如是，婆羅門！來至精舍已，彼欲息不？",
+            "sourceLocator": "iddhipada/index.html#sa561 blockquote[1] p[1]"
+          },
+          {
+            "id": "sa561-iddhipada-q01-p002",
+            "zhHant": "聖弟子修欲定斷行成就如意足，依離、依無欲、依出要、依滅、向於捨，乃至斷愛，愛斷已，彼欲亦息。修精進定、心定、思惟定斷行成就，依離、依無欲、依出要、依滅、向於捨，乃至愛盡，愛盡已，思惟則息。",
+            "sourceLocator": "iddhipada/index.html#sa561 blockquote[1] p[2]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa561/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/561.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 四如意足",
+            "url": "/iddhipada/index.html#sa561",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "四如意足 · 經典出處",
+          "北傳漢譯 · 大正藏T02，No.99"
+        ],
+        "guidePath": "iddhipada/index.html",
+        "guideSha256": "88297b506f34952d1150b363ee135404029a8a762bd8dc68288fc09112452fed"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}
