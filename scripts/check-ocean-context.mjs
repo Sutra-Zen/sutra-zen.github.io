@@ -7,6 +7,7 @@ import fs from 'node:fs/promises';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import {OCEAN_CONTEXT_RECORDS} from '../game_antigravity/ocean-context-data.js';
+import {PREPARED_ART} from '../game25D/earth-roads/prepared/manifest.js?v=title-north-books-1';
 // Run against a local static server rooted at this repository. Native image
 // pixels are only measured; no original image or product file is changed.
 // Optional: OCEAN_CONTEXT_QA_BASE, OCEAN_CONTEXT_QA_OUTPUT, PLAYWRIGHT_MODULE,
@@ -17,10 +18,15 @@ const BASE=new URL(process.env.OCEAN_CONTEXT_QA_BASE || 'http://127.0.0.1:3074')
 assert(new URL(BASE).protocol==='http:' && ['127.0.0.1','localhost'].includes(new URL(BASE).hostname),'A loopback HTTP static server is required');
 await fs.mkdir(OUT,{recursive:true});
 const sha=async path=>crypto.createHash('sha256').update(await fs.readFile(path)).digest('hex');
-const sourceFiles=['game_antigravity/ocean-context.js','game_antigravity/ocean-context-data.js','game_antigravity/northern-water-gates.js','game_antigravity/world.js',...OCEAN_CONTEXT_RECORDS.map(r=>'game25D/earth-roads/prepared/'+r.source)];
+assert.equal(OCEAN_CONTEXT_RECORDS.length,18,'The accepted contexts exclude the complete mouth occlusion owner');
+assert(!OCEAN_CONTEXT_RECORDS.some(r=>r.id==='fjord-sea-mouth'),'Do not expose legacy cliffs/sky beneath the mouth painting');
+const mouth=PREPARED_ART.assets.scenery['fjord-sea-mouth'];
+const sourceFiles=['game_antigravity/ocean-context.js','game_antigravity/ocean-context-data.js','game_antigravity/northern-water-gates.js','game_antigravity/world.js',...OCEAN_CONTEXT_RECORDS.map(r=>'game25D/earth-roads/prepared/'+r.source),'game25D/earth-roads/prepared/'+mouth.file];
 const hashes=async()=>Object.fromEntries(await Promise.all(sourceFiles.map(async name=>[name,await sha(ROOT+'/'+name)])));
 const report={runnerSHA256:await sha(fileURLToPath(import.meta.url)),startedAt:new Date().toISOString(),scope:'Native SVG alpha-mask evaluation and immutable source-file hashing; no source image edits.',before:await hashes(),cases:[],errors:[]};
 for(const record of OCEAN_CONTEXT_RECORDS)assert.equal(report.before['game25D/earth-roads/prepared/'+record.source],record.sourceSHA256,'original prepared PNG integrity: '+record.id);
+assert.equal(report.before['game25D/earth-roads/prepared/'+mouth.file],mouth.pngSHA256,'complete mouth occlusion painting stays immutable');
+report.preservedOcclusionOwners=[{id:'fjord-sea-mouth',source:mouth.file,sha256:mouth.pngSHA256,maskApplied:false}];
 const b=await chromium.launch({executablePath:process.env.CHROMIUM_EXECUTABLE || '/usr/bin/chromium',headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});const c=await b.newContext({serviceWorkers:'block'}),p=await c.newPage();
 try{
  await p.goto(BASE+'/googlee0c995331ec518ae.html');

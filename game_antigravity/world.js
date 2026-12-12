@@ -19,7 +19,7 @@ import { CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/con
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
 import { createAntigravityTerrain } from './terrain-patch.js?v=harbor-approach-20261212-1';
 import { resolveAcceleratedUrl } from './webp-accel.js?v=game-four-languages-20261212-1';
-import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261212-1';
+import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261212-2';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
 import { createStorybookTraveller } from './traveller.js?v=game-four-languages-20261212-1';
 import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=title-north-books-1';

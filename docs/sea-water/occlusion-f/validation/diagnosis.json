@@ -1,0 +1,1028 @@
+{
+  "startedAt": "2026-12-12T17:32:53.277Z",
+  "scope": "Read-only exact-camera C/E visual causality; three Git-memory overlays and temporary DOM mask ablation only.",
+  "before": {
+    "game_antigravity/world.js": "2e1cd4f4699f1065c39ffcf7bfc13beba30b4c60937ad82e4bb10081fbcdebf6",
+    "game_antigravity/terrain-patch.js": "601f5ae0c76673500e6fd91392675063d2b8510c3a4da32818a9f5956be1925d",
+    "game25D/continuous/navigation.js": "3a012abc9a54eaddf7dbed0042a18ed188dc70781eadcc3ab64dbd2b4ca2c43b",
+    "game_antigravity/ocean-context.js": "e8515cd49df564bdfd2b0f737897d9379f80bdffb0d9a9b64526dc696e5aa461",
+    "game_antigravity/ocean-context-data.js": "c9ee11ebaa59195cdcd56b47a187f4feea914e9624ace1e558fd44039ccc629b",
+    "game_antigravity/northern-water-gates.js": "11dd998928eb7b559c2e8c4c4abda06bdf6c758d69cfe7ce522ca1ebf36c6213"
+  },
+  "baselineCommit": "3767f6dfa874651c8b1d5d77210ed8e48c82c70f",
+  "overlayHashes": {
+    "/game_antigravity/world.js": "04d618fcd8cd956b31f51e543444bd58d001a85387e58e2445012142c056eafd",
+    "/game_antigravity/terrain-patch.js": "39e9b7b73bb1a640e5dcc3b491001bdf6ceaca9679db413b33a254e6c34c28a8",
+    "/game25D/continuous/navigation.js": "e2298f9cc445a33f28d89af87fa7ebc29b7a66505a3fa850c088a438a6e0b48a"
+  },
+  "atlas": [
+    1931,
+    1700
+  ],
+  "viewport": [
+    1280,
+    800
+  ],
+  "fixture": {
+    "completed": [
+      "four-truths",
+      "five-aggregates",
+      "six-senses",
+      "twelve-links",
+      "eightfold-path"
+    ],
+    "stories": [
+      "prologue.crawl.01",
+      "prologue.crawl.02",
+      "prologue.crawl.03",
+      "prologue.crawl.04",
+      "prologue.crawl.05",
+      "four-truths.enter.01",
+      "four-truths.doubt-at-gate.01",
+      "four-truths.doubt-at-gate.02",
+      "four-truths.doubt-at-gate.03",
+      "four-truths.return-wisdom.01",
+      "four-truths.doubt-retreat.02",
+      "four-truths.doubt-retreat.01",
+      "four-truths.exit.01",
+      "four-truths.exit.02",
+      "five-aggregates.enter.01",
+      "five-aggregates.aside-greed.01",
+      "five-aggregates.aside-ill-will.01",
+      "five-aggregates.clouds.03",
+      "five-aggregates.clouds.04",
+      "five-aggregates.exit.01",
+      "five-aggregates.exit.02",
+      "six-senses.cake.01",
+      "six-senses.cake.02",
+      "six-senses.exit.01",
+      "six-senses.picnic-reflection.01",
+      "six-senses.exit.02",
+      "twelve-links.exit.01",
+      "twelve-links.picnic-craving.01",
+      "twelve-links.exit.02",
+      "eightfold-path.enter.01",
+      "eightfold-path.exit.01",
+      "eightfold-path.exit.02",
+      "four-purities-six-recollections.enter.01",
+      "four-purities-six-recollections.enter.02",
+      "four-purities-six-recollections.exit.01",
+      "four-purities-six-recollections.exit.02",
+      "mindfulness.aside-sloth.01",
+      "mindfulness.gate-sloth-reply.01",
+      "mindfulness.aside-restlessness.01",
+      "mindfulness.aside-restlessness.02",
+      "mindfulness.enter.01",
+      "mindfulness.return-to-pavilion.01",
+      "mindfulness.exit.01",
+      "mindfulness.exit.02",
+      "mindfulness.mara-brake.01",
+      "right-effort.enter.01",
+      "right-effort.exit.01",
+      "right-effort.exit.02",
+      "anapana.enter.01",
+      "anapana.enter.02",
+      "anapana.aside-sloth.01",
+      "anapana.aside-sloth.02",
+      "anapana.exit.01",
+      "anapana.exit.02",
+      "iddhipada.enter.01",
+      "iddhipada.exit.01",
+      "iddhipada.exit.02",
+      "four-jhanas.approach.01",
+      "four-jhanas.enter.01",
+      "four-jhanas.reflection.01",
+      "four-jhanas.mara-brake.01",
+      "four-jhanas.exit.01",
+      "four-jhanas.exit.02",
+      "five-roots-powers.enter.01",
+      "five-roots-powers.exit.01",
+      "five-roots-powers.exit.02",
+      "seven-factors.enter.01",
+      "seven-factors.reflection.01",
+      "seven-factors.exit.01",
+      "seven-factors.exit.02",
+      "four-fruits-ten-fetters.enter.01",
+      "four-fruits-ten-fetters.exit.01",
+      "four-fruits-ten-fetters.exit.02",
+      "four-fruits-ten-fetters.ending-mara.01",
+      "four-fruits-ten-fetters.ending-mara.02",
+      "four-fruits-ten-fetters.ending-path.01",
+      "four-fruits-ten-fetters.ending-train.01",
+      "four-fruits-ten-fetters.ending-verse.01",
+      "reward.four-truths",
+      "reward.five-aggregates",
+      "reward.six-senses",
+      "reward.twelve-links",
+      "reward.eightfold-path",
+      "reward.four-purities-six-recollections",
+      "reward.mindfulness",
+      "reward.right-effort",
+      "reward.anapana",
+      "reward.iddhipada",
+      "reward.four-jhanas",
+      "reward.five-roots-powers",
+      "reward.seven-factors"
+    ],
+    "start": {
+      "x": 80.45833333333333,
+      "z": 100.17346066809422,
+      "yaw": 0,
+      "selected": "confidence_lagoon"
+    }
+  },
+  "cases": [
+    {
+      "mode": "E",
+      "state": {
+        "position": {
+          "x": 80.45833333333333,
+          "y": 0,
+          "z": 100.17346066809422,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "projectedFoot": {
+          "x": 1931,
+          "y": 1699.9999999999995
+        },
+        "view": {
+          "x": -1136.52,
+          "y": -1107.9999999999995,
+          "width": 1280,
+          "height": 800,
+          "scale": 0.92
+        },
+        "transport": "boat",
+        "oceanContexts": {
+          "version": "ocean-context-20261212-1",
+          "applied": [
+            {
+              "id": "northern-peak-mindfulness",
+              "nativeSize": [
+                1536,
+                1024
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "northern-peak-effort",
+              "nativeSize": [
+                1536,
+                786
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "northern-peak-effort-west-junction",
+              "nativeSize": [
+                1536,
+                1024
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "northern-peak-calm-four",
+              "nativeSize": [
+                1536,
+                600
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "northern-peak-calm-west-junction",
+              "nativeSize": [
+                1536,
+                1024
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "northern-peak-calm-east-junction",
+              "nativeSize": [
+                1536,
+                1024
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "northern-peak-discrimination",
+              "nativeSize": [
+                1536,
+                1024
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "northern-peak-discrimination-west-junction",
+              "nativeSize": [
+                1536,
+                1024
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "northern-peak-discrimination-east-junction",
+              "nativeSize": [
+                1536,
+                1024
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "coast-fjord-north",
+              "nativeSize": [
+                2173,
+                475
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "coast-sandsea-north",
+              "nativeSize": [
+                2170,
+                473
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "coast-effort-north",
+              "nativeSize": [
+                1875,
+                461
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "coast-bamboo-north",
+              "nativeSize": [
+                2170,
+                476
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "coast-wisdom-north",
+              "nativeSize": [
+                2172,
+                408
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "coast-join-fjord-sandsea-north",
+              "nativeSize": [
+                1158,
+                1358
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "coast-join-sandsea-effort-north",
+              "nativeSize": [
+                980,
+                1604
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "coast-join-effort-bamboo-north",
+              "nativeSize": [
+                1139,
+                1381
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "coast-join-bamboo-wisdom-north",
+              "nativeSize": [
+                1233,
+                1276
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "fjord-sea-mouth",
+              "nativeSize": [
+                1283,
+                1226
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "northern-peak-mindfulness",
+              "nativeSize": [
+                1536,
+                1024
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "northern-peak-effort",
+              "nativeSize": [
+                1536,
+                786
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "northern-peak-effort-west-junction",
+              "nativeSize": [
+                1536,
+                1024
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "northern-peak-calm-four",
+              "nativeSize": [
+                1536,
+                600
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "northern-peak-calm-west-junction",
+              "nativeSize": [
+                1536,
+                1024
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "northern-peak-calm-east-junction",
+              "nativeSize": [
+                1536,
+                1024
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "northern-peak-discrimination",
+              "nativeSize": [
+                1536,
+                1024
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "northern-peak-discrimination-west-junction",
+              "nativeSize": [
+                1536,
+                1024
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "northern-peak-discrimination-east-junction",
+              "nativeSize": [
+                1536,
+                1024
+              ],
+              "kind": "peak"
+            },
+            {
+              "id": "coast-fjord-north",
+              "nativeSize": [
+                2173,
+                475
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "coast-sandsea-north",
+              "nativeSize": [
+                2170,
+                473
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "coast-effort-north",
+              "nativeSize": [
+                1875,
+                461
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "coast-bamboo-north",
+              "nativeSize": [
+                2170,
+                476
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "coast-wisdom-north",
+              "nativeSize": [
+                2172,
+                408
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "coast-join-fjord-sandsea-north",
+              "nativeSize": [
+                1158,
+                1358
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "coast-join-sandsea-effort-north",
+              "nativeSize": [
+                980,
+                1604
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "coast-join-effort-bamboo-north",
+              "nativeSize": [
+                1139,
+                1381
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "coast-join-bamboo-wisdom-north",
+              "nativeSize": [
+                1233,
+                1276
+              ],
+              "kind": "coast"
+            },
+            {
+              "id": "fjord-sea-mouth",
+              "nativeSize": [
+                1283,
+                1226
+              ],
+              "kind": "coast"
+            }
+          ],
+          "skipped": [],
+          "sourceImagesChanged": false,
+          "sourceRGBChanged": false,
+          "baseWaterUVChanged": false,
+          "disposed": false
+        }
+      },
+      "received": [
+        {
+          "path": "/game_antigravity/world.js",
+          "url": "/game_antigravity/world.js?v=harbor-approach-20261212-1",
+          "sha256": "2e1cd4f4699f1065c39ffcf7bfc13beba30b4c60937ad82e4bb10081fbcdebf6",
+          "baseline": null
+        },
+        {
+          "path": "/game_antigravity/terrain-patch.js",
+          "url": "/game_antigravity/terrain-patch.js?v=harbor-approach-20261212-1",
+          "sha256": "601f5ae0c76673500e6fd91392675063d2b8510c3a4da32818a9f5956be1925d",
+          "baseline": null
+        },
+        {
+          "path": "/game25D/continuous/navigation.js",
+          "url": "/game25D/continuous/navigation.js?v=harbor-approach-20261212-1",
+          "sha256": "3a012abc9a54eaddf7dbed0042a18ed188dc70781eadcc3ab64dbd2b4ca2c43b",
+          "baseline": null
+        }
+      ],
+      "images": [
+        {
+          "tag": "DIV",
+          "classes": "continuous-piece",
+          "data": {
+            "region": "fjord",
+            "piece": "fjord"
+          },
+          "src": null,
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": -842.1199951171875,
+            "y": 548,
+            "width": 1921.6500244140625,
+            "height": 1082.150146484375
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "continuous-piece-content",
+          "data": {},
+          "src": null,
+          "background": "url(\"http://127.0.0.1:8792/game_antigravity/assets/webp/prepared/regions-fjord.70173cee5a6e8c9e.webp?v=v15-webp-1\")",
+          "mask": "none",
+          "rect": {
+            "x": -842.1199951171875,
+            "y": 548,
+            "width": 1921.6500244140625,
+            "height": 1082.150146484375
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "continuous-piece",
+          "data": {
+            "region": "sandsea",
+            "piece": "sandsea"
+          },
+          "src": null,
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": 1245.130126953125,
+            "y": 641.1500244140625,
+            "width": 1922.800048828125,
+            "height": 1082.1500244140625
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "continuous-piece-content",
+          "data": {},
+          "src": null,
+          "background": "url(\"http://127.0.0.1:8792/game_antigravity/assets/webp/prepared/regions-sandsea.bc7d35ebfdc449ee.webp?v=v15-webp-1\")",
+          "mask": "none",
+          "rect": {
+            "x": 1245.130126953125,
+            "y": 641.1500244140625,
+            "width": 1922.800048828125,
+            "height": 1082.1500244140625
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "continuous-piece",
+          "data": {
+            "region": "northsea",
+            "piece": "faith"
+          },
+          "src": null,
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": -624.77001953125,
+            "y": -1108,
+            "width": 1840,
+            "height": 1380
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "continuous-piece-content",
+          "data": {},
+          "src": null,
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": -624.77001953125,
+            "y": -1108,
+            "width": 6900,
+            "height": 1380
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "continuous-piece-content",
+          "data": {},
+          "src": null,
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": -208.47003173828125,
+            "y": -1108,
+            "width": 6900.00048828125,
+            "height": 1380
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "continuous-piece-content",
+          "data": {},
+          "src": null,
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": 729.35498046875,
+            "y": -1108,
+            "width": 6900,
+            "height": 1380
+          }
+        },
+        {
+          "tag": "IMG",
+          "classes": "continuous-scenery-plate",
+          "data": {
+            "sceneryId": "fjord-sandsea",
+            "connection": "fjord-sandsea"
+          },
+          "src": "http://127.0.0.1:8792/game_antigravity/assets/webp/prepared/scenery-fjord-sandsea.8199f95987d32275.webp?v=v15-webp-1",
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": 445.8800048828125,
+            "y": 575.5999755859375,
+            "width": 1334.0001220703125,
+            "height": 1076.4000244140625
+          }
+        },
+        {
+          "tag": "IMG",
+          "classes": "continuous-scenery-plate",
+          "data": {
+            "sceneryId": "coast-fjord-north",
+            "connection": "coast-fjord-north"
+          },
+          "src": "http://127.0.0.1:8792/game_antigravity/assets/webp/prepared/scenery-coast-fjord-north.c60bd7137236432f.webp?v=v15-webp-1",
+          "background": "none",
+          "mask": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%222173%22%20height%3D%22475%22%20viewBox%3D%220%200%202173%20475%22%3E%3Cdefs%3E%3CclipPath%20id%3D%22safe%22%3E%3Cpolygon%20shape-rendering%3D%22crispEdges%22%20fill%3D%22white%22%20points%3D%220%2C0%201100%2C0%201080%2C200%20950%2C230%20800%2C210%20650%2C180%20400%2C230%200%2C260%22%2F%3E%3Cpolygon%20shape-rendering%3D%22crispEdges%22%20fill%3D%22white%22%20points%3D%221330%2C0%201610%2C0%201600%2C350%201560%2C475%201350%2C475%201330%2C350%22%2F%3E%3Cpolygon%20shape-rendering%3D%22crispEdges%22%20fill%3D%22white%22%20points%3D%221930%2C0%202173%2C0%202173%2C230%202020%2C210%201930%2C150%22%2F%3E%3C%2FclipPath%3E%3Cfilter%20id%3D%22soft%22%20x%3D%22-250.62123197903017%22%20y%3D%22-250.62123197903017%22%20width%3D%222674.2424639580604%22%20height%3D%22976.2424639580604%22%20filterUnits%3D%22userSpaceOnUse%22%20color-interpolation-filters%3D%22sRGB%22%3E%3CfeMorphology%20operator%3D%22erode%22%20radius%3D%2241.77020532983836%22%2F%3E%3CfeGaussianBlur%20stdDeviation%3D%2210.44255133245959%22%2F%3E%3C%2Ffilter%3E%3Cmask%20id%3D%22sea%22%20x%3D%220%22%20y%3D%220%22%20width%3D%222173%22%20height%3D%22475%22%20maskUnits%3D%22userSpaceOnUse%22%20maskContentUnits%3D%22userSpaceOnUse%22%20style%3D%22mask-type%3Aluminance%22%3E%3Crect%20width%3D%222173%22%20height%3D%22475%22%20fill%3D%22white%22%2F%3E%3Cg%20clip-path%3D%22url(%23safe)%22%3E%3Cg%20filter%3D%22url(%23soft)%22%3E%3Cpolygon%20fill%3D%22black%22%20points%3D%220%2C0%201100%2C0%201080%2C200%20950%2C230%20800%2C210%20650%2C180%20400%2C230%200%2C260%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%22-250.62123197903017%22%20y%3D%220%22%20width%3D%22250.62123197903017%22%20height%3D%22259.999999925%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%220%22%20y%3D%22-250.62123197903017%22%20width%3D%221099.9999999%22%20height%3D%22250.62123197903017%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%22-250.62123197903017%22%20y%3D%22-250.62123197903017%22%20width%3D%22250.62123197903017%22%20height%3D%22250.62123197903017%22%2F%3E%3Cpolygon%20fill%3D%22black%22%20points%3D%221330%2C0%201610%2C0%201600%2C350%201560%2C475%201350%2C475%201330%2C350%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%221330%22%20y%3D%22-250.62123197903017%22%20width%3D%22279.9999999714287%22%20height%3D%22250.62123197903017%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%221349.99999984%22%20y%3D%22475%22%20width%3D%22210.00000047999993%22%20height%3D%22250.62123197903017%22%2F%3E%3Cpolygon%20fill%3D%22black%22%20points%3D%221930%2C0%202173%2C0%202173%2C230%202020%2C210%201930%2C150%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%222173%22%20y%3D%220%22%20width%3D%22250.62123197903017%22%20height%3D%22229.99999986928105%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%221930%22%20y%3D%22-250.62123197903017%22%20width%3D%22243%22%20height%3D%22250.62123197903017%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%222173%22%20y%3D%22-250.62123197903017%22%20width%3D%22250.62123197903017%22%20height%3D%22250.62123197903017%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fmask%3E%3C%2Fdefs%3E%3Crect%20width%3D%222173%22%20height%3D%22475%22%20fill%3D%22white%22%20mask%3D%22url(%23sea)%22%2F%3E%3C%2Fsvg%3E\")",
+          "rect": {
+            "x": -934.1199951171875,
+            "y": 216.4693603515625,
+            "width": 2105.8798828125,
+            "height": 460.3162841796875
+          }
+        },
+        {
+          "tag": "IMG",
+          "classes": "continuous-scenery-plate",
+          "data": {
+            "sceneryId": "coast-sandsea-north",
+            "connection": "coast-sandsea-north"
+          },
+          "src": "http://127.0.0.1:8792/game_antigravity/assets/webp/prepared/scenery-coast-sandsea-north.1795914c4b7c0941.webp?v=v15-webp-1",
+          "background": "none",
+          "mask": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%222170%22%20height%3D%22473%22%20viewBox%3D%220%200%202170%20473%22%3E%3Cdefs%3E%3CclipPath%20id%3D%22safe%22%3E%3Cpolygon%20shape-rendering%3D%22crispEdges%22%20fill%3D%22white%22%20points%3D%220%2C0%202170%2C0%202170%2C330%202000%2C330%201750%2C310%201500%2C300%201250%2C285%201000%2C275%20750%2C250%20500%2C230%20250%2C200%200%2C120%22%2F%3E%3C%2FclipPath%3E%3Cfilter%20id%3D%22soft%22%20x%3D%22-250.16593886462886%22%20y%3D%22-250.16593886462886%22%20width%3D%222670.331877729258%22%20height%3D%22973.3318777292577%22%20filterUnits%3D%22userSpaceOnUse%22%20color-interpolation-filters%3D%22sRGB%22%3E%3CfeMorphology%20operator%3D%22erode%22%20radius%3D%2241.69432314410481%22%2F%3E%3CfeGaussianBlur%20stdDeviation%3D%2210.423580786026202%22%2F%3E%3C%2Ffilter%3E%3Cmask%20id%3D%22sea%22%20x%3D%220%22%20y%3D%220%22%20width%3D%222170%22%20height%3D%22473%22%20maskUnits%3D%22userSpaceOnUse%22%20maskContentUnits%3D%22userSpaceOnUse%22%20style%3D%22mask-type%3Aluminance%22%3E%3Crect%20width%3D%222170%22%20height%3D%22473%22%20fill%3D%22white%22%2F%3E%3Cg%20clip-path%3D%22url(%23safe)%22%3E%3Cg%20filter%3D%22url(%23soft)%22%3E%3Cpolygon%20fill%3D%22black%22%20points%3D%220%2C0%202170%2C0%202170%2C330%202000%2C330%201750%2C310%201500%2C300%201250%2C285%201000%2C275%20750%2C250%20500%2C230%20250%2C200%200%2C120%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%22-250.16593886462886%22%20y%3D%220%22%20width%3D%22250.16593886462886%22%20height%3D%22120.00000032%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%222170%22%20y%3D%220%22%20width%3D%22250.16593886462886%22%20height%3D%22330%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%220%22%20y%3D%22-250.16593886462886%22%20width%3D%222170%22%20height%3D%22250.16593886462886%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%22-250.16593886462886%22%20y%3D%22-250.16593886462886%22%20width%3D%22250.16593886462886%22%20height%3D%22250.16593886462886%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%222170%22%20y%3D%22-250.16593886462886%22%20width%3D%22250.16593886462886%22%20height%3D%22250.16593886462886%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fmask%3E%3C%2Fdefs%3E%3Crect%20width%3D%222170%22%20height%3D%22473%22%20fill%3D%22white%22%20mask%3D%22url(%23sea)%22%2F%3E%3C%2Fsvg%3E\")",
+          "rect": {
+            "x": 1152.43994140625,
+            "y": 310.48193359375,
+            "width": 2106.80029296875,
+            "height": 459.2237548828125
+          }
+        },
+        {
+          "tag": "IMG",
+          "classes": "continuous-scenery-plate",
+          "data": {
+            "sceneryId": "coast-join-fjord-sandsea-north",
+            "connection": "coast-join-fjord-sandsea-north"
+          },
+          "src": "http://127.0.0.1:8792/game_antigravity/assets/webp/prepared/scenery-coast-join-fjord-sandsea-north.7c61284a85d7a11d.webp?v=v15-webp-1",
+          "background": "none",
+          "mask": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221158%22%20height%3D%221358%22%20viewBox%3D%220%200%201158%201358%22%3E%3Cdefs%3E%3CclipPath%20id%3D%22safe%22%3E%3Cpolygon%20shape-rendering%3D%22crispEdges%22%20fill%3D%22white%22%20points%3D%220%2C0%201158%2C0%201158%2C750%20950%2C700%20750%2C650%20500%2C600%20200%2C600%2080%2C600%2080%2C200%200%2C200%22%2F%3E%3C%2FclipPath%3E%3Cfilter%20id%3D%22soft%22%20x%3D%22-470.48818897637796%22%20y%3D%22-470.48818897637796%22%20width%3D%222098.9763779527557%22%20height%3D%222298.9763779527557%22%20filterUnits%3D%22userSpaceOnUse%22%20color-interpolation-filters%3D%22sRGB%22%3E%3CfeMorphology%20operator%3D%22erode%22%20radius%3D%2278.41469816272966%22%2F%3E%3CfeGaussianBlur%20stdDeviation%3D%2219.603674540682416%22%2F%3E%3C%2Ffilter%3E%3Cmask%20id%3D%22sea%22%20x%3D%220%22%20y%3D%220%22%20width%3D%221158%22%20height%3D%221358%22%20maskUnits%3D%22userSpaceOnUse%22%20maskContentUnits%3D%22userSpaceOnUse%22%20style%3D%22mask-type%3Aluminance%22%3E%3Crect%20width%3D%221158%22%20height%3D%221358%22%20fill%3D%22white%22%2F%3E%3Cg%20clip-path%3D%22url(%23safe)%22%3E%3Cg%20filter%3D%22url(%23soft)%22%3E%3Cpolygon%20fill%3D%22black%22%20points%3D%220%2C0%201158%2C0%201158%2C750%20950%2C700%20750%2C650%20500%2C600%20200%2C600%2080%2C600%2080%2C200%200%2C200%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%22-470.48818897637796%22%20y%3D%220%22%20width%3D%22470.48818897637796%22%20height%3D%22200%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%221158%22%20y%3D%220%22%20width%3D%22470.48818897637796%22%20height%3D%22749.9999997596153%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%220%22%20y%3D%22-470.48818897637796%22%20width%3D%221158%22%20height%3D%22470.48818897637796%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%22-470.48818897637796%22%20y%3D%22-470.48818897637796%22%20width%3D%22470.48818897637796%22%20height%3D%22470.48818897637796%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%221158%22%20y%3D%22-470.48818897637796%22%20width%3D%22470.48818897637796%22%20height%3D%22470.48818897637796%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fmask%3E%3C%2Fdefs%3E%3Crect%20width%3D%221158%22%20height%3D%221358%22%20fill%3D%22white%22%20mask%3D%22url(%23sea)%22%2F%3E%3C%2Fsvg%3E\")",
+          "rect": {
+            "x": 863.56005859375,
+            "y": 142.280029296875,
+            "width": 598,
+            "height": 701.0400390625
+          }
+        },
+        {
+          "tag": "IMG",
+          "classes": "continuous-scenery-plate",
+          "data": {
+            "sceneryId": "fjord-sea-mouth",
+            "connection": "fjord-sea-mouth"
+          },
+          "src": "http://127.0.0.1:8792/game_antigravity/assets/webp/prepared/scenery-fjord-sea-mouth.db6daf0575218129.webp?v=v15-webp-1",
+          "background": "none",
+          "mask": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221283%22%20height%3D%221226%22%20viewBox%3D%220%200%201283%201226%22%3E%3Cdefs%3E%3CclipPath%20id%3D%22safe%22%3E%3Cpolygon%20shape-rendering%3D%22crispEdges%22%20fill%3D%22white%22%20points%3D%220%2C0%201283%2C0%201283%2C535.0000000000001%201080%2C535.0000000000001%201000.0000000000002%2C565.0000000000001%20964.0000000000001%2C620%20948%2C672%20911%2C731%20907.9999999999998%2C800.0000000000001%20867.0000000000001%2C861.9999999999999%20855.0000000000002%2C949.9999999999998%20880%2C1025%20910%2C1080%20929.9999999999998%2C1130.0000000000002%20940.0000000000001%2C1226%200%2C1226%200%2C1100.0000000000002%20300%2C1070.0000000000002%20321.99999999999994%2C999.9999999999999%20324%2C930%20303.99999999999994%2C871.9999999999999%20294%2C809%20260.00000000000006%2C739.9999999999999%20222.00000000000003%2C682%20210%2C625%20249.99999999999994%2C577.0000000000001%20284.9999999999999%2C547.9999999999999%200%2C538.0000000000001%22%2F%3E%3C%2FclipPath%3E%3Cfilter%20id%3D%22soft%22%20x%3D%22-294.5321739130435%22%20y%3D%22-294.5321739130435%22%20width%3D%221872.064347826087%22%20height%3D%221815.064347826087%22%20filterUnits%3D%22userSpaceOnUse%22%20color-interpolation-filters%3D%22sRGB%22%3E%3CfeMorphology%20operator%3D%22erode%22%20radius%3D%2249.08869565217392%22%2F%3E%3CfeGaussianBlur%20stdDeviation%3D%2212.27217391304348%22%2F%3E%3C%2Ffilter%3E%3Cmask%20id%3D%22sea%22%20x%3D%220%22%20y%3D%220%22%20width%3D%221283%22%20height%3D%221226%22%20maskUnits%3D%22userSpaceOnUse%22%20maskContentUnits%3D%22userSpaceOnUse%22%20style%3D%22mask-type%3Aluminance%22%3E%3Crect%20width%3D%221283%22%20height%3D%221226%22%20fill%3D%22white%22%2F%3E%3Cg%20clip-path%3D%22url(%23safe)%22%3E%3Cg%20filter%3D%22url(%23soft)%22%3E%3Cpolygon%20fill%3D%22black%22%20points%3D%220%2C0%201283%2C0%201283%2C535.0000000000001%201080%2C535.0000000000001%201000.0000000000002%2C565.0000000000001%20964.0000000000001%2C620%20948%2C672%20911%2C731%20907.9999999999998%2C800.0000000000001%20867.0000000000001%2C861.9999999999999%20855.0000000000002%2C949.9999999999998%20880%2C1025%20910%2C1080%20929.9999999999998%2C1130.0000000000002%20940.0000000000001%2C1226%200%2C1226%200%2C1100.0000000000002%20300%2C1070.0000000000002%20321.99999999999994%2C999.9999999999999%20324%2C930%20303.99999999999994%2C871.9999999999999%20294%2C809%20260.00000000000006%2C739.9999999999999%20222.00000000000003%2C682%20210%2C625%20249.99999999999994%2C577.0000000000001%20284.9999999999999%2C547.9999999999999%200%2C538.0000000000001%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%22-294.5321739130435%22%20y%3D%220%22%20width%3D%22294.5321739130435%22%20height%3D%22538.0000000350879%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%22-294.5321739130435%22%20y%3D%221099.9999999000001%22%20width%3D%22294.5321739130435%22%20height%3D%22126.00000009999985%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%221283%22%20y%3D%220%22%20width%3D%22294.5321739130435%22%20height%3D%22535.0000000000001%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%220%22%20y%3D%22-294.5321739130435%22%20width%3D%221283%22%20height%3D%22294.5321739130435%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%220%22%20y%3D%221226%22%20width%3D%22939.9999998958334%22%20height%3D%22294.5321739130435%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%22-294.5321739130435%22%20y%3D%22-294.5321739130435%22%20width%3D%22294.5321739130435%22%20height%3D%22294.5321739130435%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%221283%22%20y%3D%22-294.5321739130435%22%20width%3D%22294.5321739130435%22%20height%3D%22294.5321739130435%22%2F%3E%3Crect%20fill%3D%22black%22%20x%3D%22-294.5321739130435%22%20y%3D%221226%22%20width%3D%22294.5321739130435%22%20height%3D%22294.5321739130435%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fmask%3E%3C%2Fdefs%3E%3Crect%20width%3D%221283%22%20height%3D%221226%22%20fill%3D%22white%22%20mask%3D%22url(%23sea)%22%2F%3E%3C%2Fsvg%3E\")",
+          "rect": {
+            "x": 13.47998046875,
+            "y": -50,
+            "width": 1058,
+            "height": 1012
+          }
+        },
+        {
+          "tag": "IMG",
+          "classes": "continuous-scenery-plate",
+          "data": {
+            "sceneryId": "fjord-mouth-west-coast",
+            "connection": "fjord-mouth-west-coast"
+          },
+          "src": "http://127.0.0.1:8792/game_antigravity/assets/webp/prepared/scenery-fjord-mouth-west-coast.65d011656e8ad610.webp?v=v15-webp-1",
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": -179.5474853515625,
+            "y": 359.3712158203125,
+            "width": 533.4993896484375,
+            "height": 363.1556396484375
+          }
+        },
+        {
+          "tag": "IMG",
+          "classes": "ag-fjord-pavilion-notrees",
+          "data": {},
+          "src": "http://127.0.0.1:8792/game_antigravity/assets/fjord-pavilion-notrees-patch.webp",
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": 325.1300048828125,
+            "y": 789.5,
+            "width": 632.5001220703125,
+            "height": 293.25
+          }
+        }
+      ]
+    },
+    {
+      "mode": "C",
+      "state": {
+        "position": {
+          "x": 80.45833333333333,
+          "y": 0,
+          "z": 100.17346066809422,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "projectedFoot": {
+          "x": 1931,
+          "y": 1699.9999999999995
+        },
+        "view": {
+          "x": -1136.52,
+          "y": -1107.9999999999995,
+          "width": 1280,
+          "height": 800,
+          "scale": 0.92
+        },
+        "transport": "boat"
+      },
+      "received": [
+        {
+          "path": "/game_antigravity/world.js",
+          "url": "/game_antigravity/world.js?v=harbor-approach-20261212-1",
+          "sha256": "04d618fcd8cd956b31f51e543444bd58d001a85387e58e2445012142c056eafd",
+          "baseline": "3767f6dfa874651c8b1d5d77210ed8e48c82c70f"
+        },
+        {
+          "path": "/game25D/continuous/navigation.js",
+          "url": "/game25D/continuous/navigation.js?v=title-north-books-1",
+          "sha256": "e2298f9cc445a33f28d89af87fa7ebc29b7a66505a3fa850c088a438a6e0b48a",
+          "baseline": "3767f6dfa874651c8b1d5d77210ed8e48c82c70f"
+        },
+        {
+          "path": "/game_antigravity/terrain-patch.js",
+          "url": "/game_antigravity/terrain-patch.js?v=game-four-languages-20261212-1",
+          "sha256": "39e9b7b73bb1a640e5dcc3b491001bdf6ceaca9679db413b33a254e6c34c28a8",
+          "baseline": "3767f6dfa874651c8b1d5d77210ed8e48c82c70f"
+        }
+      ],
+      "images": [
+        {
+          "tag": "DIV",
+          "classes": "continuous-piece",
+          "data": {
+            "region": "fjord",
+            "piece": "fjord"
+          },
+          "src": null,
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": -842.1199951171875,
+            "y": 548,
+            "width": 1921.6500244140625,
+            "height": 1082.150146484375
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "continuous-piece-content",
+          "data": {},
+          "src": null,
+          "background": "url(\"http://127.0.0.1:8792/game_antigravity/assets/webp/prepared/regions-fjord.70173cee5a6e8c9e.webp?v=v15-webp-1\")",
+          "mask": "none",
+          "rect": {
+            "x": -842.1199951171875,
+            "y": 548,
+            "width": 1921.6500244140625,
+            "height": 1082.150146484375
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "continuous-piece",
+          "data": {
+            "region": "sandsea",
+            "piece": "sandsea"
+          },
+          "src": null,
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": 1245.130126953125,
+            "y": 641.1500244140625,
+            "width": 1922.800048828125,
+            "height": 1082.1500244140625
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "continuous-piece-content",
+          "data": {},
+          "src": null,
+          "background": "url(\"http://127.0.0.1:8792/game_antigravity/assets/webp/prepared/regions-sandsea.bc7d35ebfdc449ee.webp?v=v15-webp-1\")",
+          "mask": "none",
+          "rect": {
+            "x": 1245.130126953125,
+            "y": 641.1500244140625,
+            "width": 1922.800048828125,
+            "height": 1082.1500244140625
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "continuous-piece",
+          "data": {
+            "region": "northsea",
+            "piece": "faith"
+          },
+          "src": null,
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": -624.77001953125,
+            "y": -1108,
+            "width": 1840,
+            "height": 1380
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "continuous-piece-content",
+          "data": {},
+          "src": null,
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": -624.77001953125,
+            "y": -1108,
+            "width": 6900,
+            "height": 1380
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "continuous-piece-content",
+          "data": {},
+          "src": null,
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": -208.47003173828125,
+            "y": -1108,
+            "width": 6900.00048828125,
+            "height": 1380
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "continuous-piece-content",
+          "data": {},
+          "src": null,
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": 729.35498046875,
+            "y": -1108,
+            "width": 6900,
+            "height": 1380
+          }
+        },
+        {
+          "tag": "IMG",
+          "classes": "continuous-scenery-plate",
+          "data": {
+            "sceneryId": "fjord-sandsea",
+            "connection": "fjord-sandsea"
+          },
+          "src": "http://127.0.0.1:8792/game_antigravity/assets/webp/prepared/scenery-fjord-sandsea.8199f95987d32275.webp?v=v15-webp-1",
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": 445.8800048828125,
+            "y": 575.5999755859375,
+            "width": 1334.0001220703125,
+            "height": 1076.4000244140625
+          }
+        },
+        {
+          "tag": "IMG",
+          "classes": "continuous-scenery-plate",
+          "data": {
+            "sceneryId": "coast-fjord-north",
+            "connection": "coast-fjord-north"
+          },
+          "src": "http://127.0.0.1:8792/game_antigravity/assets/webp/prepared/scenery-coast-fjord-north.c60bd7137236432f.webp?v=v15-webp-1",
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": -934.1199951171875,
+            "y": 216.4693603515625,
+            "width": 2105.8798828125,
+            "height": 460.3162841796875
+          }
+        },
+        {
+          "tag": "IMG",
+          "classes": "continuous-scenery-plate",
+          "data": {
+            "sceneryId": "coast-sandsea-north",
+            "connection": "coast-sandsea-north"
+          },
+          "src": "http://127.0.0.1:8792/game_antigravity/assets/webp/prepared/scenery-coast-sandsea-north.1795914c4b7c0941.webp?v=v15-webp-1",
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": 1152.43994140625,
+            "y": 310.48193359375,
+            "width": 2106.80029296875,
+            "height": 459.2237548828125
+          }
+        },
+        {
+          "tag": "IMG",
+          "classes": "continuous-scenery-plate",
+          "data": {
+            "sceneryId": "coast-join-fjord-sandsea-north",
+            "connection": "coast-join-fjord-sandsea-north"
+          },
+          "src": "http://127.0.0.1:8792/game_antigravity/assets/webp/prepared/scenery-coast-join-fjord-sandsea-north.7c61284a85d7a11d.webp?v=v15-webp-1",
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": 863.56005859375,
+            "y": 142.280029296875,
+            "width": 598,
+            "height": 701.0400390625
+          }
+        },
+        {
+          "tag": "IMG",
+          "classes": "continuous-scenery-plate",
+          "data": {
+            "sceneryId": "fjord-sea-mouth",
+            "connection": "fjord-sea-mouth"
+          },
+          "src": "http://127.0.0.1:8792/game_antigravity/assets/webp/prepared/scenery-fjord-sea-mouth.db6daf0575218129.webp?v=v15-webp-1",
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": 13.47998046875,
+            "y": -50,
+            "width": 1058,
+            "height": 1012
+          }
+        },
+        {
+          "tag": "IMG",
+          "classes": "continuous-scenery-plate",
+          "data": {
+            "sceneryId": "fjord-mouth-west-coast",
+            "connection": "fjord-mouth-west-coast"
+          },
+          "src": "http://127.0.0.1:8792/game_antigravity/assets/webp/prepared/scenery-fjord-mouth-west-coast.65d011656e8ad610.webp?v=v15-webp-1",
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": -179.5474853515625,
+            "y": 359.3712158203125,
+            "width": 533.4993896484375,
+            "height": 363.1556396484375
+          }
+        },
+        {
+          "tag": "IMG",
+          "classes": "ag-fjord-pavilion-notrees",
+          "data": {},
+          "src": "http://127.0.0.1:8792/game_antigravity/assets/fjord-pavilion-notrees-patch.webp",
+          "background": "none",
+          "mask": "none",
+          "rect": {
+            "x": 325.1300048828125,
+            "y": 789.5,
+            "width": 632.5001220703125,
+            "height": 293.25
+          }
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "result": "PASS",
+  "after": {
+    "game_antigravity/world.js": "2e1cd4f4699f1065c39ffcf7bfc13beba30b4c60937ad82e4bb10081fbcdebf6",
+    "game_antigravity/terrain-patch.js": "601f5ae0c76673500e6fd91392675063d2b8510c3a4da32818a9f5956be1925d",
+    "game25D/continuous/navigation.js": "3a012abc9a54eaddf7dbed0042a18ed188dc70781eadcc3ab64dbd2b4ca2c43b",
+    "game_antigravity/ocean-context.js": "e8515cd49df564bdfd2b0f737897d9379f80bdffb0d9a9b64526dc696e5aa461",
+    "game_antigravity/ocean-context-data.js": "c9ee11ebaa59195cdcd56b47a187f4feea914e9624ace1e558fd44039ccc629b",
+    "game_antigravity/northern-water-gates.js": "11dd998928eb7b559c2e8c4c4abda06bdf6c758d69cfe7ce522ca1ebf36c6213"
+  },
+  "sourceChangedDuringRun": false,
+  "completedAt": "2026-12-12T17:33:18.290Z"
+}

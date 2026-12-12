@@ -29,3 +29,7 @@ node scripts/check-harbor-approach.mjs
 ```
 
 預設輸出 `/tmp/sutrazen-harbor-approach/validation.json`；可用 `SUTRAZEN_HARBOR_REPORT` 指定其他位置。正式發布的合併 SHA、Pages 與公開站驗證由發布紀錄補充。
+
+## 正式發布與後續視覺檢查
+
+PR201 merge `fee5dcff297f3e7dbe700999ad6cd9a4a4d8a2ec`：Pages49002826728成功、280正常TLS；實際公開CTA正常抵港下船，5完成／書籤／劇情保持，198實際來源回應SHA吻合。見[發布狀態](releases/201/status.json)。root目視近港畫面發現D海口遮罩露出下層岩壁碎片與天空，已另開F純視覺修正；本批功能通過不等於該場景視覺通過。初次預載未完換document的嚴格取消檢查失敗保留，修harness等待後重跑通過，未修改產品或放寬分類。

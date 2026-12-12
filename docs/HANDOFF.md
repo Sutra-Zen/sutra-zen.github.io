@@ -1,3 +1,13 @@
+# 2026-12-12｜海口合成補修，保留原遮蔽與18處水色修正
+
+PR201已正式通過Pages49002826728、280正常TLS及真5／14 CTA進港；完成／書籤／劇情保持。root目視近港圖發現D遮罩露出下層裁切岩壁與天空，故保留[功能通過及視覺finding](harbor-approach/releases/201/status.json)，不追溯改為全面通過。
+
+F只排除海口水面一幅的新遮罩，保留其原有alpha／遮蔽，其他18幅仍去除方形水色；原圖、碰撞、導航及進度不改。C／E／單獨還原／重加的因果對照通過，18原生遮罩與四產品視角含近港橫直式通過；[證據](sea-water/occlusion-f/README.md)。快取鏈為 `ocean-context-20261212-2`，正式發布驗證後追加確切紀錄。
+
+純粹讀經最新功能PR199已正式通過274TLS／四語讀經及專頁各4流程；資料版本仍 `reader-53bf595caff15780`。今天完整修改、原圖保護與下一位AI指令見[全日交接](DAILY_HANDOFF_2026-12-12.md)及[NEXT](NEXT_AI_PROMPT_2026-12-12.md)。以下各批保留當時狀態；目前以本節和全日交接為準。
+
+---
+
 # 2026-12-12｜北境海水色已上線，較近合法進港點完成驗證
 
 海面[PR200](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/200)已正式發布：merge `2bc5174a0b5e15bad2211a664003178c8f389682`，Pages49001095060成功、280正常TLS及3個正式視角通過。19張景物圖只在安全海水context套用獨立alpha遮罩，保留原圖、雪岸、岩石、碼頭與浪；原底海UV不改。[證據及畫面](sea-water/releases/200/release-proof.json)。

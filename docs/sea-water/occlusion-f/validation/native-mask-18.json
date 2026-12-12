@@ -1,0 +1,501 @@
+{
+  "runnerSHA256": "b49f5161aa424ab02e285ad932ca08c2477691c1789c055c5c23fafcf0211c85",
+  "startedAt": "2026-12-12T17:35:23.190Z",
+  "scope": "Native SVG alpha-mask evaluation and immutable source-file hashing; no source image edits.",
+  "before": {
+    "game_antigravity/ocean-context.js": "64c4b23e506a94414ff31bf61c5fee13971a56e96c007714e7302f450e1b5dc6",
+    "game_antigravity/ocean-context-data.js": "40d7803df7eb5758e745ac7d998c76ba68d20ffbb022aada08f9840e7c5485af",
+    "game_antigravity/northern-water-gates.js": "11dd998928eb7b559c2e8c4c4abda06bdf6c758d69cfe7ce522ca1ebf36c6213",
+    "game_antigravity/world.js": "f48d7a8717a674c4edf8c5dcc14b47cd29dd9157d152ebb853d1e3dcaf29aca9",
+    "game25D/earth-roads/prepared/scenery-northern-peak-mindfulness.bf15ba0438946997.png": "bf15ba04389469978dedd7b920612785eca53e8d161a87a289a4d4f9ec686a98",
+    "game25D/earth-roads/prepared/scenery-northern-peak-effort.142dd947dde3a7e5.png": "142dd947dde3a7e5ca52cee66e080a65c3de2cfeb9fe40fdc1924061a10d42c1",
+    "game25D/earth-roads/prepared/scenery-northern-peak-effort-west-junction.cc42e0d5b6e96b05.png": "cc42e0d5b6e96b051ec62f8070d2fb33e682cff1856837d6d9f99f64b247e4a3",
+    "game25D/earth-roads/prepared/scenery-northern-peak-calm-four.17f473932b4d6dff.png": "17f473932b4d6dfff9fac2be9cb31847c3a2e16c445c36899d76f3d6257f4618",
+    "game25D/earth-roads/prepared/scenery-northern-peak-calm-west-junction.8c47151fe54998d8.png": "8c47151fe54998d83e24bc8f96066202e9fe74c8ef475f76c243d54ce1ddd824",
+    "game25D/earth-roads/prepared/scenery-northern-peak-calm-east-junction.59146d9ae69d1d3a.png": "59146d9ae69d1d3a3a6e0be1b24375e75ce455416cc9cde5b8cc939825a99ecd",
+    "game25D/earth-roads/prepared/scenery-northern-peak-discrimination.002f3d9eba1d947d.png": "002f3d9eba1d947de195990ac5ac9e51146dae244ce67afbab2fa71d03de0df5",
+    "game25D/earth-roads/prepared/scenery-northern-peak-discrimination-west-junction.404a6cc53cb52afd.png": "404a6cc53cb52afdfac24e7012b0e60590e88980cbe1a3139e71bf8b2e0249c1",
+    "game25D/earth-roads/prepared/scenery-northern-peak-discrimination-east-junction.ad2ccb9716081049.png": "ad2ccb9716081049980f1a410bed123275b82c1def1b917de0c64bbeef39a4c0",
+    "game25D/earth-roads/prepared/scenery-coast-fjord-north.c60bd7137236432f.png": "c60bd7137236432fde1824bdd127fd900d8ed5b61219505ee1703232f598c70f",
+    "game25D/earth-roads/prepared/scenery-coast-sandsea-north.1795914c4b7c0941.png": "1795914c4b7c0941c10ee0b4641da00f359335cbef71fabae1251667885e7c69",
+    "game25D/earth-roads/prepared/scenery-coast-effort-north.5c2cd969ac915351.png": "5c2cd969ac9153513e7c4b3352ab266c223a952bd9b3fae6436d47d183c5e58b",
+    "game25D/earth-roads/prepared/scenery-coast-bamboo-north.29af86cf6e78ea2f.png": "29af86cf6e78ea2f7cc1175ff017a0f2f807f45a532358d6e52aa6726b1948a1",
+    "game25D/earth-roads/prepared/scenery-coast-wisdom-north.002830e330960822.png": "002830e33096082245da13dbe1c6cf26c0a6c0ae0bb23638b3fbed98e0aa85fa",
+    "game25D/earth-roads/prepared/scenery-coast-join-fjord-sandsea-north.7c61284a85d7a11d.png": "7c61284a85d7a11d9f2e5ceebfbba1ad78dd7870fb68db372c35631fcd67d0e1",
+    "game25D/earth-roads/prepared/scenery-coast-join-sandsea-effort-north.b7d618d8e3b1a36c.png": "b7d618d8e3b1a36c163074608876acedad6b8915936323b933e4c6e54497bf45",
+    "game25D/earth-roads/prepared/scenery-coast-join-effort-bamboo-north.b1bfb6d91604b7f0.png": "b1bfb6d91604b7f0a1f1769d3a7551d995d86d596aa601c33869b457ae8da675",
+    "game25D/earth-roads/prepared/scenery-coast-join-bamboo-wisdom-north.3653f366915261e7.png": "3653f366915261e74acaab322b6eb8a1bc615939a6f527946ddd35f067f2a960",
+    "game25D/earth-roads/prepared/scenery-fjord-sea-mouth.db6daf0575218129.png": "db6daf05752181299734140d2638ac8d145d5a7f5f03edcc7ecfc09a571e7864"
+  },
+  "cases": [
+    {
+      "id": "northern-peak-mindfulness",
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "crop": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "source": "scenery-northern-peak-mindfulness.bf15ba0438946997.png",
+      "basis": "native shore review with published side gates and full corrected-dock guard",
+      "protectedPixels": 273052,
+      "protectedChanged": 0,
+      "outsideSafePixels": 273052,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 868879,
+      "fullyRetiredPixels": 826460,
+      "partialPixels": 42419,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "northern-peak-effort",
+      "nativeSize": [
+        1536,
+        786
+      ],
+      "crop": [
+        0,
+        0,
+        1536,
+        786
+      ],
+      "source": "scenery-northern-peak-effort.142dd947dde3a7e5.png",
+      "basis": "published reviewed ownerSeaEdgeJoin sea and protected-land polygons",
+      "protectedPixels": 315649,
+      "protectedChanged": 0,
+      "outsideSafePixels": 318357,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 294415,
+      "fullyRetiredPixels": 191290,
+      "partialPixels": 103125,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "northern-peak-effort-west-junction",
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "crop": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "source": "scenery-northern-peak-effort-west-junction.cc42e0d5b6e96b05.png",
+      "basis": "published reviewed ownerSeaEdgeJoin sea and protected-land polygons",
+      "protectedPixels": 637760,
+      "protectedChanged": 0,
+      "outsideSafePixels": 640244,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 247249,
+      "fullyRetiredPixels": 50973,
+      "partialPixels": 196276,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "northern-peak-calm-four",
+      "nativeSize": [
+        1536,
+        600
+      ],
+      "crop": [
+        0,
+        0,
+        1536,
+        600
+      ],
+      "source": "scenery-northern-peak-calm-four.17f473932b4d6dff.png",
+      "basis": "published reviewed ownerSeaEdgeJoin sea and protected-land polygons",
+      "protectedPixels": 241864,
+      "protectedChanged": 0,
+      "outsideSafePixels": 241864,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 117527,
+      "fullyRetiredPixels": 40677,
+      "partialPixels": 76850,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "northern-peak-calm-west-junction",
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "crop": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "source": "scenery-northern-peak-calm-west-junction.8c47151fe54998d8.png",
+      "basis": "published reviewed ownerSeaEdgeJoin sea and protected-land polygons",
+      "protectedPixels": 724032,
+      "protectedChanged": 0,
+      "outsideSafePixels": 724032,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 429909,
+      "fullyRetiredPixels": 153739,
+      "partialPixels": 276170,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "northern-peak-calm-east-junction",
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "crop": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "source": "scenery-northern-peak-calm-east-junction.59146d9ae69d1d3a.png",
+      "basis": "published reviewed ownerSeaEdgeJoin sea and protected-land polygons",
+      "protectedPixels": 652663,
+      "protectedChanged": 0,
+      "outsideSafePixels": 652663,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 495490,
+      "fullyRetiredPixels": 210555,
+      "partialPixels": 284935,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "northern-peak-discrimination",
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "crop": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "source": "scenery-northern-peak-discrimination.002f3d9eba1d947d.png",
+      "basis": "native complete-land review; all original pixels through y560 protected",
+      "protectedPixels": 444510,
+      "protectedChanged": 0,
+      "outsideSafePixels": 444510,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 669381,
+      "fullyRetiredPixels": 568521,
+      "partialPixels": 100860,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "northern-peak-discrimination-west-junction",
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "crop": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "source": "scenery-northern-peak-discrimination-west-junction.404a6cc53cb52afd.png",
+      "basis": "published reviewed ownerSeaEdgeJoin sea and protected-land polygons",
+      "protectedPixels": 191540,
+      "protectedChanged": 0,
+      "outsideSafePixels": 896720,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 142293,
+      "fullyRetiredPixels": 38072,
+      "partialPixels": 104221,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "northern-peak-discrimination-east-junction",
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "crop": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "source": "scenery-northern-peak-discrimination-east-junction.ad2ccb9716081049.png",
+      "basis": "published reviewed ownerSeaEdgeJoin sea and protected-land polygons",
+      "protectedPixels": 165148,
+      "protectedChanged": 0,
+      "outsideSafePixels": 965944,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 189804,
+      "fullyRetiredPixels": 92531,
+      "partialPixels": 97273,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "coast-fjord-north",
+      "nativeSize": [
+        2173,
+        475
+      ],
+      "crop": [
+        0,
+        123,
+        2173,
+        475
+      ],
+      "source": "scenery-coast-fjord-north.c60bd7137236432f.png",
+      "basis": "conservative sea-only prefix traced from current native prepared artwork",
+      "protectedPixels": 0,
+      "protectedChanged": 0,
+      "outsideSafePixels": 609666,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 357197,
+      "fullyRetiredPixels": 228505,
+      "partialPixels": 128692,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "coast-sandsea-north",
+      "nativeSize": [
+        2170,
+        473
+      ],
+      "crop": [
+        0,
+        126,
+        2170,
+        473
+      ],
+      "source": "scenery-coast-sandsea-north.1795914c4b7c0941.png",
+      "basis": "conservative sea-only prefix traced from current native prepared artwork",
+      "protectedPixels": 0,
+      "protectedChanged": 0,
+      "outsideSafePixels": 448117,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 524027,
+      "fullyRetiredPixels": 410588,
+      "partialPixels": 113439,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "coast-effort-north",
+      "nativeSize": [
+        1875,
+        461
+      ],
+      "crop": [
+        0,
+        147,
+        1875,
+        461
+      ],
+      "source": "scenery-coast-effort-north.5c2cd969ac915351.png",
+      "basis": "conservative sea-only prefix traced from current native prepared artwork",
+      "protectedPixels": 0,
+      "protectedChanged": 0,
+      "outsideSafePixels": 579105,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 246512,
+      "fullyRetiredPixels": 165331,
+      "partialPixels": 81181,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "coast-bamboo-north",
+      "nativeSize": [
+        2170,
+        476
+      ],
+      "crop": [
+        0,
+        124,
+        2170,
+        476
+      ],
+      "source": "scenery-coast-bamboo-north.29af86cf6e78ea2f.png",
+      "basis": "conservative sea-only prefix traced from current native prepared artwork",
+      "protectedPixels": 0,
+      "protectedChanged": 0,
+      "outsideSafePixels": 787352,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 193919,
+      "fullyRetiredPixels": 88661,
+      "partialPixels": 105258,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "coast-wisdom-north",
+      "nativeSize": [
+        2172,
+        408
+      ],
+      "crop": [
+        0,
+        158,
+        2172,
+        408
+      ],
+      "source": "scenery-coast-wisdom-north.002830e330960822.png",
+      "basis": "conservative sea-only prefix traced from current native prepared artwork",
+      "protectedPixels": 0,
+      "protectedChanged": 0,
+      "outsideSafePixels": 621735,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 223252,
+      "fullyRetiredPixels": 127938,
+      "partialPixels": 95314,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "coast-join-fjord-sandsea-north",
+      "nativeSize": [
+        1158,
+        1358
+      ],
+      "crop": [
+        0,
+        0,
+        1158,
+        1358
+      ],
+      "source": "scenery-coast-join-fjord-sandsea-north.7c61284a85d7a11d.png",
+      "basis": "conservative sea-only prefix traced from current native prepared artwork",
+      "protectedPixels": 0,
+      "protectedChanged": 0,
+      "outsideSafePixels": 858582,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 641471,
+      "fullyRetiredPixels": 494927,
+      "partialPixels": 146544,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "coast-join-sandsea-effort-north",
+      "nativeSize": [
+        980,
+        1604
+      ],
+      "crop": [
+        0,
+        0,
+        980,
+        1604
+      ],
+      "source": "scenery-coast-join-sandsea-effort-north.b7d618d8e3b1a36c.png",
+      "basis": "published reviewed sea-only native ownership region",
+      "protectedPixels": 0,
+      "protectedChanged": 0,
+      "outsideSafePixels": 424763,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 598536,
+      "fullyRetiredPixels": 522252,
+      "partialPixels": 76284,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "coast-join-effort-bamboo-north",
+      "nativeSize": [
+        1139,
+        1381
+      ],
+      "crop": [
+        0,
+        0,
+        1139,
+        1381
+      ],
+      "source": "scenery-coast-join-effort-bamboo-north.b1bfb6d91604b7f0.png",
+      "basis": "conservative sea-only prefix traced from current native prepared artwork",
+      "protectedPixels": 0,
+      "protectedChanged": 0,
+      "outsideSafePixels": 574763,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 469446,
+      "fullyRetiredPixels": 365362,
+      "partialPixels": 104084,
+      "minGuardAlpha": 255,
+      "samples": []
+    },
+    {
+      "id": "coast-join-bamboo-wisdom-north",
+      "nativeSize": [
+        1233,
+        1276
+      ],
+      "crop": [
+        0,
+        0,
+        1233,
+        1276
+      ],
+      "source": "scenery-coast-join-bamboo-wisdom-north.3653f366915261e7.png",
+      "basis": "published reviewed sea-only native ownership region",
+      "protectedPixels": 0,
+      "protectedChanged": 0,
+      "outsideSafePixels": 730945,
+      "outsideSafeChanged": 0,
+      "retiredPixels": 239794,
+      "fullyRetiredPixels": 174455,
+      "partialPixels": 65339,
+      "minGuardAlpha": 255,
+      "samples": []
+    }
+  ],
+  "errors": [],
+  "preservedOcclusionOwners": [
+    {
+      "id": "fjord-sea-mouth",
+      "source": "scenery-fjord-sea-mouth.db6daf0575218129.png",
+      "sha256": "db6daf05752181299734140d2638ac8d145d5a7f5f03edcc7ecfc09a571e7864",
+      "maskApplied": false
+    }
+  ],
+  "result": "PASS",
+  "after": {
+    "game_antigravity/ocean-context.js": "64c4b23e506a94414ff31bf61c5fee13971a56e96c007714e7302f450e1b5dc6",
+    "game_antigravity/ocean-context-data.js": "40d7803df7eb5758e745ac7d998c76ba68d20ffbb022aada08f9840e7c5485af",
+    "game_antigravity/northern-water-gates.js": "11dd998928eb7b559c2e8c4c4abda06bdf6c758d69cfe7ce522ca1ebf36c6213",
+    "game_antigravity/world.js": "f48d7a8717a674c4edf8c5dcc14b47cd29dd9157d152ebb853d1e3dcaf29aca9",
+    "game25D/earth-roads/prepared/scenery-northern-peak-mindfulness.bf15ba0438946997.png": "bf15ba04389469978dedd7b920612785eca53e8d161a87a289a4d4f9ec686a98",
+    "game25D/earth-roads/prepared/scenery-northern-peak-effort.142dd947dde3a7e5.png": "142dd947dde3a7e5ca52cee66e080a65c3de2cfeb9fe40fdc1924061a10d42c1",
+    "game25D/earth-roads/prepared/scenery-northern-peak-effort-west-junction.cc42e0d5b6e96b05.png": "cc42e0d5b6e96b051ec62f8070d2fb33e682cff1856837d6d9f99f64b247e4a3",
+    "game25D/earth-roads/prepared/scenery-northern-peak-calm-four.17f473932b4d6dff.png": "17f473932b4d6dfff9fac2be9cb31847c3a2e16c445c36899d76f3d6257f4618",
+    "game25D/earth-roads/prepared/scenery-northern-peak-calm-west-junction.8c47151fe54998d8.png": "8c47151fe54998d83e24bc8f96066202e9fe74c8ef475f76c243d54ce1ddd824",
+    "game25D/earth-roads/prepared/scenery-northern-peak-calm-east-junction.59146d9ae69d1d3a.png": "59146d9ae69d1d3a3a6e0be1b24375e75ce455416cc9cde5b8cc939825a99ecd",
+    "game25D/earth-roads/prepared/scenery-northern-peak-discrimination.002f3d9eba1d947d.png": "002f3d9eba1d947de195990ac5ac9e51146dae244ce67afbab2fa71d03de0df5",
+    "game25D/earth-roads/prepared/scenery-northern-peak-discrimination-west-junction.404a6cc53cb52afd.png": "404a6cc53cb52afdfac24e7012b0e60590e88980cbe1a3139e71bf8b2e0249c1",
+    "game25D/earth-roads/prepared/scenery-northern-peak-discrimination-east-junction.ad2ccb9716081049.png": "ad2ccb9716081049980f1a410bed123275b82c1def1b917de0c64bbeef39a4c0",
+    "game25D/earth-roads/prepared/scenery-coast-fjord-north.c60bd7137236432f.png": "c60bd7137236432fde1824bdd127fd900d8ed5b61219505ee1703232f598c70f",
+    "game25D/earth-roads/prepared/scenery-coast-sandsea-north.1795914c4b7c0941.png": "1795914c4b7c0941c10ee0b4641da00f359335cbef71fabae1251667885e7c69",
+    "game25D/earth-roads/prepared/scenery-coast-effort-north.5c2cd969ac915351.png": "5c2cd969ac9153513e7c4b3352ab266c223a952bd9b3fae6436d47d183c5e58b",
+    "game25D/earth-roads/prepared/scenery-coast-bamboo-north.29af86cf6e78ea2f.png": "29af86cf6e78ea2f7cc1175ff017a0f2f807f45a532358d6e52aa6726b1948a1",
+    "game25D/earth-roads/prepared/scenery-coast-wisdom-north.002830e330960822.png": "002830e33096082245da13dbe1c6cf26c0a6c0ae0bb23638b3fbed98e0aa85fa",
+    "game25D/earth-roads/prepared/scenery-coast-join-fjord-sandsea-north.7c61284a85d7a11d.png": "7c61284a85d7a11d9f2e5ceebfbba1ad78dd7870fb68db372c35631fcd67d0e1",
+    "game25D/earth-roads/prepared/scenery-coast-join-sandsea-effort-north.b7d618d8e3b1a36c.png": "b7d618d8e3b1a36c163074608876acedad6b8915936323b933e4c6e54497bf45",
+    "game25D/earth-roads/prepared/scenery-coast-join-effort-bamboo-north.b1bfb6d91604b7f0.png": "b1bfb6d91604b7f0a1f1769d3a7551d995d86d596aa601c33869b457ae8da675",
+    "game25D/earth-roads/prepared/scenery-coast-join-bamboo-wisdom-north.3653f366915261e7.png": "3653f366915261e74acaab322b6eb8a1bc615939a6f527946ddd35f067f2a960",
+    "game25D/earth-roads/prepared/scenery-fjord-sea-mouth.db6daf0575218129.png": "db6daf05752181299734140d2638ac8d145d5a7f5f03edcc7ecfc09a571e7864"
+  },
+  "sourceChangedDuringRun": false,
+  "completedAt": "2026-12-12T17:35:32.016Z"
+}

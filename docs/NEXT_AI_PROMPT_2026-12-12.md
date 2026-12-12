@@ -2,7 +2,7 @@
 
 請接手同一個 SutraZen 專案；不要重新建立網站、讀本、遊戲或來源系統。實際 repo 是 <https://github.com/Sutra-Zen/sutra-zen.github.io>，正式站是 <https://sutra-zen.github.io/>；本機可能仍掛在 `/workspace/sutrazen-map`，不是正式URL的一部分。
 
-本交接在純粹讀經正式發布後提交GitHub。已核實PR197 `00ca93cf8cd888f2242a867fd4a1436e0b0799ce`：Pages48992872859成功、237檔正常TLS及4語實際操作；PR198 `bb4bf18b78dce2e9f4e1782daba1378a8dac3a7e`：Pages48993999484成功、268TLS，直接URL語言返回finding另由本次修正。讀經Retry／語言返回／提供者label已在PR199發布：merge `3767f6dfa874651c8b1d5d77210ed8e48c82c70f`，Pages48998688468成功，274／274正常TLS及四語讀經／專頁各4實際流程通過，見 `docs/reader/releases/199/release-proof.json`。**D海面修正已於PR200發布：merge `2bc5174a0b5e15bad2211a664003178c8f389682`、Pages49001095060成功、280TLS及3正式視角通過；E航路目前另批發布中，不能冒稱E已上線。** 作者已明示直接發布，完成必要實作／測試後可正常PR發布，不需再問同一授權。
+本交接在純粹讀經正式發布後提交GitHub。已核實PR197 `00ca93cf8cd888f2242a867fd4a1436e0b0799ce`：Pages48992872859成功、237檔正常TLS及4語實際操作；PR198 `bb4bf18b78dce2e9f4e1782daba1378a8dac3a7e`：Pages48993999484成功、268TLS，直接URL語言返回finding另由本次修正。讀經Retry／語言返回／提供者label已在PR199發布：merge `3767f6dfa874651c8b1d5d77210ed8e48c82c70f`，Pages48998688468成功，274／274正常TLS及四語讀經／專頁各4實際流程通過，見 `docs/reader/releases/199/release-proof.json`。**D海面修正已於PR200發布：merge `2bc5174a0b5e15bad2211a664003178c8f389682`、Pages49001095060成功、280TLS及3正式視角通過；E航路PR201已通過Pages49002826728／280TLS與真CTA功能；近港視覺發現海口alpha退掉露出底層碎片，F已完成18遮罩／4視角本地補修，尚待本批正式發布。** 作者已明示直接發布，完成必要實作／測試後可正常PR發布，不需再問同一授權。
 
 先做以下讀取與確認，再執行作者的新任務：
 
@@ -59,10 +59,10 @@
 - Chromium尺寸／觸控／DPR、Linux WebKitGTK與合成生命週期不等同實體iPhone／iPad Safari、安裝PWA或原生App；實際未測就如實列出。私有 `/workspace/artifacts/...` 不是GitHub公開下載連結。
 - 更新 `docs/HANDOFF.md` 與必要專項交接，清楚記修改檔、驗證、未驗證、確切發布狀態與下一步；不要覆蓋原美術／來源／驗證紀錄。
 
-當前未完接手優先順序：
+當前F發布與後續維護順序：
 
-1. 先查main、現行PR與工作樹；保留`game25D/continuous/navigation.js`、`game_antigravity/terrain-patch.js`等E批正在做的未提交變更，不reset／刪除。UI修正可能已合併而海面／路徑尚在分支，以實碼與證據判斷。
-2. 海水方塊是景物圖保留海水context，不是單純UVtile；uniform底圖移除候選已撤回。PR200已用已審安全海域與protectedland做AG-only DOM mask，保留所有原圖／地景／岸／船塢／浪，勿全圖降透明或亂切矩形。
-3. 航路需解決北海下方可見海水被判void的連續性，以正向純海gates+原碰撞owner為準；僅微調graph折線約5%不足。禁止船穿岸，檢查完整船體、yaw旋轉、轉移與靠岸、五本完成fixture下的原CTA實際到港、現有存檔不變。
-4. 全十四源窗112基準通過，額外22與3次focus時序診斷保留；provider12及cache閉包追加分開記。讀經R2全20、舊25UI、guide9語言返回／負向referrer皆通過，資料53bf與A的212IDs/3690段落相同。不要重寫原失敗，或把新query說成整套已重跑。
-5. 完成所有新變更後，正常PR merge與managed Pages；正常TLS對exact merge及真正式站操作。再更新當日總交接、本prompt、docs/HANDOFF.md與實際PR/SHA/Pages證據，交付正式網址及實際四語畫面。
+1. 先查main、現行PR與工作樹，保留他人的未提交變更，不reset或刪圖。E導航／地形已在PR201發布並通過實際CTA，不能再視為未完成；F只做海口遮蔽保留，不改物理海域gates。
+2. 現行F為18個原生遮罩／36節點，海口 `fjord-sea-mouth` 保留原alpha，避免露出底層裁切岩壁與天空。D19是歷史快照，不要按舊count重新啟用海口遮罩。視覺alpha不是物理通行證；原圖／雪岸／船塢／浪和底海UV保持。
+3. E進港從原守門函式允許範圍內選較近點，仍避開港口建築。近港例減少57.3125圖面像素西偏，沒有證明作者精確截圖座標或全域最短；不要為了直下放寬穿岸。導航細化是AG能力旗標，舊陸／海路保持。
+4. 全十四源窗112基準通過，額外22與3次focus時序診斷保留；provider12及cache閉包追加分開記。讀經R2全20、舊25UI、guide9語言返回／負向referrer皆通過，資料53bf與A的212IDs／3690段落相同。C正式274TLS／讀經及專頁四語各4實際流程已通過；不把不同hash的局部重測冒稱整套重跑。
+5. F完成正常PR merge、managed Pages、正常TLS exact merge與真正式站北境／近港回歸後，再更新當日總交接、本prompt及docs/HANDOFF.md，交付正式網址／四語畫面。保留E視覺finding與所有原失敗，不能只把pass字樣補上而無證據。

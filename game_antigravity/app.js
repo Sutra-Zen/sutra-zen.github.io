@@ -209,7 +209,7 @@ function ensureWorld() {
   if (worldPromise) return worldPromise;
   document.body.dataset.agWorldState = 'loading';
   if (preloadPill) preloadPill.hidden = false;
-  worldPromise = import('./world.js?v=harbor-approach-20261212-1').then(({ createWorldController }) => {
+  worldPromise = import('./world.js?v=ocean-context-20261212-2').then(({ createWorldController }) => {
     world = createWorldController({
       onLoadProgress: (loaded, total, label, vars = {}) => {
         const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;
