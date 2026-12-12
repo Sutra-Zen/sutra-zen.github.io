@@ -91,7 +91,7 @@ function showPage(index) {
   }
   $('#art-frame').hidden = !item.image;
   if (item.image) {
-    if ($('#art').getAttribute('src') !== item.image) $('#art').src = item.image;
+    window.SutraZenWideArtwork.useGeometry($('#art'), item.image, item.dimensions);
     $('#art').alt=i18n.getArtworkDescription(item.scene,activeLang,plan.alt);
     $('#art-frame').style.setProperty('--art-ratio', item.dimensions.join(' / '));
     $('#art-frame').style.setProperty('--art-ratio-number', String(item.dimensions[0] / item.dimensions[1]));
@@ -118,7 +118,7 @@ function showPage(index) {
   $('.scene').scrollTop = 0;
   if (window.scrollY) window.scrollTo(0, 0);
   const next = pages.slice(index + 1).find(p => p.image && p.image !== item.image);
-  if(next){new Image().src=next.image;const wide=i18n.getWideSrc(next.image);if(wide)new Image().src=wide;}
+  if(next){const wide=i18n.getWideSrc(next.image);if(wide)new Image().src=wide;}
   layoutArtwork();
   queueArtworkGeometry();queueDocumentControlSpace();syncSharedUIText();window.SutraZenBookResponsiveControls?.schedule();
 }
@@ -315,6 +315,7 @@ async function revealWideArt(){
 }
 function syncWideArtForCurrentImage(image){
   currentWideImage=image||'';const source=image&&i18n?i18n.getWideSrc(image):'';
+  window.SutraZenWideArtwork.expect(wideArt,source,{scene:scenePanel,lang:activeLang,retry:()=>syncWideArtForCurrentImage(currentWideImage)});
   wideArt.dataset.wideScale=String(i18n?.getWideScale(image)||1);currentWideKey=source;wideRequest+=1;
   if(!source){clearWideArt();return;}
   if(wideArt.getAttribute('src')!==source){clearWideArt();wideArt.src=source;}
@@ -353,6 +354,43 @@ document.addEventListener('DOMContentLoaded',syncSharedUIText);
 // footer instead of moving the scripture or navigation around the diagram.
 let overviewArtOwner=null;
 const overviewArtProperties=['--overview-core-width','--overview-plate-height','--overview-wide-width','--overview-center-y'];
+const lapBoardCaptionCache=new Map();
+const lapBoardTypography=['font-family','font-size','font-style','font-weight','font-stretch','font-variant','line-height','letter-spacing','word-spacing','white-space','word-break','overflow-wrap','text-wrap','hyphens'];
+let lapBoardFontRevision=0;
+document.fonts.addEventListener('loadingdone',()=>{lapBoardFontRevision++;lapBoardCaptionCache.clear();queueDocumentControlSpace();});
+function maximumLapBoardCaptionBottom(){
+ const host=$('#caption'),style=getComputedStyle(host),textStyle=getComputedStyle(host.querySelector('p')||host),width=host.getBoundingClientRect().width;
+ const key=JSON.stringify([pages[current].scene,activeLang,innerWidth,innerHeight,width,lapBoardFontRevision,lapBoardTypography.map(name=>style.getPropertyValue(name)),lapBoardTypography.map(name=>textStyle.getPropertyValue(name))]);
+ if(lapBoardCaptionCache.has(key))return lapBoardCaptionCache.get(key);
+ const probe=document.createElement('div');probe.className=host.className;probe.lang=document.documentElement.lang;
+ for(const name of lapBoardTypography)probe.style.setProperty(name,style.getPropertyValue(name));
+ for(const name of['padding-top','padding-right','padding-bottom','padding-left','box-sizing'])probe.style.setProperty(name,style.getPropertyValue(name),'important');
+ for(const[name,value]of Object.entries({position:'fixed',left:'-10000px',top:'0px',width:width+'px','max-width':'none',height:'auto','min-height':'0px','max-height':'none',overflow:'visible',visibility:'hidden','pointer-events':'none',margin:'0px',border:'0px'}))probe.style.setProperty(name,value,'important');
+ host.parentElement.append(probe);let maximum=0;
+ try{for(const item of pages.filter(item=>item.scene===pages[current].scene)){probe.replaceChildren(...item.lines.map(text=>{const node=paragraph(text);for(const name of lapBoardTypography)node.style.setProperty(name,textStyle.getPropertyValue(name));return node;}));const origin=probe.getBoundingClientRect().top,walker=document.createTreeWalker(probe,NodeFilter.SHOW_TEXT);while(walker.nextNode()){if(!walker.currentNode.textContent.trim())continue;const range=document.createRange();range.selectNodeContents(walker.currentNode);for(const rect of range.getClientRects())maximum=Math.max(maximum,rect.bottom-origin);}}}finally{probe.remove();}
+ const cap=parseFloat(style.maxHeight),bottom=host.getBoundingClientRect().top+(Number.isFinite(cap)?Math.min(cap,maximum):maximum);lapBoardCaptionCache.set(key,bottom);return bottom;
+}
+function syncNativeLapBoardArtPlacement(embedded){
+ const scene=pages[current]?.scene;
+ if(embedded||!['S06','S07','S08','S09'].includes(scene)||innerWidth<=innerHeight||innerHeight>520||wideLifecycleHidden||document.hidden||wideArt.hidden||!wideArt.complete||!wideArt.naturalWidth||$('.page').classList.contains('reader-subtitles-hidden'))return false;
+ const band=$('.scripture'),host=$('.verse-body'),style=getComputedStyle(host),footer=getComputedStyle(band),body=getComputedStyle($('#verse .source-quotation')||host),line=parseFloat(body.lineHeight);
+ if(!Number.isFinite(line)||line<=0)return false;
+ const cap=parseFloat(style.maxHeight),footPadding=(parseFloat(footer.paddingTop)||0)+(parseFloat(footer.paddingBottom)||0),sourceHeight=Math.min(3*line,Number.isFinite(cap)?cap:Infinity,Math.max(0,innerHeight*.4-footPadding));
+ const sourceTop=innerHeight-(parseFloat(footer.paddingBottom)||0)-sourceHeight;
+ const papers=i18n.getSceneArtLabels(currentWideImage,activeLang).flatMap(item=>item.observedWidePaperPolygon||[]),lastPaper=Math.max(...papers.map(point=>point[1]/100))+.008;
+ const stage=scenePanel.getBoundingClientRect(),ratio=wideArt.naturalWidth/wideArt.naturalHeight,originalRatio=pages[current].dimensions[0]/pages[current].dimensions[1],naturalHeight=Math.min(stage.height,stage.width/originalRatio),naturalTop=stage.top+(stage.height-naturalHeight)/2;
+ // Ordinary AG/iPad art is unchanged. Native phone art only needs this
+ // coherent containment when a raised physical board still meets scripture.
+ if(!Number.isFinite(lastPaper)||naturalTop+naturalHeight*lastPaper<=sourceTop-2)return false;
+ const critical=Object.values(i18n.getArtworkCriticalPolygons(scene)).flat(),firstCritical=Math.min(...critical.map(point=>point[1]/100)),captionBottom=maximumLapBoardCaptionBottom(),top=captionBottom+6,bottom=sourceTop-6;
+ const height=Math.min(innerWidth/ratio,innerHeight,(bottom-top)/(lastPaper-firstCritical),bottom/lastPaper,(innerHeight-top)/(1-firstCritical));
+ const lower=Math.max(0,top-firstCritical*height),upper=Math.min(innerHeight-height,bottom-lastPaper*height);
+ if(!Number.isFinite(height)||height<=0||lower>upper+.05)return false;
+ const imageTop=Math.max(lower,Math.min((innerHeight-height)/2,upper)),wideWidth=height*ratio,scale=Number(wideArt.dataset.wideScale)||1;
+ if(!overviewArtOwner)overviewArtOwner={hadStyle:scenePanel.hasAttribute('style'),marker:scenePanel.getAttribute('data-overview-art-fit'),values:new Map(overviewArtProperties.map(name=>[name,{value:scenePanel.style.getPropertyValue(name),priority:scenePanel.style.getPropertyPriority(name)}]))};
+ for(const[name,value]of[['--overview-core-width',wideWidth/scale],['--overview-plate-height',height],['--overview-wide-width',wideWidth],['--overview-center-y',imageTop+height/2]]){const px=value.toFixed(3)+'px';if(scenePanel.style.getPropertyValue(name)!==px)scenePanel.style.setProperty(name,px);}
+ if(scenePanel.dataset.overviewArtFit!=='lap-boards')scenePanel.dataset.overviewArtFit='lap-boards';return true;
+}
 function restoreOverviewArtPlacement(){
  if(!overviewArtOwner)return;
  for(const[name,saved]of overviewArtOwner.values){if(saved.value)scenePanel.style.setProperty(name,saved.value,saved.priority);else scenePanel.style.removeProperty(name);}
@@ -361,6 +399,7 @@ function restoreOverviewArtPlacement(){
 }
 function syncOverviewArtPlacement(){
  let doc=document,view=window,embedded=false;try{if(parent!==window){doc=parent.document;view=parent;embedded=true;}}catch{return;}
+ if(syncNativeLapBoardArtPlacement(embedded))return;
  const active=!wideLifecycleHidden&&!document.hidden&&pages[current]?.scene==='S10'&&pages[current]?.image&&innerWidth>innerHeight&&innerHeight<=520&&!wideArt.hidden&&wideArt.complete&&wideArt.naturalWidth&&doc.body.dataset.pure!=='true'&&!$('.page').classList.contains('reader-subtitles-hidden');
  const band=embedded?doc.getElementById('ag-scripture-band'):$('.scripture'),preview=embedded?doc.getElementById('ag-scripture-preview'):$('.verse-body'),cue=embedded?doc.querySelector('.ag-scripture-cue'):null;
  if(!active||!band||!preview){restoreOverviewArtPlacement();return;}

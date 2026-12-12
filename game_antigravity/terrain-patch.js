@@ -32,6 +32,35 @@ function buildPoly(id, regionId, points, extra = {}) {
   return Object.freeze({ id, regionId, points, bounds: { minX, minY, maxX, maxY }, ...extra });
 }
 
+// The local replacement painting has a narrower tread than the canonical
+// waterfall floor. Trace its planks and dry bridgeheads, not the water behind
+// them. Coordinates are native pixels of wisdom-narrow-bridge-patch.png,
+// registered at atlas (9635,2445), scale 1.25, on the existing height .95.
+export const WISDOM_BRIDGE_SUPPORT = buildPoly('wisdom-visible-waterfall-bridge', 'wisdom', [
+  [0, 25], [38, 37], [74, 58], [685, 58], [713, 57], [745, 67],
+  [780, 83], [820, 88], [820, 140], [770, 140], [736, 125],
+  [711, 110], [694, 90], [48, 90], [28, 111], [0, 125],
+].map(([x, y]) => [9635 + x * 1.25, 2445 + y * 1.25]));
+const BRIDGE_FLOOR_IDS = new Set([
+  'wisdom-continuous-waterfall-wood', 'wisdom-wood-west-mouth', 'wisdom-wood-east-mouth',
+]);
+function fitsVisibleBridge(ax, ay, radius) {
+  const points = WISDOM_BRIDGE_SUPPORT.points;
+  if (!pointInPolygon(ax, ay, points)) return false;
+  // Transform the projected foot ellipse back to world X/Z. The minimum
+  // distance to every edge gives exact full-circle clearance on this plane.
+  const px = ax / 24, py = ay / (24 * Math.SQRT1_2);
+  let clearance = Infinity;
+  for (let i = 0; i < points.length; i++) {
+    const a = points[i], b = points[(i + 1) % points.length];
+    const x = a[0] / 24, y = a[1] / (24 * Math.SQRT1_2);
+    const dx = (b[0] - a[0]) / 24, dy = (b[1] - a[1]) / (24 * Math.SQRT1_2);
+    const t = Math.max(0, Math.min(1, ((px - x) * dx + (py - y) * dy) / (dx * dx + dy * dy)));
+    clearance = Math.min(clearance, Math.hypot(px - x - dx * t, py - y - dy * t));
+  }
+  return clearance + 1e-8 >= Math.max(0, radius);
+}
+
 // Blocked polygons in atlas pixel coordinates (never walkable on foot)
 const BLOCKED_POLYGONS = [
   // Wisdom: flowerbed mound east of 道諦八正道驛站 between the upper and lower stairs (clear of east-coast-link)
@@ -155,6 +184,10 @@ export function createAntigravityTerrain(base) {
     const padPx = Math.max(0, radius * 14);
     const px = raw.pixel || atlasPoint(x, z);
 
+    if (BRIDGE_FLOOR_IDS.has(raw.surfaceId) && !fitsVisibleBridge(px.x, px.y, radius)) {
+      return { ...raw, walkable: false, blockedReason: 'wisdom-bridge-water' };
+    }
+
     const blocked = isInBlockedPatch(px.x, px.y, padPx);
     if (blocked) {
       return {
@@ -167,6 +200,9 @@ export function createAntigravityTerrain(base) {
     if (!raw.walkable && !raw.lockedLandmark) {
       const extra = findExtraWalkable(px.x, px.y, padPx);
       if (extra) {
+        if (extra.id === 'wisdom-waterfall-east-bridgehead' && !fitsVisibleBridge(px.x, px.y, radius)) {
+          return { ...raw, walkable: false, blockedReason: 'wisdom-bridge-water' };
+        }
         const h = Number.isFinite(extra.fixedHeight)
           ? extra.fixedHeight
           : (Number.isFinite(raw.height) ? raw.height : (base.heightAt(x, z) ?? 0));
@@ -196,6 +232,9 @@ export function createAntigravityTerrain(base) {
     const radius = Number.isFinite(opts.radius) ? opts.radius : 0.2;
     const startSample = sample(start.x, start.z, { ...opts, radius });
     if (!startSample.walkable) {
+      if (startSample.blockedReason === 'wisdom-bridge-water') {
+        return { ...startSample, x: start.x, z: start.z, blocked: true, slid: false, substeps: 0 };
+      }
       return base.solveMotion(start, delta, opts);
     }
 
@@ -207,7 +246,12 @@ export function createAntigravityTerrain(base) {
     // Fast path: if neither start nor destination touches our patched boxes, delegate directly to canonical solveMotion
     const pStart = startSample.pixel || atlasPoint(start.x, start.z);
     const pEnd = atlasPoint(start.x + delta.x, start.z + delta.z);
-    const touchesPatch = [...BLOCKED_POLYGONS, ...EXTRA_WALKABLE_POLYGONS].some(
+    const bridgeBounds = WISDOM_BRIDGE_SUPPORT.bounds;
+    const crossesBridge = Math.max(pStart.x, pEnd.x) >= bridgeBounds.minX - 40 &&
+      Math.min(pStart.x, pEnd.x) <= bridgeBounds.maxX + 40 &&
+      Math.max(pStart.y, pEnd.y) >= bridgeBounds.minY - 40 &&
+      Math.min(pStart.y, pEnd.y) <= bridgeBounds.maxY + 40;
+    const touchesPatch = crossesBridge || [...BLOCKED_POLYGONS, ...EXTRA_WALKABLE_POLYGONS].some(
       poly => pointNearRect(pStart.x, pStart.y, poly.bounds, 40) || pointNearRect(pEnd.x, pEnd.y, poly.bounds, 40),
     );
     if (!touchesPatch) {
@@ -283,6 +327,32 @@ export function createAntigravityTerrain(base) {
     return baseNear;
   }
 
+  function bridgePoint(point) {
+    if (!point || !Number.isFinite(point.x) || !Number.isFinite(point.z)) return point;
+    const current = sample(point.x, point.z, { radius: .2 });
+    if (current.blockedReason !== 'wisdom-bridge-water') return point;
+    const pixel = current.pixel || atlasPoint(point.x, point.z);
+    const center = base.pixelToWorld({ x: pixel.x, y: 2538 }, .95);
+    return sample(center.x, center.z, { radius: .2 }).walkable ? { ...point, ...center } : nearestWalkable(point, { radius: .2 });
+  }
+  // Re-register only obsolete water-side guide points; all route IDs,
+  // qualification and the original regional graph remain the same.
+  const routes = base.routes.map(route => {
+    const points = route.points.map(bridgePoint);
+    return points.some((point, index) => point !== route.points[index]) ? { ...route, points } : route;
+  });
+  function landmarkAccess(id) {
+    const access = base.landmarkAccess(id);
+    if (!access || !['aggregates_lake', 'senses_lake'].includes(id)) return access;
+    const fixed = { ...access };
+    for (const key of ['point', 'anchor', 'interaction', 'approach']) if (access[key]) fixed[key] = bridgePoint(access[key]);
+    return fixed;
+  }
+  const recover = method => (saved, opts = {}) => {
+    if (saved && sample(saved.x, saved.z, opts).blockedReason === 'wisdom-bridge-water') return bridgePoint(saved);
+    return base[method]?.(saved, opts) ?? null;
+  };
+
   // Eightfold Path Peninsula Dharma Chariot speed (matches CONTINUOUS_SEA_SPEED = 16.8, 2x walk speed)
   const CHARIOT_SPEED = 16.8;
   const chariotCache = new Map();
@@ -343,6 +413,11 @@ export function createAntigravityTerrain(base) {
   }
 
   return Object.assign(Object.create(base), {
+    routes,
+    paths: routes,
+    landmarkAccess,
+    recoverPaintedPosition: recover('recoverPaintedPosition'),
+    recoverRetiredBridgePosition: recover('recoverRetiredBridgePosition'),
     sample,
     isWalkable,
     solveMotion,

@@ -236,9 +236,38 @@
     {
       "scene": "body",
       "sourceLabel": "身識",
-      "x": 34.5,
-      "y": 20,
-      "reason": "Use the wall and window beside the grandmother’s head, keeping caption avoidance clear of her face and glasses."
+      "x": 21,
+      "y": 10.5,
+      "languages": {
+        "zh-Hant": {
+          "x": 21,
+          "y": 10.5
+        },
+        "zh-Hans": {
+          "x": 21,
+          "y": 10.5
+        },
+        "en": {
+          "x": 31,
+          "y": 14
+        },
+        "ja": {
+          "x": 29,
+          "y": 14
+        }
+      },
+      "integratedLandscapeCaption": {
+        "languages": [
+          "zh-Hant",
+          "zh-Hans"
+        ],
+        "minWidth": 720,
+        "minHeight": 521,
+        "x": 30.5,
+        "y": 14,
+        "appliesWhen": "Decoded wide artwork, landscape integrated reader, caption visible; disabled in Pure mode and original-image fallback."
+      },
+      "reason": "Place the consciousness term beside the forehead and brain with authored locale anchors and unchanged fonts; retain shared caption avoidance."
     },
     {
       "scene": "body",
@@ -260,6 +289,53 @@
       "x": 65,
       "y": 45.5,
       "reason": "Use the lower sleeve area, clear of the gray cat’s face and stroking fingers in the top-right panel."
+    },
+    {
+      "scene": "nose",
+      "sourceLabel": "鼻識",
+      "x": 23,
+      "y": 17,
+      "languages": {
+        "ja": {
+          "x": 14.8,
+          "y": 17
+        }
+      },
+      "reason": "Actual new nose forehead: same font and term; Japanese uses left side of the brain/forehead to clear eyes under longer captions."
+    },
+    {
+      "scene": "tongue",
+      "sourceLabel": "舌觸生受",
+      "x": 75,
+      "y": 44,
+      "reason": "Place the unchanged feeling term below the licking tongue in its own upper-right panel."
+    },
+    {
+      "scene": "tongue",
+      "sourceLabel": "舌觸生想",
+      "x": 37.1,
+      "y": 53.7,
+      "reason": "Use the actual blank header right of kitten ears and above the locally lowered thought strawberry; complete full-language phrase and font retained."
+    },
+    {
+      "scene": "mind",
+      "sourceLabel": "意識",
+      "x": 12,
+      "y": 17,
+      "languages": {
+        "ja": {
+          "x": 19.5,
+          "y": 17
+        }
+      },
+      "reason": "Keep the complete consciousness term on or beside its brain/forehead, clear of eyes during longer captions. English owns fixed .90 two-row leading at unchanged font/fullword."
+    },
+    {
+      "scene": "mind",
+      "sourceLabel": "意觸生想",
+      "x": 37.1,
+      "y": 53.7,
+      "reason": "Actual right portion of lower-left header: clear of main kitten ears and the locally corrected remembered friend head; complete words and native font retained."
     }
   ],
   "inscriptions": [
@@ -442,16 +518,16 @@
     {
       "scene": "mind",
       "id": "mind-best-friend",
-      "left": 35.32906629774305,
-      "top": 71.24074074074073,
-      "width": 11.853160264756948,
+      "left": 35.21538628472222,
+      "top": 73.7037037037037,
+      "width": 13.542209201388886,
       "panel": "bl",
       "kind": "sign",
       "safeBox": [
-        29.40217556423611,
-        69.19722222222222,
-        41.255335828993054,
-        73.28425925925927
+        28.44428168402778,
+        70.64814814814814,
+        41.986490885416664,
+        76.75925925925925
       ],
       "sizes": {
         "zh-Hant": 2,
@@ -459,21 +535,21 @@
         "en": 2,
         "ja": 1.7
       },
-      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+      "reason": "Actual imagegen-corrected banner-v4 yellow interior [959,763,1177,829]deliverypx, alpha-only front-panel correction. Preserves remembered face, all4language words and authored font sizes; sufficient real portrait room for existing fit padding and ruby."
     },
     {
       "scene": "mind",
       "id": "mind-why-separate",
-      "left": 90.56450737847221,
-      "top": 64.37962962962962,
-      "width": 11.172943793402771,
+      "left": 94.22960069444444,
+      "top": 62.638888888888886,
+      "width": 14.287651909722229,
       "panel": "br",
       "kind": "sign",
       "safeBox": [
-        84.97803548177083,
-        57.81018518518519,
-        96.1509792751736,
-        70.94907407407408
+        87.08577473958333,
+        55.37037037037037,
+        101.37342664930556,
+        69.9074074074074
       ],
       "sizes": {
         "zh-Hant": 2.1,
@@ -481,7 +557,7 @@
         "en": 1.55,
         "ja": 1.7
       },
-      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+      "reason": "Rebound to the actual selected mind-eye-style-v3.png yellow ribbon or cream question cloud after pixel-row measurement; preserve all words, ruby and authored font sizes. Ribbon avoids remembered friend chin; question is centered within its new cloud."
     },
     {
       "scene": "happy",

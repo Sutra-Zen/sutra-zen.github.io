@@ -1,0 +1,230 @@
+{
+  "schema": 1,
+  "bookId": "four-jhanas",
+  "date": "2026-12-12",
+  "result": "pass",
+  "scope": "Four physical signboards in each S06–S09 raised over lower crossed legs; all16 four-language inscriptions follow observed paper surfaces. Original131 pages, data, narration, quotes, timing, fonts and ordinary navigation/source groups retained.",
+  "finalSourceSHA256": {
+    "four-jhanas/book/book.js": "22ab0a8fbf6c6ac59e1673886763da349098b3774abf7a68123d8f2cb3d43f6c",
+    "four-jhanas/book/book.css": "5eb96caf41e3af49a64abe51fc4f93d0474158ba55801490ff9bcb6dfd617309",
+    "four-jhanas/book/i18n.js": "f747d9bd5c9f46aaaa22443009183d243c7d8ddf251947d40cfe13c35933a358",
+    "four-jhanas/book/art-layout.json": "9f7de28b8a2865f89c2f2bc3994b7b18ad8c5c18111b166f1c76c306a6efae93",
+    "four-jhanas/book/index.html": "be5673802f4e9c9d465636db97f97f8b82f59941d02ee23f4d8b5f9bba59ecb7",
+    "four-jhanas/book/raised-boards-artwork-20261212.json": "f62497bd4bb8effe5d8d1666377f38ca596330b67eb64bb68f4c4a3d108092bd",
+    "reader-wide-artwork.js": "9e47e8340163c4dd6bbf3262456694e56d34aac1d7e1600c50b37a4217b660c5",
+    "reader-editorial-titles.js": "cead1ea765110d8522c3a253ac948c17a6e7951e82c411f8cd7d2b6790af5015",
+    "reader-layout.js": "f985bff311cdd3a6cb789965ae8f35fd8ee540ab32dc49227397c5e39f51cacb",
+    "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+    "game_antigravity/reader.js": "da9b955ed335fbc5c6bb1fc3ec895f3fcd1999422c4595f8ad3816d895526151",
+    "game_antigravity/reader.css": "981fde3712df29805902eab7a31b88cf60b1c33cea0b0b1f31fd851e497b6a8b",
+    "game_antigravity/reader.html": "2c5e85f728b8fe30a12b609134b775d400d5f51ce6f58e3fe78b26adeca5240c",
+    "favicon.ico": "ee5f3ec4138cdf630922346ca16b8e96611e53ea80a9c81fd06775a02fc309bc",
+    "four-jhanas/book/images/wide/S06-lap-boards-v2.png": "d24711da907674dfbb1db14399bc335ddd0446f1cb85e8a44dddb635150dee4a",
+    "four-jhanas/book/images/wide/S07-lap-boards-v2.png": "544bb370fae86d1422fdcdcbe42d34a5cab6aab079cd94c2b96b2f107e043ddd",
+    "four-jhanas/book/images/wide/S08-lap-boards-v2.png": "dd52030dae22dabac4be87d37c2040b893a8bd456cb8adad91f670b9b8617ef1",
+    "four-jhanas/book/images/wide/S09-lap-boards-v2.png": "786b14ad71e154230aedfdb9829a86c1a9297e6f779acdfb59a83187a8256d1a"
+  },
+  "acceptance": {
+    "landscapeAffectedCueStates": 2496,
+    "uniqueProfileCases": 24,
+    "affectedIndices": [
+      19,
+      122
+    ],
+    "affectedScenes": {
+      "S06": 23,
+      "S07": 27,
+      "S08": 30,
+      "S09": 24
+    },
+    "profiles": {
+      "surfaces": [
+        "native",
+        "game_antigravity"
+      ],
+      "languages": [
+        "zh-Hant",
+        "zh-Hans",
+        "en",
+        "ja"
+      ],
+      "viewports": [
+        [
+          852,
+          393
+        ],
+        [
+          852,
+          320
+        ],
+        [
+          1180,
+          820
+        ]
+      ]
+    },
+    "assertions": [
+      "All131 original page count and exact current104 affected cue captions/quotes/full-source content/links/timing/paragraph metadata.",
+      "Decoded2612×1080 approved wide images, no missing physical inscription; observed paper contains all actual label glyph ink.",
+      "No label glyph ink contacts visible narration/source glyph ink or standard navigation/control bounds. This does not claim that translucent background rectangles never touch blank paper.",
+      "Ordinary previous/next stay fixed at side centers with filled paint and touch-action:manipulation.",
+      "All original active-panel states preserved, with derived wide clip polygons matching actual new unequal dividers.",
+      "Each scene retains stable artwork/frame geometry across all its cues in each language/profile.",
+      "Accepted landscape cases have zero captured unexpected console, page, HTTP or request errors."
+    ],
+    "composedCohorts": [
+      {
+        "report": "matrix-r1.json",
+        "acceptedCases": 19,
+        "states": 1976,
+        "selection": "Exclude allfour CNshort320 cases and the initial NativeHant393 case; retained passing profiles only. Original2496-state batch remains raw and reports fail."
+      },
+      {
+        "report": "matrix-r3-first-case.json",
+        "acceptedCases": 1,
+        "states": 104,
+        "selection": "Actual complete NativeHant393 repeat after root favicon200 asset; zero console/network errors, root icon SHA pinned."
+      },
+      {
+        "report": "matrix-r4-CN-short.json",
+        "acceptedCases": 4,
+        "states": 416,
+        "selection": "All affected CNshort320 cases rerun after short380-only label cleanup and shared accessibility helper change."
+      }
+    ],
+    "cohortEquivalence": {
+      "local": "r4-profile-equivalence.json proves only32 CNshort380 derived plans changed; all other layout, code, translations, text/fonts, images and label plans retained. Guard is landscape maxheight380 and language-specific. No claim that all2496 states reran on the final two-file JSON hash.",
+      "sharedHelper": {
+        "report": "/workspace/artifacts/aggregates-labels-tone-20261212/wide-only/opacity-accessibility-r1.json",
+        "sha256": "d073042e401cbf9cbbab242b5408124272912bab7d29ebddf18b138cbc03152f",
+        "scope": "Independent14book same-node art/frame/wide/available-label bounding boxes, fonts, translates and transforms unchanged under old visibility rule vs final opacity rule, while final exact image-alt accessibility is restored."
+      }
+    }
+  },
+  "additional": {
+    "normalPhoneTabletRepresentatives": {
+      "report": "representatives-r4.json",
+      "cases": 16,
+      "states": 64,
+      "allFourLanguages": true,
+      "sourceStable": true
+    },
+    "portraitRepresentatives": {
+      "report": "portrait-r2.json",
+      "cases": 16,
+      "states": 64,
+      "viewports": [
+        [
+          393,
+          852
+        ],
+        [
+          820,
+          1180
+        ]
+      ],
+      "scope": "Both surfaces/allfour languages/firstcue of four affected scenes; paper/source/control glyph checks and decoded wide art. Captured pageerrors zero. Earlier helper version is linked by independent geometry/ARIA equivalence.",
+      "sourceStable": true
+    },
+    "lifecycle": {
+      "report": "lifecycle-r2.json",
+      "cases": 8,
+      "stateObservations": 96,
+      "scope": "Allfour languages/both surfaces: hide/show subtitles or Pure; portrait/landscape return; unchanged S05 cleanup; existing S10 fit; S09 return; full-source link node remains connected, close then Next/Prev and three rapid touch taps.",
+      "sourceStable": true
+    },
+    "wideFaultRetry": {
+      "report": "fault-r2.json",
+      "cases": 2,
+      "states": 6,
+      "scope": "NativeEnglish/Japanese short: intentionalS07 wide503 clears own fit and inscriptions, actual Retry restores wide artwork+geometry without changing current quote. No original narrow image requests. Intentional failures are recorded separately.",
+      "sourceStable": true
+    },
+    "contentProtection": "static-protection.json: exact unchanged translation prefix, original book-data and panel-focus data, all authored font sizes/primary labels, unaffected scenes/teaching/source layout, and allfour previous approved wide JPEGs.",
+    "imageDelivery": "conversion-reproduction.json: allfour losslessPNG recipes reproduce deliverySHA byte-for-byte from preserved imagegen natives."
+  },
+  "retainedFailures": [
+    {
+      "report": "preflight-r1.json / preflight-r2.json",
+      "reason": "Exploratory old short380 multiline/side-aligned wrapper glyphs exceeded new paper or met reading ink; fixed through full primary labels at unchanged authored fonts."
+    },
+    {
+      "report": "matrix-r1.json",
+      "reason": "TwoAG CNshort cases have34 affected states with178 individual label/source glyph contacts. Those four CNshort cases were replaced by fresh416-state r4 acceptance, not relabeled. First NativeHant393 includes one uncorrelated generic404console; original message is not retrospectively attributed."
+    },
+    {
+      "report": "matrix-r2-first-case.json",
+      "reason": "URL-instrumented repeat identified independent browser favicon404 before root added favicon200. Original first generic404 remains unspecified; acceptance uses subsequent complete r3 repeat."
+    },
+    {
+      "report": "lifecycle-r1.json / lifecycle-r1-interruption.json",
+      "reason": "Private test assumed S05 starts15, actual originaldata starts13; run interrupted and corrected only in private r2 method. No product correction."
+    },
+    {
+      "report": "fault-r1.json",
+      "reason": "Private test hardcoded expected SVG geometry1536×864; actual S07 original is1672×941. Corrected private r2 compares actual original dimensions; no product correction."
+    }
+  ],
+  "reports": {
+    "matrix-r1.json": {
+      "path": "/workspace/artifacts/aggregates-labels-tone-20261212/jhana-boards/matrix-r1.json",
+      "sha256": "9b813a98a524b2ab8d882e03249283bd112e3a9cf0ad1c47c5c949d9c84aa613"
+    },
+    "matrix-r3-first-case.json": {
+      "path": "/workspace/artifacts/aggregates-labels-tone-20261212/jhana-boards/matrix-r3-first-case.json",
+      "sha256": "77ce8fa3acbc467c889ada818c0c51d243ae560f6fd67fcfc55df93b1059982f"
+    },
+    "matrix-r4-CN-short.json": {
+      "path": "/workspace/artifacts/aggregates-labels-tone-20261212/jhana-boards/matrix-r4-CN-short.json",
+      "sha256": "0d46970202cf90c510587fc8181faaaa5ac71ea9fefc933d4ee05865a3c383f5"
+    },
+    "representatives-r4.json": {
+      "path": "/workspace/artifacts/aggregates-labels-tone-20261212/jhana-boards/representatives-r4.json",
+      "sha256": "a644887223a9595948589f81d8269f4c6a29a6502a8a925810d1a5c0f8b4f554"
+    },
+    "portrait-r2.json": {
+      "path": "/workspace/artifacts/aggregates-labels-tone-20261212/jhana-boards/portrait-r2.json",
+      "sha256": "60fd8c41821683e75f3ffa583c8beb811ae2434f654f0221074c0c976332aec0"
+    },
+    "lifecycle-r2.json": {
+      "path": "/workspace/artifacts/aggregates-labels-tone-20261212/jhana-boards/lifecycle-r2.json",
+      "sha256": "d93e6d77acb3121ed9c2a6be4ce5f7b5592f29ccba7d0fbf2744d910f81653f4"
+    },
+    "fault-r2.json": {
+      "path": "/workspace/artifacts/aggregates-labels-tone-20261212/jhana-boards/fault-r2.json",
+      "sha256": "e507f103a4139c4f9b73e520aa543981f2a88ad2a2014d73672badf575896813"
+    },
+    "static-protection.json": {
+      "path": "/workspace/artifacts/aggregates-labels-tone-20261212/jhana-boards/static-protection.json",
+      "sha256": "211e272090c3f38d7bbb20a7f7ba2505535018652c1bd648209a94f2bd2b3712"
+    },
+    "r4-profile-equivalence.json": {
+      "path": "/workspace/artifacts/aggregates-labels-tone-20261212/jhana-boards/r4-profile-equivalence.json",
+      "sha256": "c15029eb5bf1bce1af4d172209a81fb7217769b16cc4f80241e66a1ddb032251"
+    },
+    "conversion-reproduction.json": {
+      "path": "/workspace/artifacts/aggregates-labels-tone-20261212/jhana-boards/conversion-reproduction.json",
+      "sha256": "15f6768956e7c7ece2c0872ccdc71f26569013afc57ed9e8bb42bb6bbe1be8ba"
+    },
+    "photos-r4.json": {
+      "path": "/workspace/artifacts/aggregates-labels-tone-20261212/jhana-boards/photos-r4.json",
+      "sha256": "1f1c6e261d40634adfdd0e203ee3e8031f99974869cb8c380ca7063068b2fa9c"
+    }
+  },
+  "visualInspection": {
+    "performed": true,
+    "scope": "Allfour new native images plus AG English phone four-scene screenshots, Native Japanese short samples, and final AG/NativeTraditionalChinese shortDN2 focused fourth-panel screenshots. Raised boards may occlude lower crossed legs only; faces, joined hands and upper metaphors remain visible. S08 roots lifted only enough to remain above its board.",
+    "finalPhotos": [
+      "final-AG-Hant-320-S06-DN2.jpg",
+      "final-native-Hant-320-S06-DN2.jpg"
+    ],
+    "nativeShortDisclosure": "Some Japanese320 profiles need a smaller stable wholeplate because actual maximum scene narration is94–116.6px plus the unchanged three-body-line source. Ordinary AG/iPad geometry stays maximal; no runtime text font shrinking."
+  },
+  "privateEvidenceRoot": "/workspace/artifacts/aggregates-labels-tone-20261212/jhana-boards",
+  "publication": "Not performed by this subagent; parent owns final review/release.",
+  "limitations": [
+    "104 affected cues were fully checked across listed landscape profiles; remaining27 unchanged pages have boundary/lifecycle checks rather than a new complete131-page claim.",
+    "Upper actor/metaphor guard observations were retained from parent artwork and visually compared, not wholly redigitized. Paper surfaces, actual dividers and adjusted S08 root network were measured anew.",
+    "Chromium mobile/DPR/viewport simulation is not physical iPhone/iPad Safari or installed-app testing."
+  ]
+}

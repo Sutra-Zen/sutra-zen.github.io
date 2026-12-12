@@ -127,7 +127,7 @@ function showPage(index) {
   }
   $('#art-frame').hidden = !item.image;
   if (item.image) {
-    if ($('#art').getAttribute('src') !== item.image) $('#art').src = item.image;
+    window.SutraZenWideArtwork.useGeometry($('#art'), item.image, item.dimensions);
     $('#art').alt=i18n.getArtworkDescription(item.scene,activeLang,plan.alt);
     $('#art-frame').style.setProperty('--art-ratio', item.dimensions.join(' / '));
     $('#art-frame').style.setProperty('--art-ratio-number', String(item.dimensions[0] / item.dimensions[1]));
@@ -156,7 +156,7 @@ function showPage(index) {
   $('.scene').scrollTop = 0;
   if (window.scrollY) window.scrollTo(0, 0);
   const next = pages.slice(index + 1).find(p => p.image && p.image !== item.image);
-  if(next){new Image().src=next.image;const wide=i18n?.getWideSrc(next.image);if(wide)new Image().src=wide;}
+  if(next){const wide=i18n?.getWideSrc(next.image);if(wide)new Image().src=wide;}
   layoutArtwork();
   queueArtworkGeometry();queueDocumentControlSpace();syncSharedUIText();
 }
@@ -326,6 +326,7 @@ async function revealWideArt(){
 }
 function syncWideArtForCurrentImage(image){
   currentWideImage=image||'';const source=image&&i18n?i18n.getWideSrc(image):'';
+  window.SutraZenWideArtwork.expect(wideArt,source,{scene:scenePanel,lang:activeLang,retry:()=>syncWideArtForCurrentImage(currentWideImage)});
   wideArt.dataset.wideScale=String(i18n?.getWideScale(image)||1);currentWideKey=source;wideRequest+=1;
   if(!source){clearWideArt();return;}
   if(wideArt.getAttribute('src')!==source){clearWideArt();wideArt.src=source;}
@@ -429,8 +430,8 @@ function syncSummaryReadingCard(){
 new MutationObserver(()=>{queueDocumentControlSpace();}).observe(scenePanel,{childList:true,subtree:true,attributes:true,attributeFilter:['class','hidden']});
 try{if(window.parent!==window){const caption=window.parent.document.getElementById('ag-caption-content');if(caption){const observer=new MutationObserver(()=>queueDocumentControlSpace());observer.observe(caption,{childList:true,subtree:true,attributes:true,attributeFilter:['style','class','hidden']});parentControlObservers.push(observer);}}}catch{}
 window.addEventListener('pagehide',restoreOwnedCaptionViewport);
-// Keep S19 narration in its existing full-size scroll host only when its
-// visible lines would cover the sleeping monster; clear iPad cues stay natural.
+// Keep S19 narration beside the sleeping monster when needed, allowing every
+// line of the current cue to remain visible at the original font size.
 const s19CaptionStyles=new Map();let s19CaptionElement=null,s19CaptionHadStyle=false,s19CaptionMode='',s19ObservedCue='',s19CaptionCue='',s19CaptionScroll=0,s19CaptionLaneKey='',s19CaptionTabindex=null;
 function s19CaptionKeydown(event){if(event.currentTarget===s19CaptionElement&&['PageUp','PageDown'].includes(event.key))event.stopPropagation();}
 function restoreS19CaptionViewport(){
@@ -457,7 +458,7 @@ function syncS19HindranceCaptionLane(parentDocument,host){
   const firstTop=Math.min(...pieces.map(r=>r.top)),touches=pieces.some(r=>r.top>firstTop+line*.5&&Math.min(r.right,sleepy.right)>Math.max(r.left,sleepy.left)&&Math.min(r.bottom,sleepy.bottom)>Math.max(r.top,sleepy.top));if(!touches){restoreS19CaptionViewport();return;}
  }
  ownS19CaptionViewport(host,'hindrance-quiet-upper-lane');s19CaptionLaneKey=laneKey;
- const values={'position':'fixed','left':left.toFixed(3)+'px','right':'auto','top':top.toFixed(3)+'px','width':(right-left).toFixed(3)+'px','margin':'0px','max-height':height.toFixed(3)+'px','overflow-y':'auto','overscroll-behavior':'contain'};for(const[name,value]of Object.entries(values))if(host.style.getPropertyValue(name)!==value)host.style.setProperty(name,value);
+ const values={'position':'fixed','left':left.toFixed(3)+'px','right':'auto','top':top.toFixed(3)+'px','width':(right-left).toFixed(3)+'px','margin':'0px','max-height':'none','overflow-y':'auto','overscroll-behavior':'contain'};for(const[name,value]of Object.entries(values))if(host.style.getPropertyValue(name)!==value)host.style.setProperty(name,value);
 }
 function syncS19CaptionViewport(){
  let parentDocument;try{if(parent===window){restoreS19CaptionViewport();return;}parentDocument=parent.document;}catch{restoreS19CaptionViewport();return;}

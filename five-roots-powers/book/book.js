@@ -91,7 +91,7 @@ function showPage(index) {
   }
   $('#art-frame').hidden = !item.image;
   if (item.image) {
-    if ($('#art').getAttribute('src') !== item.image) $('#art').src = item.image;
+    window.SutraZenWideArtwork.useGeometry($('#art'), item.image, item.dimensions);
     $('#art').alt=i18n.getArtworkDescription(item.scene,activeLang,plan.alt);
     $('#art-frame').style.setProperty('--art-ratio', item.dimensions.join(' / '));
     $('#art-frame').style.setProperty('--art-ratio-number', String(item.dimensions[0] / item.dimensions[1]));
@@ -117,7 +117,7 @@ function showPage(index) {
   $('.scene').scrollTop = 0;
   if (window.scrollY) window.scrollTo(0, 0);
   const next = pages.slice(index + 1).find(p => p.image && p.image !== item.image);
-  if(next){new Image().src=next.image;const wide=i18n.getWideSrc(next.image);if(wide)new Image().src=wide;}
+  if(next){const wide=i18n.getWideSrc(next.image);if(wide)new Image().src=wide;}
   layoutArtwork();
   queueArtworkGeometry();queueDocumentControlSpace();syncSharedUIText();scheduleBookLayout();
 }
@@ -211,7 +211,7 @@ async function revealWideArt(){
  wideArt.hidden=false;scenePanel.classList.add('has-wide-art');document.body.classList.add('ag-has-wide-art');renderSceneArtLabels(true);scheduleBookLayout();
 }
 function syncWideArtForCurrentImage(image){
- currentWideImage=image||'';currentWideKey=image?i18n.getWideSrc(image):'';wideRequest++;wideArt.dataset.wideScale=String(i18n.getWideScale(image));
+ currentWideImage=image||'';currentWideKey=image?i18n.getWideSrc(image):'';wideRequest++;window.SutraZenWideArtwork.expect(wideArt,currentWideKey,{scene:scenePanel,lang:activeLang,retry:()=>syncWideArtForCurrentImage(currentWideImage)});wideArt.dataset.wideScale=String(i18n.getWideScale(image));
  if(!currentWideKey){clearWideArt();return;}
  if(wideArt.getAttribute('src')!==currentWideKey){clearWideArt();wideArt.src=currentWideKey;}else if(wideArt.complete&&wideArt.naturalWidth>0)revealWideArt();else clearWideArt();
 }
@@ -225,7 +225,7 @@ document.fonts.ready.then(()=>{fontRevision++;scheduleBookLayout();});document.f
 window.addEventListener('pagehide',()=>{wideLifecycleHidden=true;wideRequest++;clearWideArt();restoreSummaryReadingCard();disconnectParentControls();});
 window.addEventListener('pageshow',()=>{wideLifecycleHidden=false;syncWideArtForCurrentImage(pages[current]?.image);watchParentControls();scheduleBookLayout();});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){restoreOwnedTeachingFrame();restorePortraitClearance();restoreSummaryReadingCard();}else{revealWideArt();scheduleBookLayout();}});
-fetch('art-layout.json?v=five-roots-powers-wide-1').then(response=>{if(!response.ok)throw Error('Art layout '+response.status);return response.json();}).then(value=>{if(value.schema!==1||value.coordinateBasis!=='wide-percent')throw Error('Invalid artwork layout');artLayout=value;window.FIVE_ROOTS_POWERS_ART_LAYOUT=value;layoutReady=true;layoutRevision++;labelSignature='';revealWideArt();scheduleBookLayout();}).catch(error=>{document.documentElement.dataset.bookArtLayoutError=String(error);layoutReady=false;clearWideArt();});
+fetch('art-layout.json?v=reader-corrections-20261212-1').then(response=>{if(!response.ok)throw Error('Art layout '+response.status);return response.json();}).then(value=>{if(value.schema!==1||value.coordinateBasis!=='wide-percent')throw Error('Invalid artwork layout');artLayout=value;window.FIVE_ROOTS_POWERS_ART_LAYOUT=value;layoutReady=true;layoutRevision++;labelSignature='';revealWideArt();scheduleBookLayout();}).catch(error=>{document.documentElement.dataset.bookArtLayoutError=String(error);layoutReady=false;clearWideArt();});
 // Save and restore only the declarations this book owns, including priorities.
 function styleRecord(element,names){const expanded=names.flatMap(name=>name==='border-radius'?['border-top-left-radius','border-top-right-radius','border-bottom-right-radius','border-bottom-left-radius']:name);return{hadStyle:element.hasAttribute('style'),values:new Map(expanded.map(name=>[name,{value:element.style.getPropertyValue(name),priority:element.style.getPropertyPriority(name)}]))};}
 function restoreStyleRecord(element,saved){for(const[name,value]of saved.values){if(value.value)element.style.setProperty(name,value.value,value.priority);else element.style.removeProperty(name);}if(!saved.hadStyle&&!element.style.length)element.removeAttribute('style');}

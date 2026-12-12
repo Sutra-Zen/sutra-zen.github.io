@@ -47,12 +47,46 @@ window.FIVE_AGGREGATES_I18N = (() => {
   function getWideSrc(imageName) {
     if (!WIDE_IMAGES.has(imageName)) return '';
     if (imageName === 'a05.webp') return 'images/wide/a05-v2.jpg?v=aggregates-seam-2';
+    if (imageName === 'a10.webp') return 'images/wide/a10-tone-v2.png?v=aggregates-labels-tone-1';
     return 'images/wide/' + imageName.replace(/\.webp$/i, '.jpg');
   }
 
   // Keep original "ICE CREAM" wooden signboard in a02 untouched across all languages (author decision).
-  function getSceneArtLabels() {
-    return [];
+  // Positions use the original central 3:2 frame, so the terms stay beside
+  // their story objects on iPad as well as the panoramic phone view.
+  const AGGREGATE_LABELS = {
+    a11: { term: 'form', left: 86, top: 48 },
+    a05: { term: 'form', left: 11, top: 44 },
+    a02: { term: 'form', left: 10, top: 55 },
+    a01: { term: 'feeling', left: 85, top: 34 },
+    a12: { term: 'perception', left: 88, top: 44, enLeft: 91, enSize: 3.2 },
+    a04: { term: 'choices', left: 82, top: 27, size: 5, enSize: 2.6 },
+    a13: { term: 'consciousness', left: 48, top: 29, enSize: 2 },
+  };
+  const AGGREGATE_TERMS = {
+    'zh-Hant': { form: '色', feeling: '受', perception: '想', choices: '行', consciousness: '識' },
+    'zh-Hans': { form: '色', feeling: '受', perception: '想', choices: '行', consciousness: '识' },
+    en: { form: 'Form', feeling: 'Feeling', perception: 'Perception', choices: 'Choices', consciousness: 'Consciousness' },
+    ja: {
+      form: '<ruby>色<rt>しき</rt></ruby>',
+      feeling: '<ruby>受<rt>じゅ</rt></ruby>',
+      perception: '<ruby>想<rt>そう</rt></ruby>',
+      choices: '<ruby>行<rt>ぎょう</rt></ruby>',
+      consciousness: '<ruby>識<rt>しき</rt></ruby>',
+    },
+  };
+  function getSceneArtLabels(sceneKey, lang) {
+    const label = AGGREGATE_LABELS[sceneKey];
+    if (!label) return [];
+    const l = normalizeLang(lang);
+    return [{
+      kind: 'aggregate',
+      term: label.term,
+      left: l === 'en' ? (label.enLeft || label.left) : label.left,
+      top: label.top,
+      size: l === 'en' ? (label.enSize || 4) : (label.size || 6),
+      html: AGGREGATE_TERMS[l][label.term],
+    }];
   }
 
   const UI = {

@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="zh-Hant-TW">
 <head>
+<script src="../../reader-wide-artwork.js?v=wide-only-20261212-1"></script>
+<script src="../../reader-editorial-titles.js?v=reader-corrections20261212-1"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>五陰篇｜SutraZen 翻頁繪本</title>
@@ -380,7 +382,7 @@ button, select { font: inherit; }
   height: 100%;
   background: rgb(5 12 20 / 76%);
 }
-/* Center-locked 3:2 in-artwork labels (a02 ice cream cart signboard) */
+/* Center-locked 3:2 teaching terms; revealed only after wide-art decode. */
 #art-scene-labels {
   position: absolute;
   inset: 0;
@@ -395,6 +397,28 @@ button, select { font: inherit; }
   line-height: 1.06;
   white-space: nowrap;
 }
+.scene-art-label--aggregate {
+  color: #25180c;
+  font-family: "Noto Sans TC", "PingFang TC", "Yu Gothic", sans-serif;
+  font-weight: 800;
+  text-shadow: 0 0 .12em rgb(255 239 198 / 70%);
+}
+.scene-art-label--aggregate rt { font-size: .4em; font-weight: 500; }
+/* Prop numerals stay rigidly attached to the full wide plate, including its
+   left wing. They are illustration details, not movable teaching labels. */
+#art-prop-labels {
+  display: none;
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 161.2345679%;
+  height: 100%;
+  max-width: none;
+  transform: translateX(-50%);
+  pointer-events: none;
+  user-select: none;
+}
+.scene.has-wide-art #art-frame[data-scene="a13"] #art-prop-labels { display: block; }
 .scene-art-label--sign {
   font-family: "Noto Sans TC", "PingFang TC", "Hiragino Maru Gothic ProN", "Yu Gothic", "Trebuchet MS", sans-serif;
   font-weight: 800;
@@ -448,7 +472,7 @@ html[lang="en"] .heart-scene #verse {
 </style><link rel="stylesheet" href="../../picture-panel-focus.css">
 <script src="../../picture-panel-focus.js"></script>
 <script src="panel-focus-data.js"></script>
-<script src="i18n.js?v=fa-targeted-corrections-2"></script>
+<script src="i18n.js?v=reader-corrections-20261212-1"></script>
 <link rel="stylesheet" href="../../reader-controls.css?v=compact-scripture-1">
 <script src="../../reader-restart.js?v=20261115" defer></script>
 <script src="../../reader-layout.js?v=music-settings-1" data-art-ratio="1.5" defer></script>
@@ -470,6 +494,14 @@ html[lang="en"] .heart-scene #verse {
       <div id="art-frame">
         <img id="art" alt="" width="1536" height="1024" draggable="false">
         <div id="art-scene-labels" aria-hidden="true" hidden></div>
+        <svg id="art-prop-labels" viewBox="0 0 2612 1080" aria-hidden="true" focusable="false">
+          <g font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#704716" text-anchor="end">
+            <path d="M365 575 H392 L387 643 H365 Z" fill="#e5bd78"/>
+            <text data-cup-mark="10" x="389" y="594">10</text>
+            <text data-cup-mark="5" x="386" y="616">5</text>
+            <text data-cup-mark="0" x="383" y="638">0</text>
+          </g>
+        </svg>
         <div id="art-summary" tabindex="0" role="region" aria-label="星空總結" hidden></div>
       </div>
       <div class="scripture band">
@@ -999,6 +1031,10 @@ function renderSceneArtLabels(sceneKey, visible) {
   const nodes = items.map(item => {
     const el = document.createElement('span');
     el.className = `scene-art-label scene-art-label--${item.kind}`;
+    if (item.kind === 'aggregate') {
+      el.id = 'art-label';
+      el.dataset.aggregate = item.term;
+    }
     el.style.left = `${item.left}%`;
     el.style.top = `${item.top}%`;
     el.style.fontSize = `${item.size}cqw`;
@@ -1028,6 +1064,7 @@ function syncWideArtForCurrentImage(imgName) {
   if (!wideArt || !i18n) return;
   const hasArt = !artFrame.hidden && Boolean(imgName);
   const wideSrc = hasArt ? i18n.getWideSrc(imgName) : '';
+  window.SutraZenWideArtwork.expect(wideArt,wideSrc,{scene:scenePanel,lang:activeLang,retry:()=>syncWideArtForCurrentImage(localizedScenes[pages[current].sceneIndex].image||'')});
   const sceneKey = imgName ? imgName.split('.')[0] : '';
   currentWideSceneKey = sceneKey;
   wideRequest += 1;
@@ -1223,7 +1260,7 @@ function showPage(index) {
   if (scene.image) {
     const image = previewImages[scene.image];
     art.alt = scene.alt;
-    if (art.getAttribute('src') !== image) art.src = image;
+    window.SutraZenWideArtwork.useGeometry(art, image, [1536, 1024]);
   }
   syncWideArtForCurrentImage(scene.image || '');
   page.classList.toggle('text-scene', !scene.image);
@@ -1280,7 +1317,7 @@ function showPage(index) {
   const upcoming = localizedScenes[entry.sceneIndex + 1]?.image;
   if (upcoming && !warmed.has(upcoming)) {
     warmed.add(upcoming);
-    new Image().src = previewImages[upcoming];
+
     const upWide = i18n?.getWideSrc?.(upcoming);
     if (upWide) new Image().src = upWide;
   }

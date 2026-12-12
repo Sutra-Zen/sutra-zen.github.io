@@ -42,7 +42,7 @@ function showPage(index) {
   page.classList.toggle('afterword-scene', Boolean(item.afterword));
   artFrame.hidden = !item.image;
   if (item.image) {
-    if (art.getAttribute('src') !== item.image) art.src = item.image;
+    window.SutraZenWideArtwork.useGeometry(art, item.image, item.dimensions);
     art.alt=i18n.getArtworkDescription(item.scene,activeLang,artworkDescriptions[item.scene]);
     artFrame.style.setProperty('--art-ratio', item.dimensions.join(' / '));
     artFrame.style.setProperty('--art-ratio-number', String(item.dimensions[0] / item.dimensions[1]));
@@ -67,7 +67,7 @@ function showPage(index) {
   $('.scene').scrollTop = 0;
   if (window.scrollY) window.scrollTo(0, 0);
   const upcoming = pages.slice(index + 1).find(p => p.image && p.image !== item.image);
-  if(upcoming){new Image().src=upcoming.image;const wide=i18n?.getWideSrc(upcoming.image);if(wide)new Image().src=wide;}
+  if(upcoming){const wide=i18n?.getWideSrc(upcoming.image);if(wide)new Image().src=wide;}
   layoutArtwork();
   queueArtworkGeometry();queueDocumentControlSpace();syncSharedUIText();
 }
@@ -251,6 +251,7 @@ async function revealWideArt(){
 }
 function syncWideArtForCurrentImage(image){
   currentWideImage=image||'';const source=image&&i18n?i18n.getWideSrc(image):'';
+  window.SutraZenWideArtwork.expect(wideArt,source,{scene:scenePanel,lang:activeLang,retry:()=>syncWideArtForCurrentImage(currentWideImage)});
   wideArt.dataset.wideScale=String(i18n?.getWideScale(image)||1);currentWideKey=source;wideRequest+=1;
   if(!source){clearWideArt();return;}
   if(wideArt.getAttribute('src')!==source){clearWideArt();wideArt.src=source;}

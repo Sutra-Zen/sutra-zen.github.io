@@ -377,7 +377,7 @@ html body.ag-inner-text-page .page.text-summary-scene .scene[data-summary-readin
    Keep its frame/HTML labels above the later decoded background plate. */
 .scene.has-wide-art #image-stage { z-index:1 !important; }
 
-/* Only the two full teaching diagrams use this coherent plate containment.
+/* The two diagrams and short native Japanese hindrances use coherent containment.
    The standard narration/scripture bands and ordinary navigation stay fixed. */
 @media (orientation:landscape) {
  html body.ag-inner-illustrated[data-reader-fixed-navigation="true"] .page:is([data-scene="S11"],[data-scene="S12"]) .scene[data-book-diagram-fit] #art-frame {
@@ -390,7 +390,7 @@ html body.ag-inner-text-page .page.text-summary-scene .scene[data-summary-readin
   width:var(--book-diagram-wide-width) !important;
   height:var(--book-diagram-height) !important;
  }
- html body.reader-unified-controls:not(.ag-inner-illustrated)[data-reader-fixed-navigation="true"] .page.reader-stable-artwork:is([data-scene="S11"],[data-scene="S12"]) .scene[data-book-diagram-fit] #art-frame {
+ html body.reader-unified-controls:not(.ag-inner-illustrated)[data-reader-fixed-navigation="true"] .page.reader-stable-artwork:is([data-scene="S03"],[data-scene="S11"],[data-scene="S12"]) .scene[data-book-diagram-fit] #art-frame {
   top:var(--book-diagram-center-y) !important;
   width:var(--book-diagram-core-width) !important;
   height:var(--book-diagram-height) !important;

@@ -1,0 +1,420 @@
+{
+  "schema": "reader-corrections-20261212-1",
+  "status": "local-acceptance-complete",
+  "createdAt": "2026-12-12T11:46:57.417811+00:00",
+  "baseline": "65dc7109ac0473cdc20c10a0dac3d20d1a6775f1",
+  "branch": "fix/aggregates-labels-wide-tone",
+  "groups": [
+    {
+      "id": "aggregate-terms-tone-cup",
+      "scope": "13 initial cases465 states; R2 replaces96 shared states and adds8 native EN. Counts are not a569-unique-state claim.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/qa/RESULT.json",
+        "SHA256": "b5c0180bf42b1ff4ac2278fde86c5617288e1347acab94309962cc2a94e12af1"
+      }
+    },
+    {
+      "id": "six-body-forehead",
+      "scope": "48 representative states plus navigation/lifecycle. Later art revisions have their own acceptance.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/six-senses/body-position-receipt.json",
+        "SHA256": "5aaaf07cf0d4ca335ee759877dadd2dd6c34530e30b881958e44bf029c0f5c5e"
+      }
+    },
+    {
+      "id": "six-nose-tongue-mind",
+      "scope": "Final actual selected artwork and four-language ink/panel/subject checks; see exact final receipt.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/six-art/qa/held-handoff.json",
+        "SHA256": "590a9bca2bfb4dc94a6a8b0d647556d620c99847914c5f3800e4bec648fe17c7"
+      }
+    },
+    {
+      "id": "eightfold-headings",
+      "scope": "110 authored cues and four-language source content retained; only redundant editorial suffixes removed.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/eightfold/validation-summary.json",
+        "SHA256": "29b31828ad26edfc2c041ffc8e067ed7f29eccbeed216d8858ae90c965b0b354"
+      }
+    },
+    {
+      "id": "purities-art",
+      "scope": "64 actual four-language phone/iPad selected-scene states; final selected cohort3.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/final-art-handoff.json",
+        "SHA256": "cd54dd1aad935ec001db2c023029be7589dea5daa13e043888e02f47adc18754"
+      }
+    },
+    {
+      "id": "mindfulness-props",
+      "scope": "64 native/AG combinations;256 affected cues and32 actual Next/Prev scene restoration pairs.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/mindfulness-remote/runtime-acceptance.json",
+        "SHA256": "3af99eb3955f5cdc40b1cae082e0557ed5055059a0d1602a80527bcd1de92c87"
+      }
+    },
+    {
+      "id": "hindrance-captions-labels",
+      "scope": "Mindfulness/Anapana captions and Seven labels: exact bounded cases and lifecycle; representative-only checks for Right Effort/Four Jhanas.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/hindrances/hindrances-receipt.json",
+        "SHA256": "378e662f78478b776ec629ead0435a8ca218f680aa0a908ae573466ab3cc70a7"
+      }
+    },
+    {
+      "id": "right-effort-pose",
+      "scope": "10 bounded cases100 observations for new S03 upper-left artwork.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/right-effort-art/qa/RESULT.json",
+        "SHA256": "8d924d7c873c1d5be6e5f5cda97aa7924466351ac6151ef43a6e916fce7f6e1d"
+      }
+    },
+    {
+      "id": "jhana-raised-boards",
+      "scope": "104 affected cues×four languages×native/AG×three landscape sizes:2496 composed accepted observations. Replaced CNshort416 only; ordinary64/portrait64/lifecycle/fault checks separate.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/jhana-boards/final-receipt.json",
+        "SHA256": "a6af0ef0edfabcac6304bd00c7cfbc06903527404bc73b404a5adee50d64be5c"
+      }
+    },
+    {
+      "id": "roots-river",
+      "scope": "64 selected scene states, preserved original wording/fonts/landmarks. Old helper accessibility and late query addressed by explicit equivalences.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/roots-river/qa/held-handoff.json",
+        "SHA256": "0dd5db98b8376c8b388a75f7438530691688753881cbebba2f565933d20a1f2f"
+      }
+    },
+    {
+      "id": "roots-manifest-cache",
+      "scope": "Exact reverse reconstruction proves the only late Roots renderer change is a new art-layout JSON query.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/roots-river/manifest-cache-equivalence.json",
+        "SHA256": "e241879ddb6c049edd1eee51699fc451f7cfe31ed2861498b5c0e2a9ea0fb301"
+      }
+    },
+    {
+      "id": "all14-editorial-headings",
+      "scope": "112 native/AG×four-language cases;8 additional lifecycle cases. Only first/final editorial presentation tested.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/editorial-titles/editorial-titles-receipt.json",
+        "SHA256": "92ee2bdee91232c8e6d38f247a34dfbe2501d8847f4070b7849cea259cf40993"
+      }
+    },
+    {
+      "id": "all14-wide-decoding",
+      "scope": "Final46 exact cases204 observations including slow images/rapid flips/retry/resource exceptions; old failures retained.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/wide-only/accepted-result.json",
+        "SHA256": "aa673842a106ef19d2f077f15498b5c874c0877abb03524a6a6edde95439416c"
+      }
+    },
+    {
+      "id": "all14-accessible-geometry",
+      "scope": "Same-element final opacity vs historical visibility comparison restores original img description with exact geometry/label equivalence in all14.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/wide-only/opacity-accessibility-r1.json",
+        "SHA256": "d073042e401cbf9cbbab242b5408124272912bab7d29ebddf18b138cbc03152f"
+      }
+    },
+    {
+      "id": "seven-last-scene-layout",
+      "scope": "16 cases144 observations verifying unconditional layout plus new manifest query, all six S12 cues and afterword/Prev/Next.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/wide-only/seven-late-r1/report.json",
+        "SHA256": "1f3b9aa357533023b87ecb46596d3046216ba61e14048abc6fd12ba95dda4fdc"
+      }
+    },
+    {
+      "id": "dialogue-place-names",
+      "scope": "19 selected UI cases:16 canonical components+2 actual world cases from R2 and exact snow/free-map case from R1. Late cosmetic overview integration reverse-reconstructed.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/dialogue-places/dialogue-ui-accepted.json",
+        "SHA256": "85e0affd94bd7a5bdc41ab093c2c7934480e443ba92f597b6804b07008ad8980"
+      }
+    },
+    {
+      "id": "boat-bridge",
+      "scope": "Original scene patch plus38 CPU checks/trusted bridge movement and negative water tests; late cosmetic overview hook recorded separately.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/map-boat-bridge/validation-summary.json",
+        "SHA256": "77353698032ae59c3a035bd68e5633267ac4588182afec80fd72c70bb5f1138a"
+      }
+    },
+    {
+      "id": "parchment-overview",
+      "scope": "Five integrated viewports;70 destination selections, four actual read/return cases, original33 pins/coordinates, movement/player sync and navigation.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/scroll-overview/integrated-validation.json",
+        "SHA256": "b5da87f7e1e3b3b8689e8397f360f6629a7819bae5e5f45d607ae015f9ddfc21"
+      }
+    },
+    {
+      "id": "source-protection",
+      "scope": "All existing tracked image assets retained; source words/steps/core schemas/Google verification protected. Exact scope and exceptions in audit.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/protection-audit.json",
+        "SHA256": "01e8e21740bc272eb694cf461906c2eaf62e69a16d3946eac2f609bd4169d005"
+      }
+    },
+    {
+      "id": "integration-review",
+      "scope": "Two material findings fixed: Seven dangling preload condition and old JSON manifest cache queries. No additional material findings in reviewed scope.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/final-code-review.md",
+        "SHA256": "9554c7f2915830488d273bcab3409e3500d098e3591da4dc8deed2b431165eb9"
+      }
+    },
+    {
+      "id": "root-visual-review",
+      "scope": "Root actually viewed25 bound selected images; extra art/crop reviews are separate. Not25 additional runtime cases.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/root-visual-review.json",
+        "SHA256": "e98a662189a89d083acab37afe35777ec0067c995cbc3c691a2ad9747a850acc"
+      }
+    },
+    {
+      "id": "final-static-checks",
+      "scope": "33 JavaScript files,3 inline executable scripts and21 JSON files validated; SEO15 pages/dialogue builder/Google SHA and diff checks separate.",
+      "evidence": {
+        "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/final-static-checks.json",
+        "SHA256": "f14cc4cbf021e50d5839272ff4bf4e8ff7c086f19379b2a667d712e289082f5a"
+      }
+    }
+  ],
+  "productFiles": [
+    "anapana/book/book.js",
+    "anapana/book/index.html",
+    "eightfold-path/book/book-data.js",
+    "eightfold-path/book/book.js",
+    "eightfold-path/book/i18n.js",
+    "eightfold-path/book/index.html",
+    "favicon.ico",
+    "five-aggregates/book/i18n.js",
+    "five-aggregates/book/images/wide/a10-tone-v2.png",
+    "five-aggregates/book/index.html",
+    "five-aggregates/book/label-tone-corrections.json",
+    "five-roots-powers/book/art-layout.json",
+    "five-roots-powers/book/book.js",
+    "five-roots-powers/book/i18n.js",
+    "five-roots-powers/book/images/wide/S01-river-v2.png",
+    "five-roots-powers/book/images/wide/S09-river-v2.png",
+    "five-roots-powers/book/index.html",
+    "five-roots-powers/book/river-artwork-20261212.json",
+    "four-fruits-ten-fetters/book/book.js",
+    "four-fruits-ten-fetters/book/index.html",
+    "four-jhanas/book/art-layout.json",
+    "four-jhanas/book/book.css",
+    "four-jhanas/book/book.js",
+    "four-jhanas/book/i18n.js",
+    "four-jhanas/book/images/wide/S06-lap-boards-v2.png",
+    "four-jhanas/book/images/wide/S07-lap-boards-v2.png",
+    "four-jhanas/book/images/wide/S08-lap-boards-v2.png",
+    "four-jhanas/book/images/wide/S09-lap-boards-v2.png",
+    "four-jhanas/book/index.html",
+    "four-jhanas/book/raised-boards-artwork-20261212.json",
+    "four-jhanas/book/raised-boards-validation-20261212.json",
+    "four-purities-six-recollections/book/art-layout.json",
+    "four-purities-six-recollections/book/artwork-provenance.json",
+    "four-purities-six-recollections/book/book.js",
+    "four-purities-six-recollections/book/i18n.js",
+    "four-purities-six-recollections/book/images/wide/S01-tone-v2.png",
+    "four-purities-six-recollections/book/images/wide/S01-tone-v3.png",
+    "four-purities-six-recollections/book/images/wide/S02-tone-v3.png",
+    "four-purities-six-recollections/book/images/wide/S03-tone-v2.png",
+    "four-purities-six-recollections/book/images/wide/S04-tone-v2.png",
+    "four-purities-six-recollections/book/images/wide/S05-tone-v2.png",
+    "four-purities-six-recollections/book/images/wide/S06-tone-v2.png",
+    "four-purities-six-recollections/book/images/wide/S07-tone-v2.png",
+    "four-purities-six-recollections/book/images/wide/S08-tone-v3.png",
+    "four-purities-six-recollections/book/index.html",
+    "four-truths/book/book.js",
+    "four-truths/book/index.html",
+    "game_antigravity/app.js",
+    "game_antigravity/assets/fjord-near-canopy-boat-removal.png",
+    "game_antigravity/assets/scroll-overview-paper.png",
+    "game_antigravity/index.html",
+    "game_antigravity/map-boat-bridge-corrections-20261212.json",
+    "game_antigravity/reader-corrections-validation-20261212.json",
+    "game_antigravity/scroll-overview-artwork-20261212.json",
+    "game_antigravity/scroll-overview.css",
+    "game_antigravity/scroll-overview.js",
+    "game_antigravity/story-overlay.js",
+    "game_antigravity/story-stage.js",
+    "game_antigravity/terrain-patch.js",
+    "game_antigravity/world.js",
+    "iddhipada/book/book.js",
+    "iddhipada/book/index.html",
+    "mindfulness/book/book.js",
+    "mindfulness/book/i18n.js",
+    "mindfulness/book/images/wide/S02-wide-remote-v2.png",
+    "mindfulness/book/images/wide/S03-wide-remote-v2.png",
+    "mindfulness/book/images/wide/S13-wide-sign-v2.png",
+    "mindfulness/book/images/wide/S14-wide-sign-v2.png",
+    "mindfulness/book/index.html",
+    "mindfulness/book/prop-corrections-20261212.json",
+    "play/story/data.js",
+    "play/story/dialogue-place-updates.json",
+    "play/story/dialogue.js",
+    "play/story/handoff.js",
+    "reader-editorial-titles.js",
+    "reader-wide-artwork.js",
+    "right-effort/book/book.js",
+    "right-effort/book/i18n.js",
+    "right-effort/book/images/wide/S03-upper-left-pose-v2.png",
+    "right-effort/book/index.html",
+    "right-effort/book/upper-left-pose-correction.json",
+    "scripts/build-game-dialogue.py",
+    "seven-factors/book/art-layout.json",
+    "seven-factors/book/book.css",
+    "seven-factors/book/book.js",
+    "seven-factors/book/index.html",
+    "six-senses/book/affected-art-layout-validation-20261212.json",
+    "six-senses/book/art-layout.json",
+    "six-senses/book/book.css",
+    "six-senses/book/book.js",
+    "six-senses/book/i18n.js",
+    "six-senses/book/images/wide/mind-eye-style-banner-v4.png",
+    "six-senses/book/images/wide/mind-eye-style-header-v5.png",
+    "six-senses/book/images/wide/mind-eye-style-v3.png",
+    "six-senses/book/images/wide/nose-eye-style-brain-v4.png",
+    "six-senses/book/images/wide/nose-eye-style-v3.png",
+    "six-senses/book/images/wide/tongue-eye-style-berry-v3.png",
+    "six-senses/book/images/wide/tongue-eye-style-v2.png",
+    "six-senses/book/index.html",
+    "six-senses/book/kitten-style-artwork-20261212.json",
+    "six-senses/book/mind-banner-correction.json",
+    "six-senses/book/mind-friend-head-correction.json",
+    "six-senses/book/nose-brain-correction.json",
+    "six-senses/book/tongue-berry-correction.json",
+    "twelve-links/book/book.js",
+    "twelve-links/book/index.html"
+  ],
+  "productSHA256": {
+    "anapana/book/book.js": "f73260cc18182ba63313f12883976b7c6f802eaa08a535e711087907cf192600",
+    "anapana/book/index.html": "ff8eafdb454b1a07396d45ac2ed2a50239a4b1a1efa5639657148dd01ec9e1c1",
+    "eightfold-path/book/book-data.js": "1d734f344ad31b38be9da7e53f340ee2f8c26cb0e0b3ca1bf5ea1c72948ea3c8",
+    "eightfold-path/book/book.js": "18ef7468f1669fcbfff1840b4e58f257dccd88687b9f1f2d2917b4a43422263c",
+    "eightfold-path/book/i18n.js": "62dd436b5c1fe741c2b47cc4afa04989b7966e0e995b9769dd544180bcd8e1f3",
+    "eightfold-path/book/index.html": "cf1a453945df2d6c5eded512686dcbe3f9ef8a8b3724ca7d545bccfa5e88d302",
+    "favicon.ico": "ee5f3ec4138cdf630922346ca16b8e96611e53ea80a9c81fd06775a02fc309bc",
+    "five-aggregates/book/i18n.js": "4ede22ee28eefcb2120323f2293470ae14e3dcad418bb3b630845c715893713d",
+    "five-aggregates/book/images/wide/a10-tone-v2.png": "d12912fc4ac9338aafd2a7d99dfcb1e5d4beb961c63d17b49c281d00c6c55425",
+    "five-aggregates/book/index.html": "f6d9f4997bd02fe42fe54305d162d671731c4c4bf136d9040d3f7f4518167af9",
+    "five-aggregates/book/label-tone-corrections.json": "420bbffd4eba1fcccdc88a1823c4d9a5c63f4e1e3996dc5faf581e0bdb18b56a",
+    "five-roots-powers/book/art-layout.json": "762165376ab343bc25946ec6cb64cb55130137d05d2da135e8e94453fee9823f",
+    "five-roots-powers/book/book.js": "0e265857b959402f840eef5e84a7d78cc4876080704dcae64d01602cfe72cd27",
+    "five-roots-powers/book/i18n.js": "61263244fb6f00d3ab2d246ac44ec2d8e677840c0072815d936bcb47b5514cac",
+    "five-roots-powers/book/images/wide/S01-river-v2.png": "0eb79eae52a742a86e1d830ffb7a0303c63ce76e379551d34171e92e231561a6",
+    "five-roots-powers/book/images/wide/S09-river-v2.png": "0a5895b4a5f9c3a808a3db66f92d508d7dfb13e9cd83447a2f22168323222622",
+    "five-roots-powers/book/index.html": "b64cedeaf3e406c91f65aed22b5a9fa418527899a4ef0841648ef204365b7ae1",
+    "five-roots-powers/book/river-artwork-20261212.json": "35c72639d9b4de330a351b9a2888fd713c4f1c24c113402c5f8c5551ec51fc0a",
+    "four-fruits-ten-fetters/book/book.js": "079df25ca3d1b5cbd03bab8e75eba8d886997654f7a05456dbc43fa4f1a26c25",
+    "four-fruits-ten-fetters/book/index.html": "4c6a1f656837d7b23840e535cb9442636877c5f500cce8d8c8f5dbf70d0f188c",
+    "four-jhanas/book/art-layout.json": "9f7de28b8a2865f89c2f2bc3994b7b18ad8c5c18111b166f1c76c306a6efae93",
+    "four-jhanas/book/book.css": "5eb96caf41e3af49a64abe51fc4f93d0474158ba55801490ff9bcb6dfd617309",
+    "four-jhanas/book/book.js": "22ab0a8fbf6c6ac59e1673886763da349098b3774abf7a68123d8f2cb3d43f6c",
+    "four-jhanas/book/i18n.js": "f747d9bd5c9f46aaaa22443009183d243c7d8ddf251947d40cfe13c35933a358",
+    "four-jhanas/book/images/wide/S06-lap-boards-v2.png": "d24711da907674dfbb1db14399bc335ddd0446f1cb85e8a44dddb635150dee4a",
+    "four-jhanas/book/images/wide/S07-lap-boards-v2.png": "544bb370fae86d1422fdcdcbe42d34a5cab6aab079cd94c2b96b2f107e043ddd",
+    "four-jhanas/book/images/wide/S08-lap-boards-v2.png": "dd52030dae22dabac4be87d37c2040b893a8bd456cb8adad91f670b9b8617ef1",
+    "four-jhanas/book/images/wide/S09-lap-boards-v2.png": "786b14ad71e154230aedfdb9829a86c1a9297e6f779acdfb59a83187a8256d1a",
+    "four-jhanas/book/index.html": "be5673802f4e9c9d465636db97f97f8b82f59941d02ee23f4d8b5f9bba59ecb7",
+    "four-jhanas/book/raised-boards-artwork-20261212.json": "f62497bd4bb8effe5d8d1666377f38ca596330b67eb64bb68f4c4a3d108092bd",
+    "four-jhanas/book/raised-boards-validation-20261212.json": "a6af0ef0edfabcac6304bd00c7cfbc06903527404bc73b404a5adee50d64be5c",
+    "four-purities-six-recollections/book/art-layout.json": "987c08d7c5850130b35f91a22a2914a738b1a63c14d7b57480f808fb2eddb4d4",
+    "four-purities-six-recollections/book/artwork-provenance.json": "3f14e99110bdbada36b7d1a26d638c636b52b2f580a459b5e8e9c7bffba86c99",
+    "four-purities-six-recollections/book/book.js": "2481fc3e26b060b1d0cd5fc3f297912d67c7a2f898ec172e1240acc927cf5a2f",
+    "four-purities-six-recollections/book/i18n.js": "c5a815a145ea2579ada1f3c889ddef2f6aa5890307f7e95d01c534492d022b44",
+    "four-purities-six-recollections/book/images/wide/S01-tone-v2.png": "838e94941c710ba1a6253e7aa9adcc319414dc32ccee83322469ea135ad1b958",
+    "four-purities-six-recollections/book/images/wide/S01-tone-v3.png": "bbdb2fbb663095f1662bb7edf33899f0d29d6a882501ab2f466f986141d1144f",
+    "four-purities-six-recollections/book/images/wide/S02-tone-v3.png": "f26abea3b9889a7a50dc444bf91cecc78c5f9b206863de4c37144d734607e525",
+    "four-purities-six-recollections/book/images/wide/S03-tone-v2.png": "01e43268e2d849e9633eae878156212b2ccac34e7b7201c047ed4010184b46ad",
+    "four-purities-six-recollections/book/images/wide/S04-tone-v2.png": "0d5a2d4129aff7708b2b5c0fd1de43b3dce4e81674add0ba87e5092b8e89dc6a",
+    "four-purities-six-recollections/book/images/wide/S05-tone-v2.png": "711ff57bf4bccbf7768354669613c5f52d83fcb10b83b75b828094a330dc0a62",
+    "four-purities-six-recollections/book/images/wide/S06-tone-v2.png": "ec04b7d5252e2ccc93c0b51262745896b596efb423abc45f0aab8a21860029de",
+    "four-purities-six-recollections/book/images/wide/S07-tone-v2.png": "0d6eef08b9a8c6a2605def188daba5339410cd388b4a7460ef9f070b8d9e8084",
+    "four-purities-six-recollections/book/images/wide/S08-tone-v3.png": "c1044c908bc40fe2f1341b785464986a6e819371da29f485d3fab14774170b3d",
+    "four-purities-six-recollections/book/index.html": "449cfb48c8146b0e7fe0766f05b7302930a1079f87d5991e24ee2d297ee84381",
+    "four-truths/book/book.js": "fbd8dca51788918363ab0fd9fdc469211d75c7ea5935ac030fce0b88d9f0d61a",
+    "four-truths/book/index.html": "774bf7958002961dc18f7f86c98209049fda38613316908378a966240c3cbdf8",
+    "game_antigravity/app.js": "04b10981cc120372a2d98ec184b8b33cb9e88d660ba13ef1781800765f3172c3",
+    "game_antigravity/assets/fjord-near-canopy-boat-removal.png": "7db32abf83d86db2c3fdb0fd82a10a4d4c514aeb0835892bf799da85c6baa32e",
+    "game_antigravity/assets/scroll-overview-paper.png": "3d167fe5f2b006ce4887f039fbbb944da0c0915ae8cc6b04a45684f4c4e8162d",
+    "game_antigravity/index.html": "b0c750d031d02e2c2f5eba86e10a7abc099b33d77204f006fa030a94de47fed4",
+    "game_antigravity/map-boat-bridge-corrections-20261212.json": "29243f397bcd7eecaa9d0481188a583d1761b77d0430e8eb68ba8004e00b88e0",
+    "game_antigravity/scroll-overview-artwork-20261212.json": "050bdc0ae6088d93fd0684eb4ddb1406bd96e85e1c8fc17961e0f8d2b92a6f20",
+    "game_antigravity/scroll-overview.css": "95af468b3c77edb79940502e30f088cbeee978c85ac22251504f8565b880107d",
+    "game_antigravity/scroll-overview.js": "1d4c7582d23c0b67b37d7be7d8b406cddaf6c4bbd34eeeb6fdfe4301387b7262",
+    "game_antigravity/story-overlay.js": "8c205929b1584c406825c80160a393c16ad50824fcc04bda2b405c768d786b63",
+    "game_antigravity/story-stage.js": "f4ffca77abd44b2d41a38a7f2741436e771a91e297b97c79894f678a432f38e8",
+    "game_antigravity/terrain-patch.js": "0fab1b4f769b80524bd740c7832050a636d28e494cf4f787cfa812116614f7e4",
+    "game_antigravity/world.js": "93f19eb7c844f05cf29734d9ecf83b04c5a4550a83dad9aa02dd82c233dad26c",
+    "iddhipada/book/book.js": "a3c06c7d072d23cec1570e81a340646a1b114e10ed1acea0b19b91418a4d25b3",
+    "iddhipada/book/index.html": "7cebd992f39832c8acdd666bba34c0e7cbd3ef555542bdd74850d119a2a15dc4",
+    "mindfulness/book/book.js": "ac4098acc3dd9096f9ebd4c1e212081f29e4239f6de8c29183bf113bc56481b6",
+    "mindfulness/book/i18n.js": "41841ff53ee92262bd946305cd55afcbdae83525a6b8d1be20a875d4e47cdd54",
+    "mindfulness/book/images/wide/S02-wide-remote-v2.png": "f1acc249f50a2567267debd80abc052f80f818c36f4fbba998996faceaca5a65",
+    "mindfulness/book/images/wide/S03-wide-remote-v2.png": "ba40d72fea1eb403ef4482a5e373a92062c63c1ef6ae65450d0cfe7632c0e585",
+    "mindfulness/book/images/wide/S13-wide-sign-v2.png": "4fd0e137d655c2a6c1e47e3e7af9b0cd8279dadd0801dd9c51b3e31398fb6f2e",
+    "mindfulness/book/images/wide/S14-wide-sign-v2.png": "debbf19433eb857df9af459e0b937b2b948892a85a50b1fc17abf484036510c0",
+    "mindfulness/book/index.html": "26a8026c44864c392340c94a8699efc45d1c6b7dcc490e85fff61144de150671",
+    "mindfulness/book/prop-corrections-20261212.json": "e3cc7f0cadf2e4e4e971d3cff0c5562d08a0eb7ba9348634e7b8f092611940f6",
+    "play/story/data.js": "442a02b2ecfe21b757c86326607f5333e4816bf1c77bde1ceeeb7fc5694267d7",
+    "play/story/dialogue-place-updates.json": "fc892510334b933ed9e2cb2583276fd6143b97e2c4c5301a6750f7d3ffb0cabd",
+    "play/story/dialogue.js": "f92220ee551def468be573a5007afb30f805ee2e69b69e191742c9590bd52c0c",
+    "play/story/handoff.js": "bfb7338d8811e660e89d25f2fadcbff31d1b5447d14810a738761303901a9382",
+    "reader-editorial-titles.js": "cead1ea765110d8522c3a253ac948c17a6e7951e82c411f8cd7d2b6790af5015",
+    "reader-wide-artwork.js": "9e47e8340163c4dd6bbf3262456694e56d34aac1d7e1600c50b37a4217b660c5",
+    "right-effort/book/book.js": "2030fd036f6bdb1381b88f7d1490ba463f42597a4de7028e77256b8785786994",
+    "right-effort/book/i18n.js": "1131a69967ae321d92d61cc668b060cd9fbcaf8e678ab7ace240984f41a7ef2f",
+    "right-effort/book/images/wide/S03-upper-left-pose-v2.png": "cf70fa21b4b3b7a5d8954d66b7765d6412b8fd95e1071c3355be7aacd0c44d24",
+    "right-effort/book/index.html": "83c7cbfdd2953fb5d4506444739edc901f2457b1293c81ee885ce8fd2c91ebd4",
+    "right-effort/book/upper-left-pose-correction.json": "9beb352eb7e6df9397cdb856c96b1d25b83f7cc59147546347e966bd1b48d732",
+    "scripts/build-game-dialogue.py": "e1e726477b86c98a51a924d0f382780a5f6179fc0d16b3f6a39197d46c21fde2",
+    "seven-factors/book/art-layout.json": "94a255ebebb230fc627d30cfd994c6e896bca4c1c33c19e28f311cc078730ff0",
+    "seven-factors/book/book.css": "c399b7ae96feee6622bd5b58558cd401a863d9c1013cc2261a0d1eb2c23c5894",
+    "seven-factors/book/book.js": "aa8005d565dd2e31419f53ad149a54e6c49e8450fb1f18e2720ad9a9b9f6e8de",
+    "seven-factors/book/index.html": "10d7d5da06e6e2802dc81ec946eee1abd04f7969ed75f39468076388da9577e1",
+    "six-senses/book/affected-art-layout-validation-20261212.json": "f6a1601167be960580a6686375960849a2f63fff8bdaa40b2ee65bbb5f7977c1",
+    "six-senses/book/art-layout.json": "1b779708112cb5f175e21a0f8462321f78d100ede6a6b2bb1c81fae8ca7f4f3e",
+    "six-senses/book/book.css": "18ff6467e97c4bdcfc008b321ac60d60e52b1de269698d18e62190a4c607d1a7",
+    "six-senses/book/book.js": "55960b8fffb623194325d5b3f11b47b23829f827ddfb240e7ec103f0520f4ff9",
+    "six-senses/book/i18n.js": "51c0a0040523963d8731b3f88238bc9106388cdc1eb6d1ee324470612a159fad",
+    "six-senses/book/images/wide/mind-eye-style-banner-v4.png": "abe48adbc4ec13cbaa003e9f24388828128a6434a14c0a482a45f5b41b88152c",
+    "six-senses/book/images/wide/mind-eye-style-header-v5.png": "b3b4be1a9521af52507f29623c760bf227293459f4d596cae4a294cea0983779",
+    "six-senses/book/images/wide/mind-eye-style-v3.png": "0b1d2fe77e5a4fa9895d15db1cca5ee018931bb85c397da88663b01d11ebf062",
+    "six-senses/book/images/wide/nose-eye-style-brain-v4.png": "7cf4ad0250b956f6c808b95ff9356202f98e65ae6640ee1c723cb71e09d3ade0",
+    "six-senses/book/images/wide/nose-eye-style-v3.png": "568da35ad4a16474da0c3c66e4d92d03e0f2db6f7fdcea1a72dfe8b3c45cd76b",
+    "six-senses/book/images/wide/tongue-eye-style-berry-v3.png": "148372bbffad2231853fac9f00a2b6eec8a454f7ce56fe3451a9c14b4c218eaa",
+    "six-senses/book/images/wide/tongue-eye-style-v2.png": "22ff2d2922f774caa78fd2de066984b9db6e65549fa06335f0234303d23b7ff0",
+    "six-senses/book/index.html": "f9329e0c7fcc3aa3920e4652f2b1253b57dc3aecba2e90179b923aa9f6a33aff",
+    "six-senses/book/kitten-style-artwork-20261212.json": "21b32fa48aeeaa5d9813a0166c7e876c06769c418fee1beb79a5d83b137f2cb3",
+    "six-senses/book/mind-banner-correction.json": "571681c48cbb13baabb4ec494b3d2b079db9f69894334a3b2d17e46388681be0",
+    "six-senses/book/mind-friend-head-correction.json": "6736fea1f924a6c9fa7eb1c370800721c1dcc6990b66f25aadda010fc93fb933",
+    "six-senses/book/nose-brain-correction.json": "5b378cd224ed919e048f70c5fc987701ce44463b0e6d30d8260431fc9eeb38f3",
+    "six-senses/book/tongue-berry-correction.json": "50441e7c34b1eaf709597fb5d0d636af77e5f0af4e72fe193acd9bb3525cfa08",
+    "twelve-links/book/book.js": "51a77ad600bc4a1c976e4a5133947e25d9324b9ffeb042b891d89893f445d234",
+    "twelve-links/book/index.html": "d6c8e94f18abd2a6294e0e3b7a4568a8baf65172b6f82e5a878b732a737dce1f"
+  },
+  "protectedCoreSHA256": {
+    "play/collection/catalog.js": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+    "play/collection/store.js": "af22d27cbe104fe4e0b8dc613c590d8891a37814d315142769fe90bebfb9c82e",
+    "play/story/dialogue.json": "4ba48943f8de5bb9626ba12362e7e2e647772a61b310a407234c02d54a29b0a0",
+    "play/story/store.js": "4ba829c9a868173c54fc0182fa32e276b8c15f3f7b64ef66ccaab1236ed542c3",
+    "play/story/flow.js": "cecf44b0752ac2371f6f3e193c361581bf1a00ce69b460efc44d1a9ab56f60e9",
+    "reader-layout.js": "f985bff311cdd3a6cb789965ae8f35fd8ee540ab32dc49227397c5e39f51cacb",
+    "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+    "googlee0c995331ec518ae.html": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225"
+  },
+  "limitations": [
+    "Targeted Chromium viewport/touch simulation is not physical iPhone/iPad Safari or installed App.",
+    "Acceptance is scoped by immutable report/method/source cohorts; preliminary failures and historical hashes remain intact.",
+    "No total created by adding observations from different methods is presented as unique book pages.",
+    "Original story images and previous wide images are retained. Original keys may remain as inert lookup data; they are not fetched/painted as story fallbacks.",
+    "Four Truths native non-story three-video resource card is the explicit existing resource exception.",
+    "New2612×1080 lossless PNG delivery is distinguished from smaller tool-native generation and documented local alpha composition.",
+    "Exact merge/managed main-root Pages/normal-TLS public bytes and runtime proof will be recorded in the release PR."
+  ],
+  "publicationProof": "Exact merge SHA, managed Pages run and normal-TLS public checks are recorded in the release PR; this pre-merge acceptance index is not itself deployment evidence."
+}

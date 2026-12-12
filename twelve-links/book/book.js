@@ -315,6 +315,7 @@ function revealWideArt() {
 function syncWideArtForCurrentImage(image) {
   currentWideSceneKey = image?.match(/scene-\d+/)?.[0] || '';
   const source = image && i18n ? i18n.getWideSrc(image) : '';
+  window.SutraZenWideArtwork.expect(wideArt,source,{scene:scenePanel,lang:activeLang,retry:()=>syncWideArtForCurrentImage(pages[current]?.image)});
   wideArt.dataset.wideScale = String(i18n?.getWideScale(image) || 2612 / 1920);
   currentWideKey = source;
   if (!source) { clearWideArt(); return; }
@@ -352,7 +353,7 @@ function showPage(index) {
   page.classList.toggle('text-scene', !entry.image); page.classList.toggle('heart-scene', entry.heart);
   page.classList.toggle('document-scene', entry.scene === 1); page.classList.toggle('labeled-scene', entry.labels?.length > 0);
   if (entry.image) {
-    if (art.getAttribute('src') !== entry.image) { artFrame.style.opacity = '0'; art.src = entry.image; }
+    if (window.SutraZenWideArtwork.useGeometry(art, entry.image, i18n.getArtRatio(entry.image))) artFrame.style.opacity = '0';
     art.alt = entry.title + (uiText?.altSuffix || '，使用者提供原圖。');
   }
   leftMask.hidden = entry.mask !== 'left';
@@ -392,7 +393,7 @@ function showPage(index) {
   positionText.textContent = uiText ? uiText.pagePos(index + 1, pages.length) : `${index + 1} / ${pages.length} 頁`;
   if (window.scrollY) window.scrollTo(0, 0);
   const upcoming = pages.slice(index + 1).find(candidate => candidate.image && candidate.image !== entry.image);
-  if (upcoming) { new Image().src = upcoming.image; const wide = i18n?.getWideSrc(upcoming.image); if (wide) new Image().src = wide; }
+  if (upcoming) {  const wide = i18n?.getWideSrc(upcoming.image); if (wide) new Image().src = wide; }
   requestAnimationFrame(syncWideArtGeometry);
   queueDocumentControlSpace();
 }

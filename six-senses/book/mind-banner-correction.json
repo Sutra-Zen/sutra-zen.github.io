@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "bookId": "six-senses",
+  "scope": "Mind memory ribbon front panel only: straighten/taller real yellow interior for existing text/ruby at unchanged authored font. Other panels, friendface and all priorimagefiles remain unchanged.",
+  "parent": {
+    "path": "six-senses/book/images/wide/mind-eye-style-v3.png",
+    "SHA256": "0b1d2fe77e5a4fa9895d15db1cca5ee018931bb85c397da88663b01d11ebf062"
+  },
+  "delivery": {
+    "path": "six-senses/book/images/wide/mind-eye-style-banner-v4.png",
+    "SHA256": "abe48adbc4ec13cbaa003e9f24388828128a6434a14c0a482a45f5b41b88152c",
+    "dimensions": [
+      2612,
+      1080
+    ],
+    "encoding": "lossless PNG"
+  },
+  "referenceCropXYWH": [
+    850,
+    660,
+    440,
+    240
+  ],
+  "imagegenNative": {
+    "path": "external-artifact:generated_images/exec-cd798abd-b59e-4e51-b201-ede0f8c93033.png",
+    "dimensions": [
+      1698,
+      926
+    ],
+    "SHA256": "ee0dde4d52ff7e4a6c93c1bc0eff9db03086a7b03f013a6de40d30155aeb309e"
+  },
+  "patchProcessing": "Full imagegen crop Lanczos-normalized to440x240. Front-panel polygon alpha with1px inward-only feather (blur multiplied by hard polygon), Over at850,660. No global resize/crop/sharpen or lossy compression.",
+  "maskPolygonLocalXY": [
+    [
+      84,
+      88
+    ],
+    [
+      120,
+      99
+    ],
+    [
+      306,
+      99
+    ],
+    [
+      363,
+      86
+    ],
+    [
+      375,
+      188
+    ],
+    [
+      368,
+      205
+    ],
+    [
+      80,
+      205
+    ],
+    [
+      68,
+      190
+    ]
+  ],
+  "maskSHA256": "e3ae9f9f140658daca476b1c77266e1a784268ddfbe63ec4c7a9b1ea4027b4a4",
+  "actualYellowSafePixelXYXY": [
+    959,
+    763,
+    1177,
+    829
+  ],
+  "pixelProtection": {
+    "changedPixels": 32332,
+    "changedPixelsOutsideAlphaMask": 0,
+    "rememberedFriendFaceChangedPixels": 0,
+    "otherThreePanelsChangedPixels": 0,
+    "dimensions": [
+      2612,
+      1080
+    ]
+  },
+  "requestArtifact": {
+    "path": "external-artifact:artifacts/aggregates-labels-tone-20261212/six-art/mind-banner/request.json",
+    "SHA256": "526a6b9729b18974a389fe64f4394dc884919f68ebf0acc99bf14e1d258878d6"
+  },
+  "visualReview": "Generated crop and alpha-assembleddetail inspected: coherent thin-brown outline, blankgoldfront, pointedtails retained; alloutside-maskpixels verifiedidentical. Finalfour-languageaffectedsceneQA pending."
+}
