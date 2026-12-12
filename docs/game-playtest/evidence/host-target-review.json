@@ -1,0 +1,91 @@
+{
+  "result": "pass",
+  "reviewedAt": "2026-12-12T16:29:17.164Z",
+  "scope": "Read-only source review and CPU evaluation of the actual extracted target() implementation. No browser rerun or runtime edits.",
+  "file": "game_antigravity/reader-host.js",
+  "sourceSHA256": "7693596c1d3048d702e06a1f97b777a94ef42043caa17b0a273aa42d9fbff351",
+  "baselineCommit": "bb4bf18b78dce2e9f4e1782daba1378a8dac3a7e",
+  "readerCacheVersion": "game-playtest-20261212-1",
+  "readerExamples": [
+    {
+      "input": "./reader.html?book=five-aggregates&page=17&p=8&review=1&lang=ja&v=old#paragraph-2",
+      "result": "https://example.test/game_antigravity/reader.html?book=five-aggregates&page=17&p=8&review=1&lang=ja&v=game-playtest-20261212-1#paragraph-2",
+      "preservedAllParametersExceptV": true,
+      "hashPreserved": true
+    },
+    {
+      "input": "./reader.html?book=four-jhanas&p=19&lang=en&review=1",
+      "result": "https://example.test/game_antigravity/reader.html?book=four-jhanas&p=19&lang=en&review=1&v=game-playtest-20261212-1",
+      "preservedAllParametersExceptV": true,
+      "hashPreserved": true
+    }
+  ],
+  "unchangedExamples": [
+    {
+      "input": "./city.html?v=old&lang=en",
+      "result": "https://example.test/game_antigravity/city.html?v=old&lang=en",
+      "unchanged": true
+    },
+    {
+      "input": "./shelf.html?book=ignored&v=old",
+      "result": "https://example.test/game_antigravity/shelf.html?book=ignored&v=old",
+      "unchanged": true
+    },
+    {
+      "input": "./index.html#map",
+      "result": "https://example.test/game_antigravity/index.html#map",
+      "unchanged": true
+    },
+    {
+      "input": "./#map",
+      "result": "https://example.test/game_antigravity/#map",
+      "unchanged": true
+    }
+  ],
+  "rejectionExamples": [
+    {
+      "input": "https://other.test/game_antigravity/reader.html?book=five-aggregates",
+      "result": null,
+      "rejected": true
+    },
+    {
+      "input": "./reader.html?book=unknown",
+      "result": null,
+      "rejected": true
+    },
+    {
+      "input": "./reader.html",
+      "result": null,
+      "rejected": true
+    },
+    {
+      "input": "./unknown.html?book=five-aggregates",
+      "result": null,
+      "rejected": true
+    }
+  ],
+  "consumerHostImports": [
+    {
+      "file": "game_antigravity/app.js",
+      "token": "game-playtest-20261212-1"
+    },
+    {
+      "file": "game_antigravity/reader.js",
+      "token": "game-playtest-20261212-1"
+    },
+    {
+      "file": "game_antigravity/city.js",
+      "token": "game-playtest-20261212-1"
+    },
+    {
+      "file": "game_antigravity/shelf.js",
+      "token": "game-playtest-20261212-1"
+    }
+  ],
+  "guardAndLifecycleUnchanged": {
+    "result": true,
+    "method": "Removing only the newly added cache constant and reader-only URL v setter makes reader-host.js byte-for-byte equal to HEAD.",
+    "covered": "Eligibility, required/pending story and completion guards, savePosition, iframe lifecycle, owner validation, history push/pop and navigation callbacks."
+  },
+  "historyReview": "open() records the normalized reader URL. pop()/activate() re-normalize while keeping ownership and fresh access checks; no extra history entry or progress write is introduced. An older record may retain its address-bar v while the iframe receives the current reader cohort."
+}

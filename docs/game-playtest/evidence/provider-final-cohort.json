@@ -1,0 +1,238 @@
+{
+  "scope": "Actual persistent AG parent, four settings language choices, quote-free localguide context +actualquote +otherbook. Chromium393x852; no physicalSafari claim.",
+  "cohortChecks": [
+    {
+      "name": "actualBack-openOverview-Forward-sourceXClose",
+      "result": "pass",
+      "readerURL": "http://127.0.0.1:3074/game_antigravity/reader.html?book=four-jhanas&review=1&from=map&v=game-playtest-20261212-1",
+      "historyURL": "http://127.0.0.1:3074/game_antigravity/reader.html?book=four-jhanas&review=1&from=map&v=game-playtest-20261212-1",
+      "parentTopLayers": 0,
+      "sourceNodesStable": true
+    },
+    {
+      "name": "shelfStandaloneHost-readerClose-return",
+      "result": "pass",
+      "readerURL": "http://127.0.0.1:3074/game_antigravity/reader.html?book=four-truths&review=1&from=shelf&v=game-playtest-20261212-1",
+      "completedCount": 14
+    }
+  ],
+  "sources": {
+    "game_antigravity/reader.js": "b84cb6e727062af96b411977aee47cba314dde4fb05a6108aa862ba7cfb2145c",
+    "game_antigravity/reader.html": "5cf151a49e9cc671211ad4190179317dcf543f4673def565f847e560d9eb0275",
+    "game_antigravity/reader-host.js": "7693596c1d3048d702e06a1f97b777a94ef42043caa17b0a273aa42d9fbff351",
+    "game_antigravity/app.js": "46d4049a2a626f17b3d54d89b32ccf39dc85473ca263e547c357c5a71e8fcac3",
+    "game_antigravity/index.html": "d519a97e2abc60b64b21fcbe0957837dbb14f5c04ea1bc00268fc5b5d5ef6d63",
+    "game_antigravity/city.js": "81a21eff0cada0f5d089787308b67918f9861267d4ae74e94ca04c7efa3c8be3",
+    "game_antigravity/city.html": "5f89057c7fa68e1e2f173bd775dda63b43cddf93ad287bd6539dc00aff86bc4c",
+    "game_antigravity/shelf.js": "36a5f6e03f0bbb74c6d29847d0cb93be9975592d70f54cf40b4a245b8fdead70",
+    "game_antigravity/shelf.html": "108b7c44ae043894b9b128977a75525cbd0afd1991c0aa882bdd3555c6aa4704"
+  },
+  "cases": [
+    {
+      "lang": "zh-Hant",
+      "book": "four-jhanas",
+      "scene": "S01-context",
+      "href": "http://127.0.0.1:3074/four-jhanas/index.html#dn2-precept",
+      "label": "前往原典導讀與完整出處 ↗",
+      "provider": "guide-or-other",
+      "stable": {
+        "source": true,
+        "first": true,
+        "x": true,
+        "focus": true,
+        "buttonInViewport": true
+      },
+      "pagingWorks": true,
+      "result": "pass"
+    },
+    {
+      "lang": "zh-Hant",
+      "book": "four-jhanas",
+      "scene": "S06-quote",
+      "href": "http://127.0.0.1:3074/four-jhanas/index.html#Q01",
+      "label": "前往原典導讀與完整出處 ↗",
+      "provider": "guide-or-other",
+      "stable": {
+        "source": true,
+        "first": true,
+        "x": true,
+        "focus": true,
+        "buttonInViewport": true
+      },
+      "pagingWorks": true,
+      "result": "pass"
+    },
+    {
+      "lang": "zh-Hant",
+      "book": "five-roots-powers",
+      "scene": "S01-quote",
+      "href": "http://127.0.0.1:3074/five-roots-powers/index.html#Q01",
+      "label": "前往原典導讀與完整出處 ↗",
+      "provider": "guide-or-other",
+      "stable": {
+        "source": true,
+        "first": true,
+        "x": true,
+        "focus": true,
+        "buttonInViewport": true
+      },
+      "pagingWorks": true,
+      "result": "pass"
+    },
+    {
+      "lang": "zh-Hans",
+      "book": "four-jhanas",
+      "scene": "S01-context",
+      "href": "http://127.0.0.1:3074/four-jhanas/index.html#dn2-precept",
+      "label": "前往原典导读与完整出处 ↗",
+      "provider": "guide-or-other",
+      "stable": {
+        "source": true,
+        "first": true,
+        "x": true,
+        "focus": true,
+        "buttonInViewport": true
+      },
+      "pagingWorks": true,
+      "result": "pass"
+    },
+    {
+      "lang": "zh-Hans",
+      "book": "four-jhanas",
+      "scene": "S06-quote",
+      "href": "http://127.0.0.1:3074/four-jhanas/index.html#Q01",
+      "label": "前往原典导读与完整出处 ↗",
+      "provider": "guide-or-other",
+      "stable": {
+        "source": true,
+        "first": true,
+        "x": true,
+        "focus": true,
+        "buttonInViewport": true
+      },
+      "pagingWorks": true,
+      "result": "pass"
+    },
+    {
+      "lang": "zh-Hans",
+      "book": "five-roots-powers",
+      "scene": "S01-quote",
+      "href": "http://127.0.0.1:3074/five-roots-powers/index.html#Q01",
+      "label": "前往原典导读与完整出处 ↗",
+      "provider": "guide-or-other",
+      "stable": {
+        "source": true,
+        "first": true,
+        "x": true,
+        "focus": true,
+        "buttonInViewport": true
+      },
+      "pagingWorks": true,
+      "result": "pass"
+    },
+    {
+      "lang": "en",
+      "book": "four-jhanas",
+      "scene": "S01-context",
+      "href": "http://127.0.0.1:3074/four-jhanas/index.html#dn2-precept",
+      "label": "Read Scripture Guide & Full Sources ↗",
+      "provider": "guide-or-other",
+      "stable": {
+        "source": true,
+        "first": true,
+        "x": true,
+        "focus": true,
+        "buttonInViewport": true
+      },
+      "pagingWorks": true,
+      "result": "pass"
+    },
+    {
+      "lang": "en",
+      "book": "four-jhanas",
+      "scene": "S06-quote",
+      "href": "https://suttacentral.net/sn36.31/en/sujato",
+      "label": "Read Original Sutta on SuttaCentral ↗",
+      "provider": "SuttaCentral",
+      "stable": {
+        "source": true,
+        "first": true,
+        "x": true,
+        "focus": true,
+        "buttonInViewport": true
+      },
+      "pagingWorks": true,
+      "result": "pass"
+    },
+    {
+      "lang": "en",
+      "book": "five-roots-powers",
+      "scene": "S01-quote",
+      "href": "https://suttacentral.net/sn48.43/en/sujato",
+      "label": "Read Original Sutta on SuttaCentral ↗",
+      "provider": "SuttaCentral",
+      "stable": {
+        "source": true,
+        "first": true,
+        "x": true,
+        "focus": true,
+        "buttonInViewport": true
+      },
+      "pagingWorks": true,
+      "result": "pass"
+    },
+    {
+      "lang": "ja",
+      "book": "four-jhanas",
+      "scene": "S01-context",
+      "href": "http://127.0.0.1:3074/four-jhanas/index.html#dn2-precept",
+      "label": "原典ガイドと詳しい出典を見る ↗",
+      "provider": "guide-or-other",
+      "stable": {
+        "source": true,
+        "first": true,
+        "x": true,
+        "focus": true,
+        "buttonInViewport": true
+      },
+      "pagingWorks": true,
+      "result": "pass"
+    },
+    {
+      "lang": "ja",
+      "book": "four-jhanas",
+      "scene": "S06-quote",
+      "href": "https://suttacentral.net/sn36.31/jpn/kansai",
+      "label": "SuttaCentralで原典を読む ↗",
+      "provider": "SuttaCentral",
+      "stable": {
+        "source": true,
+        "first": true,
+        "x": true,
+        "focus": true,
+        "buttonInViewport": true
+      },
+      "pagingWorks": true,
+      "result": "pass"
+    },
+    {
+      "lang": "ja",
+      "book": "five-roots-powers",
+      "scene": "S01-quote",
+      "href": "https://suttacentral.net/sn48.43/jpn/kansai",
+      "label": "SuttaCentralで原典を読む ↗",
+      "provider": "SuttaCentral",
+      "stable": {
+        "source": true,
+        "first": true,
+        "x": true,
+        "focus": true,
+        "buttonInViewport": true
+      },
+      "pagingWorks": true,
+      "result": "pass"
+    }
+  ],
+  "errors": [],
+  "error": "frame.waitForFunction: Timeout 30000ms exceeded.\n    at standalone (/tmp/provider-final-cohort.mjs:8:1540)\n    at async file:///tmp/provider-final-cohort.mjs:12:905"
+}

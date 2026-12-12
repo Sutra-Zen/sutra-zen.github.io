@@ -1,0 +1,170 @@
+{
+  "timestamp": "2026-12-12T16:26:02.403Z",
+  "baseURL": "http://127.0.0.1:3074",
+  "baseline": "00ca93cf",
+  "selection": {
+    "suite": "locale",
+    "topics": [
+      "four-truths",
+      "five-aggregates",
+      "six-senses",
+      "twelve-links",
+      "eightfold-path",
+      "four-fruits-ten-fetters",
+      "four-purities-six-recollections",
+      "mindfulness",
+      "right-effort",
+      "anapana",
+      "iddhipada",
+      "four-jhanas",
+      "five-roots-powers",
+      "seven-factors"
+    ],
+    "languages": [
+      "zh-Hant",
+      "zh-Hans",
+      "en",
+      "ja"
+    ],
+    "smoke": false
+  },
+  "scope": "Chromium guide phone 393x852; native book 1180x820; targeted phone/iPad viewports. No physical Safari, native pinch, or installed PWA claim.",
+  "assetVersion": "book-covers-ba782ed4f554f390",
+  "sourceHashes": {
+    "guide-reader.js": "1ebbd20388c838e916d9b3cfad49f458fd40ebed482b7c122034a6465e4431b3",
+    "guide-reader.css": "e23464c4181cdc2bbed2a9fd5c9975f9ee98c18dfec09d78e79b755aa04c9659",
+    "guide-book-assets.json": "f12b5f27a591dda0bbf44c04c2a400b468a745386e80333cdbf67cb040f07157",
+    "reader-layout.js": "60ff1ea14a3e27361a5bf702f8ff1aa966260ca0ef20a6865ca12cff53a9bcf1"
+  },
+  "guideCases": [],
+  "bookCases": [],
+  "targetedChecks": [
+    {
+      "name": "direct query zh-Hant -> native book -> query-free Back",
+      "pass": true,
+      "checks": {
+        "initialQueryWins": true,
+        "returnLocale": true,
+        "guidePreference": true,
+        "gamePreferenceUntouched": true,
+        "originalParagraphs": true,
+        "canonicalQuotes": true
+      },
+      "expectedLocale": "zh-Hant",
+      "opposingPreference": "ja",
+      "dropdownChanged": false
+    },
+    {
+      "name": "direct query zh-Hans -> native book -> query-free Back",
+      "pass": true,
+      "checks": {
+        "initialQueryWins": true,
+        "returnLocale": true,
+        "guidePreference": true,
+        "gamePreferenceUntouched": true,
+        "originalParagraphs": true,
+        "canonicalQuotes": true
+      },
+      "expectedLocale": "zh-Hans",
+      "opposingPreference": "ja",
+      "dropdownChanged": false
+    },
+    {
+      "name": "direct query en -> native book -> query-free Back",
+      "pass": true,
+      "checks": {
+        "initialQueryWins": true,
+        "returnLocale": true,
+        "guidePreference": true,
+        "gamePreferenceUntouched": true,
+        "originalParagraphs": true,
+        "canonicalQuotes": true
+      },
+      "expectedLocale": "en",
+      "opposingPreference": "ja",
+      "dropdownChanged": false
+    },
+    {
+      "name": "direct query ja -> native book -> query-free Back",
+      "pass": true,
+      "checks": {
+        "initialQueryWins": true,
+        "returnLocale": true,
+        "guidePreference": true,
+        "gamePreferenceUntouched": true,
+        "originalParagraphs": true,
+        "canonicalQuotes": true
+      },
+      "expectedLocale": "ja",
+      "opposingPreference": "en",
+      "dropdownChanged": false
+    },
+    {
+      "name": "direct query zh-TW -> native book -> query-free Back",
+      "pass": true,
+      "checks": {
+        "initialQueryWins": true,
+        "returnLocale": true,
+        "guidePreference": true,
+        "gamePreferenceUntouched": true,
+        "originalParagraphs": true,
+        "canonicalQuotes": true
+      },
+      "expectedLocale": "zh-Hant",
+      "opposingPreference": "ja",
+      "dropdownChanged": false
+    },
+    {
+      "name": "direct query zh-CN -> native book -> query-free Back",
+      "pass": true,
+      "checks": {
+        "initialQueryWins": true,
+        "returnLocale": true,
+        "guidePreference": true,
+        "gamePreferenceUntouched": true,
+        "originalParagraphs": true,
+        "canonicalQuotes": true
+      },
+      "expectedLocale": "zh-Hans",
+      "opposingPreference": "ja",
+      "dropdownChanged": false
+    },
+    {
+      "name": "denied localStorage: actual native Back keeps Japanese via same-topic referrer",
+      "pass": true,
+      "state": {
+        "lang": "ja",
+        "referrer": "http://127.0.0.1:3074/five-aggregates/book/?lang=ja",
+        "url": "http://127.0.0.1:3074/five-aggregates/"
+      }
+    },
+    {
+      "name": "foreign origin referrer does not override guide preference",
+      "pass": true,
+      "state": {
+        "lang": "en",
+        "referrer": "https://example.invalid/five-aggregates/book/?lang=ja",
+        "guidePreference": "en"
+      }
+    },
+    {
+      "name": "unrelated topic referrer does not override guide preference",
+      "pass": true,
+      "state": {
+        "lang": "en",
+        "referrer": "http://127.0.0.1:3074/six-senses/book/?lang=ja",
+        "guidePreference": "en"
+      }
+    }
+  ],
+  "sourceChecks": [],
+  "errors": [],
+  "sourceHashesAfter": {
+    "guide-reader.js": "1ebbd20388c838e916d9b3cfad49f458fd40ebed482b7c122034a6465e4431b3",
+    "guide-reader.css": "e23464c4181cdc2bbed2a9fd5c9975f9ee98c18dfec09d78e79b755aa04c9659",
+    "guide-book-assets.json": "f12b5f27a591dda0bbf44c04c2a400b468a745386e80333cdbf67cb040f07157",
+    "reader-layout.js": "60ff1ea14a3e27361a5bf702f8ff1aa966260ca0ef20a6865ca12cff53a9bcf1"
+  },
+  "sourceHashesStable": true,
+  "pass": true
+}

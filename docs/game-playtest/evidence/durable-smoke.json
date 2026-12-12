@@ -1,0 +1,112 @@
+{
+  "startedAt": "2026-12-12T16:31:08.781Z",
+  "scope": "Actual AG persistent hosted readers; Chromium touch viewport simulation, not physical Safari. Review eligibility seeded; source text and game completion are not edited.",
+  "options": {
+    "baseURL": "http://127.0.0.1:3074",
+    "output": "/workspace/artifacts/sutra-reader-20261212/dialog-playtest/durable-smoke",
+    "langs": [
+      "en"
+    ],
+    "topics": [
+      "five-aggregates"
+    ],
+    "viewports": [
+      {
+        "width": 852,
+        "height": 393
+      }
+    ],
+    "expectedVersion": "game-playtest-20261212-1"
+  },
+  "sources": {
+    "reader-layout.js": "60ff1ea14a3e27361a5bf702f8ff1aa966260ca0ef20a6865ca12cff53a9bcf1",
+    "game_antigravity/reader.js": "b84cb6e727062af96b411977aee47cba314dde4fb05a6108aa862ba7cfb2145c",
+    "game_antigravity/reader-host.js": "7693596c1d3048d702e06a1f97b777a94ef42043caa17b0a273aa42d9fbff351",
+    "game_antigravity/app.js": "46d4049a2a626f17b3d54d89b32ccf39dc85473ca263e547c357c5a71e8fcac3",
+    "game_antigravity/reader.css": "36c69d8a340e75f173d2a8ff43cdbbb8210b2e334e41c1f4a34047d92256e4ff",
+    "four-truths/book/index.html": "5b9ba532c1832e22f48634cf943a87a8d831d2bfbe512b684c207254e79e7470",
+    "five-aggregates/book/index.html": "b4953ce507923faa30a7d695c5b47a8a85d3c271a40a1282ebef1c6be40225aa",
+    "six-senses/book/index.html": "e91d7645d396a30799a1f2a74c0ad64e1b2bb5ff3f599bfc0d3cdc49ff31a0d6",
+    "twelve-links/book/index.html": "c9d9709d48bb4d9bf1fa8c8875344c5f05e985940c674a1a3a2ec86d9668bc25",
+    "eightfold-path/book/index.html": "9573a18a979e6aee522910c3e30398b5969621ceffa45d2620282ab4c00f9921",
+    "four-fruits-ten-fetters/book/index.html": "4fe1d48def972e3c8b2222bc0076561337babac09448a79f335bde181ce396e2",
+    "four-purities-six-recollections/book/index.html": "92f7d81fcfbe02215acfe1a26b05d3fedfe203d8417e83dadede04073b6eb6a4",
+    "mindfulness/book/index.html": "203dc92dfb83db7ae86d25be98dbd5dc7bc5721e2087286ecd3c301715d3b9f8",
+    "right-effort/book/index.html": "5f889cb098715bb2dd68c87f1df2846b4f9c487945a6c088efd16fb12cd9f124",
+    "anapana/book/index.html": "2d9e99df0f9e3ec747e194bfe87d486b21f19659182015a516d8f89963ae691b",
+    "iddhipada/book/index.html": "5bda77c6cadc7b9c61d254c690e15e42b09aa932277e85baa032bbad576eabf6",
+    "four-jhanas/book/index.html": "78cc968d1d55f1d56967ba6606018598c2ec3548efa1220bba502fa66bb04b99",
+    "five-roots-powers/book/index.html": "ec9cbeb5afc6b3fb24ec7829b1d4fb168142a158b0153cc6351714f320e47f07",
+    "seven-factors/book/index.html": "cea1c61e8907edefdbdcd6badf6cd2145aaa9464308fa9db49207953e31497d8"
+  },
+  "cases": [
+    {
+      "lang": "en",
+      "book": "five-aggregates",
+      "viewport": {
+        "width": 852,
+        "height": 393
+      },
+      "result": "pass",
+      "hostedURL": "http://127.0.0.1:3074/game_antigravity/reader.html?book=five-aggregates&review=1&from=map&v=game-playtest-20261212-1",
+      "readerIndex": 1,
+      "sourceScene": null,
+      "content": {
+        "expectedHTML": "SN 22.56 (SuttaCentral · Bhikkhu Sujato, CC0 · related Pāli text; Chinese source SA 46):\n“Mendicants, there are these five grasping aggregates. What five?”",
+        "actualHTML": "SN 22.56 (SuttaCentral · Bhikkhu Sujato, CC0 · related Pāli text; Chinese source SA 46):\n“Mendicants, there are these five grasping aggregates. What five?”",
+        "textLength": 155,
+        "mutations": 0,
+        "sameText": true,
+        "sameNodes": true,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "sourceHref": "https://suttacentral.net/sn22.56/en/sujato"
+      },
+      "scrollTop": 0,
+      "closures": {
+        "x": {
+          "activeId": "ag-scripture-band",
+          "activeTag": "BUTTON",
+          "inClosedSheet": false,
+          "openDialogs": []
+        },
+        "continue": {
+          "activeId": "ag-scripture-band",
+          "activeTag": "BUTTON",
+          "inClosedSheet": false,
+          "openDialogs": []
+        },
+        "escape": {
+          "activeId": "ag-scripture-band",
+          "activeTag": "BUTTON",
+          "inClosedSheet": false,
+          "openDialogs": []
+        },
+        "rotation": {
+          "activeId": "ag-scripture-band",
+          "activeTag": "BUTTON",
+          "inClosedSheet": false,
+          "openDialogs": []
+        }
+      },
+      "rotationRetainsSource": true,
+      "parentPersists": true
+    }
+  ],
+  "pageErrors": [],
+  "httpErrors": [],
+  "requestFailures": [
+    {
+      "url": "http://127.0.0.1:3074/play/audio/assets/explore-80bpm.mp3?v=seamless-80bpm-2",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3074/play/audio/assets/story-65bpm.mp3",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "setupErrors": [],
+  "unexpectedRequestFailures": [],
+  "result": "pass",
+  "finishedAt": "2026-12-12T16:31:28.158Z"
+}

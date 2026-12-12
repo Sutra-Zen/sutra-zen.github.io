@@ -1,5 +1,5 @@
-import { getLanguage, setLanguage, onLanguageChange, localized, t } from './i18n.js?v=sutra-reader-20261212-1';
-import { getState, setPrefs, getPosition, getResume, savePosition } from './state.js?v=sutra-reader-20261212-1';
+import { getLanguage, setLanguage, onLanguageChange, localized, t } from './i18n.js?v=sutra-reader-20261212-2';
+import { getState, setPrefs, getPosition, getResume, savePosition } from './state.js?v=sutra-reader-20261212-2';
 
 const $ = id => document.getElementById(id);
 const app = $('reader-app'), scroll = $('reading-scroll'), content = $('content');
@@ -142,19 +142,20 @@ function renderTopic(topic) {
   }
   applyLabels();
 }
-async function fetchJson(url) { const response = await fetch(url); if (!response.ok) throw new Error(`HTTP ${response.status}`); return response.json(); }
-function announceTextReady(text) {
-  const path = catalog.texts?.[text.id]?.path; if (!path) return;
-  const url = new URL(path, location.origin); url.searchParams.set('v', catalog.version);
-  window.dispatchEvent(new CustomEvent('sutra-reader:text-ready', { detail: { url: url.href, version: catalog.version, textId: text.id } }));
+async function fetchJson(url, options) { const response = await fetch(url, options); if (!response.ok) throw new Error(`HTTP ${response.status}`); return response.json(); }
+function announceTextReady(text, sourceCatalog) {
+  const path = sourceCatalog.texts?.[text.id]?.path; if (!path) return;
+  const url = new URL(path, location.origin); url.searchParams.set('v', sourceCatalog.version);
+  window.dispatchEvent(new CustomEvent('sutra-reader:text-ready', { detail: { url: url.href, version: sourceCatalog.version, textId: text.id } }));
 }
-async function loadText(variant) {
-  if (textCache.has(variant.textId)) { const text = textCache.get(variant.textId); announceTextReady(text); return text; }
-  const manifest = catalog.texts?.[variant.textId];
+async function loadText(variant, sourceCatalog, token) {
+  const manifest = sourceCatalog.texts?.[variant.textId];
   if (!manifest?.path || !manifest.sha256) throw new Error('Missing text manifest');
+  const cacheKey = `${sourceCatalog.version}:${variant.textId}:${manifest.sha256}`;
+  if (textCache.has(cacheKey)) { const text = textCache.get(cacheKey); announceTextReady(text, sourceCatalog); return text; }
   const url = new URL(manifest.path, location.origin);
   if (url.origin !== location.origin || !url.pathname.startsWith('/sutra-reader/data/texts/')) throw new Error('Invalid corpus path');
-  url.searchParams.set('v', catalog.version);
+  url.searchParams.set('v', sourceCatalog.version);
   const response = await fetch(url); if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const bytes = await response.arrayBuffer();
   if (globalThis.crypto?.subtle) {
@@ -163,18 +164,35 @@ async function loadText(variant) {
     if (actual !== manifest.sha256) throw new Error('Text checksum mismatch');
   }
   const text = JSON.parse(new TextDecoder().decode(bytes));
-  if (text.id !== variant.textId || text.contentVersion !== catalog.version) throw new Error('Text version mismatch');
-  textCache.set(variant.textId, text); announceTextReady(text); return text;
+  if (text.id !== variant.textId || text.contentVersion !== sourceCatalog.version) throw new Error('Text version mismatch');
+  if (sourceCatalog !== catalog || token !== renderToken) throw new Error('Reading request superseded');
+  textCache.set(cacheKey, text); announceTextReady(text, sourceCatalog); return text;
+}
+async function refreshCatalogAndRender(route = readRoute(), options = {}, fresh = true) {
+  persistPosition(); closePanels();
+  const token = ++renderToken;
+  resetView(Boolean(route.entry)); content.append(el('p', 'initial-loading', t('loading')));
+  try {
+    const next = await fetchJson(new URL('./data/index.json', location.href), fresh ? { cache: 'no-store' } : undefined);
+    if (token !== renderToken) return;
+    if (!Array.isArray(next?.topics) || !next.topics.length || typeof next.version !== 'string' || !next.version || !next.texts || typeof next.texts !== 'object') throw new Error('Invalid catalog');
+    if (catalog?.version !== next.version) textCache.clear();
+    catalog = next;
+    await renderRoute(route, options);
+  } catch (error) {
+    if (token === renderToken) renderError(() => refreshCatalogAndRender(route, options), true, resolve(route));
+  }
 }
 async function renderRoute(route = readRoute(), options = {}) {
   const token = ++renderToken; if (!catalog) return;
+  const sourceCatalog = catalog;
   const { topic, entry, variant } = resolve(route);
   if (!topic) { renderLibrary(route.topic ? t('unknownRoute') : null); return; }
   if (!entry) { renderTopic(topic); return; }
   if (!variant) { renderUnavailable(topic, entry, route); return; }
   resetView(true); content.append(el('p', 'initial-loading', t('loading'))); $('bar-title').textContent = textTitle(variant.title) || textTitle(entry.title);
   try {
-    const text = await loadText(variant); if (token !== renderToken) return;
+    const text = await loadText(variant, sourceCatalog, token); if (token !== renderToken) return;
     const readable = (text.paragraphs || []).some(paragraph => paragraphLanguage(paragraph, route, variant));
     if (!readable) { renderUnavailable(topic, entry, route); return; }
     current = { topic, entry, variant, text, route }; renderArticle();
@@ -184,7 +202,7 @@ async function renderRoute(route = readRoute(), options = {}) {
     if (anchor) await restoreAnchor(anchor); else scroll.scrollTop = 0;
     lastAnchor = captureAnchor(); persistPosition(); updateProgress();
     if (!options.silent) scroll.focus({ preventScroll: true });
-  } catch (error) { if (token === renderToken) renderError(() => renderRoute(route), false, { topic, entry }); }
+  } catch (error) { if (token === renderToken) renderError(() => refreshCatalogAndRender({ ...route, text: variant.textId }, options), false, { topic, entry }); }
 }
 function readingLanguage(route = current?.route) { return ['en', 'zh-Hant'].includes(route?.body) ? route.body : getLanguage(); }
 function paragraphLanguage(paragraph, route, variant) {
@@ -329,7 +347,10 @@ function renderError(retry, catalogError = false, context = null) {
   const panel = el('section', 'error-panel'); const offline = !navigator.onLine;
   panel.append(el('h2', '', t(offline ? 'offline' : catalogError ? 'catalogError' : 'error')));
   if (offline) panel.append(el('p', '', t('offlineUncached')));
-  panel.append(button(t('retry'), 'primary-button', retry), button(t('allTopics'), 'secondary-button', () => catalog ? navigate({}) : boot())); content.append(panel);
+  panel.append(button(t('retry'), 'primary-button', retry), button(t('allTopics'), 'secondary-button', () => {
+    if (catalog) navigate({});
+    else { history.pushState({ sutraReader: true }, '', routeUrl({})); refreshCatalogAndRender({}); }
+  })); content.append(panel);
 }
 function anchorInset() { return Math.min(90, scroll.clientHeight / 4); }
 function captureAnchor() {
@@ -478,7 +499,6 @@ onLanguageChange(() => { persistPosition(); closePanels(); renderRoute(readRoute
 document.fonts?.ready.then(() => { if (current?.text && lastAnchor) restoreAnchor(lastAnchor); });
 async function boot() {
   applyPrefs(); applyLabels();
-  try { catalog = await fetchJson(new URL('./data/index.json', location.href)); if (!catalog?.topics?.length) throw new Error('Empty catalog'); await renderRoute(); }
-  catch { renderError(boot, true); }
+  await refreshCatalogAndRender(readRoute(), {}, false);
 }
 boot();

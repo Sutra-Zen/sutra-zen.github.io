@@ -1,0 +1,1256 @@
+{
+  "runId": "2026-12-12T16-26-02-603Z",
+  "origin": "http://127.0.0.1:8784",
+  "startedAt": "2026-12-12T16:26:02.626Z",
+  "runnerSha256": "d244c59c7006eaf9cdfa432bbf275a5decfe9c6cee9a0fc2c60a29d925b48fef",
+  "sourceHashesBefore": {
+    "sw.js": "8c8f7e03fcab79068e19186547b906f516820f0159f584e20e44fd25b49e5717",
+    "offline.js": "3747442c513b6a6788bb2542010be94e4ede7ba78968ebfd5d643f69a799deb9",
+    "reader.js": "0beec264f387058850d0ea5bbc5c34be519ee78060a7b9e3897cd3661ee5bb3d",
+    "reader.css": "11ff95e8098146f92bc973f9e57c6c2a8b626cc615fa7995ed106fb3b5657c46",
+    "i18n.js": "1d0ad5f6624cb49328b6ad0aef66347e5e147f21aa67ef434668e7e2a261199d",
+    "state.js": "c091c5fcfdc7541074aea627173afd9f9b313c71d2ca76b423b20600210cd724",
+    "index.html": "47348d6acd0358ad7cbe43980f685d50a7e31b4004c3226851727f51c712906c",
+    "manifest.webmanifest": "d9e910295069b3abb99335cd96d8edf669842bd63efcdeef6fb0354e523cd81e",
+    "manifest.zh-Hans.webmanifest": "07d80e2825c76a734c67a73833f9e9bc36b2c106be40a9411ca1e1094c3d7bbf",
+    "manifest.en.webmanifest": "abb84d7ca2ed0cf7deaaf437b877c897c61106772707530cd4ebd61f12d34fc5",
+    "manifest.ja.webmanifest": "071cbe6816c2ac14791833313fcd41f58444bce1b7bc19e69dfa1121175952d9",
+    "data/index.json": "918b85112cf601df531f8e6e1b9f2d68286fd2636e4defc3c37ea98beec871c3"
+  },
+  "indexVersion": "reader-53bf595caff15780",
+  "browser": "/usr/bin/chromium",
+  "cases": [
+    {
+      "name": "library-install-cached-article-offline-reload-and-new-client",
+      "startedAt": "2026-12-12T16:26:02.946Z",
+      "evidence": {
+        "registration": {
+          "controller": "http://127.0.0.1:8784/sutra-reader/sw.js",
+          "registrations": [
+            {
+              "scope": "http://127.0.0.1:8784/sutra-reader/",
+              "state": "activated"
+            }
+          ]
+        },
+        "cache": {
+          "cache": "sutrazen-reader-verified-texts-v1",
+          "version": "reader-53bf595caff15780",
+          "textId": "ea25.1-original",
+          "sha256": "3d4bcea397dee51ac20fd5fa1119ab96e3e88e781acfd62879ac835d89ee2c0f"
+        },
+        "online": {
+          "title": "《增壹阿含經》卷第十七〈四諦品第二十五〉第一經",
+          "paragraphs": 9,
+          "first": "聞如是：一時，佛在舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當修行四諦之法。云何為四？所謂初苦諦，義不可盡，義不可窮，說法無盡。第二者苦習諦，義不可盡，義不可窮，說法無盡。第三者苦盡諦，義不可盡，義不可窮，說法無盡。第四者苦出要諦，義不可盡，義不可窮，說法無盡。"
+        },
+        "offlineReload": {
+          "title": "《增壹阿含經》卷第十七〈四諦品第二十五〉第一經",
+          "paragraphs": 9,
+          "first": "聞如是：一時，佛在舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當修行四諦之法。云何為四？所謂初苦諦，義不可盡，義不可窮，說法無盡。第二者苦習諦，義不可盡，義不可窮，說法無盡。第三者苦盡諦，義不可盡，義不可窮，說法無盡。第四者苦出要諦，義不可盡，義不可窮，說法無盡。"
+        },
+        "offlineNewPage": {
+          "title": "《增壹阿含經》卷第十七〈四諦品第二十五〉第一經",
+          "paragraphs": 9,
+          "first": "聞如是：一時，佛在舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當修行四諦之法。云何為四？所謂初苦諦，義不可盡，義不可窮，說法無盡。第二者苦習諦，義不可盡，義不可窮，說法無盡。第三者苦盡諦，義不可盡，義不可窮，說法無盡。第四者苦出要諦，義不可盡，義不可窮，說法無盡。"
+        },
+        "responses": [
+          {
+            "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-53bf595caff15780",
+            "status": 200,
+            "fromServiceWorker": true
+          },
+          {
+            "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-53bf595caff15780",
+            "status": 200,
+            "fromServiceWorker": true
+          }
+        ],
+        "pageErrors": []
+      },
+      "status": "PASS",
+      "durationMs": 2442,
+      "serverRequests": 38
+    },
+    {
+      "name": "first-direct-article-before-worker-control-caches-after-claim",
+      "startedAt": "2026-12-12T16:26:05.435Z",
+      "evidence": {
+        "event": {
+          "initial": null,
+          "events": [
+            {
+              "detail": {
+                "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-53bf595caff15780",
+                "version": "reader-53bf595caff15780",
+                "textId": "ea25.1-original"
+              },
+              "controlled": false
+            }
+          ]
+        },
+        "cache": {
+          "cache": "sutrazen-reader-verified-texts-v1",
+          "version": "reader-53bf595caff15780",
+          "textId": "ea25.1-original",
+          "sha256": "3d4bcea397dee51ac20fd5fa1119ab96e3e88e781acfd62879ac835d89ee2c0f"
+        },
+        "online": {
+          "title": "《增壹阿含經》卷第十七〈四諦品第二十五〉第一經",
+          "paragraphs": 9,
+          "first": "聞如是：一時，佛在舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當修行四諦之法。云何為四？所謂初苦諦，義不可盡，義不可窮，說法無盡。第二者苦習諦，義不可盡，義不可窮，說法無盡。第三者苦盡諦，義不可盡，義不可窮，說法無盡。第四者苦出要諦，義不可盡，義不可窮，說法無盡。"
+        },
+        "responses": [
+          {
+            "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-53bf595caff15780",
+            "status": 200,
+            "fromServiceWorker": false
+          },
+          {
+            "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-53bf595caff15780",
+            "status": 200,
+            "fromServiceWorker": true
+          }
+        ],
+        "pageErrors": []
+      },
+      "status": "PASS",
+      "durationMs": 2042,
+      "serverRequests": 22
+    },
+    {
+      "name": "first-install-rapid-navigation-retains-visible-article-offline",
+      "startedAt": "2026-12-12T16:26:07.510Z",
+      "evidence": {
+        "online": {
+          "title": "《中阿含經》第 30 經〈象跡喻經〉",
+          "paragraphs": 1,
+          "first": "諸賢！若有無量善法，彼一切法皆四聖諦所攝，來入四聖諦中，謂四聖諦於一切法最為第一。所以者何？攝受一切眾善法故。諸賢！猶如諸畜之跡，象跡為第一。所以者何？彼象跡者最廣大故。"
+        },
+        "event": [
+          {
+            "detail": {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ma30-original.json?v=reader-53bf595caff15780",
+              "version": "reader-53bf595caff15780",
+              "textId": "ma30-original"
+            },
+            "controlled": false
+          }
+        ],
+        "cache": {
+          "cache": "sutrazen-reader-verified-texts-v1",
+          "version": "reader-53bf595caff15780",
+          "textId": "ma30-original",
+          "sha256": "f2d34a1991b2fce4aa1ad0e753de90b3407cd286448aa4e9c2aaf1a4c1cc8aae"
+        }
+      },
+      "status": "PASS",
+      "durationMs": 4061,
+      "serverRequests": 41
+    },
+    {
+      "name": "uncached-offline-localized-error-and-online-retry-zh-Hant",
+      "startedAt": "2026-12-12T16:26:11.582Z",
+      "evidence": {
+        "lang": "zh-Hant",
+        "offline": "目前離線。已下載的經文仍可閱讀。\n\n這篇經文尚未下載。連線後請再試一次。\n\n重試全部主題",
+        "recovered": {
+          "title": "《增壹阿含經》卷第十七〈四諦品第二十五〉第一經",
+          "paragraphs": 9,
+          "first": "聞如是：一時，佛在舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當修行四諦之法。云何為四？所謂初苦諦，義不可盡，義不可窮，說法無盡。第二者苦習諦，義不可盡，義不可窮，說法無盡。第三者苦盡諦，義不可盡，義不可窮，說法無盡。第四者苦出要諦，義不可盡，義不可窮，說法無盡。"
+        },
+        "cache": {
+          "cache": "sutrazen-reader-verified-texts-v1",
+          "version": "reader-53bf595caff15780",
+          "textId": "ea25.1-original",
+          "sha256": "3d4bcea397dee51ac20fd5fa1119ab96e3e88e781acfd62879ac835d89ee2c0f"
+        },
+        "responses": [
+          {
+            "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-53bf595caff15780",
+            "status": 200,
+            "fromServiceWorker": true
+          }
+        ]
+      },
+      "status": "PASS",
+      "durationMs": 1425,
+      "serverRequests": 38
+    },
+    {
+      "name": "uncached-offline-localized-error-and-online-retry-zh-Hans",
+      "startedAt": "2026-12-12T16:26:13.036Z",
+      "evidence": {
+        "lang": "zh-Hans",
+        "offline": "目前离线。已下载的经文仍可阅读。\n\n这篇经文尚未下载。联网后请再试一次。\n\n重试全部主题",
+        "recovered": {
+          "title": "《中阿含经》第 30 经〈象迹喻经〉",
+          "paragraphs": 1,
+          "first": "诸贤！若有无量善法，彼一切法皆四圣谛所摄，来入四圣谛中，谓四圣谛于一切法最为第一。所以者何？摄受一切众善法故。诸贤！犹如诸畜之迹，象迹为第一。所以者何？彼象迹者最广大故。"
+        },
+        "cache": {
+          "cache": "sutrazen-reader-verified-texts-v1",
+          "version": "reader-53bf595caff15780",
+          "textId": "ma30-original",
+          "sha256": "f2d34a1991b2fce4aa1ad0e753de90b3407cd286448aa4e9c2aaf1a4c1cc8aae"
+        },
+        "responses": [
+          {
+            "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ma30-original.json?v=reader-53bf595caff15780",
+            "status": 200,
+            "fromServiceWorker": true
+          }
+        ]
+      },
+      "status": "PASS",
+      "durationMs": 1240,
+      "serverRequests": 38
+    },
+    {
+      "name": "uncached-offline-localized-error-and-online-retry-en",
+      "startedAt": "2026-12-12T16:26:14.285Z",
+      "evidence": {
+        "lang": "en",
+        "offline": "You are offline. Downloaded texts remain available.\n\nThis text has not been downloaded. Reconnect and try again.\n\nTry againAll topics",
+        "recovered": {
+          "title": "At the Village of Koṭi (1st)",
+          "paragraphs": 7,
+          "first": "At one time the Buddha was staying in the land of the Vajjis at the village of Koṭi."
+        },
+        "cache": {
+          "cache": "sutrazen-reader-verified-texts-v1",
+          "version": "reader-53bf595caff15780",
+          "textId": "sn56.21-bilingual",
+          "sha256": "d39d4025c4811c2fb4cb2368c815eafe28827ddb731a1b9075b81187690e9606"
+        },
+        "responses": [
+          {
+            "url": "http://127.0.0.1:8784/sutra-reader/data/texts/sn56.21-bilingual.json?v=reader-53bf595caff15780",
+            "status": 200,
+            "fromServiceWorker": true
+          }
+        ]
+      },
+      "status": "PASS",
+      "durationMs": 1010,
+      "serverRequests": 39
+    },
+    {
+      "name": "uncached-offline-localized-error-and-online-retry-ja",
+      "startedAt": "2026-12-12T16:26:15.307Z",
+      "evidence": {
+        "lang": "ja",
+        "offline": "オフラインです。保存済みの経典は読むことができます。\n\nこの経典は未保存です。接続後に再試行してください。\n\n再試行すべてのテーマ",
+        "recovered": {
+          "title": "56.21. 第一のコーティ村の経",
+          "paragraphs": 6,
+          "first": "或る時のことです。世尊は、ヴァッジー〔国〕に住んでおられます。コーティ村において。そこで、まさに、世尊は、比丘たちに告げました。「比丘たちよ、四つのものがあります。〔これらの〕聖なる真理の、随覚なく、理解なきことから、このように、この、長時にわたる、流転があり、輪廻があったのです⸺まさしく、そして、わたしに、さらに、あなたたちに。"
+        },
+        "cache": {
+          "cache": "sutrazen-reader-verified-texts-v1",
+          "version": "reader-53bf595caff15780",
+          "textId": "sn56.21-ja-kansai",
+          "sha256": "73290dd4a849471008e7e8b709c00113bfd7abc38c739ce474a90218ba48786e"
+        },
+        "responses": [
+          {
+            "url": "http://127.0.0.1:8784/sutra-reader/data/texts/sn56.21-ja-kansai.json?v=reader-53bf595caff15780",
+            "status": 200,
+            "fromServiceWorker": true
+          }
+        ]
+      },
+      "status": "PASS",
+      "durationMs": 1179,
+      "serverRequests": 38
+    },
+    {
+      "name": "tampered-SHA-rejected-by-worker-no-stale-article-and-retry-recovers",
+      "startedAt": "2026-12-12T16:26:16.496Z",
+      "evidence": {
+        "rejected": {
+          "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ma30-original.json?v=reader-53bf595caff15780",
+          "status": 502,
+          "fromServiceWorker": true
+        },
+        "recovered": {
+          "title": "《中阿含經》第 30 經〈象跡喻經〉",
+          "paragraphs": 1,
+          "first": "諸賢！若有無量善法，彼一切法皆四聖諦所攝，來入四聖諦中，謂四聖諦於一切法最為第一。所以者何？攝受一切眾善法故。諸賢！猶如諸畜之跡，象跡為第一。所以者何？彼象跡者最廣大故。"
+        },
+        "responses": [
+          {
+            "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-53bf595caff15780",
+            "status": 200,
+            "fromServiceWorker": false
+          },
+          {
+            "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ma30-original.json?v=reader-53bf595caff15780",
+            "status": 502,
+            "fromServiceWorker": true
+          },
+          {
+            "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ma30-original.json?v=reader-53bf595caff15780",
+            "status": 200,
+            "fromServiceWorker": true
+          }
+        ]
+      },
+      "status": "PASS",
+      "durationMs": 738,
+      "serverRequests": 30
+    },
+    {
+      "name": "same-document-TOC-corrupt-transition-removes-old-article",
+      "startedAt": "2026-12-12T16:26:17.243Z",
+      "evidence": {
+        "sameDocumentNavigation": true,
+        "oldScriptureRemoved": true,
+        "rejected": {
+          "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ma30-original.json?v=reader-53bf595caff15780",
+          "status": 502,
+          "fromServiceWorker": true
+        },
+        "recovered": {
+          "title": "《中阿含經》第 30 經〈象跡喻經〉",
+          "paragraphs": 1,
+          "first": "諸賢！若有無量善法，彼一切法皆四聖諦所攝，來入四聖諦中，謂四聖諦於一切法最為第一。所以者何？攝受一切眾善法故。諸賢！猶如諸畜之跡，象跡為第一。所以者何？彼象跡者最廣大故。"
+        }
+      },
+      "status": "PASS",
+      "durationMs": 806,
+      "serverRequests": 27
+    },
+    {
+      "name": "body-version-mismatch-with-matching-checksum-rejected-by-worker",
+      "startedAt": "2026-12-12T16:26:18.059Z",
+      "evidence": {
+        "fault": {
+          "badVersion": true,
+          "manifestChecksumMatchesBadBody": true
+        },
+        "rejected": {
+          "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ma30-original.json?v=reader-53bf595caff15780",
+          "status": 502,
+          "fromServiceWorker": true
+        },
+        "error": "經文暫時無法載入，請重試。\n重試全部主題"
+      },
+      "status": "PASS",
+      "durationMs": 799,
+      "serverRequests": 40
+    },
+    {
+      "name": "page-integrity-checks-with-service-workers-disabled",
+      "startedAt": "2026-12-12T16:26:18.868Z",
+      "evidence": [
+        {
+          "mutation": {
+            "badSha": true
+          },
+          "textReadyEvents": [],
+          "error": "經文暫時無法載入，請重試。\n重試全部主題",
+          "responses": [
+            {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-53bf595caff15780",
+              "status": 200,
+              "fromServiceWorker": false
+            }
+          ]
+        },
+        {
+          "mutation": {
+            "badVersion": true,
+            "updateSha": true
+          },
+          "textReadyEvents": [],
+          "error": "經文暫時無法載入，請重試。\n重試全部主題",
+          "responses": [
+            {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-53bf595caff15780",
+              "status": 200,
+              "fromServiceWorker": false
+            }
+          ]
+        }
+      ],
+      "status": "PASS",
+      "durationMs": 728,
+      "serverRequests": 18
+    },
+    {
+      "name": "new-index-version-cannot-display-old-cached-body",
+      "startedAt": "2026-12-12T16:26:19.601Z",
+      "evidence": {
+        "previous": {
+          "title": "《增壹阿含經》卷第十七〈四諦品第二十五〉第一經",
+          "paragraphs": 9,
+          "first": "聞如是：一時，佛在舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當修行四諦之法。云何為四？所謂初苦諦，義不可盡，義不可窮，說法無盡。第二者苦習諦，義不可盡，義不可窮，說法無盡。第三者苦盡諦，義不可盡，義不可窮，說法無盡。第四者苦出要諦，義不可盡，義不可窮，說法無盡。"
+        },
+        "rejected": {
+          "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-qa-new-version",
+          "status": 502,
+          "fromServiceWorker": true
+        },
+        "staleCacheStillPresent": true,
+        "recovered": {
+          "title": "《增壹阿含經》卷第十七〈四諦品第二十五〉第一經",
+          "paragraphs": 9,
+          "first": "聞如是：一時，佛在舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當修行四諦之法。云何為四？所謂初苦諦，義不可盡，義不可窮，說法無盡。第二者苦習諦，義不可盡，義不可窮，說法無盡。第三者苦盡諦，義不可盡，義不可窮，說法無盡。第四者苦出要諦，義不可盡，義不可窮，說法無盡。"
+        }
+      },
+      "status": "PASS",
+      "durationMs": 1155,
+      "serverRequests": 49
+    },
+    {
+      "name": "deployment-retry-refreshes-catalog-and-old-memory-articles",
+      "startedAt": "2026-12-12T16:26:20.763Z",
+      "evidence": [
+        {
+          "worker": true,
+          "fixture": {
+            "previousVersion": "reader-53bf595caff15780",
+            "version": "reader-qa-next-53bf595caff15780",
+            "texts": 212,
+            "allChecksumsValid": true,
+            "allTextAndParagraphIdsPreserved": true,
+            "inMemoryOnly": true
+          },
+          "oldArticle": {
+            "title": "《增壹阿含經》卷第十七〈四諦品第二十五〉第一經",
+            "paragraphs": 9,
+            "first": "聞如是：一時，佛在舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當修行四諦之法。云何為四？所謂初苦諦，義不可盡，義不可窮，說法無盡。第二者苦習諦，義不可盡，義不可窮，說法無盡。第三者苦盡諦，義不可盡，義不可窮，說法無盡。第四者苦出要諦，義不可盡，義不可窮，說法無盡。"
+          },
+          "selectedRoute": "http://127.0.0.1:8784/sutra-reader/?topic=four-truths&entry=mn28&lang=zh-Hant",
+          "recovered": {
+            "title": "《中阿含經》第 30 經〈象跡喻經〉",
+            "paragraphs": 1,
+            "first": "諸賢！若有無量善法，彼一切法皆四聖諦所攝，來入四聖諦中，謂四聖諦於一切法最為第一。所以者何？攝受一切眾善法故。諸賢！猶如諸畜之跡，象跡為第一。所以者何？彼象跡者最廣大故。 [QA DEPLOYMENT REVISION B]"
+          },
+          "recoveredCache": {
+            "cache": "sutrazen-reader-verified-texts-v1",
+            "version": "reader-qa-next-53bf595caff15780",
+            "textId": "ma30-original",
+            "sha256": "6c65ed8014cc60bc447775e93351bf62949df26b1a1f31bc149448cc4f222d39"
+          },
+          "revisitedCache": {
+            "cache": "sutrazen-reader-verified-texts-v1",
+            "version": "reader-qa-next-53bf595caff15780",
+            "textId": "ea25.1-original",
+            "sha256": "41f30adb3c88fc9141e67d5d599cdec229323ef23fc91419ba320ca0e89656ce"
+          },
+          "events": [
+            {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-53bf595caff15780",
+              "version": "reader-53bf595caff15780",
+              "textId": "ea25.1-original"
+            },
+            {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ma30-original.json?v=reader-qa-next-53bf595caff15780",
+              "version": "reader-qa-next-53bf595caff15780",
+              "textId": "ma30-original"
+            },
+            {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-qa-next-53bf595caff15780",
+              "version": "reader-qa-next-53bf595caff15780",
+              "textId": "ea25.1-original"
+            }
+          ],
+          "deploymentRequests": [
+            {
+              "path": "/sutra-reader/data/texts/ma30-original.json",
+              "query": "?v=reader-53bf595caff15780",
+              "status": 200
+            },
+            {
+              "path": "/favicon.ico",
+              "query": "",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/data/index.json",
+              "query": "",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/data/texts/ma30-original.json",
+              "query": "?v=reader-qa-next-53bf595caff15780",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/data/texts/ea25.1-original.json",
+              "query": "?v=reader-qa-next-53bf595caff15780",
+              "status": 200
+            },
+            {
+              "path": "/favicon.ico",
+              "query": "",
+              "status": 200
+            }
+          ],
+          "responses": [
+            {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-53bf595caff15780",
+              "status": 200,
+              "fromServiceWorker": false
+            },
+            {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ma30-original.json?v=reader-53bf595caff15780",
+              "status": 502,
+              "fromServiceWorker": true
+            },
+            {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ma30-original.json?v=reader-qa-next-53bf595caff15780",
+              "status": 200,
+              "fromServiceWorker": true
+            },
+            {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-qa-next-53bf595caff15780",
+              "status": 200,
+              "fromServiceWorker": true
+            }
+          ]
+        },
+        {
+          "worker": false,
+          "fixture": {
+            "previousVersion": "reader-53bf595caff15780",
+            "version": "reader-qa-next-53bf595caff15780",
+            "texts": 212,
+            "allChecksumsValid": true,
+            "allTextAndParagraphIdsPreserved": true,
+            "inMemoryOnly": true
+          },
+          "oldArticle": {
+            "title": "《增壹阿含經》卷第十七〈四諦品第二十五〉第一經",
+            "paragraphs": 9,
+            "first": "聞如是：一時，佛在舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當修行四諦之法。云何為四？所謂初苦諦，義不可盡，義不可窮，說法無盡。第二者苦習諦，義不可盡，義不可窮，說法無盡。第三者苦盡諦，義不可盡，義不可窮，說法無盡。第四者苦出要諦，義不可盡，義不可窮，說法無盡。"
+          },
+          "selectedRoute": "http://127.0.0.1:8784/sutra-reader/?topic=four-truths&entry=mn28&lang=zh-Hant",
+          "recovered": {
+            "title": "《中阿含經》第 30 經〈象跡喻經〉",
+            "paragraphs": 1,
+            "first": "諸賢！若有無量善法，彼一切法皆四聖諦所攝，來入四聖諦中，謂四聖諦於一切法最為第一。所以者何？攝受一切眾善法故。諸賢！猶如諸畜之跡，象跡為第一。所以者何？彼象跡者最廣大故。 [QA DEPLOYMENT REVISION B]"
+          },
+          "recoveredCache": null,
+          "revisitedCache": null,
+          "events": [
+            {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-53bf595caff15780",
+              "version": "reader-53bf595caff15780",
+              "textId": "ea25.1-original"
+            },
+            {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ma30-original.json?v=reader-qa-next-53bf595caff15780",
+              "version": "reader-qa-next-53bf595caff15780",
+              "textId": "ma30-original"
+            },
+            {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-qa-next-53bf595caff15780",
+              "version": "reader-qa-next-53bf595caff15780",
+              "textId": "ea25.1-original"
+            }
+          ],
+          "deploymentRequests": [
+            {
+              "path": "/sutra-reader/data/texts/ma30-original.json",
+              "query": "?v=reader-53bf595caff15780",
+              "status": 200
+            },
+            {
+              "path": "/favicon.ico",
+              "query": "",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/data/index.json",
+              "query": "",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/data/texts/ma30-original.json",
+              "query": "?v=reader-qa-next-53bf595caff15780",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/data/texts/ea25.1-original.json",
+              "query": "?v=reader-qa-next-53bf595caff15780",
+              "status": 200
+            },
+            {
+              "path": "/favicon.ico",
+              "query": "",
+              "status": 200
+            }
+          ],
+          "responses": [
+            {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-53bf595caff15780",
+              "status": 200,
+              "fromServiceWorker": false
+            },
+            {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ma30-original.json?v=reader-53bf595caff15780",
+              "status": 200,
+              "fromServiceWorker": false
+            },
+            {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ma30-original.json?v=reader-qa-next-53bf595caff15780",
+              "status": 200,
+              "fromServiceWorker": false
+            },
+            {
+              "url": "http://127.0.0.1:8784/sutra-reader/data/texts/ea25.1-original.json?v=reader-qa-next-53bf595caff15780",
+              "status": 200,
+              "fromServiceWorker": false
+            }
+          ]
+        }
+      ],
+      "status": "PASS",
+      "durationMs": 1716,
+      "serverRequests": 15
+    },
+    {
+      "name": "deployment-retry-preserves-explicit-body-text-anchor-and-preferences",
+      "startedAt": "2026-12-12T16:26:22.481Z",
+      "evidence": {
+        "fixture": {
+          "previousVersion": "reader-53bf595caff15780",
+          "version": "reader-qa-next-53bf595caff15780",
+          "texts": 212,
+          "allChecksumsValid": true,
+          "allTextAndParagraphIdsPreserved": true,
+          "inMemoryOnly": true
+        },
+        "selectedRoute": "http://127.0.0.1:8784/sutra-reader/?topic=four-truths&entry=mn28&text=mn28-bilingual&lang=ja&body=en&p=mn28-u016&fraction=0.25&return=ag",
+        "recovered": {
+          "title": "The Longer Simile of the Elephant’s Footprint",
+          "paragraphs": 29,
+          "first": "So I have heard. [QA DEPLOYMENT REVISION B]"
+        },
+        "bodyLanguage": "en",
+        "uiLanguage": "ja",
+        "font": "24px",
+        "theme": "night",
+        "anchor": {
+          "paragraphId": "mn28-u016",
+          "fraction": 0.25,
+          "scrollTop": 3321,
+          "deltaPx": 0.03125
+        },
+        "sourceLinks": [
+          {
+            "label": "Bhikkhu Sujato",
+            "href": "https://suttacentral.net/mn28/en/sujato"
+          },
+          {
+            "label": "CC0-1.0",
+            "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "label": "莊春江",
+            "href": "https://suttacentral.net/mn28/zh/zhuang"
+          },
+          {
+            "label": "CC-BY-NC-SA-4.0",
+            "href": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant"
+          }
+        ],
+        "tocCurrent": "MN 28\nMA 30",
+        "requests": [
+          {
+            "path": "/sutra-reader/",
+            "query": "?topic=four-truths&entry=mn28&text=mn28-bilingual&lang=ja&body=en&p=mn28-u016&fraction=0.25&return=ag",
+            "status": 200
+          },
+          {
+            "path": "/sutra-reader/reader.css",
+            "query": "?v=sutra-reader-20261212-2",
+            "status": 200
+          },
+          {
+            "path": "/sutra-reader/reader.js",
+            "query": "?v=sutra-reader-20261212-2",
+            "status": 200
+          },
+          {
+            "path": "/sutra-reader/offline.js",
+            "query": "?v=sutra-reader-20261212-2",
+            "status": 200
+          },
+          {
+            "path": "/sutra-reader/i18n.js",
+            "query": "?v=sutra-reader-20261212-2",
+            "status": 200
+          },
+          {
+            "path": "/sutra-reader/state.js",
+            "query": "?v=sutra-reader-20261212-2",
+            "status": 200
+          },
+          {
+            "path": "/sutra-reader/data/index.json",
+            "query": "",
+            "status": 200
+          },
+          {
+            "path": "/sutra-reader/data/texts/mn28-bilingual.json",
+            "query": "?v=reader-53bf595caff15780",
+            "status": 200
+          },
+          {
+            "path": "/favicon.ico",
+            "query": "",
+            "status": 200
+          },
+          {
+            "path": "/sutra-reader/data/index.json",
+            "query": "",
+            "status": 200
+          },
+          {
+            "path": "/sutra-reader/data/texts/mn28-bilingual.json",
+            "query": "?v=reader-qa-next-53bf595caff15780",
+            "status": 200
+          }
+        ],
+        "responses": [
+          {
+            "url": "http://127.0.0.1:8784/sutra-reader/data/texts/mn28-bilingual.json?v=reader-53bf595caff15780",
+            "status": 200,
+            "fromServiceWorker": false
+          },
+          {
+            "url": "http://127.0.0.1:8784/sutra-reader/data/texts/mn28-bilingual.json?v=reader-qa-next-53bf595caff15780",
+            "status": 200,
+            "fromServiceWorker": false
+          }
+        ]
+      },
+      "status": "PASS",
+      "durationMs": 692,
+      "serverRequests": 11
+    },
+    {
+      "name": "catalog-network-error-retry-source-only-route-and-library",
+      "startedAt": "2026-12-12T16:26:23.181Z",
+      "evidence": {
+        "fixture": {
+          "previousVersion": "reader-53bf595caff15780",
+          "version": "reader-qa-next-53bf595caff15780",
+          "texts": 212,
+          "allChecksumsValid": true,
+          "allTextAndParagraphIdsPreserved": true,
+          "inMemoryOnly": true
+        },
+        "retryRecovery": {
+          "selectedRoute": "http://127.0.0.1:8784/sutra-reader/?lang=en&topic=mindfulness&entry=paper",
+          "initialError": "The contents could not be loaded. Please try again.\nTry againAll topics",
+          "sourceLinks": [
+            {
+              "label": "Chinese canonical text",
+              "href": "http://127.0.0.1:8784/docs/mindfulness/references/A_Wandering_Mind_Is_an_Unhappy_Mind.pdf"
+            },
+            {
+              "label": "Annotated guide",
+              "href": "https://doi.org/10.1126/science.1192439"
+            },
+            {
+              "label": "SutraZen · 四念處與四顛倒",
+              "href": "http://127.0.0.1:8784/mindfulness/index.html#paper"
+            }
+          ],
+          "libraryTopics": 14,
+          "articleRequests": 0,
+          "requests": [
+            {
+              "path": "/sutra-reader/",
+              "query": "?lang=en&topic=mindfulness&entry=paper",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/reader.css",
+              "query": "?v=sutra-reader-20261212-2",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/offline.js",
+              "query": "?v=sutra-reader-20261212-2",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/reader.js",
+              "query": "?v=sutra-reader-20261212-2",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/state.js",
+              "query": "?v=sutra-reader-20261212-2",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/i18n.js",
+              "query": "?v=sutra-reader-20261212-2",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/data/index.json",
+              "query": "",
+              "status": 503
+            },
+            {
+              "path": "/favicon.ico",
+              "query": "",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/data/index.json",
+              "query": "",
+              "status": 200
+            },
+            {
+              "path": "/four-truths/book/images/wide/footprints.jpg",
+              "query": "",
+              "status": 200
+            },
+            {
+              "path": "/six-senses/book/images/wide/six-wide.jpg",
+              "query": "?v=six-wide-1",
+              "status": 200
+            },
+            {
+              "path": "/twelve-links/book/images/wide/scene-01-wide.jpg",
+              "query": "?v=twelve-wide-1",
+              "status": 200
+            },
+            {
+              "path": "/eightfold-path/book/images/wide/01-darkness-wide.jpg",
+              "query": "?v=eightfold-wide-1",
+              "status": 200
+            },
+            {
+              "path": "/four-fruits-ten-fetters/book/images/wide/S01-wide.jpg",
+              "query": "?v=four-fruits-ten-fetters-wide-1",
+              "status": 200
+            },
+            {
+              "path": "/favicon.ico",
+              "query": "",
+              "status": 200
+            },
+            {
+              "path": "/mindfulness/book/images/wide/S01-wide.jpg",
+              "query": "?v=mindfulness-wide-20261208-1-949a4e706f8a",
+              "status": 200
+            },
+            {
+              "path": "/right-effort/book/images/wide/S01-wide.jpg",
+              "query": "?v=right-effort-wide-20261208-1-4c1af02aad98",
+              "status": 200
+            },
+            {
+              "path": "/iddhipada/book/images/wide/S01-wide-v3.jpg",
+              "query": "?v=iddhipada-20261209-38a0fe5386e9",
+              "status": 200
+            },
+            {
+              "path": "/anapana/book/images/wide/S01-wide.jpg",
+              "query": "?v=anapana-wide-20261208-1-4413a2c5cf07",
+              "status": 200
+            },
+            {
+              "path": "/five-aggregates/book/images/wide/a10-tone-v2.png",
+              "query": "?v=aggregates-labels-tone-1",
+              "status": 200
+            },
+            {
+              "path": "/four-jhanas/book/images/wide/S01-wide.jpg",
+              "query": "?v=d93db3be7ef7",
+              "status": 200
+            }
+          ]
+        },
+        "directAllTopicsRecovery": {
+          "url": "http://127.0.0.1:8784/sutra-reader/?lang=en",
+          "libraryTopics": 14,
+          "articleRequests": 0,
+          "requests": [
+            {
+              "path": "/five-roots-powers/book/images/wide/S01-river-v2.png",
+              "query": "?v=roots-river-20261212-1",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/",
+              "query": "?lang=en&topic=mindfulness&entry=paper",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/reader.css",
+              "query": "?v=sutra-reader-20261212-2",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/reader.js",
+              "query": "?v=sutra-reader-20261212-2",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/offline.js",
+              "query": "?v=sutra-reader-20261212-2",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/i18n.js",
+              "query": "?v=sutra-reader-20261212-2",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/state.js",
+              "query": "?v=sutra-reader-20261212-2",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/data/index.json",
+              "query": "",
+              "status": 503
+            },
+            {
+              "path": "/favicon.ico",
+              "query": "",
+              "status": 200
+            },
+            {
+              "path": "/sutra-reader/data/index.json",
+              "query": "",
+              "status": 200
+            },
+            {
+              "path": "/favicon.ico",
+              "query": "",
+              "status": 200
+            },
+            {
+              "path": "/four-truths/book/images/wide/footprints.jpg",
+              "query": "",
+              "status": 200
+            },
+            {
+              "path": "/eightfold-path/book/images/wide/01-darkness-wide.jpg",
+              "query": "?v=eightfold-wide-1",
+              "status": 200
+            },
+            {
+              "path": "/six-senses/book/images/wide/six-wide.jpg",
+              "query": "?v=six-wide-1",
+              "status": 200
+            },
+            {
+              "path": "/twelve-links/book/images/wide/scene-01-wide.jpg",
+              "query": "?v=twelve-wide-1",
+              "status": 200
+            },
+            {
+              "path": "/four-fruits-ten-fetters/book/images/wide/S01-wide.jpg",
+              "query": "?v=four-fruits-ten-fetters-wide-1",
+              "status": 200
+            },
+            {
+              "path": "/five-aggregates/book/images/wide/a10-tone-v2.png",
+              "query": "?v=aggregates-labels-tone-1",
+              "status": 200
+            },
+            {
+              "path": "/mindfulness/book/images/wide/S01-wide.jpg",
+              "query": "?v=mindfulness-wide-20261208-1-949a4e706f8a",
+              "status": 200
+            },
+            {
+              "path": "/anapana/book/images/wide/S01-wide.jpg",
+              "query": "?v=anapana-wide-20261208-1-4413a2c5cf07",
+              "status": 200
+            },
+            {
+              "path": "/four-purities-six-recollections/book/images/wide/S01-tone-v3.png",
+              "query": "?v=purities-tone-20261212-1",
+              "status": 200
+            },
+            {
+              "path": "/right-effort/book/images/wide/S01-wide.jpg",
+              "query": "?v=right-effort-wide-20261208-1-4c1af02aad98",
+              "status": 200
+            },
+            {
+              "path": "/iddhipada/book/images/wide/S01-wide-v3.jpg",
+              "query": "?v=iddhipada-20261209-38a0fe5386e9",
+              "status": 200
+            },
+            {
+              "path": "/four-jhanas/book/images/wide/S01-wide.jpg",
+              "query": "?v=d93db3be7ef7",
+              "status": 200
+            },
+            {
+              "path": "/seven-factors/book/images/wide/S01-wide.jpg",
+              "query": "?v=seven-factors-wide-1",
+              "status": 200
+            },
+            {
+              "path": "/five-roots-powers/book/images/wide/S01-river-v2.png",
+              "query": "?v=roots-river-20261212-1",
+              "status": 200
+            }
+          ]
+        }
+      },
+      "status": "PASS",
+      "durationMs": 971,
+      "serverRequests": 25
+    },
+    {
+      "name": "blocked-storage-and-registration-graceful-online-reading",
+      "startedAt": "2026-12-12T16:26:24.163Z",
+      "evidence": {
+        "online": {
+          "title": "At the Village of Koṭi (1st)",
+          "paragraphs": 7,
+          "first": "At one time the Buddha was staying in the land of the Vajjis at the village of Koṭi."
+        },
+        "changedFontWithoutStorage": "24px",
+        "controller": null,
+        "pageErrors": []
+      },
+      "status": "PASS",
+      "durationMs": 602,
+      "serverRequests": 9
+    },
+    {
+      "name": "worker-text-cache-quota-write-denial-preserves-online-reading",
+      "startedAt": "2026-12-12T16:26:24.782Z",
+      "evidence": {
+        "registration": {
+          "controller": "http://127.0.0.1:8784/sutra-reader/sw.js",
+          "registrations": [
+            {
+              "scope": "http://127.0.0.1:8784/sutra-reader/",
+              "state": "activated"
+            }
+          ]
+        },
+        "online": {
+          "title": "At the Village of Koṭi (1st)",
+          "paragraphs": 7,
+          "first": "At one time the Buddha was staying in the land of the Vajjis at the village of Koṭi."
+        },
+        "injection": "Cache.prototype.put rejects QuotaExceededError for /sutra-reader/data/texts/ only",
+        "textCacheEntry": null,
+        "offlineUncachedErrorShown": true,
+        "onlineRetryRecovered": true,
+        "responses": [
+          {
+            "url": "http://127.0.0.1:8784/sutra-reader/data/texts/sn56.21-bilingual.json?v=reader-53bf595caff15780",
+            "status": 200,
+            "fromServiceWorker": true
+          },
+          {
+            "url": "http://127.0.0.1:8784/sutra-reader/data/texts/sn56.21-bilingual.json?v=reader-53bf595caff15780",
+            "status": 200,
+            "fromServiceWorker": true
+          }
+        ],
+        "pageErrors": []
+      },
+      "status": "PASS",
+      "durationMs": 1084,
+      "serverRequests": 45
+    },
+    {
+      "name": "worker-scope-excludes-actual-game-and-antigravity-clients",
+      "startedAt": "2026-12-12T16:26:25.875Z",
+      "evidence": {
+        "registration": {
+          "controller": "http://127.0.0.1:8784/sutra-reader/sw.js",
+          "registrations": [
+            {
+              "scope": "http://127.0.0.1:8784/sutra-reader/",
+              "state": "activated"
+            }
+          ]
+        },
+        "evidence": [
+          {
+            "target": "/game/?screen=title",
+            "controller": null,
+            "serviceWorkerResponses": 0
+          },
+          {
+            "target": "/game_antigravity/?screen=title",
+            "controller": null,
+            "serviceWorkerResponses": 0
+          }
+        ]
+      },
+      "status": "PASS",
+      "durationMs": 1089,
+      "serverRequests": 134
+    },
+    {
+      "name": "four-localized-manifests-start-urls-and-icons-valid-offline-shells",
+      "startedAt": "2026-12-12T16:26:26.980Z",
+      "evidence": [
+        {
+          "lang": "zh-Hant",
+          "manifest": "http://127.0.0.1:8784/sutra-reader/manifest.webmanifest",
+          "startUrl": "/sutra-reader/?lang=zh-Hant&source=pwa&return=ag",
+          "offlineTopics": 14,
+          "icons": [
+            {
+              "src": "../game/icons/icon-192.png",
+              "dimensions": "192x192",
+              "bytes": 62487
+            },
+            {
+              "src": "../game/icons/icon-512.png",
+              "dimensions": "512x512",
+              "bytes": 429201
+            },
+            {
+              "src": "../game/icons/icon-maskable-512.png",
+              "dimensions": "512x512",
+              "bytes": 227078
+            }
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "manifest": "http://127.0.0.1:8784/sutra-reader/manifest.zh-Hans.webmanifest",
+          "startUrl": "/sutra-reader/?lang=zh-Hans&source=pwa&return=ag",
+          "offlineTopics": 14,
+          "icons": [
+            {
+              "src": "../game/icons/icon-192.png",
+              "dimensions": "192x192",
+              "bytes": 62487
+            },
+            {
+              "src": "../game/icons/icon-512.png",
+              "dimensions": "512x512",
+              "bytes": 429201
+            },
+            {
+              "src": "../game/icons/icon-maskable-512.png",
+              "dimensions": "512x512",
+              "bytes": 227078
+            }
+          ]
+        },
+        {
+          "lang": "en",
+          "manifest": "http://127.0.0.1:8784/sutra-reader/manifest.en.webmanifest",
+          "startUrl": "/sutra-reader/?lang=en&source=pwa&return=ag",
+          "offlineTopics": 14,
+          "icons": [
+            {
+              "src": "../game/icons/icon-192.png",
+              "dimensions": "192x192",
+              "bytes": 62487
+            },
+            {
+              "src": "../game/icons/icon-512.png",
+              "dimensions": "512x512",
+              "bytes": 429201
+            },
+            {
+              "src": "../game/icons/icon-maskable-512.png",
+              "dimensions": "512x512",
+              "bytes": 227078
+            }
+          ]
+        },
+        {
+          "lang": "ja",
+          "manifest": "http://127.0.0.1:8784/sutra-reader/manifest.ja.webmanifest",
+          "startUrl": "/sutra-reader/?lang=ja&source=pwa&return=ag",
+          "offlineTopics": 14,
+          "icons": [
+            {
+              "src": "../game/icons/icon-192.png",
+              "dimensions": "192x192",
+              "bytes": 62487
+            },
+            {
+              "src": "../game/icons/icon-512.png",
+              "dimensions": "512x512",
+              "bytes": 429201
+            },
+            {
+              "src": "../game/icons/icon-maskable-512.png",
+              "dimensions": "512x512",
+              "bytes": 227078
+            }
+          ]
+        }
+      ],
+      "status": "PASS",
+      "durationMs": 1030,
+      "serverRequests": 39
+    },
+    {
+      "name": "cover-cache-only-manifest-exact-paths-no-other-images",
+      "startedAt": "2026-12-12T16:26:28.022Z",
+      "evidence": {
+        "cover": "http://127.0.0.1:8784/four-truths/book/images/wide/footprints.jpg",
+        "foreign": "http://127.0.0.1:8784/game/icons/icon-192.png",
+        "cacheKeys": {
+          "sutrazen-reader-covers-v1": [
+            "http://127.0.0.1:8784/eightfold-path/book/images/wide/01-darkness-wide.jpg?v=eightfold-wide-1",
+            "http://127.0.0.1:8784/four-truths/book/images/wide/footprints.jpg",
+            "http://127.0.0.1:8784/six-senses/book/images/wide/six-wide.jpg?v=six-wide-1",
+            "http://127.0.0.1:8784/twelve-links/book/images/wide/scene-01-wide.jpg?v=twelve-wide-1",
+            "http://127.0.0.1:8784/four-fruits-ten-fetters/book/images/wide/S01-wide.jpg?v=four-fruits-ten-fetters-wide-1",
+            "http://127.0.0.1:8784/mindfulness/book/images/wide/S01-wide.jpg?v=mindfulness-wide-20261208-1-949a4e706f8a",
+            "http://127.0.0.1:8784/anapana/book/images/wide/S01-wide.jpg?v=anapana-wide-20261208-1-4413a2c5cf07",
+            "http://127.0.0.1:8784/right-effort/book/images/wide/S01-wide.jpg?v=right-effort-wide-20261208-1-4c1af02aad98",
+            "http://127.0.0.1:8784/iddhipada/book/images/wide/S01-wide-v3.jpg?v=iddhipada-20261209-38a0fe5386e9",
+            "http://127.0.0.1:8784/four-jhanas/book/images/wide/S01-wide.jpg?v=d93db3be7ef7",
+            "http://127.0.0.1:8784/seven-factors/book/images/wide/S01-wide.jpg?v=seven-factors-wide-1",
+            "http://127.0.0.1:8784/five-aggregates/book/images/wide/a10-tone-v2.png?v=aggregates-labels-tone-1",
+            "http://127.0.0.1:8784/four-purities-six-recollections/book/images/wide/S01-tone-v3.png?v=purities-tone-20261212-1",
+            "http://127.0.0.1:8784/five-roots-powers/book/images/wide/S01-river-v2.png?v=roots-river-20261212-1"
+          ]
+        }
+      },
+      "status": "PASS",
+      "durationMs": 1727,
+      "serverRequests": 54
+    }
+  ],
+  "limitations": [
+    "Chromium headless on Linux only. No physical iPhone/iPad Safari, operating-system PWA installation, or actual storage-quota exhaustion tested.",
+    "Storage denial is injected through browser API overrides; text-cache quota failure is injected in the worker. Network and offline tests use actual Chromium service workers, Cache Storage, and context.setOffline.",
+    "A local root HTTP server with no-store and correct JS/manifest MIME types is used. No production CDN or GitHub Pages behavior is implied."
+  ],
+  "browserVersion": "156.0.8078.79",
+  "completedAt": "2026-12-12T16:26:29.861Z",
+  "sourceHashesAfter": {
+    "sw.js": "8c8f7e03fcab79068e19186547b906f516820f0159f584e20e44fd25b49e5717",
+    "offline.js": "3747442c513b6a6788bb2542010be94e4ede7ba78968ebfd5d643f69a799deb9",
+    "reader.js": "0beec264f387058850d0ea5bbc5c34be519ee78060a7b9e3897cd3661ee5bb3d",
+    "reader.css": "11ff95e8098146f92bc973f9e57c6c2a8b626cc615fa7995ed106fb3b5657c46",
+    "i18n.js": "1d0ad5f6624cb49328b6ad0aef66347e5e147f21aa67ef434668e7e2a261199d",
+    "state.js": "c091c5fcfdc7541074aea627173afd9f9b313c71d2ca76b423b20600210cd724",
+    "index.html": "47348d6acd0358ad7cbe43980f685d50a7e31b4004c3226851727f51c712906c",
+    "manifest.webmanifest": "d9e910295069b3abb99335cd96d8edf669842bd63efcdeef6fb0354e523cd81e",
+    "manifest.zh-Hans.webmanifest": "07d80e2825c76a734c67a73833f9e9bc36b2c106be40a9411ca1e1094c3d7bbf",
+    "manifest.en.webmanifest": "abb84d7ca2ed0cf7deaaf437b877c897c61106772707530cd4ebd61f12d34fc5",
+    "manifest.ja.webmanifest": "071cbe6816c2ac14791833313fcd41f58444bce1b7bc19e69dfa1121175952d9",
+    "data/index.json": "918b85112cf601df531f8e6e1b9f2d68286fd2636e4defc3c37ea98beec871c3"
+  },
+  "sourceChangedDuringRun": false,
+  "summary": {
+    "passed": 20,
+    "failed": 0
+  }
+}

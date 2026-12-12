@@ -1,4 +1,4 @@
-import { getLanguage, onLanguageChange } from './i18n.js?v=sutra-reader-20261212-1';
+import { getLanguage, onLanguageChange } from './i18n.js?v=sutra-reader-20261212-2';
 
 // The reader has its own scope. It never intercepts game/map navigation or media.
 const manifest = document.getElementById('reader-manifest');

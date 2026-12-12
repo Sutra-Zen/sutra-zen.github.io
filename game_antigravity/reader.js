@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=game-four-languages-20261212-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=game-playtest-20261212-1';
 import { t, getLanguage } from './i18n.js?v=game-four-languages-20261212-1';
 
 const hostedSession = connectReaderHost();
@@ -47,6 +47,7 @@ const READER_UI = {
     scriptureCue: '點擊展開完整經文與出處 ▴',
     sheetTitle: '本頁完整經文與出處',
     sheetSource: '前往原典導讀與完整出處 ↗',
+    sheetGuide: '前往原典導讀與完整出處 ↗',
     sheetDone: '繼續閱讀',
     tocTitle: '選擇分鏡頁碼',
     loading: '正在翻開繪本……',
@@ -70,6 +71,7 @@ const READER_UI = {
     scriptureCue: '点击展开完整经文与出处 ▴',
     sheetTitle: '本页完整经文与出处',
     sheetSource: '前往原典导读与完整出处 ↗',
+    sheetGuide: '前往原典导读与完整出处 ↗',
     sheetDone: '继续阅读',
     tocTitle: '选择分镜页码',
     loading: '正在翻开绘本……',
@@ -93,6 +95,7 @@ const READER_UI = {
     scriptureCue: 'Tap to read full scripture & source ▴',
     sheetTitle: 'Scripture & Canonical Source',
     sheetSource: 'Read Original Sutta on SuttaCentral ↗',
+    sheetGuide: 'Read Scripture Guide & Full Sources ↗',
     sheetDone: 'Continue',
     tocTitle: 'Jump to Scene',
     loading: 'Opening picture book…',
@@ -116,6 +119,7 @@ const READER_UI = {
     scriptureCue: 'タップして経文全文と出典を見る ▴',
     sheetTitle: '本頁の経文全文と出典',
     sheetSource: 'SuttaCentralで原典を読む ↗',
+    sheetGuide: '原典ガイドと詳しい出典を見る ↗',
     sheetDone: '読み続ける',
     tocTitle: '場面を選ぶ',
     loading: '絵本を開いています……',
@@ -216,7 +220,7 @@ const cueEl = scriptureBand?.querySelector('.ag-scripture-cue');
 if (cueEl) cueEl.textContent = ui.scriptureCue;
 const sheetTitleEl = $('#ag-sheet-title');
 if (sheetTitleEl) sheetTitleEl.textContent = ui.sheetTitle;
-if (sheetSource) sheetSource.textContent = ui.sheetSource;
+if (sheetSource) sheetSource.textContent = ui.sheetGuide;
 const sheetDoneEl = $('#ag-sheet-done');
 if (sheetDoneEl) sheetDoneEl.textContent = ui.sheetDone;
 const tocTitleEl = $('#ag-toc-title');
@@ -1326,6 +1330,14 @@ function extractCaptionMarkup() {
   return parts.join('');
 }
 
+function scriptureSourceLabel(sourceHref) {
+  try {
+    const hostname = new URL(sourceHref, location.href).hostname;
+    if (hostname === 'suttacentral.net' || hostname.endsWith('.suttacentral.net')) return ui.sheetSource;
+  } catch {}
+  return ui.sheetGuide;
+}
+
 function extractScriptureData() {
   if (!frameDoc) return { previewText: '', fullHtml: '', sourceHref: '' };
   const verse = frameDoc.querySelector('#verse');
@@ -1423,6 +1435,8 @@ function syncFromIframe() {
     const fullHtml = scripture.fullHtml || `<p>${scripture.previewText}</p>`;
     if (sheetVerse.innerHTML !== fullHtml) sheetVerse.innerHTML = fullHtml;
     if (sheetSource.href !== scripture.sourceHref) sheetSource.href = scripture.sourceHref;
+    const sourceLabel = scriptureSourceLabel(scripture.sourceHref);
+    if (sheetSource.textContent !== sourceLabel) sheetSource.textContent = sourceLabel;
   } else {
     if (!scriptureBand.hidden) scriptureBand.hidden = true;
   }
