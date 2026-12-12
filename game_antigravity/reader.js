@@ -216,6 +216,15 @@ let finishing = false;
 let frameDoc = null;
 let frameWin = null;
 let innerObserver = null;
+let frameSyncQueued = false;
+function queueFrameSync() {
+  if (frameSyncQueued) return;
+  frameSyncQueued = true;
+  requestAnimationFrame(() => {
+    frameSyncQueued = false;
+    syncFromIframe();
+  });
+}
 
 function resetAutoBar() {
   if (!autoBarEl) return;
@@ -993,7 +1002,7 @@ function avoidOverlayLabelCollisions() {
     .filter(r => r.width >= 4 && r.height >= 4 && !(r.width > vw * 0.72 && r.height > vh * 0.55));
   const boxHits = (a, b, gap = 4) =>
     a.left < b.right + gap && a.right > b.left - gap && a.top < b.bottom + gap && a.bottom > b.top - gap;
-  if (document.body.dataset.pure !== 'true' && visibleLabelBoxes.length) {
+  if (document.body.dataset.pure !== 'true' && frameDoc.body.dataset.readerFixedNavigation !== 'true' && visibleLabelBoxes.length) {
     const dodgeArrow = (btn, varName) => {
       if (!btn || btn.hidden || btn.disabled || btn.classList.contains('is-finish')) return;
       const r = btn.getBoundingClientRect();
@@ -1343,14 +1352,15 @@ function syncFromIframe() {
   document.body.dataset.illustrated = String(illustrated);
 
   // Hide pure-art toggle on text-only / Heart Sutra / summary pages
-  pureToggle.hidden = !illustrated;
+  if (pureToggle.hidden !== !illustrated) pureToggle.hidden = !illustrated;
   if (!illustrated && pureMode) {
     pureMode = false;
   }
   applyPureUI();
 
   if (pos) {
-    posEl.textContent = `${pos.index + 1} / ${pos.total}`;
+    const positionText = `${pos.index + 1} / ${pos.total}`;
+    if (posEl.textContent !== positionText) posEl.textContent = positionText;
     const validEightfold = book.id !== EIGHTFOLD_BOOK_ID || pos.total === EIGHTFOLD_CURRENT_STEPS;
     if (validEightfold && pos.index !== lastSavedIndex && !finishing) {
       store.savePosition(book.id, pos.index);
@@ -1358,32 +1368,38 @@ function syncFromIframe() {
     }
     const isFirst = pos.index <= 0;
     const isLast = pos.index >= pos.total - 1;
-    prevBtn.disabled = isFirst;
-    nextBtn.disabled = false;
+    if (prevBtn.disabled !== isFirst) prevBtn.disabled = isFirst;
+    if (nextBtn.disabled) nextBtn.disabled = false;
     nextBtn.classList.toggle('is-finish', isLast);
-    nextFinishText.hidden = !isLast;
-    nextFinishText.textContent = reviewing ? ui.reviewDone : ui.finish;
-    nextBtn.setAttribute('aria-label', isLast ? (reviewing ? ui.reviewDone : ui.finish) : ui.next);
-    if (autoToggle) autoToggle.hidden = isLast;
+    if (nextFinishText.hidden !== !isLast) nextFinishText.hidden = !isLast;
+    const finishText = reviewing ? ui.reviewDone : ui.finish;
+    if (nextFinishText.textContent !== finishText) nextFinishText.textContent = finishText;
+    const nextLabel = isLast ? finishText : ui.next;
+    if (nextBtn.getAttribute('aria-label') !== nextLabel) nextBtn.setAttribute('aria-label', nextLabel);
+    if (autoToggle && autoToggle.hidden !== isLast) autoToggle.hidden = isLast;
     if (isLast && autoPlay) stopAutoPlay();
   }
 
   if (illustrated || isHeartScene) {
     const capHtml = extractCaptionMarkup();
-    captionContent.innerHTML = capHtml;
-    captionBand.hidden = !capHtml.replace(/<[^>]+>/g, '').trim();
+    if (captionContent.innerHTML !== capHtml) captionContent.innerHTML = capHtml;
+    const captionHidden = !capHtml.replace(/<[^>]+>/g, '').trim();
+    if (captionBand.hidden !== captionHidden) captionBand.hidden = captionHidden;
   } else {
-    captionBand.hidden = true;
+    if (!captionBand.hidden) captionBand.hidden = true;
   }
 
   if (illustrated) {
     const scripture = extractScriptureData();
-    scripturePreview.textContent = scripture.previewText;
-    scriptureBand.hidden = !scripture.previewText;
-    sheetVerse.innerHTML = scripture.fullHtml || `<p>${scripture.previewText}</p>`;
-    sheetSource.href = scripture.sourceHref;
+    if (scripturePreview.textContent !== scripture.previewText) scripturePreview.textContent = scripture.previewText;
+    const scriptureHidden = !scripture.previewText;
+    if (scriptureBand.hidden !== scriptureHidden) scriptureBand.hidden = scriptureHidden;
+    // Keep the open sheet's actual link/text nodes and focus until its source changes.
+    const fullHtml = scripture.fullHtml || `<p>${scripture.previewText}</p>`;
+    if (sheetVerse.innerHTML !== fullHtml) sheetVerse.innerHTML = fullHtml;
+    if (sheetSource.href !== scripture.sourceHref) sheetSource.href = scripture.sourceHref;
   } else {
-    scriptureBand.hidden = true;
+    if (!scriptureBand.hidden) scriptureBand.hidden = true;
   }
 
   layoutInnerArtwork();
@@ -1397,7 +1413,7 @@ function goPrev() {
   if (innerPrev && !innerPrev.disabled) {
     audioFx.playSoftUi();
     innerPrev.click();
-    requestAnimationFrame(syncFromIframe);
+    queueFrameSync();
   }
 }
 
@@ -1442,7 +1458,7 @@ function goNext({ fromAutoPlay = false } = {}) {
   if (innerNext && !innerNext.disabled) {
     if (!fromAutoPlay) audioFx.playSoftUi();
     innerNext.click();
-    requestAnimationFrame(syncFromIframe);
+    queueFrameSync();
   }
 }
 
@@ -1480,7 +1496,7 @@ function openToc() {
       select.value = opt.value;
       select.dispatchEvent(new Event('change', { bubbles: true }));
       tocDialog.close();
-      requestAnimationFrame(syncFromIframe);
+      queueFrameSync();
     });
     tocList.append(btn);
   });
@@ -1574,7 +1590,7 @@ frameEl.addEventListener('load', () => {
     // Observe all page changes inside the book
     const targetNode = frameDoc.querySelector('.reader') || frameDoc.body;
     innerObserver?.disconnect();
-    innerObserver = new MutationObserver(() => requestAnimationFrame(syncFromIframe));
+    innerObserver = new MutationObserver(queueFrameSync);
     innerObserver.observe(targetNode, {
       childList: true,
       subtree: true,

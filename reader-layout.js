@@ -52,7 +52,15 @@
   const captionFocus = originalFocus(caption), sceneFocus = originalFocus(scene);
   const restoreFocus = (element, attributes) => {
     for (const [name, value] of Object.entries(attributes))
-      if (value === null) element.removeAttribute(name); else element.setAttribute(name, value);
+      if (value === null) { if (element.hasAttribute(name)) element.removeAttribute(name); }
+      else if (element.getAttribute(name) !== value) element.setAttribute(name, value);
+  };
+  // A book may localize these labels after creation. Do not overwrite that
+  // locale or recreate identical accessibility attributes on each layout pass.
+  const focusRegion = (element, fallbackLabel) => {
+    if (element.tabIndex !== 0) element.tabIndex = 0;
+    if (element.getAttribute('role') !== 'region') element.setAttribute('role', 'region');
+    if (!element.hasAttribute('aria-label')) element.setAttribute('aria-label', fallbackLabel);
   };
   if (outside && caption.querySelector('#narration')) caption.append(outside);
   document.body.classList.add('reader-unified-controls');
@@ -239,7 +247,9 @@
       let center = preferred;
       // Bottom actions stay at the bottom on every page. Other controls may
       // make a small local adjustment, never travel to another part of a rail.
-      if (edge !== 'bottom' && edge !== 'stack' && landscape.matches && (labels.length || placed.length)) {
+      if (edge !== 'bottom' && edge !== 'stack' &&
+          !(edge === 'middle' && document.body.dataset.readerFixedNavigation === 'true') &&
+          landscape.matches && (labels.length || placed.length)) {
         const obstacles = [...labels, ...placed].filter(rect => rect.right + 6 > box.left && rect.left - 6 < box.right);
         const fits = value => Math.abs(value - preferred) <= 64 &&
           value - half >= safeTop + 4 && value + half <= innerHeight - safeBottom - 4 &&
@@ -302,8 +312,11 @@
     const subtitlesHidden = illustrated && subtitlesClosed;
     toggle('reader-subtitles-hidden', subtitlesHidden);
     const subtitleAction = subtitlesHidden ? '打開字幕' : '關閉字幕';
-    if (subtitleButton.textContent !== subtitleAction) subtitleButton.textContent = subtitleAction;
-    subtitleButton.setAttribute('aria-expanded', String(!subtitlesHidden));
+    const expanded = String(!subtitlesHidden);
+    if (subtitleButton.getAttribute('aria-expanded') !== expanded) {
+      subtitleButton.textContent = subtitleAction;
+      subtitleButton.setAttribute('aria-expanded', expanded);
+    }
     const heart = page.classList.contains('heart-scene');
     const ending = !heart && !illustrated &&
       page.matches('.text-scene,.afterword-scene,.text-summary-scene');
@@ -326,8 +339,7 @@
           artSummaryNext?.parentElement === artSummaryParent ? artSummaryNext : null);
     }
     if (ending) {
-      scene.tabIndex = 0;scene.setAttribute('role', 'region');
-      scene.setAttribute('aria-label', '本頁文字，可捲動閱讀');
+      focusRegion(scene, '本頁文字，可捲動閱讀');
     } else restoreFocus(scene, sceneFocus);
     const naturalRatio = ratio();
     // An ultra-wide document uses the common canvas with contained letterboxing;
@@ -344,7 +356,7 @@
       if (inCaption && summary.parentElement !== summaryBand) summaryBand.append(summary);
       else if (!inCaption && summary.parentElement === summaryBand)
         summaryParent.insertBefore(summary, summaryNext?.parentElement === summaryParent ? summaryNext : null);
-      summaryBand.hidden = !inCaption;
+      if (summaryBand.hidden === inCaption) summaryBand.hidden = !inCaption;
     }
     compactScriptureSpacing(illustrated);
     if (illustrated && landscape.matches && verse) {
@@ -427,13 +439,9 @@
     }
     const scrollable = landscape.matches && !ending && !page.classList.contains('baked-scene');
     if (scrollable) {
-      caption.tabIndex = 0;
-      caption.setAttribute('role', 'region');
-      caption.setAttribute('aria-label', '本頁口白，可捲動閱讀');
+      focusRegion(caption, '本頁口白，可捲動閱讀');
       if (verseBody && !heart) {
-        verseBody.tabIndex = 0;
-        verseBody.setAttribute('role', 'region');
-        verseBody.setAttribute('aria-label', '本頁經文，可捲動閱讀');
+        focusRegion(verseBody, '本頁經文，可捲動閱讀');
       }
     } else restoreFocus(caption, captionFocus);
   }
