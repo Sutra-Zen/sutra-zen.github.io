@@ -6,8 +6,8 @@ import { NORTHSEA_ISLAND_LAYOUT } from '../game25D/northsea/layout.js?v=northern
 
 export const SCROLL_OVERVIEW_VERSION = 'parchment-overview-20261212-1';
 export const SCROLL_OVERVIEW_SIZE = Object.freeze({ width: CONTINUOUS_SCENE.width, height: CONTINUOUS_SCENE.height });
-const PAPER_URL = new URL('./assets/scroll-overview-paper.png', import.meta.url);
-const STYLE_URL = new URL('./scroll-overview.css', import.meta.url);
+const PAPER_URL = new URL('./assets/scroll-overview-paper-transparent-v2.png', import.meta.url);
+const STYLE_URL = new URL('./scroll-overview.css?v=music-ending-20261212-1', import.meta.url);
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const mounted = new WeakMap();
 let sequence = 0;

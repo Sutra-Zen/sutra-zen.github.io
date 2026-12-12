@@ -387,8 +387,9 @@ function restoreOwnedCaptionViewport(){
  ownedCaptionStyles.clear();ownedCaptionElement=null;
 }
 function syncOwnedCaptionViewport(){
- if(pages[current]?.scene==='S10'){restoreOwnedCaptionViewport();restoreS19CaptionViewport();syncS10ReadingViewports();return;}restoreS10ReadingViewports();
- if(pages[current]?.scene==='S19'){restoreOwnedCaptionViewport();syncS19CaptionViewport();return;}restoreS19CaptionViewport();
+ if(pages[current]?.scene==='S10'){restoreOwnedCaptionViewport();syncS10ReadingViewports();return;}restoreS10ReadingViewports();
+ // Five hindrances use the shared centered narration band, like Four Jhānas.
+ if(pages[current]?.scene==='S19'){restoreOwnedCaptionViewport();return;}
  let parentDocument;try{if(window.parent===window)return;parentDocument=window.parent.document;}catch{return;}
  const scene=pages[current]?.scene,landscape=innerWidth>innerHeight,short=landscape&&innerHeight<=380;
  const foreign=activeLang==='en'&&['S01','S11','S12','S18','S20'].includes(scene)||activeLang==='ja'&&['S15','S20'].includes(scene);
@@ -430,45 +431,6 @@ function syncSummaryReadingCard(){
 new MutationObserver(()=>{queueDocumentControlSpace();}).observe(scenePanel,{childList:true,subtree:true,attributes:true,attributeFilter:['class','hidden']});
 try{if(window.parent!==window){const caption=window.parent.document.getElementById('ag-caption-content');if(caption){const observer=new MutationObserver(()=>queueDocumentControlSpace());observer.observe(caption,{childList:true,subtree:true,attributes:true,attributeFilter:['style','class','hidden']});parentControlObservers.push(observer);}}}catch{}
 window.addEventListener('pagehide',restoreOwnedCaptionViewport);
-// Keep S19 narration beside the sleeping monster when needed, allowing every
-// line of the current cue to remain visible at the original font size.
-const s19CaptionStyles=new Map();let s19CaptionElement=null,s19CaptionHadStyle=false,s19CaptionMode='',s19ObservedCue='',s19CaptionCue='',s19CaptionScroll=0,s19CaptionLaneKey='',s19CaptionTabindex=null;
-function s19CaptionKeydown(event){if(event.currentTarget===s19CaptionElement&&['PageUp','PageDown'].includes(event.key))event.stopPropagation();}
-function restoreS19CaptionViewport(){
- if(s19CaptionElement)for(const[name,saved]of s19CaptionStyles){if(saved.value)s19CaptionElement.style.setProperty(name,saved.value,saved.priority);else s19CaptionElement.style.removeProperty(name);}
- if(s19CaptionElement){s19CaptionElement.removeEventListener('keydown',s19CaptionKeydown);if(s19CaptionTabindex?.present)s19CaptionElement.setAttribute('tabindex',s19CaptionTabindex.value);else s19CaptionElement.removeAttribute('tabindex');}
- if(s19CaptionElement)s19CaptionElement.scrollTop=s19CaptionCue===String(current)?s19CaptionScroll:0;
- if(s19CaptionElement&&!s19CaptionHadStyle&&!s19CaptionElement.style.length)s19CaptionElement.removeAttribute('style');s19CaptionStyles.clear();s19CaptionElement=null;s19CaptionMode='';s19CaptionCue='';s19CaptionLaneKey='';s19CaptionTabindex=null;
-}
-function ownS19CaptionViewport(host,mode){
- if(s19CaptionElement&&(s19CaptionElement!==host||s19CaptionMode!==mode))restoreS19CaptionViewport();
- if(!s19CaptionElement){s19CaptionElement=host;s19CaptionHadStyle=host.hasAttribute('style');s19CaptionCue=String(current);s19CaptionScroll=host.scrollTop;s19CaptionTabindex={present:host.hasAttribute('tabindex'),value:host.getAttribute('tabindex')};host.setAttribute('tabindex','0');host.addEventListener('keydown',s19CaptionKeydown);for(const name of['position','left','right','top','width','margin','max-height','overflow-y','overscroll-behavior'])s19CaptionStyles.set(name,{value:host.style.getPropertyValue(name),priority:host.style.getPropertyPriority(name)});}s19CaptionMode=mode;
-}
-function syncS19HindranceCaptionLane(parentDocument,host){
- const active=parentDocument.body.dataset.pure!=='true'&&innerWidth>innerHeight&&scenePanel.classList.contains('has-wide-art')&&!wideArt.hidden;
- if(!active||!host?.getClientRects().length){restoreS19CaptionViewport();return;}
- const laneKey=[current,innerWidth,innerHeight,activeLang,host.textContent].join('|');if(s19CaptionMode==='hindrance-quiet-upper-lane'&&s19CaptionLaneKey!==laneKey)restoreS19CaptionViewport();
- const band=parentDocument.getElementById('ag-caption-band'),back=parentDocument.getElementById('ag-reader-back'),sloth=[45.1,2.5,8.9,18.2];if(!band||!back?.getClientRects().length||!sloth){restoreS19CaptionViewport();return;}
- const frame=window.frameElement.getBoundingClientRect(),wide=wideArt.getBoundingClientRect(),bandStyle=parent.getComputedStyle(band),style=parent.getComputedStyle(host),bodyStyle=parent.getComputedStyle(host.querySelector('p')||host),line=parseFloat(bodyStyle.lineHeight)||parseFloat(bodyStyle.fontSize)*1.4;
- const left=back.getBoundingClientRect().right+8,right=frame.left+wide.left+sloth[0]/100*wide.width-8,top=band.getBoundingClientRect().top+(parseFloat(bandStyle.paddingTop)||0),padding=(parseFloat(style.paddingTop)||0)+(parseFloat(style.paddingBottom)||0),border=(parseFloat(style.borderTopWidth)||0)+(parseFloat(style.borderBottomWidth)||0),height=line+(style.boxSizing==='border-box'?padding+border:0);
- if(right<=left||!Number.isFinite(height)){restoreS19CaptionViewport();return;}
- if(innerHeight>520&&!(s19CaptionMode==='hindrance-quiet-upper-lane'&&s19CaptionLaneKey===laneKey)){
-  const box=host.getBoundingClientRect(),sleepy={left:frame.left+wide.left+sloth[0]/100*wide.width,top:frame.top+wide.top+sloth[1]/100*wide.height};sleepy.right=sleepy.left+sloth[2]/100*wide.width;sleepy.bottom=sleepy.top+sloth[3]/100*wide.height;
-  const pieces=[],walker=parentDocument.createTreeWalker(host,NodeFilter.SHOW_TEXT);while(walker.nextNode()){if(!walker.currentNode.data.trim())continue;const range=parentDocument.createRange();range.selectNodeContents(walker.currentNode);for(const r of range.getClientRects())if(r.width&&r.height&&r.bottom>box.top&&r.top<box.bottom)pieces.push(r);}
-  const firstTop=Math.min(...pieces.map(r=>r.top)),touches=pieces.some(r=>r.top>firstTop+line*.5&&Math.min(r.right,sleepy.right)>Math.max(r.left,sleepy.left)&&Math.min(r.bottom,sleepy.bottom)>Math.max(r.top,sleepy.top));if(!touches){restoreS19CaptionViewport();return;}
- }
- ownS19CaptionViewport(host,'hindrance-quiet-upper-lane');s19CaptionLaneKey=laneKey;
- const values={'position':'fixed','left':left.toFixed(3)+'px','right':'auto','top':top.toFixed(3)+'px','width':(right-left).toFixed(3)+'px','margin':'0px','max-height':'none','overflow-y':'auto','overscroll-behavior':'contain'};for(const[name,value]of Object.entries(values))if(host.style.getPropertyValue(name)!==value)host.style.setProperty(name,value);
-}
-function syncS19CaptionViewport(){
- let parentDocument;try{if(parent===window){restoreS19CaptionViewport();return;}parentDocument=parent.document;}catch{restoreS19CaptionViewport();return;}
- const host=parentDocument.getElementById('ag-caption-content'),cue=String(current);
- if(s19ObservedCue!==cue){if(s19CaptionElement&&s19CaptionCue!==cue)restoreS19CaptionViewport();if(host&&pages[current]?.scene==='S19')host.scrollTop=0;s19ObservedCue=cue;}
- if(pages[current]?.scene!=='S19'){restoreS19CaptionViewport();return;}
- syncS19HindranceCaptionLane(parentDocument,host);
-}
-window.addEventListener('pagehide',restoreS19CaptionViewport);
-
 // The decoded S10 illustration keeps narration and scripture in their
 // original scroll hosts at the original font sizes. The narrow source lane
 // uses only the real gap between the fixed scripture cue and Pure button.

@@ -1,9 +1,22 @@
 // 14-book shelf for game_antigravity: enforces strict 1->14 progress and opens
 // completed books inside ./reader.html?book=...&review=1&from=shelf.
-import { store } from '../play/collection/store.js?v=joy-walk-game-1';
+import { store as localStore } from '../play/collection/store.js?v=joy-walk-game-1';
 import { routeStatus } from '../play/route/selectors.js?v=joy-walk-game-1';
 import { canReviewGameBook } from '../play/route/eligibility.js?v=joy-walk-game-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=seamless-music-3';
+import { initializeGameMusic } from '../play/audio/music.js?v=music-ending-20261212-1';
+import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=music-ending-20261212-1';
+
+const hostedSession = connectReaderHost();
+const store = hostedSession?.store || localStore;
+const storyStore = hostedSession?.storyStore || localStoryStore;
+let musicInstance = null;
+const readerHost = hostedSession ? null : createReaderHost({
+  store, storyStore, ownerKind: 'shelf',
+  getMusic: () => musicInstance || (musicInstance = initializeGameMusic({ scene: 'shelf' })),
+  onReturn: () => render(),
+});
+bindHostedNavigation(hostedSession);
 
 const catalogBase = new URL('../play/collection/catalog.js', import.meta.url);
 const grid = document.querySelector('#ag-shelf-grid');
@@ -11,7 +24,7 @@ const countEl = document.querySelector('#ag-shelf-count');
 const escape = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 try {
-  initializeGameMusic({ scene: 'shelf' });
+  if (!hostedSession) musicInstance = initializeGameMusic({ scene: 'shelf' });
 } catch {}
 
 function render() {
@@ -52,8 +65,9 @@ grid.addEventListener('click', e => {
   if (!btn) return;
   const id = btn.dataset.reviewBook;
   if (!canReviewGameBook(id, store.get().completed)) return;
-  window.SutraZenGameMusic?.prepareNavigation?.();
-  location.assign(`./reader.html?book=${encodeURIComponent(id)}&review=1&from=shelf`);
+  const url = `./reader.html?book=${encodeURIComponent(id)}&review=1&from=shelf`;
+  if (hostedSession) hostedSession.open(new URL(url, location.href).href, { gesture: true });
+  else readerHost.open(url);
 });
 
 window.addEventListener('sutrazen:collection-progress', render);

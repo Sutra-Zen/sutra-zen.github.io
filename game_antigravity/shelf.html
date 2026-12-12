@@ -13,8 +13,15 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="apple-mobile-web-app-title" content="解憂之旅">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=music-ending-20261212-1">
   <style>
+:root {
+  --ag-effective-safe-top: max(env(safe-area-inset-top, 0px), var(--ag-parent-safe-top, 0px));
+  --ag-effective-safe-right: max(env(safe-area-inset-right, 0px), var(--ag-parent-safe-right, 0px));
+  --ag-effective-safe-bottom: max(env(safe-area-inset-bottom, 0px), var(--ag-parent-safe-bottom, 0px));
+  --ag-effective-safe-left: max(env(safe-area-inset-left, 0px), var(--ag-parent-safe-left, 0px));
+}
+
     body.ag-shelf-page {
       margin: 0;
       min-height: 100dvh;
@@ -26,7 +33,7 @@
     .ag-shelf-wrap {
       max-width: 1120px;
       margin: 0 auto;
-      padding: max(58px, calc(env(safe-area-inset-top, 0px) + 34px)) 16px calc(36px + env(safe-area-inset-bottom, 0px));
+      padding: max(58px, calc(var(--ag-effective-safe-top) + 34px)) 16px calc(36px + var(--ag-effective-safe-bottom));
     }
     .ag-shelf-head {
       display: flex;
@@ -146,6 +153,6 @@
     </header>
     <section id="ag-shelf-grid" class="ag-shelf-grid" aria-label="十四本佛法繪本"></section>
   </main>
-  <script type="module" src="./shelf.js"></script>
+  <script type="module" src="./shelf.js?v=music-ending-20261212-1"></script>
 </body>
 </html>

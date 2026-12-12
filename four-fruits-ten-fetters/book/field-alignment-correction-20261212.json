@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "bookId": "four-fruits-ten-fetters",
+  "date": "2026-12-12",
+  "scene": "S02",
+  "scope": "Only the first left/right painted quiet-gold wall fields, so they surround the existing four-language web words. No narration, scripture, fonts, word coordinates, other eight field interiors or central cat changed.",
+  "baselineCommit": "f6f22fd5e0b4f2b48bc7386c9c699502866a3d1b",
+  "source": {
+    "path": "four-fruits-ten-fetters/book/images/wide/S02-wide.jpg",
+    "sha256": "042b1125ea57a7aa90823d7f1a382e2e5e6d2baab0c41fb31206944b4a91d558",
+    "retained": true
+  },
+  "delivery": {
+    "path": "four-fruits-ten-fetters/book/images/wide/S02-top-fields-v4.png",
+    "sha256": "8ac5bb68ca2aca5439bf2054cb9a136fbd02979d82c507728c9ccb159fbcf037",
+    "dimensions": [
+      2612,
+      1080
+    ],
+    "format": "PNG",
+    "method": "Two imagegen full-crop edits normalized to their original crop dimensions, with inward smoothstep feather. Original decoded image everywhere outside those masks. Two crops contain faithful local metal fragment redraws; those fragment pixels are not claimed identical."
+  },
+  "cropEdits": [
+    {
+      "side": "left",
+      "sourceCrop": [
+        310,
+        30,
+        560,
+        260
+      ],
+      "nativeToolFile": "/workspace/generated_images/exec-570bb4ea-502a-4900-badd-e2a2a7257ebc.png",
+      "nativeDimensions": [
+        1842,
+        854
+      ],
+      "nativeSHA256": "567a84d3fe9a19fcc8be6b6b7c67f477e1a771c320be312f7af1c5105470c345",
+      "deliveryNormalize": "wholecrop560x260 Lanczos, no crop/sharpen",
+      "alpha": "inward22px smoothstep; exactzero first2edgepixels and nativey>=280",
+      "metalObjects": "Faithful local redraw, not pixelidentical inside two crops; top connectors blend to original edge. No sourceobjects copied with coarse background holes."
+    },
+    {
+      "side": "right",
+      "sourceCrop": [
+        1740,
+        30,
+        560,
+        260
+      ],
+      "nativeToolFile": "/workspace/generated_images/exec-949eebd2-a302-4917-9bab-4fab3001ac0f.png",
+      "nativeDimensions": [
+        1842,
+        854
+      ],
+      "nativeSHA256": "d5104b01b99a8fc78c2d89e101979b8bc87d179c822da2c8c110f7142a115795",
+      "deliveryNormalize": "wholecrop560x260 Lanczos, no crop/sharpen",
+      "alpha": "inward22px smoothstep; exactzero first2edgepixels and nativey>=280",
+      "metalObjects": "Faithful local redraw, not pixelidentical inside two crops; top connectors blend to original edge. No sourceobjects copied with coarse background holes."
+    }
+  ],
+  "protection": {
+    "changedPixels": 271026,
+    "outsideAlphaChangedPixels": 0,
+    "allPixelsAtOrBelowY280Exact": true,
+    "centralCat900to1650Exact": true,
+    "other8FieldInteriorsExact": true
+  },
+  "generationRequests": [
+    {
+      "prompt": "Edit this cropped hand-painted cave illustration only. It is a 560 by 260 pixel crop of a larger approved storybook painting. Preserve the original warm amber watercolor/gouache grain, cave rocks, all golden broken chains, metallic fragments and every object. The problem is ONLY the location of the first blank softly shaded gold text field on the cave wall: the existing field sits too high for the website's text. Repaint that same ONE blank quiet-gold field so the clean usable inner area is centered at (x=269, y=160) in the supplied 560x260 crop, approximately338 pixels wide and125 pixels high. Its center should be gently LOWER than the original by about23 pixels, and horizontally aligned to that stated target rather than the old offset. The field remains a natural pool of smooth warm golden cave-wall light with soft hand-painted darker-umber shading around its border, NOT a separate paper sign, NOT a rectangle outlined in black, NOT an added object. Remove the old misplaced halo's redundant border and blend the surrounding wall naturally. The rest of the scene remains in place. Preserve all chain links and fragments exactly in their original locations and shapes; they stay in front of this wall. Do not add any writing, letters, numbers, arrows, icons, labels or extra plaques. No cat appears in this crop and do not add any. Keep original crop aspect ratio and composition, no cropping, no added margin. Crisp gentle hand-painted rendering matching the original, not blurry or glossy. This is a small precise correction to one existing blank field, not a scene redesign.",
+      "referenced_image_paths": [
+        "/workspace/artifacts/music-reader-20261212/fetters/left-reference-crop.png"
+      ],
+      "transparent_background": false
+    },
+    {
+      "prompt": "Edit this cropped hand-painted cave illustration only. It is a 560 by 260 pixel crop of a larger approved storybook painting. Preserve the original warm amber watercolor/gouache grain, cave rocks, all golden broken chains, metallic fragments and every object. The problem is ONLY the location of the first blank softly shaded gold text field on the cave wall: the existing field sits too high for the website's text. Repaint that same ONE blank quiet-gold field so the clean usable inner area is centered at (x=336, y=160) in the supplied 560x260 crop, approximately338 pixels wide and125 pixels high. Its center should be gently LOWER than the original by about23 pixels, and horizontally aligned to that stated target rather than the old offset. The field remains a natural pool of smooth warm golden cave-wall light with soft hand-painted darker-umber shading around its border, NOT a separate paper sign, NOT a rectangle outlined in black, NOT an added object. Remove the old misplaced halo's redundant border and blend the surrounding wall naturally. The rest of the scene remains in place. Preserve all chain links and fragments exactly in their original locations and shapes; they stay in front of this wall. Do not add any writing, letters, numbers, arrows, icons, labels or extra plaques. No cat appears in this crop and do not add any. Keep original crop aspect ratio and composition, no cropping, no added margin. Crisp gentle hand-painted rendering matching the original, not blurry or glossy. This is a small precise correction to one existing blank field, not a scene redesign.",
+      "referenced_image_paths": [
+        "/workspace/artifacts/music-reader-20261212/fetters/right-reference-crop.png"
+      ],
+      "transparent_background": false
+    }
+  ],
+  "qaArtifactRoot": "external-artifact:music-reader-20261212/fetters",
+  "preliminaryEvidenceCaveat": "See preliminary-evidence-note.json: first provisional runner reused four preview filenames; final verification is in its own fresh output directory.",
+  "verification": {
+    "engine": "Headless Chromium / Playwright; touch emulation, not physical Safari",
+    "viewports": [
+      [
+        852,
+        393
+      ],
+      [
+        1180,
+        820
+      ]
+    ],
+    "languages": [
+      "zh-Hant",
+      "zh-Hans",
+      "en",
+      "ja"
+    ],
+    "reportArtifact": "external-artifact:music-reader-20261212/fetters/final-qa-painted-r5/report.json",
+    "reportSHA256": "76ac16c9752f66bba5fd1c27af91ef731425d964d1fa2c2fd60a139dc39cfe5b",
+    "screenshotsArtifact": "external-artifact:music-reader-20261212/fetters/final-qa-v4-r3/",
+    "actualPrevNextRestored": true,
+    "consoleOrPageErrors": 0,
+    "HTTP400OrAbove": 0,
+    "allAuthoredLocalizedPageDataUnchanged": true,
+    "testedRelevantCueStates": 64,
+    "totalAuthoredPages": 75,
+    "topTwoLabelInkWithinMeasuredFields": true,
+    "paintedControlOcclusions": 0,
+    "rubyRoundCornerDiagnostic": "JA phone rt rectangular bounds reach 0.77x0.92px into the progress button bounding rectangle, but are outside its painted round corner: radius16px; distance to inner rect21.4289px. Verified actual screenshot. No label coordinate or font change."
+  }
+}

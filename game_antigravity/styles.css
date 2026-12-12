@@ -1,3 +1,9 @@
+:root {
+  --ag-effective-safe-top: max(env(safe-area-inset-top, 0px), var(--ag-parent-safe-top, 0px));
+  --ag-effective-safe-right: max(env(safe-area-inset-right, 0px), var(--ag-parent-safe-right, 0px));
+  --ag-effective-safe-bottom: max(env(safe-area-inset-bottom, 0px), var(--ag-parent-safe-bottom, 0px));
+  --ag-effective-safe-left: max(env(safe-area-inset-left, 0px), var(--ag-parent-safe-left, 0px));
+}
 /* game_antigravity — Warm Picture-Book UI, Live 2.5D Exploration & Overlays */
 :root {
   background: #0d161e !important;
@@ -213,10 +219,10 @@ html.ag-standalone #wisdom-stage {
   display: grid;
   place-items: center;
   padding:
-    calc(20px + env(safe-area-inset-top, 0px))
-    calc(20px + env(safe-area-inset-right, 0px))
-    calc(20px + env(safe-area-inset-bottom, 0px))
-    calc(20px + env(safe-area-inset-left, 0px));
+    calc(20px + var(--ag-effective-safe-top))
+    calc(20px + var(--ag-effective-safe-right))
+    calc(20px + var(--ag-effective-safe-bottom))
+    calc(20px + var(--ag-effective-safe-left));
   overflow: hidden;
   isolation: isolate;
 }
@@ -418,8 +424,8 @@ html.ag-standalone #wisdom-stage {
 .ag-cutscene__viewport {
   position: absolute;
   z-index: 2;
-  top: calc(32px + env(safe-area-inset-top, 0px));
-  bottom: calc(108px + env(safe-area-inset-bottom, 0px));
+  top: calc(32px + var(--ag-effective-safe-top));
+  bottom: calc(108px + var(--ag-effective-safe-bottom));
   left: 0;
   right: 0;
   overflow: hidden;
@@ -472,7 +478,7 @@ html.ag-standalone #wisdom-stage {
   z-index: 3;
   left: 16px;
   right: 16px;
-  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  bottom: calc(20px + var(--ag-effective-safe-bottom));
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -685,8 +691,8 @@ body[data-ag-screen="cutscene"] #wisdom-labels {
 .ag-top-left {
   position: absolute;
   z-index: 10;
-  left: max(12px, env(safe-area-inset-left));
-  top: calc(max(24px, env(safe-area-inset-top, 0px)) + 8px);
+  left: max(12px, var(--ag-effective-safe-left));
+  top: calc(max(24px, var(--ag-effective-safe-top)) + 8px);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -788,8 +794,8 @@ body[data-ag-screen="cutscene"] #wisdom-labels {
 .ag-top-right {
   position: absolute;
   z-index: 10;
-  right: max(12px, env(safe-area-inset-right));
-  top: calc(max(24px, env(safe-area-inset-top, 0px)) + 8px);
+  right: max(12px, var(--ag-effective-safe-right));
+  top: calc(max(24px, var(--ag-effective-safe-top)) + 8px);
   display: flex;
   align-items: center;
   gap: 8px;
@@ -810,7 +816,7 @@ body[data-ag-screen="cutscene"] #wisdom-labels {
   position: absolute;
   z-index: 14;
   left: 50%;
-  top: calc(max(24px, env(safe-area-inset-top, 0px)) + 54px);
+  top: calc(max(24px, var(--ag-effective-safe-top)) + 54px);
   transform: translateX(-50%);
   display: inline-flex;
   align-items: center;
@@ -865,8 +871,8 @@ body[data-ag-screen="cutscene"] #wisdom-labels {
 #ag-stick-wrap {
   position: absolute;
   z-index: 10;
-  left: max(16px, env(safe-area-inset-left));
-  bottom: calc(20px + env(safe-area-inset-bottom));
+  left: max(16px, var(--ag-effective-safe-left));
+  bottom: calc(20px + var(--ag-effective-safe-bottom));
   width: 136px;
   height: 136px;
 }
@@ -883,8 +889,8 @@ body[data-ag-screen="cutscene"] #wisdom-labels {
 .ag-cta {
   position: absolute;
   z-index: 11;
-  right: max(16px, env(safe-area-inset-right));
-  bottom: calc(20px + env(safe-area-inset-bottom));
+  right: max(16px, var(--ag-effective-safe-right));
+  bottom: calc(20px + var(--ag-effective-safe-bottom));
   display: inline-flex;
   align-items: center;
   gap: 11px;
@@ -960,7 +966,7 @@ body[data-ag-screen="cutscene"] #wisdom-labels {
   position: absolute;
   z-index: 12;
   left: 50%;
-  bottom: calc(90px + env(safe-area-inset-bottom));
+  bottom: calc(90px + var(--ag-effective-safe-bottom));
   top: auto !important;
   transform: translateX(-50%);
   max-width: min(520px, calc(100vw - 32px));
@@ -1017,7 +1023,7 @@ body[data-ag-screen="cutscene"] #wisdom-labels {
 .ag-story-host .story-dialogue {
   pointer-events: auto;
   top: auto;
-  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  bottom: calc(20px + var(--ag-effective-safe-bottom));
   max-height: calc(100dvh - 44px);
   border: 1.5px solid rgba(242, 206, 134, 0.62);
   background: linear-gradient(135deg, rgba(16, 25, 34, 0.94), rgba(22, 33, 42, 0.92));
@@ -1140,8 +1146,8 @@ body.ag-story-open #ag-hud {
 .ag-overview {
   width: min(1240px, 96vw);
   max-width: 96vw;
-  max-height: calc(100dvh - max(64px, env(safe-area-inset-top, 0px) + env(safe-area-inset-bottom, 0px) + 28px));
-  margin: max(48px, calc(env(safe-area-inset-top, 0px) + 18px)) auto max(14px, calc(env(safe-area-inset-bottom, 0px) + 10px));
+  max-height: calc(100dvh - max(64px, var(--ag-effective-safe-top) + var(--ag-effective-safe-bottom) + 28px));
+  margin: max(48px, calc(var(--ag-effective-safe-top) + 18px)) auto max(14px, calc(var(--ag-effective-safe-bottom) + 10px));
   padding: 0;
   border: 1.5px solid rgba(242, 206, 134, 0.55);
   border-radius: 22px;
@@ -1160,7 +1166,7 @@ body.ag-story-open #ag-hud {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  max-height: calc(100dvh - max(66px, env(safe-area-inset-top, 0px) + env(safe-area-inset-bottom, 0px) + 30px));
+  max-height: calc(100dvh - max(66px, var(--ag-effective-safe-top) + var(--ag-effective-safe-bottom) + 30px));
   padding: 14px 16px 16px;
   overflow-y: auto;
 }
@@ -1578,12 +1584,12 @@ body.ag-story-open #ag-hud {
 @media (max-width: 650px) {
   .ag-top-left {
     left: 10px;
-    top: calc(max(22px, env(safe-area-inset-top, 0px)) + 8px);
+    top: calc(max(22px, var(--ag-effective-safe-top)) + 8px);
     max-width: calc(100vw - 172px);
   }
   .ag-top-right {
     right: 10px;
-    top: calc(max(22px, env(safe-area-inset-top, 0px)) + 8px);
+    top: calc(max(22px, var(--ag-effective-safe-top)) + 8px);
     gap: 6px;
   }
   .ag-top-right .ag-chip-btn {
@@ -1613,7 +1619,7 @@ body.ag-story-open #ag-hud {
   }
   .ag-cta {
     right: 12px;
-    bottom: calc(14px + env(safe-area-inset-bottom));
+    bottom: calc(14px + var(--ag-effective-safe-bottom));
     padding: 9px 15px;
     min-height: 52px;
   }
@@ -1624,7 +1630,7 @@ body.ag-story-open #ag-hud {
     width: 118px;
     height: 118px;
     left: 12px;
-    bottom: calc(14px + env(safe-area-inset-bottom));
+    bottom: calc(14px + var(--ag-effective-safe-bottom));
   }
   .ag-title__card {
     padding: 24px 20px;
@@ -1634,8 +1640,8 @@ body.ag-story-open #ag-hud {
 /* ---------- Contextual 1-Tap Dock Transfer Pill ---------- */
 .ag-dock-btn {
   position: absolute;
-  right: max(16px, env(safe-area-inset-right));
-  bottom: calc(92px + env(safe-area-inset-bottom));
+  right: max(16px, var(--ag-effective-safe-right));
+  bottom: calc(92px + var(--ag-effective-safe-bottom));
   z-index: 12;
   display: inline-flex;
   align-items: center;
@@ -2319,7 +2325,7 @@ body.ag-story-open #ag-hud {
 @media (max-width: 650px) {
   .ag-dock-btn {
     right: 12px;
-    bottom: calc(76px + env(safe-area-inset-bottom));
+    bottom: calc(76px + var(--ag-effective-safe-bottom));
     padding: 8px 14px;
     font-size: 14px;
   }
@@ -2337,12 +2343,12 @@ body.ag-story-open #ag-hud {
   .ag-overview {
     width: calc(100vw - 14px);
     max-width: calc(100vw - 14px);
-    max-height: calc(100dvh - max(44px, env(safe-area-inset-top, 0px) + env(safe-area-inset-bottom, 0px) + 18px));
-    margin: max(34px, calc(env(safe-area-inset-top, 0px) + 10px)) auto max(10px, calc(env(safe-area-inset-bottom, 0px) + 6px));
+    max-height: calc(100dvh - max(44px, var(--ag-effective-safe-top) + var(--ag-effective-safe-bottom) + 18px));
+    margin: max(34px, calc(var(--ag-effective-safe-top) + 10px)) auto max(10px, calc(var(--ag-effective-safe-bottom) + 6px));
     border-radius: 18px;
   }
   .ag-overview__shell {
-    max-height: calc(100dvh - max(46px, env(safe-area-inset-top, 0px) + env(safe-area-inset-bottom, 0px) + 20px));
+    max-height: calc(100dvh - max(46px, var(--ag-effective-safe-top) + var(--ag-effective-safe-bottom) + 20px));
     padding: 12px 12px 12px;
     gap: 8px;
     overflow: hidden;
@@ -2510,7 +2516,7 @@ body.ag-story-open #ag-hud {
 @media (orientation: landscape) and (max-height: 520px) {
   .ag-top-left,
   .ag-top-right {
-    top: calc(6px + env(safe-area-inset-top, 0px));
+    top: calc(6px + var(--ag-effective-safe-top));
   }
   .ag-overview {
     width: 100vw;
@@ -2526,9 +2532,9 @@ body.ag-story-open #ag-hud {
     max-height: 100dvh;
     padding:
       6px
-      max(8px, calc(env(safe-area-inset-right, 0px) * 0.35))
-      max(6px, env(safe-area-inset-bottom, 0px))
-      max(10px, env(safe-area-inset-left, 0px));
+      max(8px, calc(var(--ag-effective-safe-right) * 0.35))
+      max(6px, var(--ag-effective-safe-bottom))
+      max(10px, var(--ag-effective-safe-left));
     gap: 5px;
     overflow: hidden;
   }
@@ -2620,14 +2626,14 @@ body.ag-story-open #ag-hud {
 @media (min-width: 720px) and (min-height: 521px) {
   .ag-top-left,
   .ag-top-right {
-    top: max(40px, calc(env(safe-area-inset-top, 0px) + 16px));
+    top: max(40px, calc(var(--ag-effective-safe-top) + 16px));
   }
   .ag-celebrate {
-    top: max(44px, calc(env(safe-area-inset-top, 0px) + 20px));
+    top: max(44px, calc(var(--ag-effective-safe-top) + 20px));
   }
   .ag-overview {
-    margin-top: max(40px, calc(env(safe-area-inset-top, 0px) + 16px));
-    max-height: calc(100dvh - max(52px, env(safe-area-inset-top, 0px) + 28px));
+    margin-top: max(40px, calc(var(--ag-effective-safe-top) + 16px));
+    max-height: calc(100dvh - max(52px, var(--ag-effective-safe-top) + 28px));
   }
 }
 

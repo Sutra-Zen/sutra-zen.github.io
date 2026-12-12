@@ -1,10 +1,10 @@
 // Six-Gate City host for game_antigravity: reuses canonical play/city modules
 // and local saves while routing returns to ./index.html#map and reads to ./reader.html.
-import { store } from '../play/collection/store.js?v=joy-walk-game-1';
+import { store as localStore } from '../play/collection/store.js?v=joy-walk-game-1';
 import { routeMetadata } from '../play/route/metadata.js?v=joy-walk-game-1';
 import { routeStatus, routeBooks } from '../play/route/selectors.js?v=joy-walk-game-1';
 import { canStartGameBook, canReviewGameBook } from '../play/route/eligibility.js?v=joy-walk-game-1';
-import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
+import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { entryComplete } from '../play/story/flow.js?v=joy-walk-game-1';
 import { CANONICAL_EXPLANATIONS, MODULE_EXPLANATIONS } from '../play/city/explanations.js?v=joy-walk-game-1';
 import { cityStore, CITY_LAYOUT_EVENT } from '../play/city/modules/store.js?v=joy-walk-game-1';
@@ -12,7 +12,19 @@ import { MODULE_UI as U } from '../play/city/modules/text.js?v=joy-walk-game-1';
 import { initializeModularCity } from '../play/city/modules/scene.js?v=joy-walk-game-1';
 import { initializeCityThoughts } from '../play/city/thoughts.js?v=joy-walk-game-1';
 import { T } from '../play/city/text.js?v=peninsula-journey-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=seamless-music-3';
+import { initializeGameMusic } from '../play/audio/music.js?v=music-ending-20261212-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=music-ending-20261212-1';
+
+const hostedSession = connectReaderHost();
+const store = hostedSession?.store || localStore;
+const storyStore = hostedSession?.storyStore || localStoryStore;
+let musicInstance = null;
+const readerHost = hostedSession ? null : createReaderHost({
+  store, storyStore, ownerKind: 'city',
+  getMusic: () => musicInstance || (musicInstance = initializeGameMusic({ scene: 'explore' })),
+  onReturn: () => { updateChrome(); scene?.render(); },
+});
+bindHostedNavigation(hostedSession);
 
 const main = document.querySelector('#city-main');
 const dialog = document.querySelector('#city-dialog');
@@ -45,7 +57,7 @@ const moduleFor = id => layout().modules.find(m => m.id === id);
 main.innerHTML = `<h1 class="city-visually-hidden">${T.scene}</h1><section id="city-scene-host" aria-label="${T.scene}"></section><p id="city-empty-hint" role="status" hidden>${escape(T.emptyCity)}</p><p id="city-storage-notice" role="status" hidden></p>`;
 
 try {
-  initializeGameMusic({ scene: 'explore' });
+  if (!hostedSession) musicInstance = initializeGameMusic({ scene: 'explore' });
 } catch {}
 
 let lastTrigger = null;
@@ -116,8 +128,9 @@ continueBtn?.addEventListener('click', () => {
   const id = continueBtn.dataset.bookId;
   const saved = store.get();
   if (!id || (!canReviewGameBook(id, saved.completed) && !canStartGameBook(id, saved.completed))) return;
-  window.SutraZenGameMusic?.prepareNavigation?.();
-  location.assign(`./reader.html?book=${encodeURIComponent(id)}&from=city`);
+  const url = `./reader.html?book=${encodeURIComponent(id)}&from=city`;
+  if (hostedSession) hostedSession.open(new URL(url, location.href).href, { gesture: true });
+  else readerHost.open(url);
 });
 
 thoughts = initializeCityThoughts({

@@ -6,12 +6,13 @@ import { store } from '../play/collection/store.js?v=joy-walk-game-1';
 import { TRAIN_SCENE_IDS } from '../play/opening/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { exportJourneyBackup, restoreJourneyBackup, resetJourney } from '../play/journey-save.js?v=joy-walk-game-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=seamless-music-3';
-import { createWorldController } from './world.js?v=reader-corrections-20261212-1';
-import { createStoryOverlay } from './story-overlay.js?v=reader-corrections-20261212-1';
-import { createCutsceneController } from './cutscenes.js';
+import { initializeGameMusic } from '../play/audio/music.js?v=music-ending-20261212-1';
+import { createWorldController } from './world.js?v=music-ending-20261212-1';
+import { createStoryOverlay } from './story-overlay.js?v=music-ending-20261212-1';
+import { createCutsceneController } from './cutscenes.js?v=music-ending-20261212-1';
 import { audioFx } from './audio-fx.js';
 import { loadPrefs, savePrefs } from './prefs.js';
+import { createReaderHost } from './reader-host.js?v=music-ending-20261212-1';
 
 const $ = sel => document.querySelector(sel);
 
@@ -36,6 +37,25 @@ const initialHash = location.hash.slice(1).split('?')[0];
 let inWorld = false;
 let pendingCompletionId = completedParam || null;
 let musicInstance = null;
+const viewHost = createReaderHost({
+  store,
+  storyStore,
+  getMusic: () => musicInstance || (musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog })),
+  onOpen: ({ kind }) => {
+    inWorld = false;
+    world.savePosition();
+    world.setInteractive(false);
+    storyOverlay.closeAll();
+    hudRoot.hidden = true;
+    document.body.dataset.agScreen = kind;
+  },
+  onReturn: ({ completedId }) => {
+    if (completedId) pendingCompletionId = completedId;
+    enterLiveWorld({ updateHash: false });
+    if (!storyOverlay.isOpen && !cutscenes.isPlaying) $('#wisdom-stage')?.focus({ preventScroll: true });
+  },
+  onBlocked: bookId => { if (bookId) storyOverlay.enterBook(bookId); },
+});
 
 function isFirstTrainNeeded() {
   const saved = store.get();
@@ -66,6 +86,7 @@ function refreshTitleCopy() {
 
 function navigateTo(relativeUrl) {
   world.savePosition();
+  if (viewHost.accepts(relativeUrl)) { viewHost.open(relativeUrl); return; }
   window.SutraZenGameMusic?.prepareNavigation?.();
   location.assign(relativeUrl);
 }
@@ -172,7 +193,7 @@ const world = createWorldController({
   onOpenCity: () => navigateTo('./city.html'),
   onOpenShelf: () => world.openOverview(),
   onTriggerEnding: () => storyOverlay.triggerEndingGate(),
-  isOverlayActive: () => storyOverlay.isOpen || cutscenes.isPlaying || !inWorld,
+  isOverlayActive: () => viewHost.getState().active || storyOverlay.isOpen || cutscenes.isPlaying || !inWorld,
 });
 
 const cutscenes = createCutsceneController({
@@ -457,7 +478,10 @@ $('#ag-settings-reset')?.addEventListener('click', () => {
 
 window.addEventListener('sutrazen:collection-progress', refreshTitleCopy);
 window.addEventListener('pageshow', event => {
-  if (event.persisted) location.reload();
+  if (event.persisted) {
+    world.refreshProgress();
+    musicInstance?.syncScene?.();
+  }
 });
 
 // Initial screen boot:
@@ -485,6 +509,7 @@ window.SutraZenAntigravityApp = Object.freeze({
     cutsceneKind: cutscenes.activeKind,
     completedCount: store.get().completed.length,
     trainSeen: TRAIN_SCENE_IDS.every(id => storyStore.hasSeen(id)),
+    hostedView: viewHost.getState(),
   }),
   enterLiveWorld,
   showTitleScreen,

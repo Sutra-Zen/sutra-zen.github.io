@@ -5,6 +5,7 @@
 // 2. Wisdom Eightfold Waystation east terrace flowerbed (prevent crossing flowers).
 // 3. Peninsula Ethics Plaza (正精進/正語/正業/正命) wide unobstructed crossroad.
 // 4. Fjord northwest quay widened promenade after removing the moored sailboat.
+// 5. Effort south-road thatched pavilion roof (keep the adjacent wide road open).
 
 function pointInPolygon(x, y, poly) {
   let inside = false;
@@ -61,6 +62,27 @@ function fitsVisibleBridge(ax, ay, radius) {
   return clearance + 1e-8 >= Math.max(0, radius);
 }
 
+// The small thatched pavilion beside the south road is decoration, not a
+// floor. Trace the current prepared Effort painting in its native pixels;
+// the north edge leaves the yellow east/west road and its guides untouched.
+const EFFORT_ROADSIDE_HUT = buildPoly('effort-roadside-thatched-hut', 'effort', [
+  [1379, 447], [1404, 434], [1421, 422], [1468, 430], [1504, 451],
+  [1493, 464], [1491, 487], [1442, 500], [1396, 486], [1392, 466], [1378, 457],
+].map(([x, y]) => [4858.75 + x * 1.25, 2305 + y * 1.25]), { fullFoot: true });
+
+function footTouchesPolygon(ax, ay, radius, points) {
+  if (pointInPolygon(ax, ay, points)) return true;
+  const px = ax / 24, py = ay / (24 * Math.SQRT1_2);
+  for (let i = 0; i < points.length; i++) {
+    const a = points[i], b = points[(i + 1) % points.length];
+    const x = a[0] / 24, y = a[1] / (24 * Math.SQRT1_2);
+    const dx = (b[0] - a[0]) / 24, dy = (b[1] - a[1]) / (24 * Math.SQRT1_2);
+    const t = Math.max(0, Math.min(1, ((px - x) * dx + (py - y) * dy) / (dx * dx + dy * dy)));
+    if (Math.hypot(px - x - dx * t, py - y - dy * t) <= radius + 1e-8) return true;
+  }
+  return false;
+}
+
 // Blocked polygons in atlas pixel coordinates (never walkable on foot)
 const BLOCKED_POLYGONS = [
   // Wisdom: flowerbed mound east of 道諦八正道驛站 between the upper and lower stairs (clear of east-coast-link)
@@ -77,6 +99,7 @@ const BLOCKED_POLYGONS = [
     [6195, 2872], [6232, 2844], [6304, 2826], [6358, 2826],
     [6420, 2834], [6498, 2875], [6498, 2975], [6142, 2975], [6142, 2935],
   ]),
+  EFFORT_ROADSIDE_HUT,
   // Effort: wooden bridge west railing & glowing lantern post south-west of 十善業道街
   buildPoly('effort-bridge-west-railing', 'effort', [
     [5560, 3125], [5688, 3125], [5692, 3240], [5762, 3330], [5762, 3380], [5560, 3380],
@@ -131,8 +154,12 @@ export function createAntigravityTerrain(base) {
     return base.project({ x, y, z });
   }
 
-  function isInBlockedPatch(ax, ay, padPx) {
+  function isInBlockedPatch(ax, ay, padPx, radius) {
     for (const poly of BLOCKED_POLYGONS) {
+      if (poly.fullFoot) {
+        if (pointNearRect(ax, ay, poly.bounds, radius * 24) && footTouchesPolygon(ax, ay, radius, poly.points)) return poly;
+        continue;
+      }
       if (!pointNearRect(ax, ay, poly.bounds, padPx)) continue;
       if (pointInPolygon(ax, ay, poly.points)) return poly;
       if (padPx > 0) {
@@ -188,7 +215,7 @@ export function createAntigravityTerrain(base) {
       return { ...raw, walkable: false, blockedReason: 'wisdom-bridge-water' };
     }
 
-    const blocked = isInBlockedPatch(px.x, px.y, padPx);
+    const blocked = isInBlockedPatch(px.x, px.y, padPx, Math.max(0, radius));
     if (blocked) {
       return {
         ...raw,
@@ -232,7 +259,7 @@ export function createAntigravityTerrain(base) {
     const radius = Number.isFinite(opts.radius) ? opts.radius : 0.2;
     const startSample = sample(start.x, start.z, { ...opts, radius });
     if (!startSample.walkable) {
-      if (startSample.blockedReason === 'wisdom-bridge-water') {
+      if (startSample.blockedReason === 'wisdom-bridge-water' || startSample.blockedReason === EFFORT_ROADSIDE_HUT.id) {
         return { ...startSample, x: start.x, z: start.z, blocked: true, slid: false, substeps: 0 };
       }
       return base.solveMotion(start, delta, opts);
@@ -251,7 +278,12 @@ export function createAntigravityTerrain(base) {
       Math.min(pStart.x, pEnd.x) <= bridgeBounds.maxX + 40 &&
       Math.max(pStart.y, pEnd.y) >= bridgeBounds.minY - 40 &&
       Math.min(pStart.y, pEnd.y) <= bridgeBounds.maxY + 40;
-    const touchesPatch = crossesBridge || [...BLOCKED_POLYGONS, ...EXTRA_WALKABLE_POLYGONS].some(
+    const hutBounds = EFFORT_ROADSIDE_HUT.bounds;
+    const crossesHut = Math.max(pStart.x, pEnd.x) >= hutBounds.minX - 40 &&
+      Math.min(pStart.x, pEnd.x) <= hutBounds.maxX + 40 &&
+      Math.max(pStart.y, pEnd.y) >= hutBounds.minY - 40 &&
+      Math.min(pStart.y, pEnd.y) <= hutBounds.maxY + 40;
+    const touchesPatch = crossesBridge || crossesHut || [...BLOCKED_POLYGONS, ...EXTRA_WALKABLE_POLYGONS].some(
       poly => pointNearRect(pStart.x, pStart.y, poly.bounds, 40) || pointNearRect(pEnd.x, pEnd.y, poly.bounds, 40),
     );
     if (!touchesPatch) {
@@ -349,7 +381,13 @@ export function createAntigravityTerrain(base) {
     return fixed;
   }
   const recover = method => (saved, opts = {}) => {
-    if (saved && sample(saved.x, saved.z, opts).blockedReason === 'wisdom-bridge-water') return bridgePoint(saved);
+    const reason = saved && sample(saved.x, saved.z, opts).blockedReason;
+    if (reason === 'wisdom-bridge-water') return bridgePoint(saved);
+    if (reason === EFFORT_ROADSIDE_HUT.id && base.sample(saved.x, saved.z, opts).walkable) {
+      const nearby = nearestWalkable(saved, { ...opts, radius: .2, maxRadius: opts.maxRadius ?? 6 });
+      const legal = nearby && sample(nearby.x, nearby.z, { ...opts, radius: .2 });
+      if (legal?.walkable && legal.transport !== 'boat') return { ...saved, ...nearby, recoveredFrom: EFFORT_ROADSIDE_HUT.id };
+    }
     return base[method]?.(saved, opts) ?? null;
   };
 

@@ -25,12 +25,19 @@
   <link rel="stylesheet" href="../play/city/thoughts.css?v=auto-city-1">
   <link rel="stylesheet" href="../play/game-theme.css?v=cyan-1">
   <style>
+:root {
+  --ag-effective-safe-top: max(env(safe-area-inset-top, 0px), var(--ag-parent-safe-top, 0px));
+  --ag-effective-safe-right: max(env(safe-area-inset-right, 0px), var(--ag-parent-safe-right, 0px));
+  --ag-effective-safe-bottom: max(env(safe-area-inset-bottom, 0px), var(--ag-parent-safe-bottom, 0px));
+  --ag-effective-safe-left: max(env(safe-area-inset-left, 0px), var(--ag-parent-safe-left, 0px));
+}
+
     :root {
-      --ag-city-top: calc(max(24px, env(safe-area-inset-top, 0px)) + 10px);
+      --ag-city-top: calc(max(24px, var(--ag-effective-safe-top)) + 10px);
     }
     @media (min-width: 720px) and (min-height: 521px) {
       :root {
-        --ag-city-top: calc(max(24px, env(safe-area-inset-top, 0px)) + 14px);
+        --ag-city-top: calc(max(24px, var(--ag-effective-safe-top)) + 14px);
       }
     }
     html,
@@ -57,8 +64,8 @@
       position: fixed;
       z-index: 40;
       top: var(--ag-city-top);
-      left: max(12px, env(safe-area-inset-left, 0px));
-      right: max(12px, env(safe-area-inset-right, 0px));
+      left: max(12px, var(--ag-effective-safe-left));
+      right: max(12px, var(--ag-effective-safe-right));
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -125,7 +132,7 @@
     }
     @media (orientation: landscape) and (max-height: 520px) {
       :root {
-        --ag-city-top: calc(6px + env(safe-area-inset-top, 0px));
+        --ag-city-top: calc(6px + var(--ag-effective-safe-top));
       }
       .ag-city-btn,
       a.ag-city-btn {
@@ -160,6 +167,6 @@
     <button class="close-dialog" data-city-close aria-label="關閉">×</button>
     <div id="city-dialog-content"></div>
   </dialog>
-  <script type="module" src="./city.js"></script>
+  <script type="module" src="./city.js?v=music-ending-20261212-1"></script>
 </body>
 </html>

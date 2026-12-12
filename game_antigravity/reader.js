@@ -3,16 +3,21 @@
 // strict 1->14 eligibility, saves bookmarks to the canonical store, renders
 // full-bleed cover/contain artwork + gradient subtitles, removes duplicate
 // controls, and expands full scripture & source on tapping the bottom band.
-import { store } from '../play/collection/store.js?v=joy-walk-game-1';
+import { store as localStore } from '../play/collection/store.js?v=joy-walk-game-1';
 import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
 import { canReadGameBook, canReviewGameBook, canCompleteGameBook, getGameBookAccess } from '../play/route/eligibility.js?v=joy-walk-game-1';
-import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
+import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { entryComplete } from '../play/story/flow.js?v=joy-walk-game-1';
 import { issueFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
 import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/migrations.js?v=joy-walk-game-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=seamless-music-3';
+import { initializeGameMusic } from '../play/audio/music.js?v=music-ending-20261212-1';
 import { audioFx } from './audio-fx.js';
 import { loadPrefs, normalizeLang } from './prefs.js';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=music-ending-20261212-1';
+
+const hostedSession = connectReaderHost();
+const store = hostedSession?.store || localStore;
+const storyStore = hostedSession?.storyStore || localStoryStore;
 
 const $ = sel => document.querySelector(sel);
 const params = new URLSearchParams(location.search);
@@ -146,6 +151,9 @@ const sheetSource = $('#ag-sheet-source');
 const tocDialog = $('#ag-toc-dialog');
 const tocList = $('#ag-toc-list');
 
+// A hosted access guard can return before the native book has loaded.
+let frameDoc = null;
+let frameWin = null;
 const book = booksById.get(bookId);
 const initialSaved = store.get();
 
@@ -161,15 +169,31 @@ function returnLabel() {
   return ui.backMap;
 }
 
+function saveCurrentPosition() {
+  const pos = readInnerPosition();
+  if (pos && store.get().positions[book.id] !== pos.index) store.savePosition(book.id, pos.index);
+  return pos;
+}
+
+function navigateReader(raw, { replace = false } = {}) {
+  if (hostedSession) {
+    saveCurrentPosition();
+    return hostedSession.navigate(new URL(raw, location.href).href, { gesture: Boolean(navigator.userActivation?.isActive) });
+  }
+  window.SutraZenGameMusic?.prepareNavigation?.();
+  if (replace) location.replace(raw); else location.assign(raw);
+  return true;
+}
+
 // Enforce strict 1->14 mainline eligibility & required entry dialogue
 if (!book || !canReadGameBook(book.id, initialSaved.completed)) {
-  location.replace('./index.html#map');
+  navigateReader('./index.html#map', { replace: true });
   throw new Error('Book not eligible.');
 }
 
 const reviewing = params.get('review') === '1' || canReviewGameBook(book.id, initialSaved.completed);
 if (!reviewing && !entryComplete(book.id, storyStore.get().seenSceneIds)) {
-  location.replace('./index.html#map');
+  navigateReader('./index.html#map', { replace: true });
   throw new Error('Entry dialogue required before reading.');
 }
 
@@ -181,6 +205,7 @@ titleEl.title = displayBookTitle;
 sheetBook.textContent = activeLang === 'en' ? displayBookTitle : `《${displayBookTitle}》`;
 backLink.href = returnHref();
 backLink.textContent = returnLabel();
+bindHostedNavigation(hostedSession, { beforeNavigate: saveCurrentPosition });
 if (pureToggle) pureToggle.textContent = ui.pureArt;
 if (pureExit) pureExit.textContent = ui.pureExit;
 if (autoLabelEl) autoLabelEl.textContent = ui.autoPlay;
@@ -200,7 +225,7 @@ prevBtn?.setAttribute('aria-label', ui.prev);
 
 // Optional reader background music
 try {
-  initializeGameMusic({ scene: 'reader' });
+  if (!hostedSession) initializeGameMusic({ scene: 'reader' });
 } catch {}
 
 // Always render complete uncropped artwork (full 4:3 or 16:9 contained as large as viewport allows)
@@ -213,8 +238,6 @@ let lastAutoDelayMs = 6000;
 let currentState = { index: 0, total: book.totalSteps, illustrated: true };
 let lastSavedIndex = -1;
 let finishing = false;
-let frameDoc = null;
-let frameWin = null;
 let innerObserver = null;
 let frameSyncQueued = false;
 function queueFrameSync() {
@@ -1424,10 +1447,9 @@ function finishBook() {
   stopAutoPlay();
   finishing = true;
   store.savePosition(book.id, pos.index);
-  window.SutraZenGameMusic?.prepareNavigation?.();
 
   if (reviewing || canReviewGameBook(book.id, store.get().completed)) {
-    location.assign(returnHref());
+    navigateReader(returnHref());
     return;
   }
   if (canCompleteGameBook(book.id, store.get().completed) && store.complete(book.id)) {
@@ -1435,11 +1457,11 @@ function finishBook() {
     const nextUrl = new URL('./index.html', location.href);
     nextUrl.searchParams.set('completed', book.id);
     nextUrl.hash = 'map';
-    location.assign(nextUrl.href);
+    navigateReader(nextUrl.href);
     return;
   }
   finishing = false;
-  location.assign('./index.html#map');
+  navigateReader('./index.html#map');
 }
 
 function goNext({ fromAutoPlay = false } = {}) {
@@ -1558,6 +1580,7 @@ frameEl.addEventListener('load', () => {
   try {
     frameWin = frameEl.contentWindow;
     frameDoc = frameEl.contentDocument;
+    bindHostedGestures(hostedSession, frameDoc);
     if (!frameDoc) throw new Error('Same-origin iframe access unavailable.');
 
     // Inject our full-bleed styling & chrome cleanup inside the same-origin book
@@ -1649,6 +1672,7 @@ frameEl.addEventListener('load', () => {
       goPrev,
       toggleAutoPlay,
       finishBook,
+      savePosition: saveCurrentPosition,
     });
   } catch (err) {
     console.error(err);

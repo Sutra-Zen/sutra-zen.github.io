@@ -339,8 +339,8 @@ html body.ag-inner-illustrated.ag-has-wide-art .scene #image-stage { background:
 html[lang="en"] .art-overlay,html[lang="ja"] .art-overlay { white-space:pre-line; overflow-wrap:normal; word-break:normal; }
 html[lang="ja"] .art-overlay.has-ruby { line-height:1.55; }
 html[lang="ja"] .scene-art-label:has(ruby) { line-height:1.45; }
-/* The narrow two-row S03 term belongs to its authored wide-art gap. */
-html[lang="ja"] #art-overlays > [data-overlay-id="S03-2"]:not([data-teaching-art-layout="derived"]) br { display:none; }
+/* Keep the complete ruby term horizontal above its sloth in the wide plate. */
+html[lang="ja"] #art-overlays > [data-overlay-id="S03-2"] br { display:none; }
 html[lang="en"] :is(.story,#verse,#dialog-verse) { word-break:normal; overflow-wrap:normal; }
 .editorial-source-link,.quote-source-link { color:inherit; text-decoration:underline; text-underline-offset:.15em; }
 .canonical-note { color:var(--accent); }
