@@ -12,12 +12,16 @@ import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
 import { ENDING_FINISHED_ID, entryComplete } from '../play/story/flow.js?v=joy-walk-game-1';
 import { BOOK_FLOWS, ENDING_EVENTS, ENDING_TRIGGER_ID } from '../play/story/handoff.js?v=reader-corrections-20261212-1';
 import { STORY_ACTORS, STORY_SCENES, canonicalStoryId } from '../play/story/data.js?v=reader-corrections-20261212-1';
-import { initializeStoryDialogue } from '../play/story/dialogue.js?v=reader-corrections-20261212-1';
-import { initializeDoubtStage } from '../play/story/doubt-stage.js?v=joy-walk-game-1';
-import { initializeJourneyEnding } from '../play/ending/ending.js?v=music-ending-20261212-1';
+import { initializeStoryDialogue } from '../play/story/dialogue.js?v=game-four-languages-20261212-1';
+import { initializeDoubtStage } from '../play/story/doubt-stage.js?v=game-four-languages-20261212-1';
+import { initializeJourneyEnding } from '../play/ending/ending.js?v=game-four-languages-20261212-1';
 import { consumeFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
-import { compactCompletionFeedback } from '../play/worldmap-v4/completion-feedback.js?v=joy-walk-game-1';
-import { createStoryStage, warmStoryStageAssets } from './story-stage.js?v=reader-corrections-20261212-1';
+import { compactCompletionFeedback } from '../play/worldmap-v4/completion-feedback.js?v=game-four-languages-20261212-1';
+import { createStoryStage, warmStoryStageAssets } from './story-stage.js?v=game-four-languages-20261212-1';
+import { cityStore } from '../play/city/modules/store.js?v=joy-walk-game-1';
+import { MODULE_UI } from '../play/city/modules/text.js?v=joy-walk-game-1';
+import { t, getLanguage, onLocaleChange } from './i18n.js?v=game-four-languages-20261212-1';
+import { getStoryText, getStoryActorName, getStorySource } from './story-i18n.js?v=game-four-languages-20261212-1';
 
 const booksById = new Map(CATALOG.map(book => [book.id, book]));
 
@@ -117,7 +121,7 @@ export function createStoryOverlay({
   if (!host) throw new Error('Story overlay host is required.');
   let endingEventId = null;
   let doubtStage = null;
-  const storyStage = doubtHost ? createStoryStage({ host: doubtHost }) : null;
+  const storyStage = doubtHost ? createStoryStage({ host: doubtHost, t, getLanguage }) : null;
   let portraitGateSeq = 0;
 
   // Warm all speaker portraits (Kitten, Rabbit, Mara, Doubt) & v1.6 story-stage sprites in background
@@ -140,10 +144,31 @@ export function createStoryOverlay({
     const status = getRouteState();
     const book = booksById.get(bookId);
     if (!book || !status.completedBookIds.includes(bookId)) return null;
+    let html = compactCompletionFeedback(bookId, status);
+    if (getLanguage() !== 'zh-Hant' && html) {
+      const module = cityStore.get(status.completedBookIds).modules.find(item => item.bookId === bookId);
+      if (module) {
+        const holder = document.createElement('div');
+        holder.innerHTML = html;
+        const paragraph = holder.querySelector('.wm-compact-reward p');
+        if (paragraph) {
+          const heading = document.createElement('strong');
+          heading.textContent = t(MODULE_UI.autoNoticeTitle);
+          const source = module.placed
+            ? '城池已自動新增「{title}」。快到城池看看新的變化吧！'
+            : '已讀過「{title}」的相關故事；其餘來源讀本齊備後，城景就會顯現。';
+          paragraph.replaceChildren(heading, document.createElement('br'), document.createTextNode(t(source, { title: t(module.title) })));
+        }
+        for (const node of holder.querySelectorAll('.wm-reward-feature [aria-label]')) {
+          if (node.getAttribute('aria-label') === module.title) node.setAttribute('aria-label', t(module.title));
+        }
+        html = holder.innerHTML;
+      }
+    }
     return {
       bookId,
-      title: '讀完《' + book.title + '》了',
-      html: compactCompletionFeedback(bookId, status),
+      title: t('讀完《{title}》了', { title: t(book.title) }),
+      html,
     };
   }
 
@@ -168,6 +193,10 @@ export function createStoryOverlay({
 
   const ending = initializeJourneyEnding({
     host: document.body,
+    t,
+    eventText: getStoryText,
+    eventSource: getStorySource,
+    onLocaleChange,
     onCheckpoint: ({ eventId, paragraphIndex }) => {
       if (endingEventId && endingEventId !== eventId) {
         storyStore.markSeen(endingEventId);
@@ -209,10 +238,13 @@ export function createStoryOverlay({
 
   const story = initializeStoryDialogue({
     host,
+    t,
+    eventText: getStoryText,
+    actorName: getStoryActorName,
     getCompletionFeedback: scene => completionDetails(scene.bookId),
     onScene: scene => {
       if (scene?.doubtState && doubtHost && !doubtStage) {
-        doubtStage = initializeDoubtStage({ world: doubtHost, anchor: { x: 0, y: 0 } });
+        doubtStage = initializeDoubtStage({ world: doubtHost, anchor: { x: 0, y: 0 }, t });
       }
       doubtStage?.update({ state: scene?.doubtState || 'hidden' });
       storyStage?.update(scene?.doubtState ? null : scene);
@@ -284,6 +316,12 @@ export function createStoryOverlay({
       }
       onReturnToMap?.();
     },
+  });
+
+  onLocaleChange(() => {
+    story.refresh();
+    doubtStage?.refresh();
+    storyStage?.refresh();
   });
 
   function resumeRequired({ includeEntry = false } = {}) {

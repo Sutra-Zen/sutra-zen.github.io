@@ -9,11 +9,13 @@ import { entryComplete } from '../play/story/flow.js?v=joy-walk-game-1';
 import { CANONICAL_EXPLANATIONS, MODULE_EXPLANATIONS } from '../play/city/explanations.js?v=joy-walk-game-1';
 import { cityStore, CITY_LAYOUT_EVENT } from '../play/city/modules/store.js?v=joy-walk-game-1';
 import { MODULE_UI as U } from '../play/city/modules/text.js?v=joy-walk-game-1';
-import { initializeModularCity } from '../play/city/modules/scene.js?v=joy-walk-game-1';
-import { initializeCityThoughts } from '../play/city/thoughts.js?v=joy-walk-game-1';
+import { initializeModularCity } from '../play/city/modules/scene.js?v=game-four-languages-20261212-1';
+import { initializeCityThoughts } from '../play/city/thoughts.js?v=game-four-languages-20261212-1';
 import { T } from '../play/city/text.js?v=peninsula-journey-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=music-ending-20261212-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=music-ending-20261212-1';
+import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=game-four-languages-20261212-1';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=game-four-languages-20261212-1';
+import { getCityCanonicalEdition } from './city-source-i18n.js?v=game-four-languages-20261212-1';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;
@@ -21,7 +23,7 @@ const storyStore = hostedSession?.storyStore || localStoryStore;
 let musicInstance = null;
 const readerHost = hostedSession ? null : createReaderHost({
   store, storyStore, ownerKind: 'city',
-  getMusic: () => musicInstance || (musicInstance = initializeGameMusic({ scene: 'explore' })),
+  getMusic: () => musicInstance || (musicInstance = initializeGameMusic({ scene: 'explore', translate: t })),
   onReturn: () => { updateChrome(); scene?.render(); },
 });
 bindHostedNavigation(hostedSession);
@@ -31,6 +33,7 @@ const dialog = document.querySelector('#city-dialog');
 const content = document.querySelector('#city-dialog-content');
 const progressBadge = document.querySelector('#ag-city-progress');
 const continueBtn = document.querySelector('#ag-city-continue');
+const cityBar = document.querySelector('.ag-city-bar');
 const books = new Map(routeBooks.map(book => [book.id, book]));
 const spotModules = {
   eye: 'six_gates',
@@ -54,15 +57,21 @@ const actualRoute = () => {
 const layout = () => ({ ...cityStore.get(store.get().completed), labels: true });
 const moduleFor = id => layout().modules.find(m => m.id === id);
 
-main.innerHTML = `<h1 class="city-visually-hidden">${T.scene}</h1><section id="city-scene-host" aria-label="${T.scene}"></section><p id="city-empty-hint" role="status" hidden>${escape(T.emptyCity)}</p><p id="city-storage-notice" role="status" hidden></p>`;
+main.innerHTML = `<h1 class="city-visually-hidden">${escape(t(T.scene))}</h1><section id="city-scene-host" aria-label="${escape(t(T.scene))}"></section><p id="city-empty-hint" role="status" hidden>${escape(t(T.emptyCity))}</p><p id="city-storage-notice" role="status" hidden></p>`;
 
 try {
-  if (!hostedSession) musicInstance = initializeGameMusic({ scene: 'explore' });
+  if (!hostedSession) musicInstance = initializeGameMusic({ scene: 'explore', translate: t });
 } catch {}
 
 let lastTrigger = null;
 let scene = null;
 let thoughts = null;
+let currentExplanation = null;
+function syncHeaderSize() {
+  document.documentElement.style.setProperty('--ag-city-bar-height', Math.ceil(cityBar.getBoundingClientRect().height) + 'px');
+}
+const chromeObserver = new ResizeObserver(syncHeaderSize);
+chromeObserver.observe(cityBar);
 
 function updateChrome() {
   const saved = store.get();
@@ -71,25 +80,29 @@ function updateChrome() {
   const book = books.get(route.nextBookId);
   const at = book ? saved.positions[book.id] : null;
   const resume = Boolean(book && Number.isInteger(at) && at >= 0 && at < book.totalSteps && entryComplete(book.id, storyStore.get().seenSceneIds));
-  if (progressBadge) progressBadge.textContent = `已完成 ${saved.completed.length} / 14`;
+  document.title = t(T.pageTitle);
+  main.querySelector('h1').textContent = t(T.scene);
+  document.querySelector('#city-scene-host').setAttribute('aria-label', t(T.scene));
+  document.querySelector('#city-empty-hint').textContent = t(T.emptyCity);
+  if (progressBadge) progressBadge.textContent = t('已完成 {count} / 14', { count: saved.completed.length });
   if (continueBtn) {
     continueBtn.hidden = !resume;
     if (resume) {
-      continueBtn.textContent = `繼續《${book.title}》第 ${at + 1} 頁`;
+      continueBtn.textContent = t('繼續《{title}》第 {page} 頁', { title: t(book.title), page: at + 1 });
       continueBtn.dataset.bookId = book.id;
     }
   }
   document.querySelector('#city-empty-hint').hidden = saved.completed.length !== 0;
   const issue = document.querySelector('#city-storage-notice');
   issue.hidden = !city.issue && !store.issue;
-  issue.textContent =
+  issue.textContent = t(
     city.issue === 'corrupt'
       ? U.corruptStorage
       : city.persistence === 'session'
         ? U.sessionIssue
         : city.issue
           ? U.storageIssue
-          : T.issue;
+          : T.issue);
 }
 
 function openDialog(html) {
@@ -101,10 +114,19 @@ function openDialog(html) {
   dialog.querySelector('[data-city-close]')?.focus({ preventScroll: true });
 }
 
+function renderExplanation(explanation) {
+  const canonical = getCityCanonicalEdition(explanation, getLanguage());
+  const title = canonical?.title || t(explanation.title);
+  const text = canonical?.text ?? t(explanation.text);
+  const tag = explanation.kind === 'canonical' ? 'blockquote' : 'p';
+  const source = canonical?.sourceUrl ? `<div class="city-canonical-source" data-i18n-skip><p>${escape(canonical.attribution)}</p>${canonical.licenseUrl ? `<p><a class="city-source-license" href="${escape(canonical.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escape(canonical.licenseName)}</a></p>` : ''}<a class="city-source-link" href="${escape(canonical.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escape(t(T.sources))} ↗</a></div>` : '';
+  return `<h2 id="city-dialog-title">${escape(title)}</h2><${tag} class="city-explanation" data-city-explanation="${explanation.kind}"${canonical ? ' data-i18n-skip' : ''}>${escape(text)}</${tag}>${source}`;
+}
+
 function showExplanation(explanation) {
   if (!explanation) return;
-  const tag = explanation.kind === 'canonical' ? 'blockquote' : 'p';
-  openDialog(`<h2 id="city-dialog-title">${escape(explanation.title)}</h2><${tag} class="city-explanation" data-city-explanation="${explanation.kind}">${escape(explanation.text)}</${tag}>`);
+  currentExplanation = explanation;
+  openDialog(renderExplanation(explanation));
 }
 
 function inspectSpot(id) {
@@ -136,6 +158,7 @@ continueBtn?.addEventListener('click', () => {
 thoughts = initializeCityThoughts({
   host: main,
   getState: layout,
+  translate: t,
   onSeen: id => cityStore.markThoughtSeen(id),
   onClose: () => document.querySelector('.mod-city__viewport')?.focus({ preventScroll: true }),
 });
@@ -143,6 +166,8 @@ thoughts = initializeCityThoughts({
 scene = initializeModularCity({
   host: document.querySelector('#city-scene-host'),
   getState: layout,
+  translate: t,
+  getLanguage,
   getInsets: () => ({ top: 0, left: 0, right: 0, bottom: 0 }),
   onThought: id => {
     if (dialog.open) dialog.close();
@@ -160,7 +185,23 @@ dialog.addEventListener('click', e => {
   if (e.target.closest('[data-city-close]')) dialog.close();
 });
 dialog.addEventListener('close', () => {
+  currentExplanation = null;
   if (!thoughts.isOpen && lastTrigger?.isConnected) lastTrigger.focus({ preventScroll: true });
+});
+
+onLocaleChange(() => {
+  updateChrome();
+  syncHeaderSize();
+  scene.render();
+  thoughts.refresh();
+  musicInstance?.refreshLanguage?.();
+  if (dialog.open && currentExplanation) {
+    const scrollTop = dialog.scrollTop;
+    const focusedSource = document.activeElement?.matches('.city-source-link') ? '.city-source-link' : document.activeElement?.matches('.city-source-license') ? '.city-source-license' : null;
+    content.innerHTML = renderExplanation(currentExplanation);
+    dialog.scrollTop = scrollTop;
+    if (focusedSource) content.querySelector(focusedSource)?.focus({ preventScroll: true });
+  }
 });
 
 for (const ev of ['sutrazen:collection-progress', CITY_LAYOUT_EVENT]) {
@@ -169,4 +210,6 @@ for (const ev of ['sutrazen:collection-progress', CITY_LAYOUT_EVENT]) {
     scene?.render();
   });
 }
+translateStatic();
 updateChrome();
+syncHeaderSize();

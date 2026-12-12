@@ -4,7 +4,10 @@ import { PROLOGUE_PARAGRAPHS, PROLOGUE_TIMING } from '../play/prologue/data.js?v
 import { TRAIN_ART, TRAIN_SCENE_IDS, TRAIN_TIMING, TRAIN_UI } from '../play/opening/data.js?v=joy-walk-game-1';
 import { STORY_SCENES } from '../play/story/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=music-ending-20261212-1';
+import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
+import { PROLOGUE_EVENTS } from '../play/story/handoff.js?v=reader-corrections-20261212-1';
+import { t, onLocaleChange } from './i18n.js?v=game-four-languages-20261212-1';
+import { getStoryText } from './story-i18n.js?v=game-four-languages-20261212-1';
 
 const TITLE_CAT_ART = new URL('../play/assets/CC1A7C32-0620-4DB2-BCD2-A9457A83C259.jpeg', import.meta.url).href;
 const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
@@ -66,6 +69,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     artUrl,
     artAlt,
     paragraphs,
+    paragraphIds = [],
     timing,
     primaryText,
     primaryAttr = 'data-ag-cutscene-primary',
@@ -87,12 +91,12 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     if (kind === 'train') overlay.setAttribute('data-train-opening', '');
     overlay.setAttribute('role', 'dialog');
     overlay.setAttribute('aria-modal', 'true');
-    overlay.setAttribute('aria-label', label);
+    overlay.setAttribute('aria-label', t(label));
 
     const img = document.createElement('img');
     img.className = 'ag-cutscene__art';
     img.src = artUrl;
-    img.alt = artAlt;
+    img.alt = t(artAlt);
     img.decoding = 'async';
     img.draggable = false;
 
@@ -106,9 +110,10 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
 
     const copy = document.createElement('div');
     copy.className = 'ag-cutscene__copy';
-    for (const text of paragraphs) {
+    for (const [index, text] of paragraphs.entries()) {
       const p = document.createElement('p');
-      p.textContent = text;
+      if (paragraphIds[index]) p.dataset.storyEvent = paragraphIds[index];
+      p.textContent = paragraphIds[index] ? getStoryText(paragraphIds[index], text) : text;
       copy.append(p);
     }
     viewport.append(copy);
@@ -120,7 +125,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     primaryBtn.type = 'button';
     primaryBtn.className = 'ag-cutscene__skip';
     primaryBtn.setAttribute(primaryAttr, '');
-    primaryBtn.textContent = primaryText;
+    primaryBtn.textContent = t(primaryText);
     footer.append(primaryBtn);
 
     let secondaryBtn = null;
@@ -129,7 +134,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       secondaryBtn.type = 'button';
       secondaryBtn.className = 'ag-cutscene__secondary';
       secondaryBtn.setAttribute(secondaryAttr, '');
-      secondaryBtn.textContent = secondaryText;
+      secondaryBtn.textContent = t(secondaryText);
       footer.append(secondaryBtn);
     }
 
@@ -173,6 +178,23 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
         resizeFrame = requestAnimationFrame(layoutCrawl);
       }
     }
+
+    listeners.push(onLocaleChange(() => {
+      if (!overlay) return;
+      const scrollRange = viewport.scrollHeight - viewport.clientHeight;
+      const scrollFraction = scrollRange > 0 ? viewport.scrollTop / scrollRange : 0;
+      overlay.setAttribute('aria-label', t(label));
+      img.alt = t(artAlt);
+      primaryBtn.textContent = t(primaryText);
+      if (secondaryBtn) secondaryBtn.textContent = t(secondaryText);
+      [...copy.children].forEach((paragraph, index) => {
+        paragraph.textContent = paragraphIds[index] ? getStoryText(paragraphIds[index], paragraphs[index]) : paragraphs[index];
+      });
+      // Remeasure at the current animation fraction; locale changes never
+      // restart the crawl, mark the train seen or invoke a story action.
+      if (staticMode) viewport.scrollTop = scrollFraction * Math.max(0, viewport.scrollHeight - viewport.clientHeight);
+      else layoutCrawl();
+    }));
 
     listen(primaryBtn, 'click', e => {
       e.preventDefault();
@@ -227,6 +249,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       artUrl: TRAIN_ART.url,
       artAlt: TRAIN_UI.imageAlt,
       paragraphs,
+      paragraphIds: TRAIN_SCENE_IDS,
       timing: TRAIN_TIMING,
       primaryText: '略過並前往地圖',
       primaryAttr: 'data-ag-skip-world',
@@ -256,6 +279,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       artUrl: TITLE_CAT_ART,
       artAlt: '小貓仰望群星與古老經卷的溫潤繪本插畫',
       paragraphs: PROLOGUE_PARAGRAPHS,
+      paragraphIds: PROLOGUE_EVENTS.map(event => event.id),
       timing: PROLOGUE_TIMING,
       primaryText: chainTrain ? '前往電車過場 →' : '進入標題頁',
       primaryAttr: 'data-ag-enter-title',

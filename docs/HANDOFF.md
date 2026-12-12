@@ -1,3 +1,23 @@
+# 2026-12-12｜全遊戲四語介面與最新對話
+
+本批由已發布 [PR194](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/194) merge `3b9f41c634f6c91654d46193ebdc86fda4ce2296` 開分支 `feat/game-antigravity-four-languages`，依作者「上述修正後，全部介面和對話做多國語」指示繼續完成。前批音樂／片尾／古圖等正式站49檔與5案證據見[發布留言](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/194#issuecomment-7652773099)，遙控器候選已否決，仍載原 remote-v2。
+
+現行 `/game_antigravity/` 的封面、設定、HUD、書架圖、山海古圖、地標、城池、書架、角色心聲、主線對話、完成通知、序章／電車與結局皆接繁中／簡中／English／日本語。語言沿用原偏好欄位，同頁立即重貼文字而不重建世界、音樂或對話進度；儲存失效仍保留當頁記憶偏好，同源子畫面讀取父偏好。靜態 HTML 明確註冊翻譯，動態元件各自刷新，沒有全文件盲目 MutationObserver。三份新增語言 manifest 保留相同 App ID／scope／起點與圖示。
+
+對話逐項取目前 `play/story/handoff.js` 的78事件，而非舊 raw dialogue.json：4,430繁中碼點及全部換行、ID、動作、原來源、前後場順序不改；以逐ID原文比較防止日後新原文套入過時譯文。另涵蓋8種角色、實際派生按鍵、13個完成通知與地名。保留四念處綠洲、四禪石窟、七覺支雪峰及雪峰聽聞滅諦山門開啟的最新敘事。十四本繪本的原資料、四語內容與原有頁數完全不改。
+
+城池8組引文使用 SN35.245 官方英日原句；片尾保留漢譯《雜阿含262》，英日另列「相關巴利經文 SN12.15」兩句與完整署名／授權。SA262整篇主平行為SN22.90，沒有把SN12.15標成整篇完全平行。英文 Bhikkhu Sujato／CC0，日文 関西パーリ語実習会／CC BY-NC-ND3.0，經文不改寫、不把創作對話歸給譯者。全部原典綁定及pinned來源見 [localization-sources](../game_antigravity/localization-sources-20261212.json)。
+
+共享音訊、城池、對話與結局僅增加可選翻譯回呼，未傳參數的舊頁保留繁中行為。語言切換保留目前對話／動畫比例／焦點，不新增閱讀完成或寫入主線狀態。英文／日文長字幕和來源可自然折行及捲讀；短橫式封面用兩欄讓開始與設定按鈕完整可見，英文書架矩陣沿原捲動容器加寬欄位／術語小框，繁簡日文的書架矩陣與既有繪本導航版式保留。另修正原設定頁標題與返回按鈕重複ID，真正「回到標題頁」按鈕恢復可操作。最後實際往返測試另抓到父層古圖modal遮住同源城池，已在成功開啟子畫面時以原生close正常清理，也涵蓋browser Forward，沒有用強制點擊繞過。
+
+最後同一來源的四語手機／iPad八案98個實際狀態通過，含真settings按鈕、城池出處／心聲、book初始與返回、開古圖後browserForward仍可操作TOC、原remote-v2與英文直式小框；另兩案將英文四聖諦整張卡捲入viewport驗完整可見。1,924筆實際來源response body與凍結SHA一致，0 console/page/HTTP與意外request錯；17筆精確音樂換來源取消另列。原圖及重點截圖由主負責者與獨立QA親看，見[本批驗證](../game_antigravity/localization-validation-20261212.json)。
+
+分項驗證依各自凍結來源記錄：對話／通知960狀態、序章／電車24狀態、實際AG overlay120狀態與舊呼叫9狀態；app與片尾21個針對性案例，另補真返回標題2案；城池／書架412主要狀態、100補充狀態及3次真往返；世界四語、3尺寸與記憶偏好傳入繪本通過，SVG字形無重疊。中央語言的儲存故障、父子同步、文字所有權及合成pageshow4項通過；英日封面8組、英文矩陣實際字墨另驗。這些不等於重跑整個遊戲或片尾十三段全部自然路徑；前批完整片尾自然路線另有證據。
+
+修改模組的相依匯入以同一query cohort `game-four-languages-20261212-1` 封閉，65檔僅作query更新的精確前後recipe獨立保存；必要舊入口也只換匯入query，不改舊遊戲內容。可變音樂／store／prefs／scene等單例圖核對通過，既有純資料故事表的兩個query保留原樣。共2,292個原圖／原稿／原典與核心存檔相關路徑保持；JavaScript語法、JSON、AG四頁唯一ID、SEO15頁及Google原SHA檢查通過。各初測selector／focus／媒體正常取消等方法失敗保留，最後整體來源綁定、正常TLS exact merge及正式站操作另記發布PR；Chromium模擬不等同實體iPhone/iPad Safari或已安裝App。
+
+---
+
 # 2026-12-12｜讀本音樂、片尾同步與介面細修
 
 基於已發布 PR193 merge `f6f22fd5e0b4f2b48bc7386c9c699502866a3d1b`，分支 `fix/reader-music-and-ending-sync`。作者已授權驗證後直接發佈；本節記錄實作與本地證據，確切 merge／managed main-root Pages／正常 TLS 正式站結果另記本輪發布 PR。後續全遊戲四語選單與最新對話整合是另一步工作，尚未由本節宣稱完成。

@@ -1,4 +1,4 @@
-import {startRegionScene} from '../region-scene.js?v=title-north-books-1';
+import {startRegionScene} from '../region-scene.js?v=game-four-languages-20261212-1';
 import {REGIONAL_LANDMARKS} from '../regions.js?v=title-north-books-1';
 import {CONTINUOUS_SCENE as C,REGION_IDS,sourceToAtlas} from './layout.js?v=continuous-world-1';
 import {createContinuousTerrain} from './terrain.js?v=title-north-books-1';
@@ -8,7 +8,7 @@ import {mountContinuousArtwork} from './artwork.js?v=title-north-books-1';
 import {migrateNorthseaPosition} from '../northsea/position-migration.js?v=northern-sea-row-2';
 import {getArrivalRegionYaw} from '../arrival-facing.js?v=region-continuity-1';
 import {NORTHSEA_CHART} from '../northsea/layout.js?v=northern-sea-row-2';
-import {renderSprite} from '../../play/city/modules/scene.js?v=joy-walk-game-1';
+import {renderSprite} from '../../play/city/modules/scene.js?v=game-four-languages-20261212-1';
 import {storyStore} from '../../play/story/store.js?v=joy-walk-game-1';
 import {sandseaHeightAtNativeY} from '../sandsea/geography.js?v=half-mirrors-1';
 import {NORTHSEA_BOAT_FOOTPRINT} from '../northsea/boat-model.js?v=title-north-books-1';

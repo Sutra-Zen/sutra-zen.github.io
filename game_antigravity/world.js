@@ -10,29 +10,30 @@ import { PRIMARY_BOOK_LANDMARK } from '../play/worldmap-v4/data.js?v=joy-walk-ga
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
 import { ENDING_FINISHED_ID } from '../play/story/flow.js?v=joy-walk-game-1';
-import { renderSprite } from '../play/city/modules/scene.js?v=joy-walk-game-1';
+import { renderSprite } from '../play/city/modules/scene.js?v=game-four-languages-20261212-1';
 import { createJoystick } from '../game3D/joystick.js?v=joy-walk-world-1';
 import { createPaintedProjection } from '../game25D/painted-traveller.js?v=title-north-books-1';
 import { getLiveWorldProgress } from '../game25D/world/progression.js?v=title-north-books-1';
 import { REGIONAL_LANDMARKS } from '../game25D/regions.js?v=title-north-books-1';
 import { CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
-import { createAntigravityTerrain } from './terrain-patch.js?v=music-ending-20261212-1';
-import { resolveAcceleratedUrl } from './webp-accel.js';
+import { createAntigravityTerrain } from './terrain-patch.js?v=game-four-languages-20261212-1';
+import { resolveAcceleratedUrl } from './webp-accel.js?v=game-four-languages-20261212-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=title-north-books-1';
-import { createStorybookTraveller } from './traveller.js';
+import { createStorybookTraveller } from './traveller.js?v=game-four-languages-20261212-1';
 import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=title-north-books-1';
-import { createScrollOverview } from './scroll-overview.js?v=music-ending-20261212-1';
+import { createScrollOverview } from './scroll-overview.js?v=game-four-languages-20261212-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
 import { NORTHSEA_CHART } from '../game25D/northsea/layout.js?v=northern-sea-row-2';
 import { sandseaHeightAtNativeY } from '../game25D/sandsea/geography.js?v=half-mirrors-1';
 import { NORTHSEA_BOAT_FOOTPRINT } from '../game25D/northsea/boat-model.js?v=title-north-books-1';
-import { createContinuousDisplayLandmarks, withContinuousDisplayAccess } from '../game25D/continuous/display-landmarks.js?v=title-north-books-1';
+import { createContinuousDisplayLandmarks, withContinuousDisplayAccess, getContinuousBoardingMarkers } from '../game25D/continuous/display-landmarks.js?v=title-north-books-1';
 import { getCoveredRegionView } from '../game25D/region-camera.js?v=faith-fjord-1';
 import { getRegionExitLabelPlacement } from '../game25D/region-wayfinding.js?v=edge-wayfinding-1';
-import { audioFx } from './audio-fx.js';
-import { loadPrefs } from './prefs.js';
+import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
+import { loadPrefs } from './prefs.js?v=game-four-languages-20261212-1';
+import { t, onLocaleChange, translateStatic } from './i18n.js?v=game-four-languages-20261212-1';
 
 const POSITION_KEY = 'sutrazen.play.continuous-position.v1';
 const BOOKS_BY_ID = new Map(CATALOG.map(b => [b.id, b]));
@@ -191,25 +192,25 @@ export function createWorldController({
   }
 
   function displayLabel(m) {
-    return m.label;
+    return t(m.label);
   }
 
   function revealedLabel(m, access) {
-    return access.revealed || m.alwaysNamed === true ? displayLabel(m) : '尚未揭曉';
+    return access.revealed || m.alwaysNamed === true ? displayLabel(m) : t('尚未揭曉');
   }
 
   function lockedMessage(id) {
     const m = entity(id);
     const access = logicalAccess(id);
     const currentBook = progress.currentBookId ? BOOKS_BY_ID.get(progress.currentBookId) : null;
-    if (!m) return '此處尚未開放。';
+    if (!m) return t('此處尚未開放。');
     if (!access.revealed && m.bookId === FINAL_BOOK_ID) {
-      return '「尚未揭曉」：完成前十三本繪本後，此處的迷霧才會散去。';
+      return t('「尚未揭曉」：完成前十三本繪本後，此處的迷霧才會散去。');
     }
     if (currentBook) {
-      return `「${m.label}」尚未開放，請先完成目前主線《${currentBook.title}》。`;
+      return t('「{label}」尚未開放，請先完成目前主線《{title}》。', { label: displayLabel(m), title: t(currentBook.title) });
     }
-    return progress.lockedReason(accessIdFor(id)) || '此處尚未開放。';
+    return t(progress.lockedReason(accessIdFor(id)) || '此處尚未開放。');
   }
 
   function distanceTo(id) {
@@ -240,9 +241,13 @@ export function createWorldController({
     );
   }
 
-  function toast(message, { tone = 'info', duration = 3200 } = {}) {
+  let activeToast = null;
+  const toastText = ({ message, vars }) => t(typeof message === 'function' ? message() : message,
+    Object.fromEntries(Object.entries(vars).map(([key, value]) => [key, typeof value === 'string' ? t(value) : value])));
+  function toast(message, { tone = 'info', duration = 3200, vars = {} } = {}) {
     if (!statusToast) return;
-    statusToast.textContent = message;
+    activeToast = { message, vars };
+    statusToast.textContent = toastText(activeToast);
     statusToast.dataset.tone = tone;
     statusToast.hidden = false;
     toastUntil = performance.now() + duration;
@@ -298,8 +303,9 @@ export function createWorldController({
       cancelAuto();
       stage.focus({ preventScroll: true });
     },
-    label: '拖曳圓盤行走，也可點擊路面或使用方向鍵、W A S D。',
+    label: t('拖曳圓盤行走，也可點擊路面或使用方向鍵、W A S D。'),
   });
+  joystick.element.setAttribute('aria-roledescription', t('移動搖桿'));
   applyJoystickVisibility();
 
   function savePosition() {
@@ -512,6 +518,40 @@ export function createWorldController({
     }
   }
 
+  // The shared artwork keeps its original language and data. Translate only
+  // this game's rendered labels, then measure the translated boarding hint.
+  function localizeArtworkLabels() {
+    for (const label of document.querySelectorAll('.continuous-region-name')) {
+      label.dataset.agSourceLabel ||= label.textContent;
+      label.textContent = t(label.dataset.agSourceLabel);
+    }
+    const markers = new Map(getContinuousBoardingMarkers(terrain, { position }).map(marker => [marker.id, marker]));
+    const overviewMarkers = new Map(getContinuousBoardingMarkers(terrain, { overview: true }).map(marker => [marker.id, marker]));
+    for (const hint of document.querySelectorAll('.continuous-boarding-hint')) {
+      const overviewHint = hint.classList.contains('overview-hint');
+      const marker = (overviewHint ? overviewMarkers : markers).get(hint.dataset.boardingId);
+      if (!marker) continue;
+      hint.querySelector('span').textContent = t(marker.label);
+      hint.setAttribute('aria-label', t('{place}，{label}', { place: t(marker.place), label: t(marker.label) }));
+      if (overviewHint) continue;
+      const pixel = terrain.project(marker.point);
+      const anchor = { x: view.x + pixel.x * view.scale, y: view.y + pixel.y * view.scale - 12 };
+      hint.hidden = !marker.visible || anchor.x < 0 || anchor.x > view.width || anchor.y < 0 || anchor.y > view.height;
+      if (hint.hidden) continue;
+      const placement = getRegionExitLabelPlacement({ anchor, width: hint.offsetWidth, height: hint.offsetHeight,
+        bounds: exitLabelBounds ?? { left: 8, top: 8, right: view.width - 8, bottom: view.height - 8 },
+        obstacles: uiBoxes, avoid: actorScreenRect() });
+      hint.hidden = !placement || placement.actorOverlap > 0;
+      hint.dataset.boardingPlacement = hint.hidden ? 'limited' : 'visible';
+      if (placement) {
+        hint.style.left = ((placement.left + placement.width / 2 - view.x) / view.scale) + 'px';
+        hint.style.top = ((placement.bottom - view.y) / view.scale) + 'px';
+      }
+    }
+    const tag = $('.wisdom-task>p:first-child');
+    if (tag?.textContent.startsWith('繪本山海・')) tag.textContent = t('繪本山海・{regionTitle}', { regionTitle: t(tag.textContent.slice('繪本山海・'.length)) });
+  }
+
   function placeActor() {
     updateActorContrastMode();
     const p = traveller.getProjectedFoot();
@@ -533,6 +573,7 @@ export function createWorldController({
       modal: modalOpen(),
       now: performance.now(),
     });
+    localizeArtworkLabels();
   }
 
   function placeLabels() {
@@ -662,11 +703,11 @@ export function createWorldController({
       northsea: '北境之海',
     };
     const currentRegion = terrain.locate?.(position)?.regionId || 'wisdom';
-    const regionTitle = REGION_TITLES[currentRegion] || '智慧王都';
+    const regionTitle = t(REGION_TITLES[currentRegion] || '智慧王都');
     const regionNameEl = $('#ag-region-name');
     if (regionNameEl) regionNameEl.textContent = regionTitle;
     const regionTag = $('.ag-quest-drawer .ag-region-tag');
-    if (regionTag) regionTag.textContent = `繪本世界・${regionTitle}`;
+    if (regionTag) regionTag.textContent = t('繪本世界・{regionTitle}', { regionTitle });
 
     const qTitle = $('#quest-title');
     const qCopy = $('#quest-copy');
@@ -674,17 +715,17 @@ export function createWorldController({
     if (qProgress) qProgress.textContent = `${saved.completed.length} / 14`;
     if (qTitle) {
       qTitle.textContent = questLandmark
-        ? `主線：${questLandmark.label}`
+        ? t('主線：{label}', { label: displayLabel(questLandmark) })
         : endingReady()
-          ? '終章已開啟'
-          : '繪本世界・自由探索';
+          ? t('終章已開啟')
+          : t('繪本世界・自由探索');
     }
     if (qCopy) {
       qCopy.textContent = currentBook
-        ? `第 ${routeOrder.indexOf(currentBook.id) + 1} 本《${currentBook.title}》・點擊路面即可尋路`
+        ? t('第 {count} 本《{title}》・點擊路面即可尋路', { count: routeOrder.indexOf(currentBook.id) + 1, title: t(currentBook.title) })
         : endingReady()
-          ? '十四本繪本皆已圓滿，可觀看最終結局。'
-          : '十四本繪本已圓滿，隨時可自由漫步或複習。';
+          ? t('十四本繪本皆已圓滿，可觀看最終結局。')
+          : t('十四本繪本已圓滿，隨時可自由漫步或複習。');
     }
 
     if (!ctaButton) return;
@@ -697,12 +738,12 @@ export function createWorldController({
       ctaButton.dataset.ctaMode = mode;
       ctaButton.disabled = disabled || !ready || navigating || disposed;
       if (iconEl) iconEl.textContent = icon;
-      if (textEl) textEl.textContent = text;
+      if (textEl) textEl.textContent = t(text);
       if (subEl) {
-        subEl.textContent = sub;
+        subEl.textContent = t(sub);
         subEl.hidden = !sub;
       }
-      ctaButton.setAttribute('aria-label', sub ? `${text}（${sub}）` : text);
+      ctaButton.setAttribute('aria-label', sub ? t('{text}（{sub}）', { text: t(text), sub: t(sub) }) : t(text));
     };
 
     if (autoPlanning) {
@@ -724,7 +765,7 @@ export function createWorldController({
       setCta({
         icon: '■',
         text: '停止移動',
-        sub: `前往${targetName}`,
+        sub: t('前往{targetName}', { targetName: t(targetName) }),
         mode: 'stop',
         action: () => {
           stop();
@@ -757,7 +798,7 @@ export function createWorldController({
         const verb = bookAccess.canReview ? '複習' : bookAccess.hasBookmark ? '繼續' : '開始';
         setCta({
           icon: bookAccess.canReview ? '📖' : '✦',
-          text: `${verb}《${book?.title || m.label}》`,
+          text: t('{verb}《{title}》', { verb: t(verb), title: t(book?.title || m.label) }),
           sub: m.label,
           mode: 'enter',
           action: () => {
@@ -1032,7 +1073,7 @@ export function createWorldController({
     const access = logicalAccess(id);
     if (!access.canEnter) {
       audioFx.playLandmarkLocked();
-      toast(lockedMessage(id), { tone: 'locked' });
+      toast(() => lockedMessage(id), { tone: 'locked' });
       return;
     }
     selected = id;
@@ -1049,7 +1090,7 @@ export function createWorldController({
       }
       return;
     }
-    toast(`小貓正沿路前往「${m.label}」……`);
+    toast('小貓正沿路前往「{label}」……', { vars: { label: m.label } });
     beginWalkToPoint(target, {
       targetId: id,
       targetLabel: m.label,
@@ -1058,7 +1099,7 @@ export function createWorldController({
         selected = id;
         updatePrimaryCta();
         savePosition();
-        toast(`已抵達「${m.label}」，點擊右下角按鈕即可進入。`, { tone: 'arrive' });
+        toast('已抵達「{label}」，點擊右下角按鈕即可進入。', { tone: 'arrive', vars: { label: m.label } });
       },
     });
   }
@@ -1072,7 +1113,7 @@ export function createWorldController({
       buttonEl.classList.remove('is-shaking');
       void buttonEl.offsetWidth;
       buttonEl.classList.add('is-shaking');
-      toast(lockedMessage(m.id), { tone: 'locked', duration: 3800 });
+      toast(() => lockedMessage(m.id), { tone: 'locked', duration: 3800 });
       return;
     }
     audioFx.playLandmarkUnlocked();
@@ -1223,12 +1264,12 @@ export function createWorldController({
     tabPanoramaBtn?.classList.toggle('is-active', !isDharma);
     tabPanoramaBtn?.setAttribute('aria-selected', String(!isDharma));
     if (overviewTitleEl) {
-      overviewTitleEl.textContent = isDharma ? '書架地圖・三十七道品古卷' : '繪本世界・山海古圖';
+      overviewTitleEl.textContent = t(isDharma ? '書架地圖・三十七道品古卷' : '繪本世界・山海古圖');
     }
     if (overviewHintEl) {
       overviewHintEl.textContent = isDharma
-        ? '依「信・念・勤・定・慧」整合 14 本繪本與地理路線；點選任一節點即可直接閱讀或沿路前往。'
-        : '點擊全覽中的任一地標，即可查看進度、直接閱讀或沿路前往。';
+        ? t('依「信・念・勤・定・慧」整合 14 本繪本與地理路線；點選任一節點即可直接閱讀或沿路前往。')
+        : t('點擊全覽中的任一地標，即可查看進度、直接閱讀或沿路前往。');
     }
     if (!isDharma) requestAnimationFrame(fitOverviewArt);
   }
@@ -1252,14 +1293,14 @@ export function createWorldController({
     if (!m) {
       btn.disabled = true;
       btn.className = 'ag-sm-node is-locked';
-      btn.textContent = labelText;
+      btn.textContent = t(labelText);
       return btn;
     }
     const a = logicalAccess(landmarkId);
     const isDone = Boolean(m.bookId && a.canReview);
     const isCurrent = accessIdFor(landmarkId) === progress.currentLandmarkId;
     const revealed = a.revealed || m.alwaysNamed === true;
-    const displayText = revealed ? labelText : '尚未揭曉';
+    const displayText = t(revealed ? labelText : '尚未揭曉');
     const badge = isDone ? DONE_BOOK_ICON_SVG : isCurrent ? '★' : a.canEnter ? '▶' : '🔒';
     const orderNum = m.bookId ? routeOrder.indexOf(m.bookId) + 1 : 0;
     const numTag = orderNum > 0
@@ -1275,14 +1316,14 @@ export function createWorldController({
       (!a.canEnter ? ' is-locked' : '');
     btn.dataset.dharmaDestination = landmarkId;
     btn.dataset.bookId = m.bookId || '';
-    btn.title = `${orderNum ? `第 ${orderNum} 本・` : ''}${displayText}${isDone ? '（已完成，點選可重溫或前往）' : isCurrent ? '（目前主線，點選可閱讀或前往）' : ''}`;
+    btn.title = (orderNum ? t('第 {orderNum} 本・', { orderNum }) : '') + displayText + (isDone ? t('（已完成，點選可重溫或前往）') : isCurrent ? t('（目前主線，點選可閱讀或前往）') : '');
 
     if (compact) {
       btn.innerHTML = `${numTag}<span class="ag-sm-badge" aria-hidden="true">${badge}</span><span>${displayText}</span>`;
     } else {
       btn.innerHTML =
         `<span class="ag-sm-node__main">${numTag}<span class="ag-sm-badge" aria-hidden="true">${badge}</span><span>${displayText}</span></span>` +
-        (sub ? `<span class="ag-sm-node__sub">${sub}</span>` : '');
+        (sub ? `<span class="ag-sm-node__sub">${t(sub)}</span>` : '');
     }
 
     btn.addEventListener('click', () => {
@@ -1515,12 +1556,12 @@ export function createWorldController({
     const toggleBtn = document.createElement('button');
     toggleBtn.type = 'button';
     toggleBtn.className = 'ag-mobile-map-toggle__btn';
-    toggleBtn.textContent = isScrollMode ? '📋 切回直式書架清單' : '📜 改看古卷心智圖（可左右滑動）';
+    toggleBtn.textContent = t(isScrollMode ? '📋 切回直式書架清單' : '📜 改看古卷心智圖（可左右滑動）');
     toggleBtn.addEventListener('click', () => {
       audioFx.playSoftUi();
       dharmaMapHost.dataset.mobileView = dharmaMapHost.dataset.mobileView === 'scroll' ? 'list' : 'scroll';
       toggleBtn.textContent =
-        dharmaMapHost.dataset.mobileView === 'scroll' ? '📋 切回直式書架清單' : '📜 改看古卷心智圖（可左右滑動）';
+        t(dharmaMapHost.dataset.mobileView === 'scroll' ? '📋 切回直式書架清單' : '📜 改看古卷心智圖（可左右滑動）');
     });
     mobileToggleBar.append(toggleBtn);
 
@@ -1613,6 +1654,7 @@ export function createWorldController({
     }
 
     dharmaMapHost.append(mobileToggleBar, mobileMap, scroll);
+    translateStatic(dharmaMapHost);
   }
 
   function fitOverviewArt() {
@@ -1701,29 +1743,29 @@ export function createWorldController({
 
     const bookMeta = m.bookId ? BOOKS_BY_ID.get(m.bookId) : null;
     if (placeEl) {
-      const titleText = a.revealed || m.alwaysNamed === true ? displayLabel(m) : '尚未揭曉的旅程';
-      placeEl.textContent = bookMeta && (a.revealed || m.alwaysNamed === true) ? `${titleText} · 《${bookMeta.title}》` : titleText;
+      const titleText = a.revealed || m.alwaysNamed === true ? displayLabel(m) : t('尚未揭曉的旅程');
+      placeEl.textContent = bookMeta && (a.revealed || m.alwaysNamed === true) ? t('{titleText} · 《{title}》', { titleText, title: t(bookMeta.title) }) : titleText;
     }
     if (copyEl) {
       copyEl.textContent = a.canEnter
         ? m.kind === 'service'
-          ? m.copy
+          ? t(m.copy)
           : a.canReview
-            ? '此本繪本已點亮！可直接點擊「重溫繪本」翻閱，或讓小貓沿路重遊。'
-            : '已解鎖目前主線！可直接點擊「開始閱讀」或讓小貓沿路走往此站。'
+            ? t('此本繪本已點亮！可直接點擊「重溫繪本」翻閱，或讓小貓沿路重遊。')
+            : t('已解鎖目前主線！可直接點擊「開始閱讀」或讓小貓沿路走往此站。')
         : lockedMessage(mapSelected);
     }
     if (goBtn) {
       goBtn.disabled = !a.canEnter;
-      goBtn.textContent = m.kind === 'service' ? '🏰 前往六門城池' : '🧭 沿路前往此站';
+      goBtn.textContent = t(m.kind === 'service' ? '🏰 前往六門城池' : '🧭 沿路前往此站');
     }
     if (reviewBtn) {
       const canReadNow = Boolean(m.bookId && a.canEnter);
       reviewBtn.hidden = !canReadNow;
       if (canReadNow) {
         reviewBtn.textContent = a.canReview
-          ? `📖 重溫《${bookMeta?.title || ''}》`
-          : `📖 閱讀《${bookMeta?.title || ''}》`;
+          ? t('📖 重溫《{title}》', { title: t(bookMeta?.title || '') })
+          : t('📖 閱讀《{title}》', { title: t(bookMeta?.title || '') });
       }
     }
   }
@@ -1733,7 +1775,7 @@ export function createWorldController({
     const summaryEl = $('#ag-timeline-summary');
     const saved = store.get();
     if (summaryEl) {
-      summaryEl.textContent = `主線進度：已點亮 ${saved.completed.length} / 14 本`;
+      summaryEl.textContent = t('主線進度：已點亮 {count} / 14 本', { count: saved.completed.length });
     }
     if (!timeline) return;
     const completedSet = new Set(saved.completed);
@@ -1757,7 +1799,7 @@ export function createWorldController({
       item.dataset.bookId = bookId;
       item.innerHTML =
         `<span class="ag-timeline-node__num">${String(idx + 1).padStart(2, '0')}</span>` +
-        `<span class="ag-timeline-node__title">${revealed ? book.title : '尚未揭曉'}</span>` +
+        `<span class="ag-timeline-node__title">${t(revealed ? book.title : '尚未揭曉')}</span>` +
         `<span class="ag-timeline-node__state" aria-hidden="true">${isDone ? DONE_BOOK_ICON_SVG : isCurrent ? '★' : '🔒'}</span>`;
       item.addEventListener('click', () => {
         audioFx.playSoftUi();
@@ -1793,7 +1835,7 @@ export function createWorldController({
     clearTimeout(ceremonyAutoCloseTimer);
     ceremonyAutoCloseTimer = 0;
     const hint = overview?.querySelector('.ag-sm-ceremony-note__hint');
-    if (hint) hint.textContent = '已保持開啟・可點選書點閱讀或沿路前往';
+    if (hint) hint.textContent = t('已保持開啟・可點選書點閱讀或沿路前往');
   }
 
   overview?.addEventListener('pointerdown', e => {
@@ -1837,10 +1879,11 @@ export function createWorldController({
       const note = document.createElement('div');
       note.className = 'ag-sm-ceremony-note';
       const titleMsg = nextMeta
-        ? `✦ 已點亮《${bookMeta?.title || '新繪本'}》！光點流向下一站：《${nextMeta.title}》`
-        : `✦ 已點亮《${bookMeta?.title || '最終繪本'}》！十四本阿含繪本全數圓滿！`;
+        ? t('✦ 已點亮《{title}》！光點流向下一站：《{nextTitle}》', { title: t(bookMeta?.title || '新繪本'), nextTitle: t(nextMeta.title) })
+        : t('✦ 已點亮《{title}》！十四本阿含繪本全數圓滿！', { title: t(bookMeta?.title || '最終繪本') });
       note.innerHTML = `<span>${titleMsg}</span><span class="ag-sm-ceremony-note__hint">輕觸任意處可停留查看</span>`;
       header.insertAdjacentElement('afterend', note);
+      translateStatic(note);
     }
 
     const srcNodes = Array.from(dharmaMapHost?.querySelectorAll(`[data-book-id="${completedBookId}"]`) || []);
@@ -2071,7 +2114,7 @@ export function createWorldController({
         if (loaded <= lastArtworkLoaded) return;
         lastArtworkLoaded = loaded;
         const pct = Math.round(12 + (loaded / total) * 68);
-        onLoadProgress?.(pct, 100, `正在載入繪本世界地景（${loaded} / ${total}）…`);
+        onLoadProgress?.(pct, 100, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total });
       });
       progressObserver.observe(loadingText, { childList: true, characterData: true, subtree: true });
     }
@@ -2448,7 +2491,7 @@ export function createWorldController({
       dockBtn.hidden = !activeDockLink;
       if (activeDockLink && dockBtnLabel) {
         const dockInfo = (terrain.boardingAreas || []).find(d => d.id === activeDockLink.dockId);
-        dockBtnLabel.textContent = dockInfo?.label ? `靠岸下船（${dockInfo.label}）` : '靠岸下船';
+        dockBtnLabel.textContent = dockInfo?.label ? t('靠岸下船（{label}）', { label: t(dockInfo.label) }) : t('靠岸下船');
       }
     }
 
@@ -2578,7 +2621,7 @@ export function createWorldController({
             totalDistance += distance;
           } else if (step.lockedLandmark && ts > toastUntil) {
             audioFx.playLandmarkLocked();
-            toast(lockedMessage(step.lockedLandmark), { tone: 'locked' });
+            toast(() => lockedMessage(step.lockedLandmark), { tone: 'locked' });
           }
         }
       } else if (ctrl && autoWalk) {
@@ -2691,6 +2734,28 @@ export function createWorldController({
     frame = requestAnimationFrame(tick);
   }
 
+  const stopLocale = onLocaleChange(() => {
+    if (disposed) return;
+    lastUIAt = -Infinity;
+    const stick = $('#wisdom-stick [aria-label]');
+    if (stick) {
+      stick.setAttribute('aria-label', t('拖曳圓盤行走，也可點擊路面或使用方向鍵、W A S D。'));
+      stick.setAttribute('aria-roledescription', t('移動搖桿'));
+    }
+    if (activeToast && statusToast && !statusToast.hidden) statusToast.textContent = toastText(activeToast);
+    if (ready) {
+      updateDecorations();
+      updatePrimaryCta();
+      refreshDockActionPill();
+      localizeArtworkLabels();
+      if (overview?.open) {
+        const scrolls = [...overview.querySelectorAll('.ag-scroll-canvas,.ag-mobile-map,.ag-overview__body')].map(node => [node.className, node.scrollLeft, node.scrollTop]);
+        renderOverview();
+        for (const [className, left, top] of scrolls) for (const node of overview.querySelectorAll('.ag-scroll-canvas,.ag-mobile-map,.ag-overview__body')) if (node.className === className) { node.scrollLeft = left; node.scrollTop = top; }
+      }
+    }
+  });
+
   preloadAndStart().catch(err => {
     console.error(err);
     onError?.('繪本世界暫時無法載入，請重新整理再試。');
@@ -2717,6 +2782,7 @@ export function createWorldController({
     },
     dispose() {
       disposed = true;
+      stopLocale();
       stop();
       cancelAnimationFrame(frame);
       overviewResizeObserver.disconnect();

@@ -1,4 +1,4 @@
-import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=title-north-books-1';
+import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=game-four-languages-20261212-1';
 import {store} from '../collection/store.js?v=joy-walk-game-1';
 import {routeStatus} from '../route/selectors.js?v=joy-walk-game-1';
 import {canReviewGameBook} from '../route/eligibility.js?v=joy-walk-game-1';

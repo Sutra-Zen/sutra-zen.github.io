@@ -1,5 +1,5 @@
 import {earthRoadSource} from '../earth-roads/material.js?v=title-north-books-1';
-import {startRegionScene} from '../region-scene.js?v=title-north-books-1';
+import {startRegionScene} from '../region-scene.js?v=game-four-languages-20261212-1';
 import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=title-north-books-1';
 import {SANDSEA_LANDMARKS,selectSandseaEntry} from './routes.js?v=peninsula-journey-1';
 import {SANDSEA_SCENE,createSandseaTerrain} from './terrain.js?v=half-mirrors-1';
@@ -7,7 +7,7 @@ import {SANDSEA_OCCLUDERS,occluderClipPath} from './occlusion.js?v=half-mirrors-
 
 import {mountSandseaMirrors} from './mirror-art.js?v=title-north-books-1';
 import {sandseaHeightAtNativeY} from './geography.js?v=half-mirrors-1';
-import {renderSprite} from '../../play/city/modules/scene.js?v=joy-walk-game-1';
+import {renderSprite} from '../../play/city/modules/scene.js?v=game-four-languages-20261212-1';
 import {storyStore} from '../../play/story/store.js?v=joy-walk-game-1';
 const S=SANDSEA_SCENE.sourceScale;
 const companions=[['sloth','hindrance_sloth',758,520,72,70.5],['restlessness','hindrance_restlessness',930,546,65,63.6]].map(([id,key,x,y,width,height])=>({

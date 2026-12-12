@@ -11,17 +11,17 @@ import {getRequiredStoryEvent,ENDING_FINISHED_ID} from '../story/flow.js?v=joy-w
 import {BOOK_FLOWS,ENDING_EVENTS} from '../story/handoff.js?v=joy-walk-game-1';
 import {STORY_SCENES} from '../story/data.js?v=joy-walk-game-1';
 import {TRAIN_SCENE_IDS} from '../opening/data.js?v=joy-walk-game-1';
-import {initializeStoryDialogue} from '../story/dialogue.js?v=joy-walk-game-1';
-import {initializeTrainOpening} from '../opening/opening.js?v=painted-world-game-1';
-import {initializePrologue} from '../prologue/prologue.js?v=wide-paths-1';
-import {initializeJourneyEnding} from '../ending/ending.js?v=joy-walk-game-1';
-import {initializeDoubtStage} from '../story/doubt-stage.js?v=joy-walk-game-1';
+import {initializeStoryDialogue} from '../story/dialogue.js?v=game-four-languages-20261212-1';
+import {initializeTrainOpening} from '../opening/opening.js?v=game-four-languages-20261212-1';
+import {initializePrologue} from '../prologue/prologue.js?v=game-four-languages-20261212-1';
+import {initializeJourneyEnding} from '../ending/ending.js?v=game-four-languages-20261212-1';
+import {initializeDoubtStage} from '../story/doubt-stage.js?v=game-four-languages-20261212-1';
 import {consumeFirstCompletionReceipt} from '../story/completion-receipt.js?v=joy-walk-game-1';
-import {compactCompletionFeedback} from '../worldmap-v4/completion-feedback.js?v=joy-walk-game-1';
+import {compactCompletionFeedback} from '../worldmap-v4/completion-feedback.js?v=game-four-languages-20261212-1';
 import {getMapURL,setMapMode} from '../map-mode.js?v=title-north-books-1';
 import {GAME_URLS} from '../navigation.js?v=title-north-books-1';
-import {initializeGameShell} from '../game-shell.js?v=title-north-books-1';
-import {initializeTitleScreen} from '../title-screen.js?v=title-north-books-1';
+import {initializeGameShell} from '../game-shell.js?v=game-four-languages-20261212-1';
+import {initializeTitleScreen} from '../title-screen.js?v=game-four-languages-20261212-1';
 
 const params=new URLSearchParams(location.search),host=document.querySelector('#game-content');
 const publicEntry=/^\/game(?:\/|$)/.test(location.pathname);

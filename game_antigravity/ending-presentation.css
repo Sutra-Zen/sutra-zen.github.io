@@ -36,3 +36,29 @@
     }
   }
 }
+
+/* Related Pali readings and their full translator credits need ordinary line
+   wrapping. This opt-in card is used only by localized AG verse sources; the
+   original Chinese four-line verse and shared legacy layout stay unchanged. */
+.ag-app .journey-ending.has-localized-source .journey-ending__verse-card {
+  max-height: calc(100% - 100px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+.ag-app .journey-ending.has-localized-source .journey-ending__verse-copy p {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.ag-app .journey-ending.has-localized-source .journey-ending__source {
+  overflow-wrap: anywhere;
+}
+
+.ag-app .journey-ending.has-localized-source .journey-ending__credits,
+.ag-app .journey-ending.has-localized-source .journey-ending__original-source {
+  display: block;
+  margin-top: .6em;
+  white-space: pre-line;
+}

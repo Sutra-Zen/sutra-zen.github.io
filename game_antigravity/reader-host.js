@@ -5,6 +5,7 @@ import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
 import { canReadGameBook, canReviewGameBook } from '../play/route/eligibility.js?v=joy-walk-game-1';
 import { entryComplete, getRequiredStoryEvent } from '../play/story/flow.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
+import { t, onLocaleChange } from './i18n.js?v=game-four-languages-20261212-1';
 
 const BOOK_IDS = new Set(CATALOG.map(book => book.id));
 const BASE = new URL('./', import.meta.url);
@@ -54,6 +55,8 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
   let active = null, waiting = null, destroyed = false;
   const ownerURL = new URL(location.href);
   let underlay = [], previousFocus = null;
+  const frameTitle = kind => t(kind === 'reader' ? '佛法繪本閱讀畫面' : kind === 'city' ? '六門城池' : '繪本書架');
+  const stopLocale = onLocaleChange(() => { if (active) active.frame.title = frameTitle(active.kind); });
   const insetStyle = document.createElement('style');
   insetStyle.textContent = ':root{' + ['top', 'right', 'bottom', 'left'].map(edge => '--ag-host-env-' + edge + ':env(safe-area-inset-' + edge + ',0px)').join(';') + '}';
   document.head.append(insetStyle);
@@ -120,7 +123,7 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
     lockUnderlay();
     const frame = document.createElement('iframe');
     frame.id = 'ag-hosted-view';
-    frame.title = next.kind === 'reader' ? '佛法繪本閱讀畫面' : next.kind === 'city' ? '六門城池' : '繪本書架';
+    frame.title = frameTitle(next.kind);
     frame.allow = 'autoplay; fullscreen';
     frame.allowFullscreen = true;
     Object.assign(frame.style, { position: 'fixed', inset: '0', width: '100%', height: '100%', border: '0', zIndex: '10000', background: '#071015', colorScheme: 'dark' });
@@ -220,6 +223,7 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
       if (destroyed) return;
       destroyed = true;
       window.removeEventListener('popstate', pop);
+      stopLocale();
       removeFrame();mark(null);restoreUnderlay();
       insetStyle.remove();
       if (window.SutraZenAntigravityViewHost === api) delete window.SutraZenAntigravityViewHost;

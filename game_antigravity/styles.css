@@ -2658,3 +2658,50 @@ body.ag-story-open #ag-hud {
     animation: none !important;
   }
 }
+
+/* Long translated titles keep the start/settings controls in view on a short
+   landscape phone. Reading order and the original CJK/portrait card remain. */
+@media (orientation: landscape) and (min-width: 700px) and (max-height: 600px) {
+  html:is([lang="en"], [lang="ja"]) .ag-title__card {
+    display: grid;
+    width: min(760px, 100%);
+    grid-template-columns: minmax(0, 1.6fr) minmax(220px, 1fr);
+    gap: 8px 24px;
+    padding: 20px 24px;
+    text-align: left;
+    align-items: center;
+  }
+  html:is([lang="en"], [lang="ja"]) .ag-title__eyebrow { grid-column: 1; grid-row: 1; margin: 0; letter-spacing: .08em; font-size: 11px; }
+  html:is([lang="en"], [lang="ja"]) .ag-title__heading { grid-column: 1; grid-row: 2; font-size: 32px; letter-spacing: .02em; }
+  html:is([lang="en"], [lang="ja"]) .ag-title__subtitle { grid-column: 1; grid-row: 3; margin: 0; letter-spacing: .04em; }
+  html:is([lang="en"], [lang="ja"]) .ag-title__tagline { grid-column: 1; grid-row: 4; margin: 0; line-height: 1.5; }
+  html:is([lang="en"], [lang="ja"]) .ag-title__progress { grid-column: 1; grid-row: 5; margin: 0; justify-self: start; }
+  html:is([lang="en"], [lang="ja"]) .ag-title__actions { grid-column: 2; grid-row: 1 / 6; }
+  html:is([lang="en"], [lang="ja"]) .ag-title__sub-actions { flex-direction: column; }
+  html:is([lang="en"], [lang="ja"]) .ag-preload-pill { grid-column: 1 / -1; grid-row: 6; margin-top: 4px; }
+}
+
+/* The English teaching matrix needs room for complete terms. The existing
+   scroll surface supplies horizontal access; CJK keeps its compact layout. */
+html[lang="en"] .ag-scroll-canvas { min-width: 1120px; }
+html[lang="en"] .ag-sm-matrix { grid-template-columns: 80px repeat(4, minmax(145px, 1fr)) minmax(320px, 1.65fr); }
+html[lang="en"] .ag-sm-truths__title { width: 52px; min-width: 52px; }
+html[lang="en"] .ag-sm-truths__k { width: 64px; }
+html[lang="en"] .ag-sm-truths__row .ag-sm-pill { white-space: normal; overflow-wrap: anywhere; }
+html[lang="en"] .ag-sm-matrix { grid-template-columns: 100px repeat(4, minmax(145px, 1fr)) minmax(320px, 1.65fr); }
+html[lang="en"] .ag-sm-colhead { flex-direction: column; gap: 3px; padding: 6px; border-radius: 12px; text-align: center; min-width: 0; }
+html[lang="en"] .ag-sm-colhead__virt,
+html[lang="en"] .ag-mm-group__virt { width: auto; height: auto; min-height: 19px; padding: 2px 7px; border-radius: 999px; }
+html[lang="en"] .ag-sm-rowhead { text-align: center; overflow-wrap: anywhere; }
+html[lang="en"] .ag-sm-truths__row .ag-sm-pill {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: center;
+  gap: 2px 4px;
+  overflow-wrap: normal;
+}
+html[lang="en"] .ag-sm-truths__row .ag-sm-pill > span:last-child {
+  grid-column: 1 / -1;
+  min-width: 0;
+  overflow-wrap: normal;
+}

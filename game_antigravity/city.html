@@ -67,20 +67,35 @@
       left: max(12px, var(--ag-effective-safe-left));
       right: max(12px, var(--ag-effective-safe-right));
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
       gap: 10px;
+      flex-wrap: wrap;
       pointer-events: none;
     }
     .ag-city-bar__group {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 8px;
+      min-width: 0;
+      max-width: 100%;
       pointer-events: auto;
     }
-    .ag-city-btn,
-    a.ag-city-btn,
-    a.ag-city-btn:visited {
+    .ag-city-bar__group:last-child {
+      margin-left: auto;
+      justify-content: flex-end;
+      flex: 1 1 260px;
+    }
+    #ag-city-progress { white-space: nowrap; }
+    #ag-city-continue {
+      min-width: 0;
+      max-width: 420px;
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+    .city-page .ag-city-btn,
+    .city-page a.ag-city-btn,
+    .city-page a.ag-city-btn:visited {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -103,15 +118,16 @@
       color: #2b1a06 !important;
     }
     .city-page #city-empty-hint {
-      top: calc(var(--ag-city-top) + 54px) !important;
+      top: calc(var(--ag-city-top) + var(--ag-city-bar-height, 44px) + 10px) !important;
       z-index: 26;
     }
     .city-page #city-storage-notice {
-      top: calc(var(--ag-city-top) + 104px) !important;
+      top: calc(var(--ag-city-top) + var(--ag-city-bar-height, 44px) + 60px) !important;
       z-index: 27;
     }
     .city-page .city-thought {
-      top: calc(var(--ag-city-top) + 54px) !important;
+      top: calc(var(--ag-city-top) + var(--ag-city-bar-height, 44px) + 10px) !important;
+      max-height: calc(100% - var(--ag-city-top) - var(--ag-city-bar-height, 44px) - 22px - var(--ag-effective-safe-bottom)) !important;
       z-index: 42;
     }
     .visual-proposal.city-page #city-dialog {
@@ -130,22 +146,67 @@
     .visual-proposal.city-page #city-dialog::backdrop {
       background: rgba(6, 12, 18, 0.72) !important;
     }
+    .city-canonical-source {
+      margin-top: 18px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(247, 219, 152, 0.3);
+    }
+    .city-page #city-dialog .city-canonical-source p {
+      margin: 5px 0;
+      font-size: 13px;
+      line-height: 1.6;
+      overflow-wrap: anywhere;
+    }
+    .city-canonical-source a {
+      color: #f7d47c;
+      overflow-wrap: anywhere;
+    }
+    .city-canonical-source .city-source-link {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      margin-top: 8px;
+    }
+    .mod-city:is([data-city-locale="en"], [data-city-locale="ja"]) .mod-city__world-label {
+      width: max-content;
+      max-width: 180px;
+      white-space: normal;
+      overflow-wrap: anywhere;
+      text-align: center;
+    }
+    .mod-city:is([data-city-locale="en"], [data-city-locale="ja"]) [data-city-slot="city-outline"] .mod-city__world-label {
+      width: 80px;
+    }
+    @media (max-width: 600px) {
+      .ag-city-bar {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+      }
+      .ag-city-bar__group:last-child { display: contents; }
+      #ag-city-progress { justify-self: end; }
+      #ag-city-continue {
+        grid-column: 1 / -1;
+        justify-self: end;
+        width: 100%;
+        max-width: 100%;
+      }
+    }
     @media (orientation: landscape) and (max-height: 520px) {
       :root {
         --ag-city-top: calc(6px + var(--ag-effective-safe-top));
       }
-      .ag-city-btn,
-      a.ag-city-btn {
+      .city-page .ag-city-btn,
+      .city-page a.ag-city-btn {
         min-height: 36px;
         padding: 5px 11px;
         font-size: 12.5px;
       }
       .city-page #city-empty-hint,
       .city-page .city-thought {
-        top: calc(var(--ag-city-top) + 44px) !important;
+        top: calc(var(--ag-city-top) + var(--ag-city-bar-height, 34px) + 8px) !important;
       }
       .city-page #city-storage-notice {
-        top: calc(var(--ag-city-top) + 90px) !important;
+        top: calc(var(--ag-city-top) + var(--ag-city-bar-height, 34px) + 54px) !important;
       }
     }
   </style>
@@ -167,6 +228,6 @@
     <button class="close-dialog" data-city-close aria-label="關閉">×</button>
     <div id="city-dialog-content"></div>
   </dialog>
-  <script type="module" src="./city.js?v=music-ending-20261212-1"></script>
+  <script type="module" src="./city.js?v=game-four-languages-20261212-1"></script>
 </body>
 </html>

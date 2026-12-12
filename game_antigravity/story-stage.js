@@ -113,7 +113,7 @@ function buildCloudsAct() {
   return wrap;
 }
 
-function buildPicnicAct() {
+function buildPicnicAct({ t = source => source } = {}) {
   const wrap = el('div', 'ag-stage-act ag-stage-act--picnic');
   const aura = el('span', 'ag-stage-aura ag-stage-aura--warm', { 'aria-hidden': 'true' });
 
@@ -131,7 +131,7 @@ function buildPicnicAct() {
   // Six Sense Doors floating luminous badges (shown during reflection)
   const sixDoors = el('div', 'ag-six-doors', { 'aria-hidden': 'true' });
   ['眼', '耳', '鼻', '舌', '身', '意'].forEach((ch, idx) => {
-    const badge = el('span', `ag-door-badge ag-door-${idx + 1}`, { text: ch });
+    const badge = el('span', `ag-door-badge ag-door-${idx + 1}`, { text: t(ch), 'data-source-term': ch });
     sixDoors.append(badge);
   });
 
@@ -223,8 +223,8 @@ const ACT_BUILDERS = {
   mara: buildMaraAct,
 };
 
-export function createStoryStage({ host } = {}) {
-  if (!host) return { update() {}, destroy() {}, getState: () => ({ act: null, state: null }) };
+export function createStoryStage({ host, t = source => source, getLanguage = () => 'zh-Hant' } = {}) {
+  if (!host) return { update() {}, refresh() {}, destroy() {}, getState: () => ({ act: null, state: null }) };
 
   const root = el('div', 'ag-story-stage', { role: 'img', 'aria-label': '' });
   root.hidden = true;
@@ -239,11 +239,18 @@ export function createStoryStage({ host } = {}) {
     if (builtActs.has(actName)) return builtActs.get(actName);
     const builder = ACT_BUILDERS[actName];
     if (!builder) return null;
-    const node = builder();
+    const node = builder({ t });
     node.hidden = true;
     root.append(node);
     builtActs.set(actName, node);
     return node;
+  }
+
+  function refresh() {
+    root.dataset.language = getLanguage();
+    const spec = currentSceneId ? STORY_STAGE_MAP[currentSceneId] : null;
+    root.setAttribute('aria-label', spec ? t(spec.label) : '');
+    for (const badge of root.querySelectorAll('[data-source-term]')) badge.textContent = t(badge.dataset.sourceTerm);
   }
 
   function update(scene) {
@@ -280,7 +287,7 @@ export function createStoryStage({ host } = {}) {
     currentState = spec.state;
     root.dataset.act = spec.act;
     root.dataset.state = spec.state;
-    root.setAttribute('aria-label', spec.label);
+    refresh();
     root.hidden = false;
     return true;
   }
@@ -292,6 +299,7 @@ export function createStoryStage({ host } = {}) {
 
   const api = Object.freeze({
     update,
+    refresh,
     destroy,
     getState: () => ({ sceneId: currentSceneId, act: currentAct, state: currentState, visible: !root.hidden }),
     listScenes: () => Object.keys(STORY_STAGE_MAP),

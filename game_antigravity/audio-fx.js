@@ -1,6 +1,6 @@
 // Gentle Web Audio feedback for click-to-walk, landmark chimes, and locked taps.
 // Zero external asset dependencies; silently no-ops when muted or unsupported.
-import { loadPrefs } from './prefs.js';
+import { loadPrefs } from './prefs.js?v=game-four-languages-20261212-1';
 
 const PENTATONIC = [523.25, 587.33, 659.25, 783.99, 880.0]; // C5 D5 E5 G5 A5
 let ctx = null;

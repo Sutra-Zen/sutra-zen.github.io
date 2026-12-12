@@ -44,7 +44,7 @@ export function initializeGameShell({active='map',onMap,mapMode}={}){
  }
  mapButton.addEventListener('click',handleMapButton);
  // A missing/blocked music resource must never prevent the journey from loading.
- import('./audio/music.js?v=painted-world-game-1').then(({initializeGameMusic})=>{
+ import('./audio/music.js?v=game-four-languages-20261212-1').then(({initializeGameMusic})=>{
   // These legacy return aliases immediately redirect to their real document.
   if(active==='map'&&['#city','#shelf'].includes(location.hash))return;
   if(!destroyed)music=initializeGameMusic({scene:active==='shelf'?'shelf':'explore',settingsHost:dialog});

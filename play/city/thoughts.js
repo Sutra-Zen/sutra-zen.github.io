@@ -1,6 +1,6 @@
 // Fictional city inner voices. Separate from scripture and reading completion.
 import {STORY_ACTORS} from '../story/data.js?v=joy-walk-game-1';
-import {renderSprite} from './modules/scene.js?v=joy-walk-game-1';
+import {renderSprite} from './modules/scene.js?v=game-four-languages-20261212-1';
 import {cityGrowthStage} from './modules/growth.js?v=joy-walk-game-1';
 const COPY=Object.freeze({
  label:'城池角色對話',close:'關閉對話',
@@ -84,27 +84,35 @@ export function cityThought(actor,state){
  const text=CITY_STAGE_VOICES[actor]?.[stage-1]||COPY[key];
  return {actor,id,asset:figure.asset,name:COPY[figure.name],text};
 }
-export function initializeCityThoughts({host,getState,onSeen,onClose}={}){
- const panel=document.createElement('section');panel.className='city-thought';panel.hidden=true;panel.setAttribute('aria-label',COPY.label);
+export function initializeCityThoughts({host,getState,onSeen,onClose,translate=value=>value}={}){
+ const panel=document.createElement('section');panel.className='city-thought';panel.hidden=true;
  panel.setAttribute('role','dialog');panel.setAttribute('aria-labelledby','city-thought-speaker');
- panel.innerHTML='<button class="city-thought__close" data-city-thought-close type="button" aria-label="'+COPY.close+'">×</button><div class="city-thought__portrait" aria-hidden="true"></div><div class="city-thought__body"><h2 id="city-thought-speaker"></h2><p class="city-thought__line"></p></div>';
+ panel.innerHTML='<button class="city-thought__close" data-city-thought-close type="button">×</button><div class="city-thought__portrait" aria-hidden="true"></div><div class="city-thought__body"><h2 id="city-thought-speaker"></h2><p class="city-thought__line"></p></div>';
  host.append(panel);let current=null,opener=null;
+ function chrome(){panel.setAttribute('aria-label',translate(COPY.label));panel.querySelector('[data-city-thought-close]').setAttribute('aria-label',translate(COPY.close));}
  function close(){if(panel.hidden)return;panel.hidden=true;current=null;host.classList.remove('has-city-thought');if(opener?.isConnected&&opener.getClientRects().length)opener.focus({preventScroll:true});else onClose?.();}
+ function paint(value){
+  const name=translate(value.name);chrome();
+  panel.querySelector('h2').textContent=name;panel.querySelector('.city-thought__line').textContent=translate(value.text);
+  const portrait=panel.querySelector('.city-thought__portrait');
+  if(value.actor==='mara'){
+   let image=portrait.querySelector('img');
+   if(!image){image=document.createElement('img');image.src=STORY_ACTORS.mara.portrait;image.width=1254;image.height=1254;image.draggable=false;image.addEventListener('error',()=>{image.hidden=true;},{once:true});portrait.replaceChildren(image);}
+   image.alt=name;
+  }else if(portrait.dataset.asset===value.asset){portrait.querySelector('svg[role="img"]')?.setAttribute('aria-label',name);}
+  else portrait.innerHTML=renderSprite(value.asset,{label:name});
+  portrait.dataset.asset=value.asset;
+ }
  function show(actor='lord',{remember=true,focus=true}={}){
   const value=cityThought(actor,getState());if(!value)return false;
   if(panel.hidden)opener=document.activeElement;current=value;panel.dataset.actor=actor;panel.dataset.thought=value.id;
-  panel.querySelector('h2').textContent=value.name;panel.querySelector('.city-thought__line').textContent=value.text;
-  const portrait=panel.querySelector('.city-thought__portrait');
-  if(value.actor==='mara'){
-   const image=document.createElement('img');image.src=STORY_ACTORS.mara.portrait;image.alt=value.name;
-   image.width=1254;image.height=1254;image.draggable=false;
-   image.addEventListener('error',()=>{image.hidden=true;},{once:true});
-   portrait.replaceChildren(image);
-  }else portrait.innerHTML=renderSprite(value.asset,{label:value.name});
-  panel.hidden=false;host.classList.add('has-city-thought');panel.scrollTop=0;if(remember)onSeen?.(value.id);
+  paint(value);panel.hidden=false;host.classList.add('has-city-thought');panel.scrollTop=0;if(remember)onSeen?.(value.id);
   if(focus)panel.querySelector('[data-city-thought-close]').focus({preventScroll:true});return true;
  }
+ // Refresh an open conversation without recording it again or moving focus.
+ function refresh(){chrome();if(panel.hidden||!current)return;const value=cityThought(current.actor,getState());if(value){current=value;paint(value);}}
  panel.querySelector('[data-city-thought-close]').addEventListener('click',close);
  panel.addEventListener('keydown',event=>{if(event.key==='Escape'){event.preventDefault();close();}});
- return {show,close,get isOpen(){return !panel.hidden;},get currentActor(){return current?.actor||null;}};
+ chrome();
+ return {show,close,refresh,get isOpen(){return !panel.hidden;},get currentActor(){return current?.actor||null;}};
 }

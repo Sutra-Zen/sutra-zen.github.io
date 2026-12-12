@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "date": "2026-12-12",
+  "baseline": "3b9f41c634f6c91654d46193ebdc86fda4ce2296",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+  ],
+  "scope": "Current game_antigravity game UI, maps, city/shelf, current story/actors/actions/notices/opening/ending. Existing 14 multilingual books and all original art retain exact data.",
+  "sourcePolicy": {
+    "currentCompiledStoryEvents": 78,
+    "exactHantTextCodepoints": 4430,
+    "rawOriginalDialogueRetained": true,
+    "storySource": "play/story/handoff.js",
+    "creativeTranslations": "SutraZen editorial translation; not attributed to scripture translators.",
+    "scriptureSourceBindings": "localization-sources-20261212.json",
+    "endingPassage": "Related SN12.15:2.2–2.3 only; whole SA262 main parallel SN22.90."
+  },
+  "acceptance": {
+    "independentMainIntegration": {
+      "cases": 8,
+      "states": 98,
+      "sizes": [
+        [
+          852,
+          393
+        ],
+        [
+          1180,
+          820
+        ]
+      ],
+      "sameWorldMusicWindow": true,
+      "noUnexpectedConsolePageHTTPOrRequests": true,
+      "classifiedExpectedMusicSourceCancellations": 17,
+      "sourceBeforeAfterIdentical": true,
+      "observedResponseBodiesMatchedFrozenSource": 1924,
+      "includes": "actual settings return-title; both map tabs;32pins;hostedcity source/thought;book initial/return;Hant actual Forward closes parent modal and TOC works;original remote-v2;English portrait pills"
+    },
+    "englishWholeTruthsCard": {
+      "cases": 2,
+      "phoneAndIpad": true,
+      "actualScrollToWholeCardVisible": true,
+      "sameSource": true
+    },
+    "dialogueReward": {
+      "states": 960
+    },
+    "openingCrawls": {
+      "states": 24
+    },
+    "actualStoryOverlay": {
+      "states": 120
+    },
+    "defaultLegacyStory": {
+      "states": 9
+    },
+    "appAndEnding": {
+      "targetedCases": 21,
+      "realReturnTitleSupplementalCases": 2,
+      "composition": "Prior21source cohorts + exact2identifier delta and supplemental2buttoncases; no claim of23 complete game playthroughs."
+    },
+    "cityShelf": {
+      "CPUChecks": 4,
+      "mainStates": 412,
+      "supplementalStates": 100,
+      "trustedNavigationCases": 3
+    },
+    "centralLocale": {
+      "states": 4,
+      "faults": "Deliberate localStorage write failure; parent-memory locale passed to hosted child; owned-static text releases dynamic writer; synthetic persisted lifecycle."
+    },
+    "translatedTitle": {
+      "componentCases": 8
+    },
+    "sourceGuard": {
+      "checks": 53,
+      "officialENJASnippets": 18,
+      "pinnedOfficialDownloads": 4
+    },
+    "moduleURLs": "4 entry graphs: mutable singleton modules have one URL. Existing immutable story/data table queries unchanged."
+  },
+  "additionalFunctionalFix": "Native parent overview dialog.close on successful hosted activation; retains original cleanup and covers browserForward. Exact post-cache delta separately recorded.",
+  "protection": {
+    "unchangedProtectedTrackedPaths": 2292,
+    "includes": "All original artwork,14 authored book-data/i18n,canonical story data and save schemas,Google verification",
+    "SEOHeadsChecked": 15,
+    "AGHtmlUniqueIDs": 4,
+    "JavaScriptSyntaxChecked": 48,
+    "GoogleSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225"
+  },
+  "cache": "game-four-languages-20261212-1;65file exact query-only importer recipe plus later exact hosted-modal delta. Earlier cohorts retain their own source hashes; final8cases bind current source.",
+  "limits": [
+    "Chromium phone/iPad simulation and synthetic lifecycle are not physical Safari/App tests.",
+    "Phase2 ending probes verify localization/pause/readiness and natural final-paragraph completion; full13paragraph natural route is separate phase1 evidence.",
+    "Standalone direct-entry media remains subject to browser autoplay policy.",
+    "Original failed or preliminary private methods retained; not counted as successful acceptance."
+  ],
+  "privateEvidenceRoot": "/workspace/artifacts/music-reader-20261212",
+  "privateEvidenceNote": "These local files are not GitHub download links; exact merge/main-root managedPages/normalTLS live verification follows in release PR.",
+  "changedProductSourceSHA256ExcludingThisReceipt": {
+    "game_antigravity/city-source-i18n.js": "fbdbc263a55f90c7b2e45207f240b05c779c4d902e5185f884282e14b5e213e2",
+    "game_antigravity/i18n.js": "e56ee74ece40ea8864107038261a2571e7ceec591bcfc75639a062bfea7e89e7",
+    "game_antigravity/localization-sources-20261212.json": "bdcf87c3242c3f6fd4a3c039b104d1585b1115019129a896baf745a57f54df13",
+    "game_antigravity/manifest.en.webmanifest": "b3db36fcfc56a0d0af2cae6eadeead9b881def58fee10a27918d8d45059c9208",
+    "game_antigravity/manifest.ja.webmanifest": "5aff3ef6b3fc51f863b2d2effd38dd8900480eda14226b3de5965d58ff706be7",
+    "game_antigravity/manifest.zh-Hans.webmanifest": "59eb9819b09b451c957e15db954378fa254db73f217e58f9f3edac4eb2382045",
+    "game_antigravity/story-i18n.js": "913f2c340176eed200efac1c1b49b32f44fd6712885ec155032643bfb019c59e",
+    "game_antigravity/story-ui-data.js": "c6164383c99b52a7d5f306a77f9e9b8e2de556c1a184df2155a3383fe2cacffb",
+    "game_antigravity/ui-translations.js": "3d453f084b502029379784bbf41d5f82a4d65715f1c4802fcb37a2d37e040714",
+    "anapana/book/index.html": "397c84686326213c61bb5877ed9783519cd0b8f1acd465b90735ff0db3a01b2e",
+    "eightfold-path/book/index.html": "77a570105a509c433ef29c4f013c8dc581956026211949b9d09a35a44fd365db",
+    "five-aggregates/book/index.html": "e5c3f117328cfb63dd8db49ac02fc35e1e8dc1ccd032ea83198d3afa20e920d4",
+    "five-roots-powers/book/index.html": "2ba97987562633d816b939488af240a6cbe4ee7103d38d2c050d51134de00584",
+    "four-fruits-ten-fetters/book/index.html": "720216ef4a1a2964048eb269736b23a95d64054bde3f26ce7aa75adc3c76c6b2",
+    "four-jhanas/book/index.html": "59d6cd3c7906cf0cc8110a313319a1adaaf72d11dcfcd7ede92776e43ef8cd37",
+    "four-purities-six-recollections/book/index.html": "ca71fc2ee258df03fe843226d9dbd84ae124db14809e4c2ff04a8b9f38481a15",
+    "four-truths/book/index.html": "fec9523a9e4f5942ea036832d091d16a517408ed665f490740eb4f41d68321dc",
+    "game/index.html": "f0ea8fe085520a8756bdeb7e2c8aba2f5681d6263b13683567ca12a8a6204cab",
+    "game25D/bamboo/bamboo.js": "852102443d52ab1bf8564ef08aa8773b502ea5fb93b56f724a2ab73a7dacd28f",
+    "game25D/continuous/continuous.js": "dbd8897c88441159822538b3434b3669f1ec53d283b33f714bf4f8d0351840fc",
+    "game25D/continuous/index.html": "ff5ed05a8cb9b0b269efb15a9581b76deee61c9c139a1efe46570ccff3e50261",
+    "game25D/effort/effort.js": "732aa143a5c7c9a48400f914c0626a0e4db8c9f726cf2d5f0cd2c2d5501bf61b",
+    "game25D/fjord/fjord.js": "93d7a9447f5213b5fb4d03b5d31251bdfef3044c3d0dce86aa2399e356d698e5",
+    "game25D/northsea/northsea.js": "6d78b7771be6a00e972bdf442662aff3d16b91f0b3b299c851f51354b274e21f",
+    "game25D/peninsula/peninsula.js": "6f5a7bac9b3e201326eadeaebf350e6ae3870195d9510fdd709577a080ef2b4a",
+    "game25D/region-scene.js": "3f97baa80f7636eaaa03b936a2229636f12f5f4be8accbb810519699c573f186",
+    "game25D/sandsea/sandsea.js": "7c37a0c634088c36b4659e5ea48547ebf3062f62299b1a6906685f629ef0503b",
+    "game25D/wisdom/wisdom.js": "67e37c0d8651ece5a8a7d4901443095a165ddd3dd96f2aa84647e9d7839e92a6",
+    "game25D/world/index.html": "291416fd4ac7bd18ffcbf90596f438967d9c11ea0e6852db255633da1d50feb0",
+    "game25D/world/world.js": "bcead10f0ee9cc0f606a86eef5a958a06d91e4b8dc155678924c3fca4c929710",
+    "game2D/index.html": "4dad9cefeb64b32238afcebe7fb467fd7ba2d10ae7401825e77b8f9e7877699f",
+    "game3D/art-study/boot.js": "c79098ad9d881978d6a3bbbca8059341e5750c1d322a11f52bd297b12d15efd8",
+    "game3D/art-study/index.html": "51238e40d7201ba25cf942939f9c6fbda4f4bab94c7e9aa0b97d8313665c3f99",
+    "game3D/boot.js": "601251ec0306f0b1d351cd406f593f6877c4f71a6dfd328a73329239da95cb53",
+    "game3D/index.html": "732a8a6c60846e8eab21d9149aef564034411327df6b1246bd73cefe42a96875",
+    "game3D/preview.js": "fcaec177b7a4a9f63d5cd7e1399f5d2d7bd044baa2ecf089d42f70881ed8bb55",
+    "game_antigravity/app.js": "dc3ded4d38c29083fba25beb9b889a4854709c892fdebeefb0559e43a5ad9f41",
+    "game_antigravity/audio-fx.js": "a37c6081adead33cdc73c9405ccce2595ff366cdcb7438454addd96a4cba2a28",
+    "game_antigravity/city.html": "ab95664daac9221290be179a89dde8c28142e73c3ca9395d2a14e5d754e9a57e",
+    "game_antigravity/city.js": "ec0e70b7b44b4e8be684a5deebfc7af3a5edd24643975c77a7263f1b8385c8bf",
+    "game_antigravity/cutscenes.js": "36610f5e78ba2e2de6397de6261c0c1541d1fe1154ba8f82164bc953d75c5d32",
+    "game_antigravity/ending-presentation.css": "892f3eb845f7f284dd5889b2c7f1b77d3ac5397555012df42fe71199be537b9b",
+    "game_antigravity/index.html": "874fdd4859646e6cdad71de4218ed41b572baf7e1e6569ad3a7d38e847781633",
+    "game_antigravity/prefs.js": "4ad2b4c9ec3a491e883feddccab3e8804f0e74d726bb6cad98f25a70b32bd63e",
+    "game_antigravity/reader-host.js": "7a87393394d47f3d278c2c38106f99ed3c358c840e0908028aaa04af550a7306",
+    "game_antigravity/reader.html": "db6ac023e9da914d1206a89f2deee0d768e7512184e9dd951c01886e64cb73fc",
+    "game_antigravity/reader.js": "b0a129e69853d05dad6b632cf58aec1b6aec16ea0f83949ceb34dfce6c8fcfb3",
+    "game_antigravity/scroll-overview.js": "0d0144b6cf2d4850ee389240a510d14d98d58c6880089f43cbc32bf50b05b1a4",
+    "game_antigravity/shelf.html": "8faf7c3ddad4fa2fe8bca9fa845a6665ff0025ab2dcc7a013821b9ebfe42c563",
+    "game_antigravity/shelf.js": "40d5a30172a0af916d00ccb78e19291156652b93d1ef8463ce90088bdd651af8",
+    "game_antigravity/story-overlay.js": "558d6a6da66fc42a6d828c21d02e5e9233e08b411d0f14db22bed469aca483fe",
+    "game_antigravity/story-stage.css": "c387494abbb017cc14496c26e8536ddef64d8f4eb7fde3fdc734dcd262068a85",
+    "game_antigravity/story-stage.js": "e0e3832455fbeda50bdf90a057588311df127ea055428df620321479e07e28c2",
+    "game_antigravity/styles.css": "d6659ece2285bae481228edab6f27febbdb690d49c1fd8a7eddde0052c1685bc",
+    "game_antigravity/traveller.js": "9f1f930d31491a04f4e471b8c957d294886a12c9ab4077c8fd6817b66e0f21b4",
+    "game_antigravity/world.js": "04d618fcd8cd956b31f51e543444bd58d001a85387e58e2445012142c056eafd",
+    "iddhipada/book/index.html": "ffd8e5ad7563de95de1167e5911fcd7c9246f67c415017d3d54294b0057cdbac",
+    "mindfulness/book/index.html": "712c00f37100fc9843d8b63a404792bb8860c397a8e6a62551161816cd3eb1bd",
+    "play/audio/music.js": "3d9d88cd7f6499a17da9974624f4a3c969f97ef3d7a100327ce6a978bf723e4b",
+    "play/city/city.js": "9fcb83a331137d3bb75035444bc064390d50428eed466c4c60b32ea8157a35cd",
+    "play/city/modules/scene.js": "5d491d061b1e7e98d81a263fe985c599348d501182d54b7c68a01afc038e97f3",
+    "play/city/thoughts.js": "92a80a13e1891cc20ae19367d3172a8c99e4de380fc26360b37520e78b9026fb",
+    "play/collection/reader-bridge.js": "2874f8a0aeeb7c3e97069796028d7a59b37018616b0d7666a5946b9438bd4274",
+    "play/ending/ending.js": "8085ed7725db9d02403eee99e8d9d8d2cc8a5f6351c6ca4148974d11fb46ed41",
+    "play/game-shell.js": "af902452884ba8e405c550381718a55db1ac06f323455b08b6e5a7a97601c338",
+    "play/journey/entry.js": "c42a15c7a070dbc56270bf1c74a9ba564f44b20c4f8328f758e11b297fab7fab",
+    "play/journey/index.html": "b02870a9ab36b5bdf961e3d832509201a7ff402bfa5df47cabe94f4db199feaa",
+    "play/journey/journey.js": "c5bc9b25b2927ac11ab33bc13c28e1c5e1c6d409841e61981b809c15b11ea563",
+    "play/opening/opening.js": "95b963516f1ef4caf484f99ff0b83beebe1a740745bb369c4e3ed0a285457fc3",
+    "play/prologue/prologue.js": "9b50c255487ad2cbb8e3960bdcff514b9063e13a811c4ad8c40196a577ea15a4",
+    "play/story/dialogue.js": "9d596886010631fe7eee031f1fadd15c415cef28d9526e816b9ee82833f34bf7",
+    "play/story/doubt-stage.js": "b368328ce15dc74cb843742866ae8b5d5dbc3804794dfce7e69b7b02d3ea1f7b",
+    "play/title-screen.js": "ed222eb0fcb75568295604f690b09d7f0abd962eeceff9d6fe9569f76c0ad64e",
+    "play/visual-v2/shelf.js": "001f3e9a33e5f38401cede24d177a1a6291d0b31bae045b579430a7efa1c2ff5",
+    "play/worldmap-v4/completion-feedback.js": "5cf1f66454b0cc86c2a0d41a66b5df80a8e317c63225f9f7c5e259fa80d7afa2",
+    "play/worldmap-v4/index.html": "40b2d5a8030154044d6d0320fd7db5e56305dbca1e14bc0500667b448d8d342b",
+    "play/worldmap-v4/worldmap.js": "cffdffeae7e6e7815e54b9da3ffe768cf4a50d27e4c02cac69989181e928fdfa",
+    "right-effort/book/index.html": "216e5145a4edf0f342cb30cdf375ec8c05577c6402b76be24f14336f9b729575",
+    "seven-factors/book/index.html": "f5f876f029c00a06c5d8ceb67035ce54fa9c52eba236d9400d52f277179e6b5d",
+    "six-senses/book/index.html": "55bdb11e3490bc89896a70afa35d4bba087d94a72555d086e4507c07554f4935",
+    "twelve-links/book/index.html": "4449278a64ef0cb885ed8c091285777f2b02c61d863a01c3dd834b6522d248aa"
+  }
+}

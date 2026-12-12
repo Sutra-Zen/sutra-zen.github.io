@@ -3,9 +3,10 @@
 import { store as localStore } from '../play/collection/store.js?v=joy-walk-game-1';
 import { routeStatus } from '../play/route/selectors.js?v=joy-walk-game-1';
 import { canReviewGameBook } from '../play/route/eligibility.js?v=joy-walk-game-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=music-ending-20261212-1';
+import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=music-ending-20261212-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=game-four-languages-20261212-1';
+import { t, onLocaleChange, translateStatic } from './i18n.js?v=game-four-languages-20261212-1';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;
@@ -13,7 +14,7 @@ const storyStore = hostedSession?.storyStore || localStoryStore;
 let musicInstance = null;
 const readerHost = hostedSession ? null : createReaderHost({
   store, storyStore, ownerKind: 'shelf',
-  getMusic: () => musicInstance || (musicInstance = initializeGameMusic({ scene: 'shelf' })),
+  getMusic: () => musicInstance || (musicInstance = initializeGameMusic({ scene: 'shelf', translate: t })),
   onReturn: () => render(),
 });
 bindHostedNavigation(hostedSession);
@@ -24,24 +25,25 @@ const countEl = document.querySelector('#ag-shelf-count');
 const escape = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 try {
-  if (!hostedSession) musicInstance = initializeGameMusic({ scene: 'shelf' });
+  if (!hostedSession) musicInstance = initializeGameMusic({ scene: 'shelf', translate: t });
 } catch {}
 
 function render() {
   const saved = store.get();
   const route = routeStatus(saved.completed, saved.positions);
-  countEl.textContent = `已完成 ${route.count} / 14 本・讀完的繪本都能隨時翻開複習`;
+  document.title = t('繪本書架｜佛陀的解憂之旅');
+  countEl.textContent = t('已完成 {count} / 14 本・讀完的繪本都能隨時翻開複習', { count: route.count });
 
   grid.innerHTML = route.books
     .map((book, idx) => {
       const done = canReviewGameBook(book.id, saved.completed);
       const isCurrent = route.nextBookId === book.id;
-      const title = book.revealed ? book.title : '尚未揭曉';
+      const title = book.revealed ? t(book.title) : t('尚未揭曉');
       const coverUrl = new URL(book.cover, catalogBase).href;
       const coverMarkup = done
-        ? `<img src="${coverUrl}" alt="《${escape(title)}》封面" loading="lazy">`
+        ? `<img src="${coverUrl}" alt="${escape(t('《{title}》封面', { title }))}" loading="lazy">`
         : `<span class="ag-book-lock" aria-hidden="true">${isCurrent ? '✦' : '🔒'}</span>`;
-      const statusText = done ? '✓ 已完成・點此複習' : isCurrent ? '★ 目前主線・請在地圖探索' : '尚未開放';
+      const statusText = t(done ? '✓ 已完成・點此複習' : isCurrent ? '★ 目前主線・請在地圖探索' : '尚未開放');
       const inner = `
         <div class="ag-book-cover">
           ${coverMarkup}
@@ -71,4 +73,11 @@ grid.addEventListener('click', e => {
 });
 
 window.addEventListener('sutrazen:collection-progress', render);
+onLocaleChange(() => {
+  const bookId = grid.contains(document.activeElement) ? document.activeElement.closest('[data-review-book]')?.dataset.reviewBook : null;
+  render();
+  if (bookId) grid.querySelector('[data-review-book="' + bookId + '"]')?.focus({ preventScroll: true });
+  musicInstance?.refreshLanguage?.();
+});
+translateStatic();
 render();
