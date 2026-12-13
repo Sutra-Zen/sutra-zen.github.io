@@ -13,15 +13,52 @@
     "zh-Hant",
     "zh-Hans"
   ],
-  "availability": "excerpt",
+  "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
-      "id": "sa801-anapana-q01-p001",
-      "zhHant": "有五法，多所饒益修安那般那念。何等為五？住於淨戒波羅提木叉律儀，威儀行處具足，於微細罪能生怖畏，受持學戒，是名第一多所饒益修習安那般那念。復次，比丘！少欲、少事、少務，是名二法多所饒益修習安那般那念。復次，比丘！飲食知量，多少得中，不為飲食起求欲想，精勤思惟，是名三法多所饒益修安那般那念。復次，比丘！初夜、後夜不著睡眠，精勤思惟，是名四法多所饒益修安那般那念。復次，比丘！空閑林中，離諸憒閙，是名五法多種饒益修習安那般那念。",
-      "sourceLocator": "anapana/index.html#sa801 blockquote[1] p[1]",
-      "sourceCard": "anapana#sa801",
-      "excerptGroup": "anapana#sa801",
-      "zhHans": "有五法，多所饶益修安那般那念。何等为五？住于净戒波罗提木叉律仪，威仪行处具足，于微细罪能生怖畏，受持学戒，是名第一多所饶益修习安那般那念。复次，比丘！少欲、少事、少务，是名二法多所饶益修习安那般那念。复次，比丘！饮食知量，多少得中，不为饮食起求欲想，精勤思惟，是名三法多所饶益修安那般那念。复次，比丘！初夜、后夜不著睡眠，精勤思惟，是名四法多所饶益修安那般那念。复次，比丘！空闲林中，离诸愦閙，是名五法多种饶益修习安那般那念。"
+      "id": "sa801-t-p001",
+      "zhHant": "如是我聞：",
+      "kind": "prose",
+      "zhHans": "如是我闻："
+    },
+    {
+      "id": "sa801-t-p002",
+      "zhHant": "一時，佛住舍衛國祇樹給孤獨園。",
+      "kind": "prose",
+      "zhHans": "一时，佛住舍卫国祇树给孤独园。"
+    },
+    {
+      "id": "sa801-t-p003",
+      "zhHant": "爾時，世尊告諸比丘：「有五法，多所饒益修安那般那念。何等為五？住於淨戒波羅提木叉律儀，威儀行處具足，於微細罪能生怖畏，受持學戒，是名第一多所饒益修習安那般那念。復次，比丘！少欲、少事、少務，是名二法多所饒益修習安那般那念。復次，比丘！飲食知量，多少得中，不為飲食起求欲想，精勤思惟，是名三法多所饒益修安那般那念。復次，比丘！初夜、後夜不著睡眠，精勤思惟，是名四法多所饒益修安那般那念。復次，比丘！空閑林中，離諸憒閙，是名五法多種饒益修習安那般那念。」",
+      "kind": "prose",
+      "zhHans": "尔时，世尊告诸比丘：「有五法，多所饶益修安那般那念。何等为五？住于净戒波罗提木叉律仪，威仪行处具足，于微细罪能生怖畏，受持学戒，是名第一多所饶益修习安那般那念。复次，比丘！少欲、少事、少务，是名二法多所饶益修习安那般那念。复次，比丘！饮食知量，多少得中，不为饮食起求欲想，精勤思惟，是名三法多所饶益修安那般那念。复次，比丘！初夜、后夜不著睡眠，精勤思惟，是名四法多所饶益修安那般那念。复次，比丘！空闲林中，离诸愦閙，是名五法多种饶益修习安那般那念。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 10,
+            "end": 225,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 10,
+            "end": 225,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa801-t-p004",
+      "zhHant": "佛說此經已，諸比丘聞佛所說，歡喜奉行。",
+      "kind": "prose",
+      "zhHans": "佛说此经已，诸比丘闻佛所说，欢喜奉行。"
     }
   ],
   "sources": [
@@ -53,8 +90,19 @@
     }
   },
   "provenance": {
-    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
-    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "extraction": "Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.",
+    "coverageBasis": "Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.",
+    "fullTextSource": {
+      "rawSourcePath": "sutra-reader/agama/sources/sa801.html",
+      "sha256": "b7c5c9ca4af07cbf90daf5ac97c2102bbc80db4f6d83d1d9d87461ab10f845a7",
+      "bytes": 2689,
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/lzh/sutta/sa/sa801-900/sa801.html",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/lzh/sutta/sa/sa801-900/sa801.html",
+      "pageUrl": "https://suttacentral.net/sa801/lzh/taisho",
+      "provider": "SuttaCentral / CBETA Taishō Tripiṭaka"
+    },
     "sourceExcerpts": [
       {
         "topicId": "anapana",
@@ -95,6 +143,13 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "paratext": {
+    "footer": [
+      "This Chinese translation of the Saṁyuktāgama of the Sarvāstivāda (說一切有部) school was done by Guṇabhadra (求那跋陀羅) in the Song state (宋), dated to 435–443 CE.",
+      "The text is from CBETA, which is based on the Taishō edition of the Chinese canon.",
+      "Prepared for SuttaCentral by Bhikkhu Sujato."
+    ]
+  },
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

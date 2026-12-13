@@ -13,15 +13,59 @@
     "zh-Hant",
     "zh-Hans"
   ],
-  "availability": "excerpt",
+  "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
-      "id": "sa748-eightfold-path-q01-p001",
-      "zhHant": "如日出前相，謂明相初光。如是比丘正盡苦邊、究竟苦邊前相者，所謂正見。",
-      "sourceLocator": "eightfold-path/index.html#sa748 blockquote[1] p[1]",
-      "sourceCard": "eightfold-path#sa748",
-      "excerptGroup": "eightfold-path#sa748",
-      "zhHans": "如日出前相，谓明相初光。如是比丘正尽苦边、究竟苦边前相者，所谓正见。"
+      "id": "sa748-t-p001",
+      "zhHant": "雜阿含經卷第二十八\n宋天竺三藏求那跋陀羅譯",
+      "kind": "paratext",
+      "paratext": true,
+      "zhHans": "杂阿含经卷第二十八\n宋天竺三藏求那跋陀罗译"
+    },
+    {
+      "id": "sa748-t-p002",
+      "zhHant": "如是我聞：",
+      "kind": "prose",
+      "zhHans": "如是我闻："
+    },
+    {
+      "id": "sa748-t-p003",
+      "zhHant": "一時，佛住舍衛國祇樹給孤獨園。",
+      "kind": "prose",
+      "zhHans": "一时，佛住舍卫国祇树给孤独园。"
+    },
+    {
+      "id": "sa748-t-p004",
+      "zhHant": "爾時，世尊告諸比丘：「如日出前相，謂明相初光。如是比丘正盡苦邊、究竟苦邊前相者，所謂正見。彼正見者，能起正志、正語、正業、正命、正方便、正念、正定。起定正受故，聖弟子心正解脫貪欲、瞋恚、愚癡，如是心善解脫。聖弟子得正知見：『我生已盡，梵行已立，所作已作，自知不受後有。』」",
+      "kind": "prose",
+      "zhHans": "尔时，世尊告诸比丘：「如日出前相，谓明相初光。如是比丘正尽苦边、究竟苦边前相者，所谓正见。彼正见者，能起正志、正语、正业、正命、正方便、正念、正定。起定正受故，圣弟子心正解脱贪欲、瞋恚、愚痴，如是心善解脱。圣弟子得正知见：『我生已尽，梵行已立，所作已作，自知不受后有。』」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 11,
+            "end": 45,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 11,
+            "end": 45,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa748-t-p005",
+      "zhHant": "佛說此經已，諸比丘聞佛所說，歡喜奉行。",
+      "kind": "prose",
+      "zhHans": "佛说此经已，诸比丘闻佛所说，欢喜奉行。"
     }
   ],
   "sources": [
@@ -53,8 +97,19 @@
     }
   },
   "provenance": {
-    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
-    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "extraction": "Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.",
+    "coverageBasis": "Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.",
+    "fullTextSource": {
+      "rawSourcePath": "sutra-reader/agama/sources/sa748.html",
+      "sha256": "975d7d7216772c4a5b6d4e37ad0a256ecbe392ac3168e144b76ccb265136d569",
+      "bytes": 2638,
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/lzh/sutta/sa/sa701-800/sa748.html",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/lzh/sutta/sa/sa701-800/sa748.html",
+      "pageUrl": "https://suttacentral.net/sa748/lzh/taisho",
+      "provider": "SuttaCentral / CBETA Taishō Tripiṭaka"
+    },
     "sourceExcerpts": [
       {
         "topicId": "eightfold-path",
@@ -95,6 +150,13 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "paratext": {
+    "footer": [
+      "This Chinese translation of the Saṁyuktāgama of the Sarvāstivāda (說一切有部) school was done by Guṇabhadra (求那跋陀羅) in the Song state (宋), dated to 435–443 CE.",
+      "The text is from CBETA, which is based on the Taishō edition of the Chinese canon.",
+      "Prepared for SuttaCentral by Bhikkhu Sujato."
+    ]
+  },
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

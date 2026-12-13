@@ -13,23 +13,132 @@
     "zh-Hant",
     "zh-Hans"
   ],
-  "availability": "excerpt",
+  "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
-      "id": "sa322-six-senses-q01-p001",
-      "zhHant": "觸外入處者，謂四大及四大造色，不可見，有對，是名觸外入處。",
-      "sourceLocator": "six-senses/index.html#sa322 blockquote[1] p[1]",
-      "sourceCard": "six-senses#sa322",
-      "excerptGroup": "six-senses#sa322",
-      "zhHans": "触外入处者，谓四大及四大造色，不可见，有对，是名触外入处。"
+      "id": "sa322-t-p001",
+      "zhHant": "如是我聞：",
+      "kind": "prose",
+      "zhHans": "如是我闻："
     },
     {
-      "id": "sa322-six-senses-q01-p002",
-      "zhHant": "法外入處者，十一入所不攝，不可見，無對，是名法外入處。",
-      "sourceLocator": "six-senses/index.html#sa322 blockquote[1] p[2]",
-      "sourceCard": "six-senses#sa322",
-      "excerptGroup": "six-senses#sa322",
-      "zhHans": "法外入处者，十一入所不摄，不可见，无对，是名法外入处。"
+      "id": "sa322-t-p002",
+      "zhHant": "一時，佛住舍衛國祇樹給孤獨園。",
+      "kind": "prose",
+      "zhHans": "一时，佛住舍卫国祇树给孤独园。"
+    },
+    {
+      "id": "sa322-t-p003",
+      "zhHant": "時，有異比丘往詣佛所，稽首佛足，退坐一面，白佛言：「世尊！如世尊說，眼是內入處，世尊略說，不廣分別。云何眼是內入處？」",
+      "kind": "prose",
+      "zhHans": "时，有异比丘往诣佛所，稽首佛足，退坐一面，白佛言：「世尊！如世尊说，眼是内入处，世尊略说，不广分别。云何眼是内入处？」"
+    },
+    {
+      "id": "sa322-t-p004",
+      "zhHant": "佛告彼比丘：「眼是內入處，四大所造淨色，不可見，有對。耳、鼻、舌、身內入處亦如是說。」",
+      "kind": "prose",
+      "zhHans": "佛告彼比丘：「眼是内入处，四大所造净色，不可见，有对。耳、鼻、舌、身内入处亦如是说。」"
+    },
+    {
+      "id": "sa322-t-p005",
+      "zhHant": "復白佛言：「世尊！如世尊說，意是內入處，不廣分別。云何意是內入處？」佛告比丘：「意內入處者，若心、意、識非色，不可見，無對，是名意內入處。」",
+      "kind": "prose",
+      "zhHans": "复白佛言：「世尊！如世尊说，意是内入处，不广分别。云何意是内入处？」佛告比丘：「意内入处者，若心、意、识非色，不可见，无对，是名意内入处。」"
+    },
+    {
+      "id": "sa322-t-p006",
+      "zhHant": "復問：「如世尊說，色外入處，世尊略說，不廣分別。云何？世尊！色外入處。」",
+      "kind": "prose",
+      "zhHans": "复问：「如世尊说，色外入处，世尊略说，不广分别。云何？世尊！色外入处。」"
+    },
+    {
+      "id": "sa322-t-p007",
+      "zhHant": "佛告比丘：「色外入處，若色四大造，可見，有對，是名色是外入處。」",
+      "kind": "prose",
+      "zhHans": "佛告比丘：「色外入处，若色四大造，可见，有对，是名色是外入处。」"
+    },
+    {
+      "id": "sa322-t-p008",
+      "zhHant": "復白佛言：「世尊說聲是外入處，不廣分別。云何聲是外入處？」",
+      "kind": "prose",
+      "zhHans": "复白佛言：「世尊说声是外入处，不广分别。云何声是外入处？」"
+    },
+    {
+      "id": "sa322-t-p009",
+      "zhHant": "佛告比丘：「若聲四大造，不可見，有對，如聲，香、味亦如是。」",
+      "kind": "prose",
+      "zhHans": "佛告比丘：「若声四大造，不可见，有对，如声，香、味亦如是。」"
+    },
+    {
+      "id": "sa322-t-p010",
+      "zhHant": "復問：「世尊說觸外入處，不廣分別。云何觸外入處？」",
+      "kind": "prose",
+      "zhHans": "复问：「世尊说触外入处，不广分别。云何触外入处？」"
+    },
+    {
+      "id": "sa322-t-p011",
+      "zhHant": "佛告比丘：「觸外入處者，謂四大及四大造色，不可見，有對，是名觸外入處。」",
+      "kind": "prose",
+      "zhHans": "佛告比丘：「触外入处者，谓四大及四大造色，不可见，有对，是名触外入处。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 5,
+            "end": 36,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 5,
+            "end": 36,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa322-t-p012",
+      "zhHant": "復問：「世尊說法外入處，不廣分別。」",
+      "kind": "prose",
+      "zhHans": "复问：「世尊说法外入处，不广分别。」"
+    },
+    {
+      "id": "sa322-t-p013",
+      "zhHant": "佛告比丘：「法外入處者，十一入所不攝，不可見，無對，是名法外入處。」",
+      "kind": "prose",
+      "zhHans": "佛告比丘：「法外入处者，十一入所不摄，不可见，无对，是名法外入处。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 5,
+            "end": 34,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 5,
+            "end": 34,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa322-t-p014",
+      "zhHant": "佛說此經已，諸比丘聞佛所說，歡喜奉行。",
+      "kind": "prose",
+      "zhHans": "佛说此经已，诸比丘闻佛所说，欢喜奉行。"
     }
   ],
   "sources": [
@@ -61,8 +170,19 @@
     }
   },
   "provenance": {
-    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
-    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "extraction": "Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.",
+    "coverageBasis": "Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.",
+    "fullTextSource": {
+      "rawSourcePath": "sutra-reader/agama/sources/sa322.html",
+      "sha256": "0f7472ee6982f6a8caf855059886a778fa3ac6c4a747f823ae585180ad0698ea",
+      "bytes": 3827,
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/lzh/sutta/sa/sa301-400/sa322.html",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/lzh/sutta/sa/sa301-400/sa322.html",
+      "pageUrl": "https://suttacentral.net/sa322/lzh/taisho",
+      "provider": "SuttaCentral / CBETA Taishō Tripiṭaka"
+    },
     "sourceExcerpts": [
       {
         "topicId": "six-senses",
@@ -108,6 +228,13 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "paratext": {
+    "footer": [
+      "This Chinese translation of the Saṁyuktāgama of the Sarvāstivāda (說一切有部) school was done by Guṇabhadra (求那跋陀羅) in the Song state (宋), dated to 435–443 CE.",
+      "The text is from CBETA, which is based on the Taishō edition of the Chinese canon.",
+      "Prepared for SuttaCentral by Bhikkhu Sujato."
+    ]
+  },
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

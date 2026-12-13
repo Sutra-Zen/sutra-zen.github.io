@@ -1,5 +1,5 @@
 import {NORTHSEA_HULL_OUTLINE} from '../game25D/northsea/boat-footprint.js?v=title-north-books-1';
-import {NORTHERN_WATER_VERSION,NORTHERN_WATER_BOUNDS,certifiedNorthernWaterPixel} from './northern-water-gates.js?v=harbor-water-continuity-20261213-1';
+import {NORTHERN_WATER_VERSION,NORTHERN_WATER_BOUNDS,certifiedNorthernWaterPixel} from './northern-water-gates.js?v=harbor-water-continuity-20261213-2';
 const WATER_PPU=24,WATER_SIN=Math.SQRT1_2;
 const WATER_HULL_PROBES=[...NORTHSEA_HULL_OUTLINE];
 for(let i=0;i<NORTHSEA_HULL_OUTLINE.length;i++){
@@ -174,7 +174,7 @@ export function createAntigravityTerrain(base) {
     let water=q.transport==='boat';
     if(!water){const p=seaPixel(x,z);water=certifiedNorthernWaterPixel(p.x,p.y)&&!q.walkable&&!q.lockedLandmark&&
       ['void','sea','water'].includes(q.kind)&&
-      ['atlas-shore-or-edge','chart-edge','fjord-shore-or-chart-edge'].includes(q.blockedReason);}
+      (['atlas-shore-or-edge','chart-edge','fjord-shore-or-chart-edge'].includes(q.blockedReason)||(q.regionId==='sandsea'&&q.kind==='water'&&q.blockedReason==='water'));}
     if(waterPointCache.size>60000)waterPointCache.clear();waterPointCache.set(k,water);return water;
   }
   function waterHullFits(x,z,yaw){

@@ -13,15 +13,70 @@
     "zh-Hant",
     "zh-Hans"
   ],
-  "availability": "excerpt",
+  "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
-      "id": "sa455-six-senses-q01-p001",
-      "zhHant": "緣界種種故生種種觸，緣種種觸生種種想，緣種種想生種種欲。",
-      "sourceLocator": "six-senses/index.html#sa455 blockquote[1] p[1]",
-      "sourceCard": "six-senses#sa455",
-      "excerptGroup": "six-senses#sa455",
-      "zhHans": "缘界种种故生种种触，缘种种触生种种想，缘种种想生种种欲。"
+      "id": "sa455-t-p001",
+      "zhHant": "如是我聞：",
+      "kind": "prose",
+      "zhHans": "如是我闻："
+    },
+    {
+      "id": "sa455-t-p002",
+      "zhHant": "一時，佛住舍衛國祇樹給孤獨園。",
+      "kind": "prose",
+      "zhHans": "一时，佛住舍卫国祇树给孤独园。"
+    },
+    {
+      "id": "sa455-t-p003",
+      "zhHant": "爾時，世尊告諸比丘：「緣界種種故生種種觸，緣種種觸生種種想，緣種種想生種種欲，緣種種欲生種種覺，緣種種覺生種種熱，緣種種熱生種種求。",
+      "kind": "prose",
+      "zhHans": "尔时，世尊告诸比丘：「缘界种种故生种种触，缘种种触生种种想，缘种种想生种种欲，缘种种欲生种种觉，缘种种觉生种种热，缘种种热生种种求。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 11,
+            "end": 39,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 11,
+            "end": 39,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa455-t-p004",
+      "zhHant": "「云何種種界？謂十八界，眼界，乃至法界。",
+      "kind": "prose",
+      "zhHans": "「云何种种界？谓十八界，眼界，乃至法界。"
+    },
+    {
+      "id": "sa455-t-p005",
+      "zhHant": "「云何緣種種界生種種觸？云何？乃至緣種種熱生種種求？謂緣眼界生眼觸，非緣眼觸生眼界，但緣眼界生眼觸；緣眼觸生眼想，非緣眼想生眼觸，但緣眼觸生眼想；緣眼想生眼欲，非緣眼欲生眼想，但緣眼想生眼欲；緣眼欲生眼覺，非緣眼覺生眼欲，但緣眼欲生眼覺；緣眼覺生眼熱，非緣眼熱生眼覺，但緣眼覺生眼熱；緣眼熱生眼求，非緣眼求生眼熱，但緣眼熱生眼求。如是耳、鼻、舌、身、意界緣生意觸，乃至緣意熱生意求，亦如是廣說。是名比丘緣種種界生種種觸，乃至緣種種熱生種種求，非緣種種求生種種熱，乃至非緣種種觸生種種界，但緣種種界生種種觸，乃至緣種種熱生種種求。」",
+      "kind": "prose",
+      "zhHans": "「云何缘种种界生种种触？云何？乃至缘种种热生种种求？谓缘眼界生眼触，非缘眼触生眼界，但缘眼界生眼触；缘眼触生眼想，非缘眼想生眼触，但缘眼触生眼想；缘眼想生眼欲，非缘眼欲生眼想，但缘眼想生眼欲；缘眼欲生眼觉，非缘眼觉生眼欲，但缘眼欲生眼觉；缘眼觉生眼热，非缘眼热生眼觉，但缘眼觉生眼热；缘眼热生眼求，非缘眼求生眼热，但缘眼热生眼求。如是耳、鼻、舌、身、意界缘生意触，乃至缘意热生意求，亦如是广说。是名比丘缘种种界生种种触，乃至缘种种热生种种求，非缘种种求生种种热，乃至非缘种种触生种种界，但缘种种界生种种触，乃至缘种种热生种种求。」"
+    },
+    {
+      "id": "sa455-t-p006",
+      "zhHant": "佛說是經已，諸比丘聞佛所說，歡喜奉行。",
+      "kind": "prose",
+      "zhHans": "佛说是经已，诸比丘闻佛所说，欢喜奉行。"
+    },
+    {
+      "id": "sa455-t-p007",
+      "zhHant": "如內六入處，外六入處亦如是說。",
+      "kind": "prose",
+      "zhHans": "如内六入处，外六入处亦如是说。"
     }
   ],
   "sources": [
@@ -53,8 +108,19 @@
     }
   },
   "provenance": {
-    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
-    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "extraction": "Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.",
+    "coverageBasis": "Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.",
+    "fullTextSource": {
+      "rawSourcePath": "sutra-reader/agama/sources/sa455.html",
+      "sha256": "e4def2b4a8a430b0a6bf9b630d58c37beaef554709f426c2b24b6fc00936a1f9",
+      "bytes": 3704,
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/lzh/sutta/sa/sa401-500/sa455.html",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/lzh/sutta/sa/sa401-500/sa455.html",
+      "pageUrl": "https://suttacentral.net/sa455/lzh/taisho",
+      "provider": "SuttaCentral / CBETA Taishō Tripiṭaka"
+    },
     "sourceExcerpts": [
       {
         "topicId": "six-senses",
@@ -95,6 +161,13 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "paratext": {
+    "footer": [
+      "This Chinese translation of the Saṁyuktāgama of the Sarvāstivāda (說一切有部) school was done by Guṇabhadra (求那跋陀羅) in the Song state (宋), dated to 435–443 CE.",
+      "The text is from CBETA, which is based on the Taishō edition of the Chinese canon.",
+      "Prepared for SuttaCentral by Bhikkhu Sujato."
+    ]
+  },
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

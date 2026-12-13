@@ -35,15 +35,15 @@ export const UI_TRANSLATIONS = {
     "en": "Wisdom Capital",
     "ja": "智慧の王都"
   },
-  "前往六門城池": {
-    "zh-Hans": "前往六门城池",
-    "en": "Go to Six-Gate City",
-    "ja": "六門の城へ"
+  "前往心靈城池": {
+    "zh-Hans": "前往心灵城池",
+    "en": "Go to City of the Mind",
+    "ja": "心の城へ"
   },
-  "六門城池": {
-    "zh-Hans": "六门城池",
-    "en": "Six-Gate City",
-    "ja": "六門の城"
+  "心靈城池": {
+    "zh-Hans": "心灵城池",
+    "en": "City of the Mind",
+    "ja": "心の城"
   },
   "目前主線進度": {
     "zh-Hans": "目前主线进度",
@@ -205,10 +205,10 @@ export const UI_TRANSLATIONS = {
     "en": "Ancient Landscape Map",
     "ja": "山海の古地図"
   },
-  "🏰 六門城池": {
-    "zh-Hans": "🏰 六门城池",
-    "en": "🏰 Six-Gate City",
-    "ja": "🏰 六門の城"
+  "🏰 心靈城池": {
+    "zh-Hans": "🏰 心灵城池",
+    "en": "🏰 City of the Mind",
+    "ja": "🏰 心の城"
   },
   "回到小貓": {
     "zh-Hans": "回到小猫",
@@ -254,11 +254,6 @@ export const UI_TRANSLATIONS = {
     "zh-Hans": "关闭",
     "en": "Close",
     "ja": "閉じる"
-  },
-  "本版本共用原版 1→14 嚴格主線、六門城池、78 段劇本與瀏覽器本機存檔。": {
-    "zh-Hans": "本版本共用原版 1→14 严格主线、六门城池、78 段剧本与浏览器本机存档。",
-    "en": "This version shares the original’s fixed 1→14 story sequence, Six-Gate City, 78 story scenes, and local browser saves.",
-    "ja": "このバージョンは、元のゲームと共通の1→14の順で進むメインストーリー、六門の城、78の物語場面、ブラウザー内のセーブデータを使用します。"
   },
   "語言 / Language": {
     "zh-Hans": "语言 / Language",
@@ -810,10 +805,10 @@ export const UI_TRANSLATIONS = {
     "en": "SutraZen",
     "ja": "SutraZen"
   },
-  "六門城池｜佛陀的解憂之旅": {
-    "zh-Hans": "六门城池｜佛陀的解忧之旅",
-    "en": "Six-Gate City｜SutraZen",
-    "ja": "六門の城｜SutraZen"
+  "心靈城池｜佛陀的解憂之旅": {
+    "zh-Hans": "心灵城池｜佛陀的解忧之旅",
+    "en": "City of the Mind｜SutraZen",
+    "ja": "心の城｜SutraZen"
   },
   "完成關卡後，城池會逐漸增加擺飾。": {
     "zh-Hans": "完成关卡后，城池会逐渐增加摆饰。",
@@ -2065,10 +2060,10 @@ export const UI_TRANSLATIONS = {
     "en": "Movement has stopped. You can explore freely.",
     "ja": "移動を停止しました。自由に探索できます。"
   },
-  "走進六門城池": {
-    "zh-Hans": "走进六门城池",
-    "en": "Enter Six-Gate City",
-    "ja": "六門の城に入る"
+  "走進心靈城池": {
+    "zh-Hans": "走进心灵城池",
+    "en": "Enter City of the Mind",
+    "ja": "心の城に入る"
   },
   "觀察身心城池的變化": {
     "zh-Hans": "观察身心城池的变化",
@@ -2475,10 +2470,10 @@ export const UI_TRANSLATIONS = {
     "en": "The current story quest is unlocked! Select “Start Reading” or let the kitten follow the route here.",
     "ja": "現在の物語が開放されました。「読み始める」を選ぶか、子猫に道をたどってここへ向かってもらえます。"
   },
-  "🏰 前往六門城池": {
-    "zh-Hans": "🏰 前往六门城池",
-    "en": "🏰 Go to Six-Gate City",
-    "ja": "🏰 六門の城へ"
+  "🏰 前往心靈城池": {
+    "zh-Hans": "🏰 前往心灵城池",
+    "en": "🏰 Go to City of the Mind",
+    "ja": "🏰 心の城へ"
   },
   "📖 重溫《{title}》": {
     "zh-Hans": "📖 重温《{title}》",

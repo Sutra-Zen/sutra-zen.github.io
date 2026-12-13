@@ -1,3 +1,31 @@
+# 2026-12-13｜北海海岸與海面色差／航道、心靈城池／介面細節、讀經電子書全文收錄與重點底線
+
+接續 `origin/main`（`738f7a9`），依作者逐項回報與授權，於分支 `fix/northsea-coasts-and-seams` 一次完成四批共 12 項修正並準備開 PR 合併發布：
+
+- **A. 遊戲介面、命名與城池修正**：
+  - 全面將「六門城池」更名為「心靈城池」（四語：`zh-Hant` 心靈城池、`zh-Hans` 心灵城池、`en` City of the Mind、`ja` 心の城），同步涵蓋大小地圖、HUD、總覽按鈕、城池頁面、書架與 `play/`，保留 SN 35.245「六門城喻」原典解說。
+  - 修正城池內「標示字框」被模組與角色圖遮擋的問題：`play/city/modules/scene.js`、`scene.css` 改將所有 `.mod-city__world-label` 統一掛載於最上層 `.mod-city__label-layer`（`z-index: 120`），保證永遠位於建築模組與 NPC 之上。
+  - 於四語設定視窗完全移除版本字串（`.ag-settings__note`）。
+  - 移除序章跑馬燈下方重複的「略過並前往地圖」按鈕，僅保留單一置中按鈕。
+- **B. 北境海域色差、方塊補丁與船隻卡點修正**：
+  - 修正正念沙海與精進平原之間、以及禪定竹林與智慧王都之間北海岸的垂直斷差、色差與船隻無法直行卡點（`game_antigravity/northern-water-gates.js`、`terrain-patch.js`、`ocean-context-data.js`、`world.js`）；並為 `.continuous-piece[data-region="sandsea"]` 上緣角落補上窄幅 `clip-path`，防止退場海水窗露出原天空雲角。
+  - 以原生 SVG `ocean-context` 遮罩（共 22 筆，實境＋山海古圖共 44 處套用、0 跳過；保留 `fjord-sea-mouth` 完整原 alpha）自然退場北峰海岸 `northern-join-1..4`（信島右上、精進島左上、定島左上、定島與智島之間）及 `northern-peak-discrimination-{west,east}-junction` 的方正色差補丁。
+- **C. 北海岸上下顛倒重繪修補（不覆寫既有 2,228 張圖檔 blob）**：
+  - 於 `game_antigravity/assets/` 新增 6 張柔邊羽化 `.webp` 貼片並掛載至 `game_antigravity/world.js` `visualPatches`：四不壞淨港左岸上方（`coast-fjord-north-west-upright-patch.webp`）、正念沙海北岸西／東段（`coast-sandsea-north-west-upright-patch.webp`、`coast-sandsea-north-east-upright-patch.webp`）、禪定竹林中段與竹林—王都銜接西段（`coast-bamboo-mid-upright-patch.webp`、`coast-bamboo-wisdom-west-upright-patch.webp`）、以及智慧王都北岸東段（`coast-wisdom-north-east-upright-patch.webp`，銜接既有 `coast-wisdom-north-upright-patch.webp`）。
+  - 統一 `game_antigravity/`（`?v=north-coast-20261213-1`）與 `play/city/`（`?v=city-labels-top-20261213-1`）模組快取版本，並稽核確保共用單例（`i18n.js`、`scene.js`、`reader-host.js` 等）無重複載入分叉。
+- **D. 純粹讀經（`/sutra-reader/`）阿含原典全文收錄與遊戲相關節錄畫底線**：
+  - 自釘選版本 `suttacentral/sc-data` commit `23faa2d0b212c8825e9dd6854556e02afe064a53` 下載並歸檔全 57 篇原為節錄之大正藏／CBETA 阿含經全文 HTML 至 `sutra-reader/agama/sources/`（附 SHA-256 清單 `sutra-reader/agama/retrieval.json`），新增決定性解析器 `sutra-reader/agama/parse_html.py`（處理 CBETA `t-gaiji` 組字碼、段／偈分類與尾題保留）並於 `scripts/build-sutra-reader.py` 建置全文＋遊戲相關節錄精準字元區間。
+  - 全 71 篇漢譯經典（70 篇阿含＋心經 T 251）、69 篇南傳中英白話、69 篇現代日譯皆已達 `availability: "full"`（僅金剛寺版《安般守意經》學術論文手抄本引文及 2 篇延伸論典誠實維持 `excerpt`）。
+  - `sutra-reader/reader.js`、`reader.css`、`i18n.js`、`index.html`、`offline.js`、`sw.js` 升級至資料版本 `reader-cec0bcbc647d7f77`、殼版本 `sutra-reader-20261213-1`，在暖紙／白底／夜間三主題與繁簡中文皆以 `<mark class="game-excerpt">` 底線標示與遊戲／繪本相關之原典節錄（共 76 篇正文、157 段落）。
+
+### 驗證紀錄與限制
+- **靜態與資料稽核全數通過**：所有修改 JS `node --check` 通過；`node scripts/check-harbor-approach.mjs` 通過（7/7 案例、7/7 改善、`landPlanExactlyUnchanged: true`）；`ocean-context` 22 筆與 `solveMotion` 船隻直線橫越沙海—平原（`x=4450..5100`）及竹林—王都（`x=8800..9750`）皆 `blocked: false`；`scripts/build-sutra-reader.py --check`、`scripts/check-sutra-reader-corpus.py`（57 歸檔阿含 SHA-256 與全文逐段核對、76 篇／157 段底線）、`sutra-reader/japanese/audit-originals.py --check`（74 漢譯底本同步）、`sutra-reader/japanese/build.py --check`（69/69）、`scripts/build-seo.py --check`（15 頁／sitemap／robots／Google 驗證檔）全數通過。
+- **資產與驗證檔保護**：`googlee0c995331ec518ae.html` SHA-256 保持 `05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225` 不變；既有圖片路徑相對 `origin/main` 的 `M`/`D` 數為 `0`。
+- **瀏覽器視覺實測（Chromium headless）**：已於本地啟動靜態伺服器實際擷取並逐張目視檢查：城池 18 個標示全在模組與 NPC 上方、四語「心靈城池」、序章單鍵、設定無版本字樣、8 個北海銜接與方塊退場視角、6 張新掛載正立北海岸實景與山海古圖、以及讀經電子書暖紙／白底／夜間三主題與 SA 322 / SA 560 / MN 118 全文底線，全程 `0` console／page error 與 `0` failed request。
+- **未驗證項目**：本次為 Linux 環境 Chromium headless 驗證，**尚未於實體 iPhone / iPad Safari 或系統 PWA 進行真機觸控與手勢實測**。
+
+---
+
 # 2026-12-12｜純粹讀經、四語專頁與世界修正已完成上線
 
 正式入口：[純粹讀經](https://sutra-zen.github.io/sutra-reader/?lang=zh-Hant&return=ag)／[遊戲](https://sutra-zen.github.io/game_antigravity/)。今天PR191～202的完整實作、精確檔案清單、原失敗、測試及發布鏈見[全日交接](DAILY_HANDOFF_2026-12-12.md)；接手請先讀[下一位AI指令](NEXT_AI_PROMPT_2026-12-12.md)。本次最後提交僅補文件與證據，產品程式保持最後已發布版本。

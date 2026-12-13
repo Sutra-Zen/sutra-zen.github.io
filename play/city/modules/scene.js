@@ -40,14 +40,15 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
   // catalogue remain in their original language for legacy city callers.
   const format = (key, ...args) => translate(sourceFormat(key, ...args));
   const root = document.createElement('section'); root.className = 'mod-city';
-  root.innerHTML = `<div class="mod-city__viewport" tabindex="0" aria-label="${escape(format('exploreHint'))}"><div class="mod-city__world" data-city-world="1600x900"><img class="mod-city__ground" alt="" draggable="false"><div class="mod-city__art-layer"></div><div class="mod-city__npc-layer"></div></div></div><div class="mod-city__art-notice" role="status" hidden><span></span><button type="button" data-city-art-retry></button></div>`;
+  root.innerHTML = `<div class="mod-city__viewport" tabindex="0" aria-label="${escape(format('exploreHint'))}"><div class="mod-city__world" data-city-world="1600x900"><img class="mod-city__ground" alt="" draggable="false"><div class="mod-city__art-layer"></div><div class="mod-city__npc-layer"></div><div class="mod-city__label-layer" aria-hidden="true"></div></div></div><div class="mod-city__art-notice" role="status" hidden><span></span><button type="button" data-city-art-retry></button></div>`;
   host.append(root);
   const $ = selector => root.querySelector(selector), viewport = $('.mod-city__viewport');
   const world = $('.mod-city__world'), ground = $('.mod-city__ground');
-  const artLayer = $('.mod-city__art-layer'), npcLayer = $('.mod-city__npc-layer');
+  const artLayer = $('.mod-city__art-layer'), npcLayer = $('.mod-city__npc-layer'), labelLayer = $('.mod-city__label-layer');
   let destroyed = false, worldSignature = '', geometrySignature = '', state = null, artFailed = false;
   const listeners = [];
   const textSources = new WeakMap();
+  const labelAnchors = new WeakMap();
   const groundArt = CITY_MODULE_ART.ground; ground.src = groundArt.src || groundArt.url;
   ground.width = WORLD.width; ground.height = WORLD.height;
   $('[data-city-art-retry]').textContent = format('retryArt');
@@ -82,7 +83,8 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
     const source = textSources.get(node);
     if (!source) return;
     node.setAttribute('aria-label', translate(source.aria));
-    const caption = node.querySelector('.mod-city__world-label');
+    const anchor = labelAnchors.get(node);
+    const caption = anchor?.querySelector('.mod-city__world-label') || node.querySelector('.mod-city__world-label');
     if (caption) caption.textContent = translate(source.label);
   }
   function artNode(slot, module, { base = false, primary = false } = {}) {
@@ -104,17 +106,27 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
     if (actor && actor !== 'source_plaza') node.dataset.cityActor = actor;
     else if (inspectId) node.dataset.cityInspect = inspectId;
     const width = slot.width || 140, height = slot.height || width * ((art.h || art.height) / (art.w || art.width));
-    Object.assign(node.style, { left: slot.x + 'px', top: slot.y + 'px', width: width + 'px', height: height + 'px',
-      zIndex: String(slot.z ?? (base ? 5 : Math.round(slot.y / 10) + 10)) });
+    const zIndex = String(slot.z ?? (base ? 5 : Math.round(slot.y / 10) + 10));
+    Object.assign(node.style, { left: slot.x + 'px', top: slot.y + 'px', width: width + 'px', height: height + 'px', zIndex });
     const label = slot.label || (primary ? titleOf(module) : '');
     textSources.set(node, { label, aria: label || (actor ? sourceFormat('actorLabel', actor) : titleOf(module)) || sourceFormat('inventoryTitle') });
     node.innerHTML = renderSprite(slot.assetKey, { className: 'mod-city__sprite mod-city__actor-art', attachments: slot.assetKey !== 'messengers' });
     if (label) {
+      const anchor = document.createElement('div');
+      anchor.className = 'mod-city__label-anchor';
+      anchor.dataset.citySlot = node.dataset.citySlot;
+      if (module) anchor.dataset.cityModule = module.id;
+      Object.assign(anchor.style, { left: slot.x + 'px', top: slot.y + 'px', width: width + 'px', height: height + 'px', zIndex });
       const caption = document.createElement('span'); caption.className = 'mod-city__world-label';
-      node.append(caption);
+      anchor.append(caption);
+      labelAnchors.set(node, anchor);
     }
     refreshArtText(node);
     return node;
+  }
+  function mountLabelFor(node) {
+    const anchor = labelAnchors.get(node);
+    if (anchor) labelLayer.append(anchor);
   }
   function renderWorld() {
     const geometry = JSON.stringify({ base: state.baseVisible, placed: state.modules.filter(module => module.placed).map(module => [module.id, module.slots.filter(slot => slot.visible !== false).map(slot => slot.id)]),
@@ -125,25 +137,28 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
     if (geometry === geometrySignature) {
       // A language change keeps artwork, animation and dialog opener buttons
       // alive. Only their presentation strings need refreshing.
-      for (const node of root.querySelectorAll('[data-city-slot]')) refreshArtText(node);
+      for (const node of root.querySelectorAll('.mod-city__placed-art[data-city-slot]')) refreshArtText(node);
       return;
     }
     geometrySignature = geometry;
     const focusedSlot = artLayer.contains(document.activeElement) ? document.activeElement.closest('[data-city-slot]')?.dataset.citySlot : null;
     artLayer.replaceChildren();
+    for (const anchor of [...labelLayer.children]) {
+      if (!anchor.hasAttribute('data-city-npc')) anchor.remove();
+    }
     const stage=cityGrowthStage(state);root.dataset.cityGrowthStage=String(stage);
-    if(!state.baseVisible)npcLayer.replaceChildren();
+    if(!state.baseVisible){ npcLayer.replaceChildren(); labelLayer.replaceChildren(); }
     if (state.baseVisible) for (const slot of BASE_PLINTH.slots) {
-      const node = artNode(slot, null, { base: true }); if (node) artLayer.append(node);
+      const node = artNode(slot, null, { base: true }); if (node) { artLayer.append(node); mountLabelFor(node); }
     }
     for (const module of state.modules.filter(module => module.placed)) {
       module.slots.filter(slot => slot.visible !== false).forEach((slot, index) => {
-        const node = artNode(slot, module, { primary: index === 0 }); if (node) artLayer.append(node);
+        const node = artNode(slot, module, { primary: index === 0 }); if (node) { artLayer.append(node); mountLabelFor(node); }
         if (slot.assetKey === 'messengers' && artwork('scroll')) {
           const scroll = artNode({ id: 'truthful-scroll', x: slot.x, y: slot.y + (slot.height || 170) * .05,
             width: slot.width * .8, height: (slot.height || 170) * .26, assetKey: 'scroll', z: (slot.z || 46) + 1,
             inspectId: 'message', label: sourceFormat('messageLabel') }, module);
-          if (scroll) artLayer.append(scroll);
+          if (scroll) { artLayer.append(scroll); mountLabelFor(scroll); }
         }
       });
     }
@@ -156,6 +171,8 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
         node=artNode({id:'npc-'+npc.id,x,y,width:npc.width,height:npc.height,assetKey,actorId:npc.id,label,z:85},null);
         if(!node)continue;
         node.classList.add('mod-city__npc');node.dataset.cityNpc=npc.id;npcLayer.append(node);
+        const anchor = labelAnchors.get(node);
+        if (anchor) { anchor.classList.add('mod-city__npc'); anchor.dataset.cityNpc = npc.id; labelLayer.append(anchor); }
       }
       // NPC buttons persist as the city grows; update their words as well as
       // newly created art when an opted-in host switches language.
@@ -163,6 +180,8 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
       // Keep the same buttons and animation nodes while the next earned stage
       // moves them along their own outward path. Keyboard focus stays attached.
       node.style.left=x+'px';node.style.top=y+'px';
+      const anchor = labelAnchors.get(node);
+      if (anchor) { anchor.style.left=x+'px'; anchor.style.top=y+'px'; }
       node.dataset.cityGrowthStage=String(stage);node.dataset.cityOutside=String(position.outside);
       node.dataset.cityDistance=String(position.distance);
     }

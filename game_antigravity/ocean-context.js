@@ -1,4 +1,4 @@
-import {OCEAN_CONTEXT_RECORDS, OCEAN_CONTEXT_VERSION} from './ocean-context-data.js?v=ocean-context-20261212-2';
+import {OCEAN_CONTEXT_RECORDS, OCEAN_CONTEXT_VERSION} from './ocean-context-data.js?v=ocean-context-20261213-1';
 
 const maskCache = new Map();
 const points = polygon => polygon.map(point => point.join(',')).join(' ');
@@ -78,7 +78,7 @@ export function applyOceanContextMasks({worldHost, overviewHost} = {}) {
   const applied = [], skipped = [];
   for (const host of [worldHost, overviewHost].filter(Boolean)) {
     for (const record of OCEAN_CONTEXT_RECORDS) {
-      const selector = 'img[data-painting-id="' + record.id + '"],img[data-scenery-id="' + record.id + '"]';
+      const selector = 'img[data-painting-id="' + record.id + '"],img[data-scenery-id="' + record.id + '"],img[data-northern-coast="' + record.id + '"]';
       for (const node of host.querySelectorAll(selector)) {
         const actual = [node.naturalWidth, node.naturalHeight];
         const source = new URL(node.currentSrc || node.src, node.ownerDocument.baseURI).pathname.split('/').pop().replace(/\.(png|webp)$/, '');

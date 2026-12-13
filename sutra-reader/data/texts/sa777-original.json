@@ -13,15 +13,58 @@
     "zh-Hant",
     "zh-Hans"
   ],
-  "availability": "excerpt",
+  "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
-      "id": "sa777-eightfold-path-q01-p001",
-      "zhHant": "我於內法中，不見一法，未生惡不善法令不生，已生惡不善法令滅，未生善法令生，已生善法重生令增廣，如說正思惟。",
-      "sourceLocator": "eightfold-path/index.html#sa777 blockquote[1] p[1]",
-      "sourceCard": "eightfold-path#sa777",
-      "excerptGroup": "eightfold-path#sa777",
-      "zhHans": "我于内法中，不见一法，未生恶不善法令不生，已生恶不善法令灭，未生善法令生，已生善法重生令增广，如说正思惟。"
+      "id": "sa777-t-p001",
+      "zhHant": "如是我聞：",
+      "kind": "prose",
+      "zhHans": "如是我闻："
+    },
+    {
+      "id": "sa777-t-p002",
+      "zhHant": "一時，佛住舍衛國祇樹給孤獨園。",
+      "kind": "prose",
+      "zhHans": "一时，佛住舍卫国祇树给孤独园。"
+    },
+    {
+      "id": "sa777-t-p003",
+      "zhHant": "爾時，世尊告諸比丘：「於內法中，我不見一法令未生惡不善法生，已生惡不善法重生令增廣，未生善法不生，已生者令退，所謂不正思惟。諸比丘！不正思惟者，未生邪見令生，已生者重生令增廣，未生正見不生，已生者令退。如是未生邪志、邪語、邪業、邪命、邪方便、邪念、邪定令生，已生者重生令增廣；未生正志、正語、正業、正命、正方便、正念、正定不生，已生者令退。",
+      "kind": "prose",
+      "zhHans": "尔时，世尊告诸比丘：「于内法中，我不见一法令未生恶不善法生，已生恶不善法重生令增广，未生善法不生，已生者令退，所谓不正思惟。诸比丘！不正思惟者，未生邪见令生，已生者重生令增广，未生正见不生，已生者令退。如是未生邪志、邪语、邪业、邪命、邪方便、邪念、邪定令生，已生者重生令增广；未生正志、正语、正业、正命、正方便、正念、正定不生，已生者令退。"
+    },
+    {
+      "id": "sa777-t-p004",
+      "zhHant": "「諸比丘！我於內法中，不見一法，未生惡不善法令不生，已生惡不善法令滅，未生善法令生，已生善法重生令增廣，如說正思惟。諸比丘！正思惟者，令未生邪見不生，已生邪見令滅，未生正見令生，已生正見重生令增廣。如是未生邪志、邪語、邪業、邪命、邪方便、邪念、邪定令不生，已生者令滅，未生正志、正語、正業、正命、正方便、正念、正定令生，已生者重生令增廣。」",
+      "kind": "prose",
+      "zhHans": "「诸比丘！我于内法中，不见一法，未生恶不善法令不生，已生恶不善法令灭，未生善法令生，已生善法重生令增广，如说正思惟。诸比丘！正思惟者，令未生邪见不生，已生邪见令灭，未生正见令生，已生正见重生令增广。如是未生邪志、邪语、邪业、邪命、邪方便、邪念、邪定令不生，已生者令灭，未生正志、正语、正业、正命、正方便、正念、正定令生，已生者重生令增广。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 5,
+            "end": 58,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 5,
+            "end": 58,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa777-t-p005",
+      "zhHant": "佛說此經已，諸比丘聞佛所說，歡喜奉行。",
+      "kind": "prose",
+      "zhHans": "佛说此经已，诸比丘闻佛所说，欢喜奉行。"
     }
   ],
   "sources": [
@@ -53,8 +96,19 @@
     }
   },
   "provenance": {
-    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
-    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "extraction": "Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.",
+    "coverageBasis": "Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.",
+    "fullTextSource": {
+      "rawSourcePath": "sutra-reader/agama/sources/sa777.html",
+      "sha256": "9d902786ed1f6920c70592ab2dd28f7f9d8d292ecee5d0ff3eef3d91b913ec3c",
+      "bytes": 3408,
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/lzh/sutta/sa/sa701-800/sa777.html",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/lzh/sutta/sa/sa701-800/sa777.html",
+      "pageUrl": "https://suttacentral.net/sa777/lzh/taisho",
+      "provider": "SuttaCentral / CBETA Taishō Tripiṭaka"
+    },
     "sourceExcerpts": [
       {
         "topicId": "eightfold-path",
@@ -95,6 +149,13 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "paratext": {
+    "footer": [
+      "This Chinese translation of the Saṁyuktāgama of the Sarvāstivāda (說一切有部) school was done by Guṇabhadra (求那跋陀羅) in the Song state (宋), dated to 435–443 CE.",
+      "The text is from CBETA, which is based on the Taishō edition of the Chinese canon.",
+      "Prepared for SuttaCentral by Bhikkhu Sujato."
+    ]
+  },
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

@@ -13,15 +13,58 @@
     "zh-Hant",
     "zh-Hans"
   ],
-  "availability": "excerpt",
+  "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
-      "id": "sa621-mindfulness-q01-p001",
-      "zhHant": "此諸年少比丘當以四念處教令修習。云何為四？謂身身觀念住，精勤方便，不放逸行，正智正念，寂定於心，乃至知身；受、心、法法觀念住，精勤方便，不放逸行，正念正智，寂靜於心，乃至知法。",
-      "sourceLocator": "mindfulness/index.html#sa621 blockquote[1] p[1]",
-      "sourceCard": "mindfulness#sa621",
-      "excerptGroup": "mindfulness#sa621",
-      "zhHans": "此诸年少比丘当以四念处教令修习。云何为四？谓身身观念住，精勤方便，不放逸行，正智正念，寂定于心，乃至知身；受、心、法法观念住，精勤方便，不放逸行，正念正智，寂静于心，乃至知法。"
+      "id": "sa621-t-p001",
+      "zhHant": "如是我聞：",
+      "kind": "prose",
+      "zhHans": "如是我闻："
+    },
+    {
+      "id": "sa621-t-p002",
+      "zhHant": "一時，佛住舍衛國祇樹給孤獨園。時，尊者阿難與眾多比丘詣世尊所，稽首禮足，退坐一面。",
+      "kind": "prose",
+      "zhHans": "一时，佛住舍卫国祇树给孤独园。时，尊者阿难与众多比丘诣世尊所，稽首礼足，退坐一面。"
+    },
+    {
+      "id": "sa621-t-p003",
+      "zhHant": "尊者阿難白佛言：「世尊！此諸年少比丘當云何教授？云何為其說法？」",
+      "kind": "prose",
+      "zhHans": "尊者阿难白佛言：「世尊！此诸年少比丘当云何教授？云何为其说法？」"
+    },
+    {
+      "id": "sa621-t-p004",
+      "zhHant": "佛告阿難：「此諸年少比丘當以四念處教令修習。云何為四？謂身身觀念住，精勤方便，不放逸行，正智正念，寂定於心，乃至知身；受、心、法法觀念住，精勤方便，不放逸行，正念正智，寂靜於心，乃至知法。所以者何？若比丘住學地者，未得進上，志求安隱涅槃時，身身觀念住，精勤方便，不放逸行，正念正智，寂靜於心；受、心、法法觀念住，精勤方便，不放逸行，正念正智，寂靜於心，乃至於法遠離。若阿羅漢諸漏已盡，所作已作，捨諸重擔，盡諸有結，正知善解脫，當於彼時亦修身身觀念住，精勤方便，不放逸行，正念正智，寂靜於心；受、心、法法觀念住，乃至於法得遠離。」",
+      "kind": "prose",
+      "zhHans": "佛告阿难：「此诸年少比丘当以四念处教令修习。云何为四？谓身身观念住，精勤方便，不放逸行，正智正念，寂定于心，乃至知身；受、心、法法观念住，精勤方便，不放逸行，正念正智，寂静于心，乃至知法。所以者何？若比丘住学地者，未得进上，志求安隐涅槃时，身身观念住，精勤方便，不放逸行，正念正智，寂静于心；受、心、法法观念住，精勤方便，不放逸行，正念正智，寂静于心，乃至于法远离。若阿罗汉诸漏已尽，所作已作，舍诸重担，尽诸有结，正知善解脱，当于彼时亦修身身观念住，精勤方便，不放逸行，正念正智，寂静于心；受、心、法法观念住，乃至于法得远离。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 6,
+            "end": 94,
+            "topics": [
+              "mindfulness"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 6,
+            "end": 94,
+            "topics": [
+              "mindfulness"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa621-t-p005",
+      "zhHant": "時，尊者阿難歡喜隨喜，作禮而去。",
+      "kind": "prose",
+      "zhHans": "时，尊者阿难欢喜随喜，作礼而去。"
     }
   ],
   "sources": [
@@ -53,8 +96,19 @@
     }
   },
   "provenance": {
-    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
-    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "extraction": "Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.",
+    "coverageBasis": "Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.",
+    "fullTextSource": {
+      "rawSourcePath": "sutra-reader/agama/sources/sa621.html",
+      "sha256": "6d0f09251bd266cd32fcd2dd4cc145b6a3019b4a916fdba115d0187791914289",
+      "bytes": 3290,
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/lzh/sutta/sa/sa601-700/sa621.html",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/lzh/sutta/sa/sa601-700/sa621.html",
+      "pageUrl": "https://suttacentral.net/sa621/lzh/taisho",
+      "provider": "SuttaCentral / CBETA Taishō Tripiṭaka"
+    },
     "sourceExcerpts": [
       {
         "topicId": "mindfulness",
@@ -95,6 +149,13 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "paratext": {
+    "footer": [
+      "This Chinese translation of the Saṁyuktāgama of the Sarvāstivāda (說一切有部) school was done by Guṇabhadra (求那跋陀羅) in the Song state (宋), dated to 435–443 CE.",
+      "The text is from CBETA, which is based on the Taishō edition of the Chinese canon.",
+      "Prepared for SuttaCentral by Bhikkhu Sujato."
+    ]
+  },
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

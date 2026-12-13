@@ -7,12 +7,12 @@ import { TRAIN_SCENE_IDS } from '../play/opening/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { exportJourneyBackup, restoreJourneyBackup, resetJourney } from '../play/journey-save.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
-import { createStoryOverlay } from './story-overlay.js?v=game-four-languages-20261212-1';
-import { createCutsceneController } from './cutscenes.js?v=sutra-reader-20261212-1';
+import { createStoryOverlay } from './story-overlay.js?v=north-coast-20261213-1';
+import { createCutsceneController } from './cutscenes.js?v=north-coast-20261213-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { createReaderHost } from './reader-host.js?v=game-playtest-20261212-1';
-import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=game-four-languages-20261212-1';
+import { createReaderHost } from './reader-host.js?v=north-coast-20261213-1';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=north-coast-20261213-1';
 import { readerEntryLabel, openSutraReader } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 
 const $ = sel => document.querySelector(sel);
@@ -209,7 +209,7 @@ function ensureWorld() {
   if (worldPromise) return worldPromise;
   document.body.dataset.agWorldState = 'loading';
   if (preloadPill) preloadPill.hidden = false;
-  worldPromise = import('./world.js?v=ocean-context-20261212-2').then(({ createWorldController }) => {
+  worldPromise = import('./world.js?v=north-coast-20261213-1').then(({ createWorldController }) => {
     world = createWorldController({
       onLoadProgress: (loaded, total, label, vars = {}) => {
         const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;

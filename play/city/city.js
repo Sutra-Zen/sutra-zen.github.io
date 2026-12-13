@@ -6,9 +6,9 @@ import {canStartGameBook,canReviewGameBook} from '../route/eligibility.js?v=joy-
 import {CANONICAL_EXPLANATIONS,MODULE_EXPLANATIONS} from './explanations.js?v=joy-walk-game-1';
 import {cityStore,CITY_LAYOUT_EVENT} from './modules/store.js?v=joy-walk-game-1';
 import {MODULE_UI as U} from './modules/text.js?v=joy-walk-game-1';
-import {initializeModularCity} from './modules/scene.js?v=game-four-languages-20261212-1';
-import {initializeCityThoughts} from './thoughts.js?v=game-four-languages-20261212-1';
-import {T} from './text.js?v=peninsula-journey-1';
+import {initializeModularCity} from './modules/scene.js?v=city-labels-top-20261213-1';
+import {initializeCityThoughts} from './thoughts.js?v=city-labels-top-20261213-1';
+import {T} from './text.js?v=city-labels-top-20261213-1';
 
 const main=document.querySelector('#city-main'),dialog=document.querySelector('#city-dialog'),content=document.querySelector('#city-dialog-content');
 const catalogURL=new URL('../collection/catalog.js',import.meta.url),books=new Map(routeBooks.map(book=>[book.id,book]));

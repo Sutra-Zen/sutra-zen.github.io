@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "reader-53bf595caff15780",
+  "version": "reader-cec0bcbc647d7f77",
   "topics": [
     {
       "id": "four-truths",
@@ -249,7 +249,7 @@
                 "ja": "MA 30"
               },
               "number": "MA 30",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -340,10 +340,32 @@
               "textId": "ma30-original",
               "baseDataset": "sutra-reader/data/texts/ma30-original.json",
               "baseParagraphIds": [
-                "ma30-four-truths-q01-p001"
+                "ma30-t-p001",
+                "ma30-t-p002",
+                "ma30-t-p003",
+                "ma30-t-p004",
+                "ma30-t-p005",
+                "ma30-t-p006",
+                "ma30-t-p007",
+                "ma30-t-p008",
+                "ma30-t-p009",
+                "ma30-t-p010",
+                "ma30-t-p011",
+                "ma30-t-p012",
+                "ma30-t-p013",
+                "ma30-t-p014",
+                "ma30-t-p015",
+                "ma30-t-p016",
+                "ma30-t-p017",
+                "ma30-t-p018",
+                "ma30-t-p019",
+                "ma30-t-p020",
+                "ma30-t-p021",
+                "ma30-t-p022",
+                "ma30-t-p023"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -448,7 +470,7 @@
                 "ja": "SA 379"
               },
               "number": "SA 379",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -554,11 +576,26 @@
               "textId": "sa379-original",
               "baseDataset": "sutra-reader/data/texts/sa379-original.json",
               "baseParagraphIds": [
-                "sa379-four-truths-q01-p001",
-                "sa379-four-truths-q01-p002"
+                "sa379-t-p001",
+                "sa379-t-p002",
+                "sa379-t-p003",
+                "sa379-t-p004",
+                "sa379-t-p005",
+                "sa379-t-p006",
+                "sa379-t-p007",
+                "sa379-t-p008",
+                "sa379-t-p009",
+                "sa379-t-p010",
+                "sa379-t-p011",
+                "sa379-t-p012",
+                "sa379-t-p013",
+                "sa379-t-p014",
+                "sa379-t-p015",
+                "sa379-t-p016",
+                "sa379-t-p017"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -1433,7 +1470,7 @@
                 "ja": "SA 58"
               },
               "number": "SA 58",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -1524,10 +1561,46 @@
               "textId": "sa58-original",
               "baseDataset": "sutra-reader/data/texts/sa58-original.json",
               "baseParagraphIds": [
-                "sa58-five-aggregates-q01-p001"
+                "sa58-t-p001",
+                "sa58-t-p002",
+                "sa58-t-p003",
+                "sa58-t-p004",
+                "sa58-t-p005",
+                "sa58-t-p006",
+                "sa58-t-p007",
+                "sa58-t-p008",
+                "sa58-t-p009",
+                "sa58-t-p010",
+                "sa58-t-p011",
+                "sa58-t-p012",
+                "sa58-t-p013",
+                "sa58-t-p014",
+                "sa58-t-p015",
+                "sa58-t-p016",
+                "sa58-t-p017",
+                "sa58-t-p018",
+                "sa58-t-p019",
+                "sa58-t-p020",
+                "sa58-t-p021",
+                "sa58-t-p022",
+                "sa58-t-p023",
+                "sa58-t-p024",
+                "sa58-t-p025",
+                "sa58-t-p026",
+                "sa58-t-p027",
+                "sa58-t-p028",
+                "sa58-t-p029",
+                "sa58-t-p030",
+                "sa58-t-p031",
+                "sa58-t-p032",
+                "sa58-t-p033",
+                "sa58-t-p034",
+                "sa58-t-p035",
+                "sa58-t-p036",
+                "sa58-t-p037"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -2097,7 +2170,7 @@
                 "ja": "SA 304"
               },
               "number": "SA 304",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -2188,10 +2261,17 @@
               "textId": "sa304-original",
               "baseDataset": "sutra-reader/data/texts/sa304-original.json",
               "baseParagraphIds": [
-                "sa304-six-senses-q01-p001"
+                "sa304-t-p001",
+                "sa304-t-p002",
+                "sa304-t-p003",
+                "sa304-t-p004",
+                "sa304-t-p005",
+                "sa304-t-p006",
+                "sa304-t-p007",
+                "sa304-t-p008"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -2289,7 +2369,7 @@
                 "ja": "SA 273"
               },
               "number": "SA 273",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -2321,8 +2401,8 @@
             }
           ],
           "extension": false,
-          "availability": "excerpt",
-          "excerpt": true,
+          "availability": "full",
+          "excerpt": false,
           "japaneseAvailability": "preparing",
           "originalJapanesePending": [
             {
@@ -2330,10 +2410,25 @@
               "textId": "sa273-original",
               "baseDataset": "sutra-reader/data/texts/sa273-original.json",
               "baseParagraphIds": [
-                "sa273-six-senses-q01-p001"
+                "sa273-t-p001",
+                "sa273-t-p002",
+                "sa273-t-p003",
+                "sa273-t-p004",
+                "sa273-t-p005",
+                "sa273-t-p006",
+                "sa273-t-p007",
+                "sa273-t-p008",
+                "sa273-t-p009",
+                "sa273-t-p010",
+                "sa273-t-p011",
+                "sa273-t-p012",
+                "sa273-t-p013",
+                "sa273-t-p014",
+                "sa273-t-p015",
+                "sa273-t-p016"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -2433,7 +2528,7 @@
                 "ja": "SA 322"
               },
               "number": "SA 322",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -2465,8 +2560,8 @@
             }
           ],
           "extension": false,
-          "availability": "excerpt",
-          "excerpt": true,
+          "availability": "full",
+          "excerpt": false,
           "japaneseAvailability": "preparing",
           "originalJapanesePending": [
             {
@@ -2474,11 +2569,23 @@
               "textId": "sa322-original",
               "baseDataset": "sutra-reader/data/texts/sa322-original.json",
               "baseParagraphIds": [
-                "sa322-six-senses-q01-p001",
-                "sa322-six-senses-q01-p002"
+                "sa322-t-p001",
+                "sa322-t-p002",
+                "sa322-t-p003",
+                "sa322-t-p004",
+                "sa322-t-p005",
+                "sa322-t-p006",
+                "sa322-t-p007",
+                "sa322-t-p008",
+                "sa322-t-p009",
+                "sa322-t-p010",
+                "sa322-t-p011",
+                "sa322-t-p012",
+                "sa322-t-p013",
+                "sa322-t-p014"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -2572,7 +2679,7 @@
                 "ja": "SA 250"
               },
               "number": "SA 250",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -2663,10 +2770,21 @@
               "textId": "sa250-original",
               "baseDataset": "sutra-reader/data/texts/sa250-original.json",
               "baseParagraphIds": [
-                "sa250-six-senses-q01-p001"
+                "sa250-t-p001",
+                "sa250-t-p002",
+                "sa250-t-p003",
+                "sa250-t-p004",
+                "sa250-t-p005",
+                "sa250-t-p006",
+                "sa250-t-p007",
+                "sa250-t-p008",
+                "sa250-t-p009",
+                "sa250-t-p010",
+                "sa250-t-p011",
+                "sa250-t-p012"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -2760,7 +2878,7 @@
                 "ja": "SA 245"
               },
               "number": "SA 245",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -2851,11 +2969,14 @@
               "textId": "sa245-original",
               "baseDataset": "sutra-reader/data/texts/sa245-original.json",
               "baseParagraphIds": [
-                "sa245-six-senses-q01-p001",
-                "sa245-six-senses-q01-p002"
+                "sa245-t-p001",
+                "sa245-t-p002",
+                "sa245-t-p003",
+                "sa245-t-p004",
+                "sa245-t-p005"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -2949,7 +3070,7 @@
                 "ja": "SA 198"
               },
               "number": "SA 198",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -3040,10 +3161,17 @@
               "textId": "sa198-original",
               "baseDataset": "sutra-reader/data/texts/sa198-original.json",
               "baseParagraphIds": [
-                "sa198-six-senses-q01-p001"
+                "sa198-t-p001",
+                "sa198-t-p002",
+                "sa198-t-p003",
+                "sa198-t-p004",
+                "sa198-t-p005",
+                "sa198-t-p006",
+                "sa198-t-p007",
+                "sa198-t-p008"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -3139,7 +3267,7 @@
                 "ja": "SA 455"
               },
               "number": "SA 455",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -3230,10 +3358,16 @@
               "textId": "sa455-original",
               "baseDataset": "sutra-reader/data/texts/sa455-original.json",
               "baseParagraphIds": [
-                "sa455-six-senses-q01-p001"
+                "sa455-t-p001",
+                "sa455-t-p002",
+                "sa455-t-p003",
+                "sa455-t-p004",
+                "sa455-t-p005",
+                "sa455-t-p006",
+                "sa455-t-p007"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -3332,7 +3466,7 @@
                 "ja": "SA 892"
               },
               "number": "SA 892",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -3364,8 +3498,8 @@
             }
           ],
           "extension": false,
-          "availability": "excerpt",
-          "excerpt": true,
+          "availability": "full",
+          "excerpt": false,
           "japaneseAvailability": "preparing",
           "originalJapanesePending": [
             {
@@ -3373,10 +3507,14 @@
               "textId": "sa892-original",
               "baseDataset": "sutra-reader/data/texts/sa892-original.json",
               "baseParagraphIds": [
-                "sa892-six-senses-q01-p001"
+                "sa892-t-p001",
+                "sa892-t-p002",
+                "sa892-t-p003",
+                "sa892-t-p004",
+                "sa892-t-p005"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -5478,7 +5616,7 @@
                 "ja": "SA 784"
               },
               "number": "SA 784",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -5569,10 +5707,13 @@
               "textId": "sa784-original",
               "baseDataset": "sutra-reader/data/texts/sa784-original.json",
               "baseParagraphIds": [
-                "sa784-eightfold-path-q01-p001"
+                "sa784-t-p001",
+                "sa784-t-p002",
+                "sa784-t-p003",
+                "sa784-t-p004"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -5670,7 +5811,7 @@
                 "ja": "SA 785"
               },
               "number": "SA 785",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -5702,8 +5843,8 @@
             }
           ],
           "extension": false,
-          "availability": "excerpt",
-          "excerpt": true,
+          "availability": "full",
+          "excerpt": false,
           "japaneseAvailability": "preparing",
           "originalJapanesePending": [
             {
@@ -5711,10 +5852,19 @@
               "textId": "sa785-original",
               "baseDataset": "sutra-reader/data/texts/sa785-original.json",
               "baseParagraphIds": [
-                "sa785-eightfold-path-q01-p001"
+                "sa785-t-p001",
+                "sa785-t-p002",
+                "sa785-t-p003",
+                "sa785-t-p004",
+                "sa785-t-p005",
+                "sa785-t-p006",
+                "sa785-t-p007",
+                "sa785-t-p008",
+                "sa785-t-p009",
+                "sa785-t-p010"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -5801,7 +5951,7 @@
                 "ja": "SA 1039"
               },
               "number": "SA 1039",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -5892,10 +6042,19 @@
               "textId": "sa1039-original",
               "baseDataset": "sutra-reader/data/texts/sa1039-original.json",
               "baseParagraphIds": [
-                "sa1039-eightfold-path-q01-p001"
+                "sa1039-t-p001",
+                "sa1039-t-p002",
+                "sa1039-t-p003",
+                "sa1039-t-p004",
+                "sa1039-t-p005",
+                "sa1039-t-p006",
+                "sa1039-t-p007",
+                "sa1039-t-p008",
+                "sa1039-t-p009",
+                "sa1039-t-p010"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -5981,7 +6140,7 @@
                 "ja": "SA 241"
               },
               "number": "SA 241",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -6072,10 +6231,21 @@
               "textId": "sa241-original",
               "baseDataset": "sutra-reader/data/texts/sa241-original.json",
               "baseParagraphIds": [
-                "sa241-eightfold-path-q01-p001"
+                "sa241-t-p001",
+                "sa241-t-p002",
+                "sa241-t-p003",
+                "sa241-t-p004",
+                "sa241-t-p005",
+                "sa241-t-p006",
+                "sa241-t-p007",
+                "sa241-t-p008",
+                "sa241-t-p009",
+                "sa241-t-p010",
+                "sa241-t-p011",
+                "sa241-t-p012"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -6171,7 +6341,7 @@
                 "ja": "SA 748"
               },
               "number": "SA 748",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -6203,8 +6373,8 @@
             }
           ],
           "extension": false,
-          "availability": "excerpt",
-          "excerpt": true,
+          "availability": "full",
+          "excerpt": false,
           "japaneseAvailability": "preparing",
           "originalJapanesePending": [
             {
@@ -6212,10 +6382,14 @@
               "textId": "sa748-original",
               "baseDataset": "sutra-reader/data/texts/sa748-original.json",
               "baseParagraphIds": [
-                "sa748-eightfold-path-q01-p001"
+                "sa748-t-p001",
+                "sa748-t-p002",
+                "sa748-t-p003",
+                "sa748-t-p004",
+                "sa748-t-p005"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -6302,7 +6476,7 @@
                 "ja": "SA 749"
               },
               "number": "SA 749",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -6393,10 +6567,13 @@
               "textId": "sa749-original",
               "baseDataset": "sutra-reader/data/texts/sa749-original.json",
               "baseParagraphIds": [
-                "sa749-eightfold-path-q01-p001"
+                "sa749-t-p001",
+                "sa749-t-p002",
+                "sa749-t-p003",
+                "sa749-t-p004"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -6483,7 +6660,7 @@
                 "ja": "SA 771"
               },
               "number": "SA 771",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -6574,10 +6751,16 @@
               "textId": "sa771-original",
               "baseDataset": "sutra-reader/data/texts/sa771-original.json",
               "baseParagraphIds": [
-                "sa771-eightfold-path-q01-p001"
+                "sa771-t-p001",
+                "sa771-t-p002",
+                "sa771-t-p003",
+                "sa771-t-p004",
+                "sa771-t-p005",
+                "sa771-t-p006",
+                "sa771-t-p007"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -6662,7 +6845,7 @@
                 "ja": "SA 777"
               },
               "number": "SA 777",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -6694,8 +6877,8 @@
             }
           ],
           "extension": false,
-          "availability": "excerpt",
-          "excerpt": true,
+          "availability": "full",
+          "excerpt": false,
           "japaneseAvailability": "preparing",
           "originalJapanesePending": [
             {
@@ -6703,10 +6886,14 @@
               "textId": "sa777-original",
               "baseDataset": "sutra-reader/data/texts/sa777-original.json",
               "baseParagraphIds": [
-                "sa777-eightfold-path-q01-p001"
+                "sa777-t-p001",
+                "sa777-t-p002",
+                "sa777-t-p003",
+                "sa777-t-p004",
+                "sa777-t-p005"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -6792,7 +6979,7 @@
                 "ja": "MA 16"
               },
               "number": "MA 16",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -6883,11 +7070,23 @@
               "textId": "ma16-original",
               "baseDataset": "sutra-reader/data/texts/ma16-original.json",
               "baseParagraphIds": [
-                "ma16-four-fruits-ten-fetters-q01-p001",
-                "ma16-eightfold-path-q01-p001"
+                "ma16-t-p001",
+                "ma16-t-p002",
+                "ma16-t-p003",
+                "ma16-t-p004",
+                "ma16-t-p005",
+                "ma16-t-p006",
+                "ma16-t-p007",
+                "ma16-t-p008",
+                "ma16-t-p009",
+                "ma16-t-p010",
+                "ma16-t-p011",
+                "ma16-t-p012",
+                "ma16-t-p013",
+                "ma16-t-p014"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -6985,7 +7184,7 @@
                 "ja": "MA 42"
               },
               "number": "MA 42",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -7076,10 +7275,36 @@
               "textId": "ma42-original",
               "baseDataset": "sutra-reader/data/texts/ma42-original.json",
               "baseParagraphIds": [
-                "ma42-eightfold-path-q01-p001"
+                "ma42-t-p001",
+                "ma42-t-p002",
+                "ma42-t-p003",
+                "ma42-t-p004",
+                "ma42-t-p005",
+                "ma42-t-p006",
+                "ma42-t-p007",
+                "ma42-t-p008",
+                "ma42-t-p009",
+                "ma42-t-p010",
+                "ma42-t-p011",
+                "ma42-t-p012",
+                "ma42-t-p013",
+                "ma42-t-p014",
+                "ma42-t-p015",
+                "ma42-t-p016",
+                "ma42-t-p017",
+                "ma42-t-p018",
+                "ma42-t-p019",
+                "ma42-t-p020",
+                "ma42-t-p021",
+                "ma42-t-p022",
+                "ma42-t-p023",
+                "ma42-t-p024",
+                "ma42-t-p025",
+                "ma42-t-p026",
+                "ma42-t-p027"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -7167,7 +7392,7 @@
                 "ja": "MA 189"
               },
               "number": "MA 189",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -7258,10 +7483,27 @@
               "textId": "ma189-original",
               "baseDataset": "sutra-reader/data/texts/ma189-original.json",
               "baseParagraphIds": [
-                "ma189-eightfold-path-q01-p001"
+                "ma189-t-p001",
+                "ma189-t-p002",
+                "ma189-t-p003",
+                "ma189-t-p004",
+                "ma189-t-p005",
+                "ma189-t-p006",
+                "ma189-t-p007",
+                "ma189-t-p008",
+                "ma189-t-p009",
+                "ma189-t-p010",
+                "ma189-t-p011",
+                "ma189-t-p012",
+                "ma189-t-p013",
+                "ma189-t-p014",
+                "ma189-t-p015",
+                "ma189-t-p016",
+                "ma189-t-p017",
+                "ma189-t-p018"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -7347,7 +7589,7 @@
                 "ja": "MA 200"
               },
               "number": "MA 200",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -7438,10 +7680,73 @@
               "textId": "ma200-original",
               "baseDataset": "sutra-reader/data/texts/ma200-original.json",
               "baseParagraphIds": [
-                "ma200-eightfold-path-q01-p001"
+                "ma200-t-p001",
+                "ma200-t-p002",
+                "ma200-t-p003",
+                "ma200-t-p004",
+                "ma200-t-p005",
+                "ma200-t-p006",
+                "ma200-t-p007",
+                "ma200-t-p008",
+                "ma200-t-p009",
+                "ma200-t-p010",
+                "ma200-t-p011",
+                "ma200-t-p012",
+                "ma200-t-p013",
+                "ma200-t-p014",
+                "ma200-t-p015",
+                "ma200-t-p016",
+                "ma200-t-p017",
+                "ma200-t-p018",
+                "ma200-t-p019",
+                "ma200-t-p020",
+                "ma200-t-p021",
+                "ma200-t-p022",
+                "ma200-t-p023",
+                "ma200-t-p024",
+                "ma200-t-p025",
+                "ma200-t-p026",
+                "ma200-t-p027",
+                "ma200-t-p028",
+                "ma200-t-p029",
+                "ma200-t-p030",
+                "ma200-t-p031",
+                "ma200-t-p032",
+                "ma200-t-p033",
+                "ma200-t-p034",
+                "ma200-t-p035",
+                "ma200-t-p036",
+                "ma200-t-p037",
+                "ma200-t-p038",
+                "ma200-t-p039",
+                "ma200-t-p040",
+                "ma200-t-p041",
+                "ma200-t-p042",
+                "ma200-t-p043",
+                "ma200-t-p044",
+                "ma200-t-p045",
+                "ma200-t-p046",
+                "ma200-t-p047",
+                "ma200-t-p048",
+                "ma200-t-p049",
+                "ma200-t-p050",
+                "ma200-t-p051",
+                "ma200-t-p052",
+                "ma200-t-p053",
+                "ma200-t-p054",
+                "ma200-t-p055",
+                "ma200-t-p056",
+                "ma200-t-p057",
+                "ma200-t-p058",
+                "ma200-t-p059",
+                "ma200-t-p060",
+                "ma200-t-p061",
+                "ma200-t-p062",
+                "ma200-t-p063",
+                "ma200-t-p064"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -7544,7 +7849,7 @@
                 "ja": "EA 28.7"
               },
               "number": "EA 28.7",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -7635,14 +7940,20 @@
               "textId": "ea28.7-original",
               "baseDataset": "sutra-reader/data/texts/ea28.7-original.json",
               "baseParagraphIds": [
-                "ea28.7-four-fruits-ten-fetters-q01-p001",
-                "ea28.7-four-fruits-ten-fetters-q01-p002",
-                "ea28.7-four-fruits-ten-fetters-q01-p003",
-                "ea28.7-four-fruits-ten-fetters-q01-p004",
-                "ea28.7-four-fruits-ten-fetters-q01-p005"
+                "ea28.7-t-p001",
+                "ea28.7-t-p002",
+                "ea28.7-t-p003",
+                "ea28.7-t-p004",
+                "ea28.7-t-p005",
+                "ea28.7-t-p006",
+                "ea28.7-t-p007",
+                "ea28.7-t-p008",
+                "ea28.7-t-p009",
+                "ea28.7-t-p010",
+                "ea28.7-t-p011"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -7728,7 +8039,7 @@
                 "ja": "SA 490"
               },
               "number": "SA 490",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -7819,10 +8130,169 @@
               "textId": "sa490-original",
               "baseDataset": "sutra-reader/data/texts/sa490-original.json",
               "baseParagraphIds": [
-                "sa490-four-fruits-ten-fetters-q01-p001"
+                "sa490-t-p001",
+                "sa490-t-p002",
+                "sa490-t-p003",
+                "sa490-t-p004",
+                "sa490-t-p005",
+                "sa490-t-p006",
+                "sa490-t-p007",
+                "sa490-t-p008",
+                "sa490-t-p009",
+                "sa490-t-p010",
+                "sa490-t-p011",
+                "sa490-t-p012",
+                "sa490-t-p013",
+                "sa490-t-p014",
+                "sa490-t-p015",
+                "sa490-t-p016",
+                "sa490-t-p017",
+                "sa490-t-p018",
+                "sa490-t-p019",
+                "sa490-t-p020",
+                "sa490-t-p021",
+                "sa490-t-p022",
+                "sa490-t-p023",
+                "sa490-t-p024",
+                "sa490-t-p025",
+                "sa490-t-p026",
+                "sa490-t-p027",
+                "sa490-t-p028",
+                "sa490-t-p029",
+                "sa490-t-p030",
+                "sa490-t-p031",
+                "sa490-t-p032",
+                "sa490-t-p033",
+                "sa490-t-p034",
+                "sa490-t-p035",
+                "sa490-t-p036",
+                "sa490-t-p037",
+                "sa490-t-p038",
+                "sa490-t-p039",
+                "sa490-t-p040",
+                "sa490-t-p041",
+                "sa490-t-p042",
+                "sa490-t-p043",
+                "sa490-t-p044",
+                "sa490-t-p045",
+                "sa490-t-p046",
+                "sa490-t-p047",
+                "sa490-t-p048",
+                "sa490-t-p049",
+                "sa490-t-p050",
+                "sa490-t-p051",
+                "sa490-t-p052",
+                "sa490-t-p053",
+                "sa490-t-p054",
+                "sa490-t-p055",
+                "sa490-t-p056",
+                "sa490-t-p057",
+                "sa490-t-p058",
+                "sa490-t-p059",
+                "sa490-t-p060",
+                "sa490-t-p061",
+                "sa490-t-p062",
+                "sa490-t-p063",
+                "sa490-t-p064",
+                "sa490-t-p065",
+                "sa490-t-p066",
+                "sa490-t-p067",
+                "sa490-t-p068",
+                "sa490-t-p069",
+                "sa490-t-p070",
+                "sa490-t-p071",
+                "sa490-t-p072",
+                "sa490-t-p073",
+                "sa490-t-p074",
+                "sa490-t-p075",
+                "sa490-t-p076",
+                "sa490-t-p077",
+                "sa490-t-p078",
+                "sa490-t-p079",
+                "sa490-t-p080",
+                "sa490-t-p081",
+                "sa490-t-p082",
+                "sa490-t-p083",
+                "sa490-t-p084",
+                "sa490-t-p085",
+                "sa490-t-p086",
+                "sa490-t-p087",
+                "sa490-t-p088",
+                "sa490-t-p089",
+                "sa490-t-p090",
+                "sa490-t-p091",
+                "sa490-t-p092",
+                "sa490-t-p093",
+                "sa490-t-p094",
+                "sa490-t-p095",
+                "sa490-t-p096",
+                "sa490-t-p097",
+                "sa490-t-p098",
+                "sa490-t-p099",
+                "sa490-t-p100",
+                "sa490-t-p101",
+                "sa490-t-p102",
+                "sa490-t-p103",
+                "sa490-t-p104",
+                "sa490-t-p105",
+                "sa490-t-p106",
+                "sa490-t-p107",
+                "sa490-t-p108",
+                "sa490-t-p109",
+                "sa490-t-p110",
+                "sa490-t-p111",
+                "sa490-t-p112",
+                "sa490-t-p113",
+                "sa490-t-p114",
+                "sa490-t-p115",
+                "sa490-t-p116",
+                "sa490-t-p117",
+                "sa490-t-p118",
+                "sa490-t-p119",
+                "sa490-t-p120",
+                "sa490-t-p121",
+                "sa490-t-p122",
+                "sa490-t-p123",
+                "sa490-t-p124",
+                "sa490-t-p125",
+                "sa490-t-p126",
+                "sa490-t-p127",
+                "sa490-t-p128",
+                "sa490-t-p129",
+                "sa490-t-p130",
+                "sa490-t-p131",
+                "sa490-t-p132",
+                "sa490-t-p133",
+                "sa490-t-p134",
+                "sa490-t-p135",
+                "sa490-t-p136",
+                "sa490-t-p137",
+                "sa490-t-p138",
+                "sa490-t-p139",
+                "sa490-t-p140",
+                "sa490-t-p141",
+                "sa490-t-p142",
+                "sa490-t-p143",
+                "sa490-t-p144",
+                "sa490-t-p145",
+                "sa490-t-p146",
+                "sa490-t-p147",
+                "sa490-t-p148",
+                "sa490-t-p149",
+                "sa490-t-p150",
+                "sa490-t-p151",
+                "sa490-t-p152",
+                "sa490-t-p153",
+                "sa490-t-p154",
+                "sa490-t-p155",
+                "sa490-t-p156",
+                "sa490-t-p157",
+                "sa490-t-p158",
+                "sa490-t-p159",
+                "sa490-t-p160"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -7908,7 +8378,7 @@
                 "ja": "DA 9"
               },
               "number": "DA 9",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -7999,11 +8469,41 @@
               "textId": "da9-original",
               "baseDataset": "sutra-reader/data/texts/da9-original.json",
               "baseParagraphIds": [
-                "da9-four-fruits-ten-fetters-q01-p001",
-                "da9-four-fruits-ten-fetters-q01-p002"
+                "da9-t-p001",
+                "da9-t-p002",
+                "da9-t-p003",
+                "da9-t-p004",
+                "da9-t-p005",
+                "da9-t-p006",
+                "da9-t-p007",
+                "da9-t-p008",
+                "da9-t-p009",
+                "da9-t-p010",
+                "da9-t-p011",
+                "da9-t-p012",
+                "da9-t-p013",
+                "da9-t-p014",
+                "da9-t-p015",
+                "da9-t-p016",
+                "da9-t-p017",
+                "da9-t-p018",
+                "da9-t-p019",
+                "da9-t-p020",
+                "da9-t-p021",
+                "da9-t-p022",
+                "da9-t-p023",
+                "da9-t-p024",
+                "da9-t-p025",
+                "da9-t-p026",
+                "da9-t-p027",
+                "da9-t-p028",
+                "da9-t-p029",
+                "da9-t-p030",
+                "da9-t-p031",
+                "da9-t-p032"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -8090,7 +8590,7 @@
                 "ja": "DA 5"
               },
               "number": "DA 5",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -8181,11 +8681,40 @@
               "textId": "da5-original",
               "baseDataset": "sutra-reader/data/texts/da5-original.json",
               "baseParagraphIds": [
-                "da5-four-fruits-ten-fetters-q01-p001",
-                "da5-four-fruits-ten-fetters-q01-p002"
+                "da5-t-p001",
+                "da5-t-p002",
+                "da5-t-p003",
+                "da5-t-p004",
+                "da5-t-p005",
+                "da5-t-p006",
+                "da5-t-p007",
+                "da5-t-p008",
+                "da5-t-p009",
+                "da5-t-p010",
+                "da5-t-p011",
+                "da5-t-p012",
+                "da5-t-p013",
+                "da5-t-p014",
+                "da5-t-p015",
+                "da5-t-p016",
+                "da5-t-p017",
+                "da5-t-p018",
+                "da5-t-p019",
+                "da5-t-p020",
+                "da5-t-p021",
+                "da5-t-p022",
+                "da5-t-p023",
+                "da5-t-p024",
+                "da5-t-p025",
+                "da5-t-p026",
+                "da5-t-p027",
+                "da5-t-p028",
+                "da5-t-p029",
+                "da5-t-p030",
+                "da5-t-p031"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -8272,7 +8801,7 @@
                 "ja": "SA 266"
               },
               "number": "SA 266",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -8363,10 +8892,14 @@
               "textId": "sa266-original",
               "baseDataset": "sutra-reader/data/texts/sa266-original.json",
               "baseParagraphIds": [
-                "sa266-four-fruits-ten-fetters-q01-p001"
+                "sa266-t-p001",
+                "sa266-t-p002",
+                "sa266-t-p003",
+                "sa266-t-p004",
+                "sa266-t-p005"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -8563,7 +9096,7 @@
                 "ja": "SA 71"
               },
               "number": "SA 71",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -8654,10 +9187,23 @@
               "textId": "sa71-original",
               "baseDataset": "sutra-reader/data/texts/sa71-original.json",
               "baseParagraphIds": [
-                "sa71-four-fruits-ten-fetters-q01-p001"
+                "sa71-t-p001",
+                "sa71-t-p002",
+                "sa71-t-p003",
+                "sa71-t-p004",
+                "sa71-t-p005",
+                "sa71-t-p006",
+                "sa71-t-p007",
+                "sa71-t-p008",
+                "sa71-t-p009",
+                "sa71-t-p010",
+                "sa71-t-p011",
+                "sa71-t-p012",
+                "sa71-t-p013",
+                "sa71-t-p014"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -8745,7 +9291,7 @@
                 "ja": "SA 297"
               },
               "number": "SA 297",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -8836,11 +9382,16 @@
               "textId": "sa297-original",
               "baseDataset": "sutra-reader/data/texts/sa297-original.json",
               "baseParagraphIds": [
-                "sa297-four-fruits-ten-fetters-q01-p001",
-                "sa297-four-fruits-ten-fetters-q01-p002"
+                "sa297-t-p001",
+                "sa297-t-p002",
+                "sa297-t-p003",
+                "sa297-t-p004",
+                "sa297-t-p005",
+                "sa297-t-p006",
+                "sa297-t-p007"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -8928,7 +9479,7 @@
                 "ja": "MA 16"
               },
               "number": "MA 16",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -9019,11 +9570,23 @@
               "textId": "ma16-original",
               "baseDataset": "sutra-reader/data/texts/ma16-original.json",
               "baseParagraphIds": [
-                "ma16-four-fruits-ten-fetters-q01-p001",
-                "ma16-eightfold-path-q01-p001"
+                "ma16-t-p001",
+                "ma16-t-p002",
+                "ma16-t-p003",
+                "ma16-t-p004",
+                "ma16-t-p005",
+                "ma16-t-p006",
+                "ma16-t-p007",
+                "ma16-t-p008",
+                "ma16-t-p009",
+                "ma16-t-p010",
+                "ma16-t-p011",
+                "ma16-t-p012",
+                "ma16-t-p013",
+                "ma16-t-p014"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -9268,7 +9831,7 @@
                 "ja": "SA 61"
               },
               "number": "SA 61",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -9300,8 +9863,8 @@
             }
           ],
           "extension": false,
-          "availability": "excerpt",
-          "excerpt": true,
+          "availability": "full",
+          "excerpt": false,
           "japaneseAvailability": "preparing",
           "originalJapanesePending": [
             {
@@ -9309,11 +9872,22 @@
               "textId": "sa61-original",
               "baseDataset": "sutra-reader/data/texts/sa61-original.json",
               "baseParagraphIds": [
-                "sa61-four-purities-six-recollections-q01-p001",
-                "sa61-four-purities-six-recollections-q01-p002"
+                "sa61-t-p001",
+                "sa61-t-p002",
+                "sa61-t-p003",
+                "sa61-t-p004",
+                "sa61-t-p005",
+                "sa61-t-p006",
+                "sa61-t-p007",
+                "sa61-t-p008",
+                "sa61-t-p009",
+                "sa61-t-p010",
+                "sa61-t-p011",
+                "sa61-t-p012",
+                "sa61-t-p013"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -9409,7 +9983,7 @@
                 "ja": "SA 843"
               },
               "number": "SA 843",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -9500,10 +10074,19 @@
               "textId": "sa843-original",
               "baseDataset": "sutra-reader/data/texts/sa843-original.json",
               "baseParagraphIds": [
-                "sa843-four-purities-six-recollections-q01-p001"
+                "sa843-t-p001",
+                "sa843-t-p002",
+                "sa843-t-p003",
+                "sa843-t-p004",
+                "sa843-t-p005",
+                "sa843-t-p006",
+                "sa843-t-p007",
+                "sa843-t-p008",
+                "sa843-t-p009",
+                "sa843-t-p010"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -9602,7 +10185,7 @@
                 "ja": "SA 554"
               },
               "number": "SA 554",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -9634,8 +10217,8 @@
             }
           ],
           "extension": false,
-          "availability": "excerpt",
-          "excerpt": true,
+          "availability": "full",
+          "excerpt": false,
           "japaneseAvailability": "preparing",
           "originalJapanesePending": [
             {
@@ -9643,13 +10226,23 @@
               "textId": "sa554-original",
               "baseDataset": "sutra-reader/data/texts/sa554-original.json",
               "baseParagraphIds": [
-                "sa554-four-purities-six-recollections-q01-p001",
-                "sa554-four-purities-six-recollections-q01-p002",
-                "sa554-four-purities-six-recollections-q01-p003",
-                "sa554-four-purities-six-recollections-q01-p004"
+                "sa554-t-p001",
+                "sa554-t-p002",
+                "sa554-t-p003",
+                "sa554-t-p004",
+                "sa554-t-p005",
+                "sa554-t-p006",
+                "sa554-t-p007",
+                "sa554-t-p008",
+                "sa554-t-p009",
+                "sa554-t-p010",
+                "sa554-t-p011",
+                "sa554-t-p012",
+                "sa554-t-p013",
+                "sa554-t-p014"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -9791,7 +10384,7 @@
                 "ja": "MA 98"
               },
               "number": "MA 98",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -9814,7 +10407,7 @@
                 "ja": "EA 12.1"
               },
               "number": "EA 12.1",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -9920,20 +10513,35 @@
               "textId": "ma98-original",
               "baseDataset": "sutra-reader/data/texts/ma98-original.json",
               "baseParagraphIds": [
-                "ma98-mindfulness-q01-p001",
-                "ma98-mindfulness-q02-p001",
-                "ma98-mindfulness-q03-p001",
-                "ma98-mindfulness-q04-p001",
-                "ma98-mindfulness-q05-p001",
-                "ma98-mindfulness-q06-p001",
-                "ma98-mindfulness-q07-p001",
-                "ma98-mindfulness-q08-p001",
-                "ma98-mindfulness-q09-p001",
-                "ma98-mindfulness-q10-p001",
-                "ma98-mindfulness-q11-p001"
+                "ma98-t-p001",
+                "ma98-t-p002",
+                "ma98-t-p003",
+                "ma98-t-p004",
+                "ma98-t-p005",
+                "ma98-t-p006",
+                "ma98-t-p007",
+                "ma98-t-p008",
+                "ma98-t-p009",
+                "ma98-t-p010",
+                "ma98-t-p011",
+                "ma98-t-p012",
+                "ma98-t-p013",
+                "ma98-t-p014",
+                "ma98-t-p015",
+                "ma98-t-p016",
+                "ma98-t-p017",
+                "ma98-t-p018",
+                "ma98-t-p019",
+                "ma98-t-p020",
+                "ma98-t-p021",
+                "ma98-t-p022",
+                "ma98-t-p023",
+                "ma98-t-p024",
+                "ma98-t-p025",
+                "ma98-t-p026"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -9977,11 +10585,32 @@
               "textId": "ea12.1-original",
               "baseDataset": "sutra-reader/data/texts/ea12.1-original.json",
               "baseParagraphIds": [
-                "ea12.1-mindfulness-q01-p001",
-                "ea12.1-mindfulness-q01-p002"
+                "ea12.1-t-p001",
+                "ea12.1-t-p002",
+                "ea12.1-t-p003",
+                "ea12.1-t-p004",
+                "ea12.1-t-p005",
+                "ea12.1-t-p006",
+                "ea12.1-t-p007",
+                "ea12.1-t-p008",
+                "ea12.1-t-p009",
+                "ea12.1-t-p010",
+                "ea12.1-t-p011",
+                "ea12.1-t-p012",
+                "ea12.1-t-p013",
+                "ea12.1-t-p014",
+                "ea12.1-t-p015",
+                "ea12.1-t-p016",
+                "ea12.1-t-p017",
+                "ea12.1-t-p018",
+                "ea12.1-t-p019",
+                "ea12.1-t-p020",
+                "ea12.1-t-p021",
+                "ea12.1-t-p022",
+                "ea12.1-t-p023"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -10079,7 +10708,7 @@
                 "ja": "SA 621"
               },
               "number": "SA 621",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -10170,10 +10799,14 @@
               "textId": "sa621-original",
               "baseDataset": "sutra-reader/data/texts/sa621-original.json",
               "baseParagraphIds": [
-                "sa621-mindfulness-q01-p001"
+                "sa621-t-p001",
+                "sa621-t-p002",
+                "sa621-t-p003",
+                "sa621-t-p004",
+                "sa621-t-p005"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -10585,7 +11218,7 @@
                 "ja": "SA 262"
               },
               "number": "SA 262",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -10676,10 +11309,25 @@
               "textId": "sa262-original",
               "baseDataset": "sutra-reader/data/texts/sa262-original.json",
               "baseParagraphIds": [
-                "sa262-mindfulness-q01-p001"
+                "sa262-t-p001",
+                "sa262-t-p002",
+                "sa262-t-p003",
+                "sa262-t-p004",
+                "sa262-t-p005",
+                "sa262-t-p006",
+                "sa262-t-p007",
+                "sa262-t-p008",
+                "sa262-t-p009",
+                "sa262-t-p010",
+                "sa262-t-p011",
+                "sa262-t-p012",
+                "sa262-t-p013",
+                "sa262-t-p014",
+                "sa262-t-p015",
+                "sa262-t-p016"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -10775,7 +11423,7 @@
                 "ja": "MA 102"
               },
               "number": "MA 102",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -10866,11 +11514,22 @@
               "textId": "ma102-original",
               "baseDataset": "sutra-reader/data/texts/ma102-original.json",
               "baseParagraphIds": [
-                "ma102-mindfulness-q01-p001",
-                "ma102-mindfulness-q01-p002"
+                "ma102-t-p001",
+                "ma102-t-p002",
+                "ma102-t-p003",
+                "ma102-t-p004",
+                "ma102-t-p005",
+                "ma102-t-p006",
+                "ma102-t-p007",
+                "ma102-t-p008",
+                "ma102-t-p009",
+                "ma102-t-p010",
+                "ma102-t-p011",
+                "ma102-t-p012",
+                "ma102-t-p013"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -11072,7 +11731,7 @@
                 "ja": "SA 877"
               },
               "number": "SA 877",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -11178,10 +11837,13 @@
               "textId": "sa877-original",
               "baseDataset": "sutra-reader/data/texts/sa877-original.json",
               "baseParagraphIds": [
-                "sa877-right-effort-q01-p001"
+                "sa877-t-p001",
+                "sa877-t-p002",
+                "sa877-t-p003",
+                "sa877-t-p004"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -11275,7 +11937,7 @@
                 "ja": "SA 879"
               },
               "number": "SA 879",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -11366,11 +12028,16 @@
               "textId": "sa879-original",
               "baseDataset": "sutra-reader/data/texts/sa879-original.json",
               "baseParagraphIds": [
-                "sa879-right-effort-q01-p001",
-                "sa879-right-effort-q01-p002"
+                "sa879-t-p001",
+                "sa879-t-p002",
+                "sa879-t-p003",
+                "sa879-t-p004",
+                "sa879-t-p005",
+                "sa879-t-p006",
+                "sa879-t-p007"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -11583,7 +12250,7 @@
                 "ja": "MA 95"
               },
               "number": "MA 95",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -11674,11 +12341,17 @@
               "textId": "ma95-original",
               "baseDataset": "sutra-reader/data/texts/ma95-original.json",
               "baseParagraphIds": [
-                "ma95-right-effort-q01-p001",
-                "ma95-right-effort-q01-p002"
+                "ma95-t-p001",
+                "ma95-t-p002",
+                "ma95-t-p003",
+                "ma95-t-p004",
+                "ma95-t-p005",
+                "ma95-t-p006",
+                "ma95-t-p007",
+                "ma95-t-p008"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -11774,7 +12447,7 @@
                 "ja": "SA 254"
               },
               "number": "SA 254",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -11865,10 +12538,41 @@
               "textId": "sa254-original",
               "baseDataset": "sutra-reader/data/texts/sa254-original.json",
               "baseParagraphIds": [
-                "sa254-right-effort-q01-p001"
+                "sa254-t-p001",
+                "sa254-t-p002",
+                "sa254-t-p003",
+                "sa254-t-p004",
+                "sa254-t-p005",
+                "sa254-t-p006",
+                "sa254-t-p007",
+                "sa254-t-p008",
+                "sa254-t-p009",
+                "sa254-t-p010",
+                "sa254-t-p011",
+                "sa254-t-p012",
+                "sa254-t-p013",
+                "sa254-t-p014",
+                "sa254-t-p015",
+                "sa254-t-p016",
+                "sa254-t-p017",
+                "sa254-t-p018",
+                "sa254-t-p019",
+                "sa254-t-p020",
+                "sa254-t-p021",
+                "sa254-t-p022",
+                "sa254-t-p023",
+                "sa254-t-p024",
+                "sa254-t-p025",
+                "sa254-t-p026",
+                "sa254-t-p027",
+                "sa254-t-p028",
+                "sa254-t-p029",
+                "sa254-t-p030",
+                "sa254-t-p031",
+                "sa254-t-p032"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -12006,7 +12710,7 @@
                 "ja": "SA 803"
               },
               "number": "SA 803",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -12112,11 +12816,13 @@
               "textId": "sa803-original",
               "baseDataset": "sutra-reader/data/texts/sa803-original.json",
               "baseParagraphIds": [
-                "sa803-anapana-q01-p001",
-                "sa803-anapana-q01-p002"
+                "sa803-t-p001",
+                "sa803-t-p002",
+                "sa803-t-p003",
+                "sa803-t-p004"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -12212,7 +12918,7 @@
                 "ja": "SA 801"
               },
               "number": "SA 801",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -12303,10 +13009,13 @@
               "textId": "sa801-original",
               "baseDataset": "sutra-reader/data/texts/sa801-original.json",
               "baseParagraphIds": [
-                "sa801-anapana-q01-p001"
+                "sa801-t-p001",
+                "sa801-t-p002",
+                "sa801-t-p003",
+                "sa801-t-p004"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -12401,7 +13110,7 @@
                 "ja": "SA 802"
               },
               "number": "SA 802",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -12433,8 +13142,8 @@
             }
           ],
           "extension": false,
-          "availability": "excerpt",
-          "excerpt": true,
+          "availability": "full",
+          "excerpt": false,
           "japaneseAvailability": "preparing",
           "originalJapanesePending": [
             {
@@ -12442,10 +13151,13 @@
               "textId": "sa802-original",
               "baseDataset": "sutra-reader/data/texts/sa802-original.json",
               "baseParagraphIds": [
-                "sa802-anapana-q01-p001"
+                "sa802-t-p001",
+                "sa802-t-p002",
+                "sa802-t-p003",
+                "sa802-t-p004"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -12539,7 +13251,7 @@
                 "ja": "SA 464"
               },
               "number": "SA 464",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -12571,8 +13283,8 @@
             }
           ],
           "extension": false,
-          "availability": "excerpt",
-          "excerpt": true,
+          "availability": "full",
+          "excerpt": false,
           "japaneseAvailability": "preparing",
           "originalJapanesePending": [
             {
@@ -12580,10 +13292,28 @@
               "textId": "sa464-original",
               "baseDataset": "sutra-reader/data/texts/sa464-original.json",
               "baseParagraphIds": [
-                "sa464-anapana-q01-p001"
+                "sa464-t-p001",
+                "sa464-t-p002",
+                "sa464-t-p003",
+                "sa464-t-p004",
+                "sa464-t-p005",
+                "sa464-t-p006",
+                "sa464-t-p007",
+                "sa464-t-p008",
+                "sa464-t-p009",
+                "sa464-t-p010",
+                "sa464-t-p011",
+                "sa464-t-p012",
+                "sa464-t-p013",
+                "sa464-t-p014",
+                "sa464-t-p015",
+                "sa464-t-p016",
+                "sa464-t-p017",
+                "sa464-t-p018",
+                "sa464-t-p019"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -12677,7 +13407,7 @@
                 "ja": "SA 560"
               },
               "number": "SA 560",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -12768,13 +13498,16 @@
               "textId": "sa560-original",
               "baseDataset": "sutra-reader/data/texts/sa560-original.json",
               "baseParagraphIds": [
-                "sa560-anapana-q01-p001",
-                "sa560-anapana-q01-p002",
-                "sa560-anapana-q01-p003",
-                "sa560-anapana-q01-p004"
+                "sa560-t-p001",
+                "sa560-t-p002",
+                "sa560-t-p003",
+                "sa560-t-p004",
+                "sa560-t-p005",
+                "sa560-t-p006",
+                "sa560-t-p007"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -12941,10 +13674,10 @@
           "title": {
             "zh-Hant": "《安般守意經》金剛寺版",
             "zh-Hans": "《安般守意经》金刚寺版",
-            "en": "AN ban",
-            "ja": "AN ban"
+            "en": "anban",
+            "ja": "anban"
           },
-          "number": "AN ban",
+          "number": "anban",
           "cardIds": [
             "anban"
           ],
@@ -12981,10 +13714,10 @@
               "title": {
                 "zh-Hant": "《安般守意經》金剛寺版",
                 "zh-Hans": "《安般守意经》金刚寺版",
-                "en": "AN ban",
-                "ja": "AN ban"
+                "en": "anban",
+                "ja": "anban"
               },
-              "number": "AN ban",
+              "number": "anban",
               "availability": "excerpt",
               "languages": [
                 "zh-Hant",
@@ -13612,7 +14345,7 @@
                 "ja": "SA 561"
               },
               "number": "SA 561",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -13703,11 +14436,29 @@
               "textId": "sa561-original",
               "baseDataset": "sutra-reader/data/texts/sa561-original.json",
               "baseParagraphIds": [
-                "sa561-iddhipada-q01-p001",
-                "sa561-iddhipada-q01-p002"
+                "sa561-t-p001",
+                "sa561-t-p002",
+                "sa561-t-p003",
+                "sa561-t-p004",
+                "sa561-t-p005",
+                "sa561-t-p006",
+                "sa561-t-p007",
+                "sa561-t-p008",
+                "sa561-t-p009",
+                "sa561-t-p010",
+                "sa561-t-p011",
+                "sa561-t-p012",
+                "sa561-t-p013",
+                "sa561-t-p014",
+                "sa561-t-p015",
+                "sa561-t-p016",
+                "sa561-t-p017",
+                "sa561-t-p018",
+                "sa561-t-p019",
+                "sa561-t-p020"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -13918,7 +14669,7 @@
                 "ja": "SA 483"
               },
               "number": "SA 483",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -14009,11 +14760,17 @@
               "textId": "sa483-original",
               "baseDataset": "sutra-reader/data/texts/sa483-original.json",
               "baseParagraphIds": [
-                "sa483-four-jhanas-q01-p001",
-                "sa483-four-jhanas-q02-p001"
+                "sa483-t-p001",
+                "sa483-t-p002",
+                "sa483-t-p003",
+                "sa483-t-p004",
+                "sa483-t-p005",
+                "sa483-t-p006",
+                "sa483-t-p007",
+                "sa483-t-p008"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -14241,7 +14998,7 @@
                 "ja": "SA 646"
               },
               "number": "SA 646",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -14332,10 +15089,13 @@
               "textId": "sa646-original",
               "baseDataset": "sutra-reader/data/texts/sa646-original.json",
               "baseParagraphIds": [
-                "sa646-five-roots-powers-q01-p001"
+                "sa646-t-p001",
+                "sa646-t-p002",
+                "sa646-t-p003",
+                "sa646-t-p004"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -14429,7 +15189,7 @@
                 "ja": "SA 647"
               },
               "number": "SA 647",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -14520,14 +15280,18 @@
               "textId": "sa647-original",
               "baseDataset": "sutra-reader/data/texts/sa647-original.json",
               "baseParagraphIds": [
-                "sa647-five-roots-powers-q01-p001",
-                "sa647-five-roots-powers-q02-p001",
-                "sa647-five-roots-powers-q03-p001",
-                "sa647-five-roots-powers-q04-p001",
-                "sa647-five-roots-powers-q05-p001"
+                "sa647-t-p001",
+                "sa647-t-p002",
+                "sa647-t-p003",
+                "sa647-t-p004",
+                "sa647-t-p005",
+                "sa647-t-p006",
+                "sa647-t-p007",
+                "sa647-t-p008",
+                "sa647-t-p009"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -14621,7 +15385,7 @@
                 "ja": "SA 675"
               },
               "number": "SA 675",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -14712,10 +15476,13 @@
               "textId": "sa675-original",
               "baseDataset": "sutra-reader/data/texts/sa675-original.json",
               "baseParagraphIds": [
-                "sa675-five-roots-powers-q01-p001"
+                "sa675-t-p001",
+                "sa675-t-p002",
+                "sa675-t-p003",
+                "sa675-t-p004"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -14809,7 +15576,7 @@
                 "ja": "SA 654"
               },
               "number": "SA 654",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -14900,10 +15667,13 @@
               "textId": "sa654-original",
               "baseDataset": "sutra-reader/data/texts/sa654-original.json",
               "baseParagraphIds": [
-                "sa654-five-roots-powers-q01-p001"
+                "sa654-t-p001",
+                "sa654-t-p002",
+                "sa654-t-p003",
+                "sa654-t-p004"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -15005,7 +15775,7 @@
                 "ja": "SA 713"
               },
               "number": "SA 713",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -15096,17 +15866,24 @@
               "textId": "sa713-original",
               "baseDataset": "sutra-reader/data/texts/sa713-original.json",
               "baseParagraphIds": [
-                "sa713-seven-factors-q01-p001",
-                "sa713-seven-factors-q02-p001",
-                "sa713-seven-factors-q03-p001",
-                "sa713-seven-factors-q04-p001",
-                "sa713-seven-factors-q05-p001",
-                "sa713-seven-factors-q06-p001",
-                "sa713-seven-factors-q07-p001",
-                "sa713-seven-factors-q08-p001"
+                "sa713-t-p001",
+                "sa713-t-p002",
+                "sa713-t-p003",
+                "sa713-t-p004",
+                "sa713-t-p005",
+                "sa713-t-p006",
+                "sa713-t-p007",
+                "sa713-t-p008",
+                "sa713-t-p009",
+                "sa713-t-p010",
+                "sa713-t-p011",
+                "sa713-t-p012",
+                "sa713-t-p013",
+                "sa713-t-p014",
+                "sa713-t-p015"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -15192,7 +15969,7 @@
                 "ja": "SA 714"
               },
               "number": "SA 714",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -15283,12 +16060,20 @@
               "textId": "sa714-original",
               "baseDataset": "sutra-reader/data/texts/sa714-original.json",
               "baseParagraphIds": [
-                "sa714-seven-factors-q01-p001",
-                "sa714-seven-factors-q02-p001",
-                "sa714-seven-factors-q03-p001"
+                "sa714-t-p001",
+                "sa714-t-p002",
+                "sa714-t-p003",
+                "sa714-t-p004",
+                "sa714-t-p005",
+                "sa714-t-p006",
+                "sa714-t-p007",
+                "sa714-t-p008",
+                "sa714-t-p009",
+                "sa714-t-p010",
+                "sa714-t-p011"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -15374,7 +16159,7 @@
                 "ja": "SA 715"
               },
               "number": "SA 715",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -15465,11 +16250,37 @@
               "textId": "sa715-original",
               "baseDataset": "sutra-reader/data/texts/sa715-original.json",
               "baseParagraphIds": [
-                "sa715-seven-factors-q01-p001",
-                "sa715-seven-factors-q02-p001"
+                "sa715-t-p001",
+                "sa715-t-p002",
+                "sa715-t-p003",
+                "sa715-t-p004",
+                "sa715-t-p005",
+                "sa715-t-p006",
+                "sa715-t-p007",
+                "sa715-t-p008",
+                "sa715-t-p009",
+                "sa715-t-p010",
+                "sa715-t-p011",
+                "sa715-t-p012",
+                "sa715-t-p013",
+                "sa715-t-p014",
+                "sa715-t-p015",
+                "sa715-t-p016",
+                "sa715-t-p017",
+                "sa715-t-p018",
+                "sa715-t-p019",
+                "sa715-t-p020",
+                "sa715-t-p021",
+                "sa715-t-p022",
+                "sa715-t-p023",
+                "sa715-t-p024",
+                "sa715-t-p025",
+                "sa715-t-p026",
+                "sa715-t-p027",
+                "sa715-t-p028"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -15555,7 +16366,7 @@
                 "ja": "SA 810"
               },
               "number": "SA 810",
-              "availability": "excerpt",
+              "availability": "full",
               "languages": [
                 "zh-Hant",
                 "zh-Hans"
@@ -15646,10 +16457,21 @@
               "textId": "sa810-original",
               "baseDataset": "sutra-reader/data/texts/sa810-original.json",
               "baseParagraphIds": [
-                "sa810-seven-factors-q01-p001"
+                "sa810-t-p001",
+                "sa810-t-p002",
+                "sa810-t-p003",
+                "sa810-t-p004",
+                "sa810-t-p005",
+                "sa810-t-p006",
+                "sa810-t-p007",
+                "sa810-t-p008",
+                "sa810-t-p009",
+                "sa810-t-p010",
+                "sa810-t-p011",
+                "sa810-t-p012"
               ],
               "statusModernJapanese": "translation-preparing",
-              "originalAvailability": "excerpt",
+              "originalAvailability": "full",
               "sources": [
                 {
                   "label": "漢譯經文",
@@ -15805,1062 +16627,1062 @@
   "texts": {
     "an10.176-bilingual": {
       "path": "/sutra-reader/data/texts/an10.176-bilingual.json",
-      "sha256": "3744a3c7f30f27eae2c0500daaa2e012d20a2aeb2a9762163e02f96c43d4736b",
-      "bytes": 49544
+      "sha256": "e79929830cb755bda1d80426c371671ec6ba8457d8cb4246ce7b4e49cfa36dde",
+      "bytes": 49577
     },
     "an10.176-ja-kansai": {
       "path": "/sutra-reader/data/texts/an10.176-ja-kansai.json",
-      "sha256": "1460a37f25ebf84fb4ff9226395dc408efbcbb8a7180bd9ea985da1f832d2354",
+      "sha256": "38a8955cdd66c81509589c389edd80f5ea090019c2029c22e05d09e0b6e90123",
       "bytes": 62508
     },
     "an10.53-bilingual": {
       "path": "/sutra-reader/data/texts/an10.53-bilingual.json",
-      "sha256": "9db0991f33571cfebf898d88a035d1daccd9a39962aaccff6661563904776a69",
-      "bytes": 23737
+      "sha256": "c1a24250da795b168e0516f5f4a0343dc89d48dcb828211c2c08b2c2b9016b91",
+      "bytes": 23770
     },
     "an10.53-ja-kansai": {
       "path": "/sutra-reader/data/texts/an10.53-ja-kansai.json",
-      "sha256": "5367fbdd27b5c5c5c6c0ec4242085cd674b1a1a602ad1ad5fc33b4d19fa26efe",
+      "sha256": "1e79faacecd59e9fdbd5f1687cdc83f56f680bbd75b53cc4df1fb350b402cb86",
       "bytes": 25840
     },
     "an11.1-bilingual": {
       "path": "/sutra-reader/data/texts/an11.1-bilingual.json",
-      "sha256": "f0d721b9f5f31ac1a903ceb4da824cc19718aed4da98cbf80cdfb8047172c3b1",
-      "bytes": 21591
+      "sha256": "64bd8306075d0071f5e02a32bdb10c08c718591e3f68d68e8a8c20cccd417f29",
+      "bytes": 21624
     },
     "an11.1-ja-kansai": {
       "path": "/sutra-reader/data/texts/an11.1-ja-kansai.json",
-      "sha256": "e3254df48f759b2269e6f9644452274d7db474b8b42005be0d75d2526aa63841",
+      "sha256": "b135a5ddec0bd6ca4d9f97bb8e160b90ebeac65370c0ac543840e3c937e0aaea",
       "bytes": 15418
     },
     "an3.65-bilingual": {
       "path": "/sutra-reader/data/texts/an3.65-bilingual.json",
-      "sha256": "8882117d496114c9b8dcd8af16268f5e36ccc0e445fb3521cd16dbe280c4a951",
-      "bytes": 51462
+      "sha256": "40a9e387cd6f61f05a7e8ec513dfd41986ac68b6727e71069f80a67181e447aa",
+      "bytes": 51495
     },
     "an3.65-ja-kansai": {
       "path": "/sutra-reader/data/texts/an3.65-ja-kansai.json",
-      "sha256": "8f3daa7a564bb4e266e56a0580dbfcd11ee654ef008f96c88e9c56e9de191299",
+      "sha256": "11073c2628f3cb60d19c202f048c8d383e0d46c7180589c99fc08e850aa4f779",
       "bytes": 66340
     },
     "an4.14-bilingual": {
       "path": "/sutra-reader/data/texts/an4.14-bilingual.json",
-      "sha256": "e2108428dcc04c8d97397c3c461fa63f869ff9c671dd96fac7fc8b3779a976b0",
-      "bytes": 19643
+      "sha256": "83dec0a9000d5fae33721782ac315b5e85ad0a03f9fce5295e2b02c6e3c75c72",
+      "bytes": 19676
     },
     "an4.14-ja-kansai": {
       "path": "/sutra-reader/data/texts/an4.14-ja-kansai.json",
-      "sha256": "6eb343b494693a0827cab426e34d1a86c2f883331fa08a813153453a23761e30",
+      "sha256": "d4e23e5cceac19d26ad5a712befd143a8e0796e61774a0adc1d91f9233ec5e0d",
       "bytes": 13396
     },
     "an4.170-bilingual": {
       "path": "/sutra-reader/data/texts/an4.170-bilingual.json",
-      "sha256": "16c342e0b01c2667080bf26749bb86422791d49e2bc4ef40bcea1423002af74e",
-      "bytes": 20893
+      "sha256": "637cb5e9dca59fdf442aa6103120914a3f260b58a6342199b6912324fc624664",
+      "bytes": 20926
     },
     "an4.170-ja-kansai": {
       "path": "/sutra-reader/data/texts/an4.170-ja-kansai.json",
-      "sha256": "3fdf3c5bc5b2f6a619fe52a65bda7e3fde826282e284d66c3f3b918fc3a1e2a0",
+      "sha256": "8d79998f425bc9cd44957c987f8f71e704532841cccc66d829319d051883383d",
       "bytes": 13871
     },
     "an4.49-bilingual": {
       "path": "/sutra-reader/data/texts/an4.49-bilingual.json",
-      "sha256": "5efbfa9a2b09c03e4be248114a4855f8f0a4eefdb43dee9cb5bc63d2c54b91cf",
-      "bytes": 18950
+      "sha256": "e076317d2a5b4a6994a405bf9c0745d3b312ceb3afc0347fda2ce50c357807cb",
+      "bytes": 19352
     },
     "an4.49-ja-kansai": {
       "path": "/sutra-reader/data/texts/an4.49-ja-kansai.json",
-      "sha256": "d3f723b82b3ee45a37a0e0826b88f815d7aa6acab308335e154f0c8cbe240ffc",
+      "sha256": "7dca7d1e59ca3a2ebb31069a19b517745177948bc8830bdef8ed3335df4f7322",
       "bytes": 12332
     },
     "an4.88-bilingual": {
       "path": "/sutra-reader/data/texts/an4.88-bilingual.json",
-      "sha256": "219f4c79a73dadf39374fe1013041f0eaa7d94a24cb67edbefcbce6e0014255e",
-      "bytes": 14944
+      "sha256": "43c31ba1215b3f57ba7cb350337c85ec88460b2b7caa869d7c335321d9748e23",
+      "bytes": 14977
     },
     "an4.88-ja-kansai": {
       "path": "/sutra-reader/data/texts/an4.88-ja-kansai.json",
-      "sha256": "8d7b4d6046c7b4af8829a88e9defed387ceca34e3619d60ca581d2739a3749ce",
+      "sha256": "6a2e5d3fef9185f905deaff6b4ca16c5bf9c7e89d48f954f1420e1abb23363db",
       "bytes": 9850
     },
     "an5.15-bilingual": {
       "path": "/sutra-reader/data/texts/an5.15-bilingual.json",
-      "sha256": "3d78ce337fb8723fc05811c4ac5f1fa652658b8495d61c9e426e1a776c9d01d4",
-      "bytes": 13796
+      "sha256": "0512cc65a4e9e90291c6b7038ef45b44f2b11cce12bfea263a669c2770d5c614",
+      "bytes": 13829
     },
     "an5.15-ja-kansai": {
       "path": "/sutra-reader/data/texts/an5.15-ja-kansai.json",
-      "sha256": "58a65553cc617645c5febf6669669a2bced92942a22eaa8ab354f52a6d7a3e6e",
+      "sha256": "aa20369f38a51987e4da404f8cd8e089db842fa699e6b3e585d634baa3c84a69",
       "bytes": 6491
     },
     "an5.98-bilingual": {
       "path": "/sutra-reader/data/texts/an5.98-bilingual.json",
-      "sha256": "3c6323741bf56bc5ef191f28cc1fb8cf103a5bc542843ed40607be771bc7192b",
-      "bytes": 15595
+      "sha256": "70fbb4ef1102e9a7b68fd8e878c3e44436edefdb3dfa5c8d04851960b309e925",
+      "bytes": 15628
     },
     "an5.98-ja-kansai": {
       "path": "/sutra-reader/data/texts/an5.98-ja-kansai.json",
-      "sha256": "f9a0b5b943ca629d32b9289fb0738cbf1f627cb93f534d5917be9c0230e0542b",
+      "sha256": "c33745d8467bd1cd74fc876c55187b27f27b281405dd6781a72f9fd28318e23e",
       "bytes": 5437
     },
     "an6.55-bilingual": {
       "path": "/sutra-reader/data/texts/an6.55-bilingual.json",
-      "sha256": "cc091b1ded97b20b7ed02fe69e035ba4b787f23f5434db7ed88a08c9e286d1af",
-      "bytes": 41753
+      "sha256": "13d8764781213220718e9df6ee9e73fc7fca0af40a2359610f1d5ec50934052d",
+      "bytes": 41786
     },
     "an6.55-ja-kansai": {
       "path": "/sutra-reader/data/texts/an6.55-ja-kansai.json",
-      "sha256": "9a3b30e77cc17ca774a2a626ac08e7772e9c4c0bdd0a690f3b7d4f3f9286ce7b",
+      "sha256": "394e0efc44cf1ae42bd691f3701513cb0b214dae35a62a977c4e930b0d3ef8c6",
       "bytes": 45213
     },
     "anban-original": {
       "path": "/sutra-reader/data/texts/anban-original.json",
-      "sha256": "af288b9b7f614628237e54c5393c1f6dc72a1254cc2a92951714af77213605d4",
-      "bytes": 5601
+      "sha256": "bee582decc22247baa1a892868cdafced40a8b7cd566e11e35483892924252e2",
+      "bytes": 5631
     },
     "bhavanakrama-original": {
       "path": "/sutra-reader/data/texts/bhavanakrama-original.json",
-      "sha256": "b141544b910af7c4b52dd186396a3324a256b74f696a790a815ba14027e57bd7",
-      "bytes": 4485
+      "sha256": "429add30511bbbd22fc295d1b36d520901cdafe4dd590d49e00394b38157c8d0",
+      "bytes": 4518
     },
     "da5-original": {
       "path": "/sutra-reader/data/texts/da5-original.json",
-      "sha256": "309c920dd52062f840573cb8b4b7f6d85a9f1cf5eab6cccd9c005bff7cca65ba",
-      "bytes": 4646
+      "sha256": "44344e3d06758c2b63de6f95ddbc6f0f703ed9c8f46145c786edae94cfe7369b",
+      "bytes": 35335
     },
     "da9-original": {
       "path": "/sutra-reader/data/texts/da9-original.json",
-      "sha256": "3c77ee8fe4eff9c50cec6513a47513be9e5fe9ab71e8fecb5aee3af040aecb6d",
-      "bytes": 4310
+      "sha256": "d53f7ee9cfc598f015f169d202e9385f6c2d56e5f0d72438b43a037d41a7c893",
+      "bytes": 42334
     },
     "dn2-bilingual": {
       "path": "/sutra-reader/data/texts/dn2-bilingual.json",
-      "sha256": "657c47311107fedc5c9082c5f671d1f128c47eab3e02e5479fb0927f96a56d1d",
-      "bytes": 256162
+      "sha256": "bba5a0b5151405b7486b4888d78638c9a4ff884658cc3543d791e61254e6d19e",
+      "bytes": 259524
     },
     "dn2-ja-kansai": {
       "path": "/sutra-reader/data/texts/dn2-ja-kansai.json",
-      "sha256": "289f4ebf5d27cd20358fffcb51f3c9f408f2b6841a9043da38742d80dae9fc58",
+      "sha256": "9d3f2ed7579023f39b00502492b6b8df18bd2a94e7c640413290ae8ef55b08c6",
       "bytes": 350850
     },
     "dn27-bilingual": {
       "path": "/sutra-reader/data/texts/dn27-bilingual.json",
-      "sha256": "6bf3d39ae70c83a465a4443b3e2b9e9c29c8c0f0be6fb58f429cb4a0ba429f09",
-      "bytes": 105646
+      "sha256": "1ccb4ee343ef90e2997dc71dc207d9e28a6aa105a66297a8ee408c287ca6fcb0",
+      "bytes": 105679
     },
     "dn27-ja-kansai": {
       "path": "/sutra-reader/data/texts/dn27-ja-kansai.json",
-      "sha256": "525a1ea7558516e61d5337071f501385f472e06b303aa5961963d7f240ccc1f4",
+      "sha256": "4706b1597f27c5f984df5374402f5f1a1a456fdcebe2a0825bf962f09a7bd566",
       "bytes": 149226
     },
     "dn33-bilingual": {
       "path": "/sutra-reader/data/texts/dn33-bilingual.json",
-      "sha256": "fa1b71160d827a17e327313ab3ec6fefdeacf22c7b08fb7d954767d80f26e378",
-      "bytes": 366106
+      "sha256": "7a846d1ae43dd39973f0a2a5423e5d806be317933da2d4f4f3d5208dbf665489",
+      "bytes": 366139
     },
     "dn33-ja-kansai": {
       "path": "/sutra-reader/data/texts/dn33-ja-kansai.json",
-      "sha256": "309a54731d836bc7b7403a890882a888220b859b9a0f6eb872aa7b7eeaf5abfb",
+      "sha256": "85ebd9256bd93b54bece088331f4c37a4982116d985696b31ecab786102df334",
       "bytes": 526960
     },
     "ea12.1-original": {
       "path": "/sutra-reader/data/texts/ea12.1-original.json",
-      "sha256": "52a3b2663a001cfce010e294ddb9309af3a71033a88c4dfaeee37e65c4e82ce5",
-      "bytes": 4354
+      "sha256": "1bbfa63e206581a27e9592734147250f150de4787f57640718e3294852f7d60f",
+      "bytes": 22705
     },
     "ea25.1-original": {
       "path": "/sutra-reader/data/texts/ea25.1-original.json",
-      "sha256": "3d4bcea397dee51ac20fd5fa1119ab96e3e88e781acfd62879ac835d89ee2c0f",
-      "bytes": 12278
+      "sha256": "4724aaf81c7d8309ad55707b362de196cb1f25f2fece7aea3efc1249fdcf82b1",
+      "bytes": 12311
     },
     "ea28.7-original": {
       "path": "/sutra-reader/data/texts/ea28.7-original.json",
-      "sha256": "1ca91a401b2e66ae35271c96063e833b6b6e583828067a21208f33b9254caa58",
-      "bytes": 9117
+      "sha256": "d938758b21749362b7215a5ba2cdb21306467de6a7d204ad4017668579426e02",
+      "bytes": 12788
     },
     "ma102-original": {
       "path": "/sutra-reader/data/texts/ma102-original.json",
-      "sha256": "aecf7c716fb8aea0312b31d780540e2bac75dae8cd81012f69f33b3f910518e2",
-      "bytes": 5257
+      "sha256": "4437151ba0a63f9a689d0d0419cc6f7f54d4768da3e56da0963f7db7000c3174",
+      "bytes": 19393
     },
     "ma16-original": {
       "path": "/sutra-reader/data/texts/ma16-original.json",
-      "sha256": "28135e574f5d57208b6c59096d5a33ab694d0b6e670cfd7aa5a6de7d3956ef1e",
-      "bytes": 6461
+      "sha256": "6687611a506163e15280c0c04f67a3141ed7df54322701369eab2448ba1f3150",
+      "bytes": 23289
     },
     "ma189-original": {
       "path": "/sutra-reader/data/texts/ma189-original.json",
-      "sha256": "b8e3d41419d1f69ab95696af77dfca6a641bc2f6461ace46e48c7c9cdd4ada86",
-      "bytes": 7891
+      "sha256": "e268b72aa24d6198d9d65c84b258e68e132fcb9db11986e257525bfe4fa487d0",
+      "bytes": 21561
     },
     "ma200-original": {
       "path": "/sutra-reader/data/texts/ma200-original.json",
-      "sha256": "668a3dd29ad7ca3c094329207d4a15c1437a1b879fe86440dc34eca5f3f32faa",
-      "bytes": 3727
+      "sha256": "a3b6c5e3b6bbc91be21553c824d855fbe5a7a856e000bbde40d86223ec8d87f9",
+      "bytes": 45686
     },
     "ma30-original": {
       "path": "/sutra-reader/data/texts/ma30-original.json",
-      "sha256": "f2d34a1991b2fce4aa1ad0e753de90b3407cd286448aa4e9c2aaf1a4c1cc8aae",
-      "bytes": 4306
+      "sha256": "7e759ecdc939d0009f921b52cc8637e016070b78979af11d6ba630808a9ca107",
+      "bytes": 36876
     },
     "ma42-original": {
       "path": "/sutra-reader/data/texts/ma42-original.json",
-      "sha256": "94f36a2fb997c4d982f59c67a1753a07118cb6a493521c84eb8f77e1750929ea",
-      "bytes": 3587
+      "sha256": "6d2daf98c014a6ab5c2eef54871ec03752f604004b3723385fad61a7a1de0542",
+      "bytes": 12435
     },
     "ma95-original": {
       "path": "/sutra-reader/data/texts/ma95-original.json",
-      "sha256": "91d5a303af217e0aa855d26cd7cd0dd084a07a1e6761feacc69b09f49a9b0ae3",
-      "bytes": 5874
+      "sha256": "4a8dfdf0116481e6d29c600e3da120a29b941f7b00ae11acb8fb2655856cc8c4",
+      "bytes": 11663
     },
     "ma98-original": {
       "path": "/sutra-reader/data/texts/ma98-original.json",
-      "sha256": "b220a98ea3c27009b766bb57af927f8d44b587fc11fd3cc7d19c18d8af46b0f1",
-      "bytes": 17622
+      "sha256": "8e43809ed4a772615243a888610ec4421d219fb945be80283220d85b53bf9fba",
+      "bytes": 38763
     },
     "mn10-bilingual": {
       "path": "/sutra-reader/data/texts/mn10-bilingual.json",
-      "sha256": "fcd4653cb5871f36fe9350085da06844830aeeef7e7696b03e64748bfeb3ea14",
-      "bytes": 175280
+      "sha256": "80af7f26c487f5ecf7f642be28e0a6db106ff85cecd1b80a15d25627bb93f7c6",
+      "bytes": 175686
     },
     "mn10-ja-kansai": {
       "path": "/sutra-reader/data/texts/mn10-ja-kansai.json",
-      "sha256": "eccbdcb52b028209af4c3ed86fd860b181f0781cf028df9f111c0415260c30c2",
+      "sha256": "35077537ef3c6e893276304707f85a97bc98a04721c12ae4603d9c9c5a3e1a66",
       "bytes": 214081
     },
     "mn117-bilingual": {
       "path": "/sutra-reader/data/texts/mn117-bilingual.json",
-      "sha256": "13faa8fc2aea33cdbb5bda7d51eddd66453f309f9944e13935258b2015307bbf",
-      "bytes": 53967
+      "sha256": "bb9bebb6fbb134db995b3c6aa2e0ca9d5dc83aade069639dc803605d3b9cd3da",
+      "bytes": 54000
     },
     "mn117-ja-kansai": {
       "path": "/sutra-reader/data/texts/mn117-ja-kansai.json",
-      "sha256": "f7086b4fffb18ed2856a0c570dc3972c6dffc240268bc921621b89af202b574d",
+      "sha256": "e5e1dd98dc7cac9288f7e0350d02ed0ebd233e78def93f505c10d8c446d35c6e",
       "bytes": 59636
     },
     "mn118-bilingual": {
       "path": "/sutra-reader/data/texts/mn118-bilingual.json",
-      "sha256": "86ab9b536695688f13534513fb6dc75b672dfd969f5b2c882ac4bc2643bb5316",
-      "bytes": 75139
+      "sha256": "12776874187d8833312217bdf5c22f09a4a71fcad8070f287449e49ffccf6536",
+      "bytes": 76979
     },
     "mn118-ja-kansai": {
       "path": "/sutra-reader/data/texts/mn118-ja-kansai.json",
-      "sha256": "536e640577ce552a1824bd321925398a98111298dfefa09ecaff40877f900852",
+      "sha256": "41c9afff6d7b7bb09241b47339357fe61dbc395f7b41ec43a5ef6283b22352c1",
       "bytes": 81591
     },
     "mn148-bilingual": {
       "path": "/sutra-reader/data/texts/mn148-bilingual.json",
-      "sha256": "f8bf98fea345e42ad2e546e9bc22d1bc822f7497496253444f9802f8e9825a2c",
-      "bytes": 64588
+      "sha256": "f80d51fa6705640fd0123ce498eba5cc1083ed0ee5504d0c6ba1d6a5f96dd724",
+      "bytes": 64621
     },
     "mn148-ja-kansai": {
       "path": "/sutra-reader/data/texts/mn148-ja-kansai.json",
-      "sha256": "38a9c450706b4c970a2f8aa91087c27033d1ed055ab5f35d68765069770e51d3",
+      "sha256": "ac230cba0a1cb4d8cbbd2c97b06f641d2dee9f66914daa2d4438194515e6a57b",
       "bytes": 86425
     },
     "mn19-bilingual": {
       "path": "/sutra-reader/data/texts/mn19-bilingual.json",
-      "sha256": "b714f0291d838df0b35478949e0ebc0f32ae5e351c930324eac097374c64d44b",
-      "bytes": 49671
+      "sha256": "4464a02a77cc5b6886885f2e07e2eedbdcb8a66d5289f8fc4dc76e9cbeb15680",
+      "bytes": 49704
     },
     "mn19-ja-kansai": {
       "path": "/sutra-reader/data/texts/mn19-ja-kansai.json",
-      "sha256": "f919916a4a20067e44add5ef0df1c772dec8fdb1b978eda9c2131ac6e6af6ef2",
+      "sha256": "59757645624fe048642896fa335fd9d6fb44afb9d77e004416581275a024347c",
       "bytes": 57793
     },
     "mn22-bilingual": {
       "path": "/sutra-reader/data/texts/mn22-bilingual.json",
-      "sha256": "13a4ed4d312eef0ca511708a61c6f8bb86c70b112952c16c923e72d5b59a180d",
-      "bytes": 114383
+      "sha256": "9631fefc2a4be8391c693de18f471a11444b47a9bf97dc4e73d7dc39fa395931",
+      "bytes": 114416
     },
     "mn22-ja-kansai": {
       "path": "/sutra-reader/data/texts/mn22-ja-kansai.json",
-      "sha256": "8e0b4a88d1e2947290031e52c7180df88155f84d828adba2aee780baa8e88f66",
+      "sha256": "67652cda58264fb51f42892b590144bd4d157edffa01341b1ed26ad9165d72c5",
       "bytes": 150810
     },
     "mn28-bilingual": {
       "path": "/sutra-reader/data/texts/mn28-bilingual.json",
-      "sha256": "fa5ec4df47c6cd6eec04a89caab2cf5e242f4796d0ec344394023578c00dd9e9",
-      "bytes": 62034
+      "sha256": "8d570e53216ca327089858c133320af61a4a3a2bfbe714ce6cdb104965308670",
+      "bytes": 62067
     },
     "mn28-ja-kansai": {
       "path": "/sutra-reader/data/texts/mn28-ja-kansai.json",
-      "sha256": "61806d1cb4ec62bfa39926f60eb22dbf6491ab7647c0ae6b4b6a01ec407abcbb",
+      "sha256": "810c865593f3c05bbcff26c606bc13233f7affe833f138e0c0c42ba1cc0403f7",
       "bytes": 83922
     },
     "sa1039-original": {
       "path": "/sutra-reader/data/texts/sa1039-original.json",
-      "sha256": "99eb4c09d28042151d3049a14d8a15e8de216f0f9f6e3405609e5f5eaed74a19",
-      "bytes": 4902
+      "sha256": "79d123fac93ed46b41894660c9d7b4aea9a858478a7005dd9c59e31afaf13525",
+      "bytes": 14313
     },
     "sa198-original": {
       "path": "/sutra-reader/data/texts/sa198-original.json",
-      "sha256": "e7e6ae2a50dd4b2e344e57d93a71646dc4cab68caf2667b879e9eaffecae129c",
-      "bytes": 3438
+      "sha256": "5c869f26eeb04aeba15e95b40101267d665e3fc4dee92909136c4dea0e446900",
+      "bytes": 7841
     },
     "sa241-original": {
       "path": "/sutra-reader/data/texts/sa241-original.json",
-      "sha256": "9bc6885c84301b2dbe4b7434c915b4b743f2b62cc57316ce0e8e13328484df79",
-      "bytes": 3857
+      "sha256": "46da3dcf5a388c22ec011f153fb254cfc27e1d0ebe7c8e4549863eaf32bebd97",
+      "bytes": 10934
     },
     "sa245-original": {
       "path": "/sutra-reader/data/texts/sa245-original.json",
-      "sha256": "39539c4fd86fe6404253689e848f692378286e75abd0e64442f3127f4f4d846b",
-      "bytes": 3925
+      "sha256": "1fc60dd0ec6cb84d9d44406968bd16a6e7850313412fb444d2670033ec6f9b59",
+      "bytes": 7445
     },
     "sa250-original": {
       "path": "/sutra-reader/data/texts/sa250-original.json",
-      "sha256": "55a8d0546d405d0209a563f5ffeab799a25929c4ceed77c37afe1b229bf71487",
-      "bytes": 3510
+      "sha256": "c25bebe6f251703131ac90e557859e744a8d766b5d51fb3cf6d2b139838c91aa",
+      "bytes": 9169
     },
     "sa254-original": {
       "path": "/sutra-reader/data/texts/sa254-original.json",
-      "sha256": "38ad161941db66558e351fa573869f7ecd025fa8ba182bcfb35c2b3416358f30",
-      "bytes": 3537
+      "sha256": "cd8f79998d71ffe13cf3239722aabe52bdeb4e5d62728beb5a18b13ade24649a",
+      "bytes": 17235
     },
     "sa262-original": {
       "path": "/sutra-reader/data/texts/sa262-original.json",
-      "sha256": "08d0a5c6461fed67ff2f29b02b6f015277eaf007ca8a2517401aeee00a6e20e2",
-      "bytes": 3500
+      "sha256": "89b1076fe86db7a2d1193a6669638c1844c2d26a8bdd8780cf17bb0182ee5b3c",
+      "bytes": 15046
     },
     "sa266-original": {
       "path": "/sutra-reader/data/texts/sa266-original.json",
-      "sha256": "c69697f8affb2a140075d195a4267eee881de647b6781191422ca164becb86e3",
-      "bytes": 4331
+      "sha256": "1c006c9e836eeb1f771d54c594b6c2fa21505e52181e0054aa44c89751b0d03b",
+      "bytes": 8795
     },
     "sa273-original": {
       "path": "/sutra-reader/data/texts/sa273-original.json",
-      "sha256": "30181c2dd3f99e3a357517be3d75fad79229ff64642a8d367715f4c39d95d97f",
-      "bytes": 3566
+      "sha256": "a2b39350f5c94306623fc3bb80c6af8a924ed7cf7b146c54c53e2505ef8ea9c6",
+      "bytes": 11612
     },
     "sa285-original": {
       "path": "/sutra-reader/data/texts/sa285-original.json",
-      "sha256": "99f7258c1b874be6705967e599fbaa8dd47af61950ac56ad596a6d183b485f48",
-      "bytes": 17660
+      "sha256": "2b3d46a39b4cc83831054cdcbdc6d16b68570c42e2515a50b21d3baf427a00da",
+      "bytes": 17693
     },
     "sa287-original": {
       "path": "/sutra-reader/data/texts/sa287-original.json",
-      "sha256": "cf8a372787ce99da8761a21ea66b7ad3c634d1e06e0750a40105fed0fe12cabe",
-      "bytes": 15647
+      "sha256": "da2fbbc1a751651dd159afbf1e698902874f64596225acc8ac745ba0f1b176fc",
+      "bytes": 15680
     },
     "sa289-original": {
       "path": "/sutra-reader/data/texts/sa289-original.json",
-      "sha256": "473797e029e6216e2264820fa3c167cf8071b108e2ff9358ae8a6af365d6b18b",
-      "bytes": 11318
+      "sha256": "362b2651db4c37cf33ea3140f4653f21ac0df1ecd0fa4c4d25b8d8c7135ee695",
+      "bytes": 11724
     },
     "sa291-original": {
       "path": "/sutra-reader/data/texts/sa291-original.json",
-      "sha256": "e1bb578329c208d597a7000fe283ce7aa73a7fe7ac6057fffc9bf9a61f2781d3",
-      "bytes": 16791
+      "sha256": "b5b9ce984e11ef263332538d183cfe959bc57d3aa3c50c4494f6aef3d472ef7d",
+      "bytes": 16824
     },
     "sa292-original": {
       "path": "/sutra-reader/data/texts/sa292-original.json",
-      "sha256": "3b81ba2fa5a5db4d92dacec974e03609d6f7a6786cbbc5c653d2f7fc552faf32",
-      "bytes": 22259
+      "sha256": "770e9388f8ab87166cfc2636596b432a166b2a37a786a605f133050de3c92530",
+      "bytes": 22292
     },
     "sa297-original": {
       "path": "/sutra-reader/data/texts/sa297-original.json",
-      "sha256": "ecb12454b4e688aaed7676966906aa8dacfce309ae579d06262743846967d410",
-      "bytes": 4431
+      "sha256": "e7fa695d2aadaea14c5a6459f307ab77ff0cb25c909d8fe67a82e708dcf9386a",
+      "bytes": 9563
     },
     "sa298-original": {
       "path": "/sutra-reader/data/texts/sa298-original.json",
-      "sha256": "6f3b3b8bffa77dcf5f031c542a04ef67de84554362845f88f591c30a38a13d66",
-      "bytes": 12918
+      "sha256": "ad9e2f88f75a75dcb4e3631c39a410831759ada4e4a1bc74acafc57d8afd76e1",
+      "bytes": 12951
     },
     "sa304-original": {
       "path": "/sutra-reader/data/texts/sa304-original.json",
-      "sha256": "1bf9c94e8a0a28396001527e4b849dc37596c381353824248b66eaefaca3bfa9",
-      "bytes": 3467
+      "sha256": "3847e95f0d426db5225cff32b868fb27c5382217b6a67e46ad1608006f1a97ed",
+      "bytes": 9485
     },
     "sa322-original": {
       "path": "/sutra-reader/data/texts/sa322-original.json",
-      "sha256": "31f6993d9bf52219c3e838273bcdd6fae53a2fe8f70810dcb8a38863da41b1aa",
-      "bytes": 4088
+      "sha256": "3f710a93e4d1ff2d7091f526f25bad2d447188623d73206f3973019efa99d74a",
+      "bytes": 9309
     },
     "sa360-original": {
       "path": "/sutra-reader/data/texts/sa360-original.json",
-      "sha256": "0e3023010c93f0693ebedd5597d7c21feb41616405bcb4d04ae83d3b1fa6f3c8",
-      "bytes": 6036
+      "sha256": "c4b29ac2029952bd9cefce913b80ad6c9a3f0551a4067de9c7063c2a1ac89691",
+      "bytes": 6069
     },
     "sa379-original": {
       "path": "/sutra-reader/data/texts/sa379-original.json",
-      "sha256": "00185d00506301075f81056fe454bc93c28864a9fa3d86cf44cf0684f00f46e1",
-      "bytes": 4893
+      "sha256": "e3dad41c26a9e3cafd7ac83003e422f9abfeb3f380bf1a5574f2c656c719ad34",
+      "bytes": 13739
     },
     "sa41-original": {
       "path": "/sutra-reader/data/texts/sa41-original.json",
-      "sha256": "58067cd3145c977e28734ed034f3a7925669886f1625e560e7841215671797e6",
-      "bytes": 18397
+      "sha256": "f41eefec417068a79c20bd45e853079ce3bec136575abaa5bec642137cffcd7f",
+      "bytes": 18805
     },
     "sa45-original": {
       "path": "/sutra-reader/data/texts/sa45-original.json",
-      "sha256": "c4f40c40a5ff592ac18343164e2548698f62d63b7e1c1df0c47deef0ab338227",
-      "bytes": 8358
+      "sha256": "011ce5bf2d2eb4d370e4bf4d7c7c0a89620cd94f70c0aa02ca985a389c252e64",
+      "bytes": 8391
     },
     "sa455-original": {
       "path": "/sutra-reader/data/texts/sa455-original.json",
-      "sha256": "37cceaa499deb4c41b27c57988ca55517cf207ffb3d0a78560308892416fae61",
-      "bytes": 3409
+      "sha256": "0ed0b24312267133bc60334c159fde9b5cca0fbcbbcd82eeae646ffd1e136a2c",
+      "bytes": 7685
     },
     "sa46-original": {
       "path": "/sutra-reader/data/texts/sa46-original.json",
-      "sha256": "982ab3b861b5d4a21b3652ac68cc881d1bdeab19a7ddd69c01006f54374f4458",
-      "bytes": 14433
+      "sha256": "435bc378d3c240af32624b7629e7ffbca00577899359c6d3514b670322db794c",
+      "bytes": 14466
     },
     "sa464-original": {
       "path": "/sutra-reader/data/texts/sa464-original.json",
-      "sha256": "38a2e0f5b7a7e4df6ce00df38aa0cb9f5b62f120a89fb47c810dd629a622d62b",
-      "bytes": 3448
+      "sha256": "77d010e11ecd53fb167c6d03b4fe5209bf23ce9cf7c8272af29d42db6967b24f",
+      "bytes": 11126
     },
     "sa468-original": {
       "path": "/sutra-reader/data/texts/sa468-original.json",
-      "sha256": "450d844e29798d0f4261a261c4740092799be96fe9572d75e0bd5077b9133b25",
-      "bytes": 10114
+      "sha256": "819c6a6022c35acb36b522d020da99c5fdfd10c70919b647d0bd504bc1358d03",
+      "bytes": 10147
     },
     "sa483-original": {
       "path": "/sutra-reader/data/texts/sa483-original.json",
-      "sha256": "6e6dfa8a748f7398f46a04607f516cd54055a624edd086dbda0cda06813db1ed",
-      "bytes": 5404
+      "sha256": "a405f4d8fa02a82e53820e3aadc9b1bf4208f9cdf654c45068e0298236f26978",
+      "bytes": 9401
     },
     "sa490-original": {
       "path": "/sutra-reader/data/texts/sa490-original.json",
-      "sha256": "daccf60a5cca25e6f862e56cab5d9319cacc590e7def3056d7ed34a4a2792e94",
-      "bytes": 3605
+      "sha256": "dad7821ca2ff6628fac8772f82f8473b5132b2dc7ea623891e39477fe43886b8",
+      "bytes": 44995
     },
     "sa55-original": {
       "path": "/sutra-reader/data/texts/sa55-original.json",
-      "sha256": "ba693768699dea79ba4606c164d6a67ea93f068a299ea6700245af3f9e3ad83a",
-      "bytes": 6517
+      "sha256": "e130ecb95320034289b3fd9b7eb970ec5bd780fa1c76c45842c6db4122400640",
+      "bytes": 6550
     },
     "sa554-original": {
       "path": "/sutra-reader/data/texts/sa554-original.json",
-      "sha256": "654315a601191c4a69b6ae2fef6e7211178a4365d2652c5f5f647808b17ea73e",
-      "bytes": 7489
+      "sha256": "f8b197da2a51b25dabaffcdd5c092a9b95d0f681e350ec0b8d7f52dbc59e51ed",
+      "bytes": 13824
     },
     "sa560-original": {
       "path": "/sutra-reader/data/texts/sa560-original.json",
-      "sha256": "514e84851c01ba3d8aab203760fc9b7b8b0223389f42d71744583190eb4d3929",
-      "bytes": 6151
+      "sha256": "f5a94e43bb6680d76adef1279925d66087d11aa7f1a55e7c492ff8fabaccc9ea",
+      "bytes": 9961
     },
     "sa561-original": {
       "path": "/sutra-reader/data/texts/sa561-original.json",
-      "sha256": "ff328f0abae30be292dc54e9c955d93eaa3fbfb525f33396ec914ad410fd23a9",
-      "bytes": 4795
+      "sha256": "c3728e840305ae41b61b7ebafedd8c6d3ef3e527850ac619d41f8ba58b944b75",
+      "bytes": 11606
     },
     "sa58-original": {
       "path": "/sutra-reader/data/texts/sa58-original.json",
-      "sha256": "28e5e0d8d9125056f8dabd2b0a6c2675c2328ce9aa800bb6fd0e0d486b8ff173",
-      "bytes": 3453
+      "sha256": "1da3ea499a118c6789f329117040fe4a06d491e76e108693398f10a69a49fc66",
+      "bytes": 17914
     },
     "sa61-original": {
       "path": "/sutra-reader/data/texts/sa61-original.json",
-      "sha256": "96c50eb8a2243673a3c9af4cea090b5125ce835b387a393de587a80cd99ee868",
-      "bytes": 4945
+      "sha256": "e8a6fc86b0806bb2b237101c2b7dc7b9c78b928d9135fe87683e114fdc2ec524",
+      "bytes": 11004
     },
     "sa621-original": {
       "path": "/sutra-reader/data/texts/sa621-original.json",
-      "sha256": "64975e72d1176802f2297e0dace5d73dd8de1d3fa46047baa2030545d5c3d951",
-      "bytes": 3998
+      "sha256": "a81753cf376643cbd8df80a85ce52f9e73666fe597d9c31fceff7f66caa76289",
+      "bytes": 7422
     },
     "sa646-original": {
       "path": "/sutra-reader/data/texts/sa646-original.json",
-      "sha256": "2eed38dad243ac8d0f04642efe392d5ddacad86c162581c05ef387d41ce43be3",
-      "bytes": 3981
+      "sha256": "e28b2984924e861eb3410338774a49d7d67181d4723a877a31a366f2dd7f346e",
+      "bytes": 5904
     },
     "sa647-original": {
       "path": "/sutra-reader/data/texts/sa647-original.json",
-      "sha256": "8abd31a33ca52e93a5e242d3141d8faa8063c39cd0f649eec2510171cb18c23b",
-      "bytes": 7762
+      "sha256": "740964690d58339038da79eea639bac35692d9a288e325bc6497d25f572b8097",
+      "bytes": 10840
     },
     "sa654-original": {
       "path": "/sutra-reader/data/texts/sa654-original.json",
-      "sha256": "5eaf4c4b7f8b956091083cd43d5127484f53bf9d041a2db2638693eb4c37fca1",
-      "bytes": 3936
+      "sha256": "c5d03d2dcb37e54f62fc76b24c2383d4c030c58766c898af9a32e8752da5cabc",
+      "bytes": 5859
     },
     "sa675-original": {
       "path": "/sutra-reader/data/texts/sa675-original.json",
-      "sha256": "b7d82879b6fe0c43dd4ed3daebfad96e987f8f390af7839ccefc18e9e5dc3622",
-      "bytes": 3819
+      "sha256": "bb5fd65a0a51bc6bf6942c11933ca83068c261a60b4d81ea537b2c4ffd82f125",
+      "bytes": 5742
     },
     "sa71-original": {
       "path": "/sutra-reader/data/texts/sa71-original.json",
-      "sha256": "7533320c0cf931b24d72676d8a8c47b241a36e34055bb539dad20c0ba36b1008",
-      "bytes": 3465
+      "sha256": "af97ac19f6c0274dcbfbb8a813fb2b4f051820760e086da487454348d39a1897",
+      "bytes": 9974
     },
     "sa713-original": {
       "path": "/sutra-reader/data/texts/sa713-original.json",
-      "sha256": "552ce8d3e03f564d78f8a245e71fd11e7328e3b36dbc6f87f6b37c1ff48a44c3",
-      "bytes": 11742
+      "sha256": "77dac9a0b264eeaf6a2be3559feddb53ae6ddfc61f450f18858ad73adf6e357c",
+      "bytes": 18160
     },
     "sa714-original": {
       "path": "/sutra-reader/data/texts/sa714-original.json",
-      "sha256": "1f38ed8a0c8fdb1800fbdfc316734598cccc1b6b5ccaef45d6cb3998bcb1997e",
-      "bytes": 5374
+      "sha256": "f09c7ac50f65a1e5542879091f97c59054fb4a3fda03c52898d76e7dd7ab6808",
+      "bytes": 11676
     },
     "sa715-original": {
       "path": "/sutra-reader/data/texts/sa715-original.json",
-      "sha256": "a1091b177d3b68806a7b7c1077068fe99d6318cb83d0d0e3d8bc7ccb88c7567c",
-      "bytes": 4329
+      "sha256": "88815e330b03669ae171ce53a3aa139861d5ac0cce1f32283d76ecaed1af3b31",
+      "bytes": 16290
     },
     "sa748-original": {
       "path": "/sutra-reader/data/texts/sa748-original.json",
-      "sha256": "796064c857020962a7f639683aaf9b985eb23ec4d5b4422094038779b21c2de2",
-      "bytes": 3551
+      "sha256": "c3042dd39a1502ea517e9eca6ae6644f099382cf8a04745522f38eae33048c42",
+      "bytes": 6348
     },
     "sa749-original": {
       "path": "/sutra-reader/data/texts/sa749-original.json",
-      "sha256": "064cb08d65f73daaf70feb7dcc4f584f1fc2c353b33beb7b2981db7e6c8ba37d",
-      "bytes": 3800
+      "sha256": "aab7d4fb5728d8f8967802ff6d423dcee5e883aa9f6156b48fab2fa8996771cc",
+      "bytes": 6573
     },
     "sa771-original": {
       "path": "/sutra-reader/data/texts/sa771-original.json",
-      "sha256": "1eb8bc603b3880a3b0083477042766ac98d9a0b934f4fd9dd6ef466197183f3d",
-      "bytes": 3701
+      "sha256": "a426bc509a30b809fd5cb8d442f2988f135824073ae6c91117994b2ffc944c25",
+      "bytes": 6965
     },
     "sa777-original": {
       "path": "/sutra-reader/data/texts/sa777-original.json",
-      "sha256": "87a1581140e52f5939db077209007814cbd818a67b8bba7e1a0b845c3b52f6ef",
-      "bytes": 3746
+      "sha256": "eb39611520bb67beab390f0b7fd16fee84add09692ecf7ac260348e1b4fd07f9",
+      "bytes": 7500
     },
     "sa784-original": {
       "path": "/sutra-reader/data/texts/sa784-original.json",
-      "sha256": "ef559af7317bd6d14b6d91ec2927116b5891df5c9e546caa4157746cb048526e",
-      "bytes": 5525
+      "sha256": "60b86c163981636026580759bd4faf36be2d532c62de525af906af02691d1b90",
+      "bytes": 7800
     },
     "sa785-original": {
       "path": "/sutra-reader/data/texts/sa785-original.json",
-      "sha256": "617c53807a3c56043f74d7bb98038958aeb5a3228b19f7f009f25bb0c12ec22c",
-      "bytes": 3815
+      "sha256": "2c044306185580f6ce16d807b273f362e821c2caa565c7fad25e503661e260da",
+      "bytes": 16697
     },
     "sa801-original": {
       "path": "/sutra-reader/data/texts/sa801-original.json",
-      "sha256": "bbf568f881a69ed54b0105f0f18555f9a8a0029ca749bc4d0ac6106cc0f2ae37",
-      "bytes": 5083
+      "sha256": "21543b27d4543ddb87895b6b0888696ad68b5bd3bd6e1a65bb8159f0d8b51241",
+      "bytes": 7102
     },
     "sa802-original": {
       "path": "/sutra-reader/data/texts/sa802-original.json",
-      "sha256": "b89835d41ba4b66bc8e1e52bcafc9c0fca8b4662af9ba8ab1f18b6634c6d8660",
-      "bytes": 3583
+      "sha256": "37ca6d807edf994e63030599a72677992575f08491c4d3aba3e7eed050dce3ec",
+      "bytes": 5600
     },
     "sa803-original": {
       "path": "/sutra-reader/data/texts/sa803-original.json",
-      "sha256": "e1cc115b7de2dfd6ed358852167a980940d7977aba3ddbe3e44bbafc55fd7a50",
-      "bytes": 6983
+      "sha256": "a416b4e9c2e513978f614308c6b6609c7cb01496be3a8d59823a18c0b008c412",
+      "bytes": 9632
     },
     "sa810-original": {
       "path": "/sutra-reader/data/texts/sa810-original.json",
-      "sha256": "b76983ba18423ede49de817f597ec059bdaa5033c1c2941ec1cd006182626c20",
-      "bytes": 5597
+      "sha256": "325fc690172644b31930cac96984e23b5ccae480a798097b538bfa37c71f7452",
+      "bytes": 13286
     },
     "sa843-original": {
       "path": "/sutra-reader/data/texts/sa843-original.json",
-      "sha256": "d076c584f4f08104440c35e45b5420584f94ffcba822dfd4affe823fbbc8be40",
-      "bytes": 4063
+      "sha256": "3842aea592418eb169865e9f148f2875dceede11d822091653cfffd10b0d13d1",
+      "bytes": 7674
     },
     "sa877-original": {
       "path": "/sutra-reader/data/texts/sa877-original.json",
-      "sha256": "65bbbf38e5eeb884503e0b037ed7b2325de350ba4cf4174120a9719c0c1a2baa",
-      "bytes": 4659
+      "sha256": "e246e27bb3fb2f6be94f909fdf153498852d8b8aa548aa3ea131677335616fe4",
+      "bytes": 6668
     },
     "sa879-original": {
       "path": "/sutra-reader/data/texts/sa879-original.json",
-      "sha256": "36f8d3e12bc39ee455cfe851381a10aa71254a8a8654e2be10178b82167cdb50",
-      "bytes": 5647
+      "sha256": "df9085c7aa7b1e25dd83159874dea266cfc65330ef19ccec2c3e0408bba419e8",
+      "bytes": 8527
     },
     "sa892-original": {
       "path": "/sutra-reader/data/texts/sa892-original.json",
-      "sha256": "6cb8e3eb8f0caa9da0fe78ec76ee5d3594bb33aa0c0eb9cf6952beb52341d2e8",
-      "bytes": 3615
+      "sha256": "c3fe3f3993572e44edf1658437cabe0ffcc45fb65e32f960a809149e37d3a84f",
+      "bytes": 7125
     },
     "sn12.2-bilingual": {
       "path": "/sutra-reader/data/texts/sn12.2-bilingual.json",
-      "sha256": "05728caf089dfe7ba6d9d69efc98b6f27b0e5ed598b176989f57764485c85a2e",
-      "bytes": 25135
+      "sha256": "c84b54b625774227cef5043a0be8ed8e42843ce1dc8ba0cde62bac9101d9abb4",
+      "bytes": 25168
     },
     "sn12.2-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn12.2-ja-kansai.json",
-      "sha256": "37ee70483fddfe3b0b56e3a22b37d5f8ffc1b933f72af72c2d8ed9dd795383f2",
+      "sha256": "ea2b0c3b308132c90c9d503f53c8da32cff779d9740337e58e24fb6340f470f8",
       "bytes": 23979
     },
     "sn12.35-bilingual": {
       "path": "/sutra-reader/data/texts/sn12.35-bilingual.json",
-      "sha256": "81c3858e383e3b15f235e97cf3a67409c8b3c4a77600e506c1100f49afbef766",
-      "bytes": 29918
+      "sha256": "7ff775e7efe179cd780ec433c078dd0dcc23cfd7daf5ad6b2cc3ce5701d93bf0",
+      "bytes": 29951
     },
     "sn12.35-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn12.35-ja-kansai.json",
-      "sha256": "8f458821f1214c6e33442f5549a2685e1d5e98f0d6f42a0e1af55b6d4642168a",
+      "sha256": "5cd9ca7be839379dc99fda8650799534de0742ec1c3dd742e5b55f54f1e5b605",
       "bytes": 27716
     },
     "sn12.39-bilingual": {
       "path": "/sutra-reader/data/texts/sn12.39-bilingual.json",
-      "sha256": "ddd9c28a6e81721eb06f5c20680d6bb3e3f72e9c94cf2344156c42db4fba9b67",
-      "bytes": 15286
+      "sha256": "7d23bd9ad6a43741827418f817cdecafcfbd8c8ba7b6fa307d3a4199f5e1b052",
+      "bytes": 15319
     },
     "sn12.39-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn12.39-ja-kansai.json",
-      "sha256": "3b9b6f70951785268cae1dd4b6e6a8d76b6ed427396c37ecb5b7a229ab4e5f35",
+      "sha256": "b2f39296e69a75ddf6b69265707132982324b838ad29c90cffae2bd811e31918",
       "bytes": 8451
     },
     "sn12.51-bilingual": {
       "path": "/sutra-reader/data/texts/sn12.51-bilingual.json",
-      "sha256": "ad9427e5e504783cf66b091d6a44abdf9ceb9feb3f5307515e295cb9ae73cd61",
-      "bytes": 41110
+      "sha256": "0c78138db9a1e35d968eb5736c0116922de13fd8aa5b9ba16fb23e4121ae1767",
+      "bytes": 41143
     },
     "sn12.51-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn12.51-ja-kansai.json",
-      "sha256": "39c6a61fb1825d5e1bd8e99a5305f283ec66bf1cb3c18b685f7b6141a44c18f1",
+      "sha256": "a90dd721f638d33557f8e280396a7d3b3b4b1d8cbdda97e027562eca5e8d8cfe",
       "bytes": 36976
     },
     "sn12.61-bilingual": {
       "path": "/sutra-reader/data/texts/sn12.61-bilingual.json",
-      "sha256": "b688059a6855814fdd3c359d244e1a7cf21828ddd13e65cde24475ed5b5de45a",
-      "bytes": 19979
+      "sha256": "9b88e97a48557c384c495eccc170995d5e0f6b269543214dd842132f07db4f82",
+      "bytes": 20012
     },
     "sn12.61-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn12.61-ja-kansai.json",
-      "sha256": "4ef01e40988fbb1cd05920a8a72e76be82ede3423950352d8802346da69cdf27",
+      "sha256": "1a15a7c316bb350a13db1a3428b60ea4ee3d8ac42b6e33727c55280964c5f47e",
       "bytes": 16786
     },
     "sn12.65-bilingual": {
       "path": "/sutra-reader/data/texts/sn12.65-bilingual.json",
-      "sha256": "d3354626f67aeed13fdda9f37496786a66f8c2f717065edde0e951642402093a",
-      "bytes": 33197
+      "sha256": "dae00ff22b85f13f046eaa972cf35d0eb4d77befc21858e155cd075b2f0fe20c",
+      "bytes": 33230
     },
     "sn12.65-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn12.65-ja-kansai.json",
-      "sha256": "a36fa367bf0d21b8fa25bea237db4a4eb28de493ec7e2a2df86a777b5b05bef4",
+      "sha256": "6db1359bc7e80180ef7a34a82a6759f634023e259ac9700204b5d7804ab98517",
       "bytes": 29631
     },
     "sn12.66-bilingual": {
       "path": "/sutra-reader/data/texts/sn12.66-bilingual.json",
-      "sha256": "62b0c143d86aba607e74517d0ae52dad7688d29c086307921158ab41289d19d7",
-      "bytes": 45647
+      "sha256": "f794c93ec287e53900cb4d45e7878f3394b38f810e8b1a196f1dc3b5f10878ca",
+      "bytes": 45680
     },
     "sn12.66-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn12.66-ja-kansai.json",
-      "sha256": "cdc768a917219fe109ed539b760410b924b384fd81261f694e277899d824c5e8",
+      "sha256": "bc7d8d35c0ebf0b481f869a09ee863245e012d055ee70bb6b8d0f102f777a6c8",
       "bytes": 48684
     },
     "sn14.9-bilingual": {
       "path": "/sutra-reader/data/texts/sn14.9-bilingual.json",
-      "sha256": "74b1a31cbe1dbd8f0d56d19aa5c62aa29200b11a74707247978da687026f17bd",
-      "bytes": 16570
+      "sha256": "8be8fab870dae1e7ef978897430f019b888799fb76e8c0b55932e5a13082480a",
+      "bytes": 16603
     },
     "sn14.9-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn14.9-ja-kansai.json",
-      "sha256": "e1b011850e33e66da234bd5d6d919df9e7d81891888f30d22c4574e0fbce560b",
+      "sha256": "7a000cfcfefc7c30d2cab260c46a10dfd30040a2cc86eed6444cf25c68b110be",
       "bytes": 10644
     },
     "sn22.105-bilingual": {
       "path": "/sutra-reader/data/texts/sn22.105-bilingual.json",
-      "sha256": "3cafa058c3c41493c80b0ac46920f430ef4bf518a016326d77d4668da96d12f9",
-      "bytes": 14620
+      "sha256": "ad3b980242045b0df0c8da758e828820ffe8c3b0ab18fbfe27788fba0f7a9606",
+      "bytes": 14653
     },
     "sn22.105-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn22.105-ja-kansai.json",
-      "sha256": "fad630bae9ac00452c69684073b70f92ba2dcb5e132d05cca68e1099700021cb",
+      "sha256": "7c70bccacbf50fe13c1708cb6841db0e7b65ae3a154e0d274753dc04b5f7e230",
       "bytes": 7675
     },
     "sn22.47-bilingual": {
       "path": "/sutra-reader/data/texts/sn22.47-bilingual.json",
-      "sha256": "392535aad40faa3726f0ee0d26446eed2b6596025c0623f55664467f506eb219",
-      "bytes": 17280
+      "sha256": "1ebfb0e19e21bec9efdf4dc55e60673e4e13ac72d087150e34f93c0d17858a00",
+      "bytes": 17313
     },
     "sn22.47-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn22.47-ja-kansai.json",
-      "sha256": "de9e437cd9091be6bf46b1591529942ada6aff2913058881225aaa4b6eb70984",
+      "sha256": "876e00454ac9f7bfe1d5edfbc708ad1a95ae10485c63e5d057cbaea30be1cdaf",
       "bytes": 12901
     },
     "sn22.48-bilingual": {
       "path": "/sutra-reader/data/texts/sn22.48-bilingual.json",
-      "sha256": "35785d4b4fb78b8b81557a8faa81c3907e25e24a2546fd7983522e30e3e742f9",
-      "bytes": 19424
+      "sha256": "0094ddc7953b912de008f9380eb5b09a873a2b1bc64975d9a49aa74b6654ba9b",
+      "bytes": 20210
     },
     "sn22.48-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn22.48-ja-kansai.json",
-      "sha256": "b7b04f2412d23e52341be92f35c6d30c931d00a140e18307f50815b143beca99",
+      "sha256": "4116ad1192aa8722777f2cb93e1461b986d84d1f271d4a3be9dac545f8e693aa",
       "bytes": 10510
     },
     "sn22.56-bilingual": {
       "path": "/sutra-reader/data/texts/sn22.56-bilingual.json",
-      "sha256": "07ed16bb985d69506eb7995cad867d22845c167da5edef152e6001c07fd6eb63",
-      "bytes": 31690
+      "sha256": "0a10e3908460adab105a1efaa719969a99dbccccec77729a7f758728204930d0",
+      "bytes": 31723
     },
     "sn22.56-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn22.56-ja-kansai.json",
-      "sha256": "0a7b0412703c9751bf87211ebce99f12fd571ce3198356360788adb656410ac1",
+      "sha256": "700e3041c7f71fdeb0a9d6e3d32f69ae813fce1ccbf335220d979e95be179b56",
       "bytes": 34015
     },
     "sn22.79-bilingual": {
       "path": "/sutra-reader/data/texts/sn22.79-bilingual.json",
-      "sha256": "ea3c6c98e487fe31d20053bfe47afea9190117718b560e796e62213d0b031796",
-      "bytes": 42966
+      "sha256": "5082e94befe78419d14657143ebe6cc4e5844dbe3f30101593f3ba5d0b1b3400",
+      "bytes": 42999
     },
     "sn22.79-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn22.79-ja-kansai.json",
-      "sha256": "69413b4607475dd64fda17de0a2149fde8677aa0e6cfaccc2cb4013389170129",
+      "sha256": "3d9eb556840281130ad0ee1fb8fdcee49e17bc21c430463bacb3e6aa23a05f47",
       "bytes": 42595
     },
     "sn22.82-bilingual": {
       "path": "/sutra-reader/data/texts/sn22.82-bilingual.json",
-      "sha256": "b5ab69b65c069b61c4fcc004b575c6f323585a9428d7e45d9da9b89070699298",
-      "bytes": 47033
+      "sha256": "cc014576369605fc70d2d5cf7351121a3000c757cf3f498be5ecc42771ba4ea8",
+      "bytes": 47066
     },
     "sn22.82-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn22.82-ja-kansai.json",
-      "sha256": "bd8e303745aba65b0036d7d9ea743c338ad8ec6b4e67186b5361cb4efb1a1dcb",
+      "sha256": "436b5269533a3c293e574c1c4e01952d671c472a0de0c5ccb001bdd86eab3870",
       "bytes": 46462
     },
     "sn22.90-bilingual": {
       "path": "/sutra-reader/data/texts/sn22.90-bilingual.json",
-      "sha256": "e9bf58c7cdecac1e773672b14f0fbdf35bb78f2dc5cb715d6c7d1bb544e4d551",
-      "bytes": 31892
+      "sha256": "73e4ac09a81d6e337e3bcaf8b2b4f2e99cb1d3ac137b231efa0b462224c157d8",
+      "bytes": 31925
     },
     "sn22.90-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn22.90-ja-kansai.json",
-      "sha256": "3be2ce150c04fb7bf8e48f7200d673517d379b695267ae9887b8e0042f47f523",
+      "sha256": "ecd92c279b41c8c59e2b6f2f5f8f6afd288ab7ac890525f1418d8c438e9f01aa",
       "bytes": 30850
     },
     "sn22.91-bilingual": {
       "path": "/sutra-reader/data/texts/sn22.91-bilingual.json",
-      "sha256": "3d972fdcc234698850087e57e1e4db0cca11b6e3bd4f1b46c62afb925d3061ff",
-      "bytes": 14766
+      "sha256": "5a377b4018eac22b3db094d7b8a610254ee01724c2201a10146992a65036de9c",
+      "bytes": 14799
     },
     "sn22.91-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn22.91-ja-kansai.json",
-      "sha256": "fe3ed4be4b37ca28a042395d2dcd9e6bb6b2fc06854622d74d8734067633e296",
+      "sha256": "a9ae1aa08e58b1c306a85b09cfa5288d2b9f96a89c14179e8e2499e2cd310dac",
       "bytes": 8906
     },
     "sn22.99-bilingual": {
       "path": "/sutra-reader/data/texts/sn22.99-bilingual.json",
-      "sha256": "6661a416265307ecd8c458c7250c2746cb97325acdc97ee485ed3a95522acd06",
-      "bytes": 19543
+      "sha256": "bdbc59d0cee7a4b7254f6cc3613d0d4c3f86149c04ca81d430962794e06c18be",
+      "bytes": 19576
     },
     "sn22.99-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn22.99-ja-kansai.json",
-      "sha256": "0d57eca45bd7a260045e54c21a8fb5a2a4d44fb8584d1b85532ecab3a2c60599",
+      "sha256": "f71d097f41e47689faaebff039849bbf10a615af69a8285e04751dff6ef64554",
       "bytes": 15745
     },
     "sn35.230-bilingual": {
       "path": "/sutra-reader/data/texts/sn35.230-bilingual.json",
-      "sha256": "a756dc7e8dfe2075585a2c223f68da9996ba2427b8bb6e2eaefbc444ba7b9c69",
-      "bytes": 17107
+      "sha256": "cbb7b23c7cb88ed633b4e6397427c746636a65e1ba88d38e6c02d8a878983c31",
+      "bytes": 17140
     },
     "sn35.230-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn35.230-ja-kansai.json",
-      "sha256": "41b92dc7bbfbdd98be4efd23690d101fc1a8ca718a6449e3e82c43f3c3c69e16",
+      "sha256": "6441d4b79c49b1e34eea124f5ffbd665e698dc9ad5f1d9aedff23ca7caf84f04",
       "bytes": 11248
     },
     "sn35.232-bilingual": {
       "path": "/sutra-reader/data/texts/sn35.232-bilingual.json",
-      "sha256": "c91ee214e8e200eef0d386adf5cd756ca6dee2941a37b7904dbd0eaffed5b97d",
-      "bytes": 27032
+      "sha256": "53f0077c6884b111fe0dabe39b983816886b14162e3f882eff95f01c26b84b1a",
+      "bytes": 27065
     },
     "sn35.232-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn35.232-ja-kansai.json",
-      "sha256": "f788f56ff4d5dff61305eda86c8188efe67bddf5bc5e06b417247f731ac175da",
+      "sha256": "d16831cfe67a918d60d0a22b040acf67c13df947e7cc3cdf2dfd54384e2c18ad",
       "bytes": 28609
     },
     "sn35.235-bilingual": {
       "path": "/sutra-reader/data/texts/sn35.235-bilingual.json",
-      "sha256": "7552cf00bb348e23f4097cb8121627698c8289ddd2de52255ce00089d827ada8",
-      "bytes": 29182
+      "sha256": "11ab1e1a64132bc6d79eed6044cdee57bc8c9c575420ea2f41e8c4f5e81e1044",
+      "bytes": 29215
     },
     "sn35.235-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn35.235-ja-kansai.json",
-      "sha256": "0a431bedc099aaaf4330e785e7c4631758f02bbdc4a9c06dc0d9623e80afe284",
+      "sha256": "7198222e266cea0122cbb96b2fac83202bb8f523a34e0f5348516dcdced2fd67",
       "bytes": 29461
     },
     "sn36.3-bilingual": {
       "path": "/sutra-reader/data/texts/sn36.3-bilingual.json",
-      "sha256": "f5a32c0273de878e1fa619ef56d43b2ba1defb928f3c72cce1f8adbae30854b9",
-      "bytes": 15810
+      "sha256": "f34daedd5a918d8e41b90282fe7b870ee8f25dd2e2d85c201810cf28847fe39f",
+      "bytes": 15843
     },
     "sn36.3-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn36.3-ja-kansai.json",
-      "sha256": "0837d6a63e58fbae01e18fb7fc8f4ff74fe9cb8d681d89deaf6872ea3207e2cd",
+      "sha256": "60fab9a1306eb9ec3dd1766d6813d9027193c2cd0911487010b070916f69d63d",
       "bytes": 9898
     },
     "sn36.31-bilingual": {
       "path": "/sutra-reader/data/texts/sn36.31-bilingual.json",
-      "sha256": "24eeb67e761ae1d8ece95121017caa4757e34468d9bd4598aeed0ba4a24d2c04",
-      "bytes": 29750
+      "sha256": "1ae02b7f5de96d11e22b97579b19a03d518185737cf5720981d16b66e9d78c92",
+      "bytes": 29783
     },
     "sn36.31-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn36.31-ja-kansai.json",
-      "sha256": "96b014a354035879264a75221288f5c4e82ba13fa2e05247d858c14f369736a4",
+      "sha256": "1d4eb49db7074f8c39c3099806a2551d303d50a850b26f7bf9b304373eac2677",
       "bytes": 26001
     },
     "sn38.16-bilingual": {
       "path": "/sutra-reader/data/texts/sn38.16-bilingual.json",
-      "sha256": "318021c45c4b0023668fd94316ba5a278fb99cc80b7834437ba7077774240c90",
-      "bytes": 16336
+      "sha256": "caeebedf2d36293d1744dffde1669db1dce8365ea79d65661c27c5f0d1a23e1d",
+      "bytes": 16369
     },
     "sn38.16-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn38.16-ja-kansai.json",
-      "sha256": "e0be5ec46abb4a0490225ddba99ace30e9601b4cf9a28cdd9b3214b4ab2bd418",
+      "sha256": "f7c903389bffc8204adad5dfbf9c89c88149be14f0f24654b1eebf1f172111db",
       "bytes": 7848
     },
     "sn45.1-bilingual": {
       "path": "/sutra-reader/data/texts/sn45.1-bilingual.json",
-      "sha256": "6c8ea48a8894423153be429b3b28f1fa080e35e54333faec46f86cb0281a8cb6",
-      "bytes": 14996
+      "sha256": "d7b1e87de2ce1cd9a264df9e9e941f35e173e76c9ad83a2c3590577d63a9784d",
+      "bytes": 15029
     },
     "sn45.1-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn45.1-ja-kansai.json",
-      "sha256": "4391a846848ddd6328eb1a8e8643f201f3adf815b1036e27b55bbe4cdcf3273c",
+      "sha256": "2d1c80af35c02babcfbe580aee34c59730a1fde943f4c526a13243f2de78a43e",
       "bytes": 9509
     },
     "sn45.21-bilingual": {
       "path": "/sutra-reader/data/texts/sn45.21-bilingual.json",
-      "sha256": "37b6b3f6dc48ec515aac44dfe79a46d2f1a35baae0c6932511abe7a1978d9c70",
-      "bytes": 11815
+      "sha256": "13c6d8632c0330d0c43193f6ea76c7f6cb95bcd2c2779122f424fa6fc32d2857",
+      "bytes": 11848
     },
     "sn45.21-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn45.21-ja-kansai.json",
-      "sha256": "5a69f8dbd75af3baa5423114d79d4a9de2f5df7508922eaf7f48649707f5fd2e",
+      "sha256": "1e18ae9587f0bf2b36f8f2ae071cab60b2ff41b46841ff98c507301b5a86e9f0",
       "bytes": 4969
     },
     "sn45.34-bilingual": {
       "path": "/sutra-reader/data/texts/sn45.34-bilingual.json",
-      "sha256": "e9682d9ea53f506e8f265514159df46dc725b2e6f72c136f34af29ab8d9cbcbb",
-      "bytes": 14486
+      "sha256": "e14c6b02ec008c4730edff4e985e74ec4fc61100bb7b2e456df816f0da785e6a",
+      "bytes": 14519
     },
     "sn45.34-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn45.34-ja-kansai.json",
-      "sha256": "55075f9d965ee667e78b3e7eb0be14ca27839764cfa03a518f4e2103b11df088",
+      "sha256": "81ecef713c17967f64de228f7cb8bc90d315459c877bacb28326287f35525108",
       "bytes": 10006
     },
     "sn46.51-bilingual": {
       "path": "/sutra-reader/data/texts/sn46.51-bilingual.json",
-      "sha256": "4bf2514b961e060795afc1179dc295895e22890cdf49355c370a4566b482e632",
-      "bytes": 39916
+      "sha256": "585753fec0d8d8b7d0ed075000922d817f78b058f3b8cca457f0eba1ee0fa642",
+      "bytes": 39949
     },
     "sn46.51-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn46.51-ja-kansai.json",
-      "sha256": "e49b1d03d098c8c40e6e172f547c8f403ce38e26dae205e1bd2704a8a5b574bc",
+      "sha256": "a7803e30fda7635782d6f27ea2be3ddeadab5f2fcdd6a9d860cddc21bd6e4507",
       "bytes": 50916
     },
     "sn46.52-bilingual": {
       "path": "/sutra-reader/data/texts/sn46.52-bilingual.json",
-      "sha256": "2771faff71767bcd617b80b745943ce6882b53449d20047b9633eba6da377dde",
-      "bytes": 33057
+      "sha256": "67e88fd2bdb5607d5bafaeaab479f43881ce590f6848ced8ad62fd4bba7fa935",
+      "bytes": 33090
     },
     "sn46.52-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn46.52-ja-kansai.json",
-      "sha256": "cd9b1cdccfa830939aeac6306b66a562e068a4df4b45a354b729a06d9a59dc6e",
+      "sha256": "81b9680f939d1a42523802ff7822037da2d03cdbab1aa1ed18cb8683226cb1d1",
       "bytes": 37556
     },
     "sn46.53-bilingual": {
       "path": "/sutra-reader/data/texts/sn46.53-bilingual.json",
-      "sha256": "6d23de770fc68523f1772f78b7e372d983332a02ae3883d96f876de900cc534e",
-      "bytes": 25702
+      "sha256": "f016564833d13f2e290c2f384aef40d3aff9a34f45958a753363a3cb0cee0847",
+      "bytes": 25735
     },
     "sn46.53-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn46.53-ja-kansai.json",
-      "sha256": "8f130084be91ec91bfc01da522b4197f5823ad64bea9d11ccc10e7c23fdd07c7",
+      "sha256": "a5a82de96cc05966aec59a2c824190c7e4061f2f8662f55328ecae30fca34764",
       "bytes": 26246
     },
     "sn46.55-bilingual": {
       "path": "/sutra-reader/data/texts/sn46.55-bilingual.json",
-      "sha256": "faf22a9980a0a99b6af077bf3789fd79b7b1b291ff03bcf82c543b637c97be3e",
-      "bytes": 44076
+      "sha256": "f862c569c3a3faab8b53b76ecffe5fe8344d129d58843e4ad1fe7ae68fe7a19e",
+      "bytes": 44892
     },
     "sn46.55-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn46.55-ja-kansai.json",
-      "sha256": "60a9c1700d713fffee6754e17e1af1efd563708084e2946987127423bde12544",
+      "sha256": "1e0cbb73d06e68344ed3122dddb8c4bb9b9f739fc1c6770e73b0eb1293759e70",
       "bytes": 57176
     },
     "sn47.4-bilingual": {
       "path": "/sutra-reader/data/texts/sn47.4-bilingual.json",
-      "sha256": "20f8b58d79760f9006d1c223ce20c74c8bfca5846c3bb0af4ba87c8aef8fd8c3",
-      "bytes": 20908
+      "sha256": "731eda3da2f8a3e0394314bf7b6178dde51007e687d2527b6386f4d1974802d4",
+      "bytes": 20941
     },
     "sn47.4-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn47.4-ja-kansai.json",
-      "sha256": "06b09a1f2084fdc4183cd12edfd312c95a88c4dc4e41e525666e0d791f344afc",
+      "sha256": "5f94e5c0cf906bddd1a9a1a226fd4d38a97acf9a6196bc554764b91d3991b5a1",
       "bytes": 17421
     },
     "sn48.10-bilingual": {
       "path": "/sutra-reader/data/texts/sn48.10-bilingual.json",
-      "sha256": "e3df081581a1fd43d846c5fe75ced8089103dc2fcfe77795630c5c7758af4204",
-      "bytes": 22960
+      "sha256": "7a7b1d58969ffdbe129c95c3b079d51fe6bb775abaadd4270cd9f667d008fec0",
+      "bytes": 22993
     },
     "sn48.10-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn48.10-ja-kansai.json",
-      "sha256": "eea03084238071ae6c31c30d111715db8f681da46b64960b0a641ceb83a7b000",
+      "sha256": "b65854c33613df812f5b757b35d1bb50796d89eae25cb3fa98f76ef5e631f5b6",
       "bytes": 18842
     },
     "sn48.43-bilingual": {
       "path": "/sutra-reader/data/texts/sn48.43-bilingual.json",
-      "sha256": "f74b09c01dc5199ec51863844abdd5c5d90436527bf07cd6fdb9bea45a9e1ad9",
-      "bytes": 22653
+      "sha256": "fe57a188800cc11a02bd4747bdab28086a487c5d028630d7e4bef51dd4da1d01",
+      "bytes": 24207
     },
     "sn48.43-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn48.43-ja-kansai.json",
-      "sha256": "d83b418d429a3a0ddbdacdf9449e7080149b232d340c2788bdf128194495a1fc",
+      "sha256": "4faf10d35273ef7081325721ccc5929a6573500715154c81a513c7c23bb556de",
       "bytes": 15370
     },
     "sn48.52-bilingual": {
       "path": "/sutra-reader/data/texts/sn48.52-bilingual.json",
-      "sha256": "f3840806b6f960b806f4d568645876c122bef0b77b1aae7ab55ed907851cdb70",
-      "bytes": 15053
+      "sha256": "07a972d981cf09967a88079b22c3b5d6390e99957836d91b7391915542bb5838",
+      "bytes": 15086
     },
     "sn48.52-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn48.52-ja-kansai.json",
-      "sha256": "f7d7b95cfc9425c01a01a6aace7cb0faa9266864a0be47a076e1fbe183afd109",
+      "sha256": "fab059bf6ad702ae64da331275fb939c7fbc5fa6f24e0c10ee00d0a9ba1f332f",
       "bytes": 9124
     },
     "sn48.8-bilingual": {
       "path": "/sutra-reader/data/texts/sn48.8-bilingual.json",
-      "sha256": "6f02d63219c4d4e8d355d49c7f7a6891bf962ab50b7ed20d380e5aad6fb58a75",
-      "bytes": 13854
+      "sha256": "28749eb64faa3a79141857481033eece499bdb4212abe59bd6398148e825e2b1",
+      "bytes": 13887
     },
     "sn48.8-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn48.8-ja-kansai.json",
-      "sha256": "a91d2cfc1df31c893589841d33a8cd0dd284e50b64e2f530b66c108b4cdc986f",
+      "sha256": "ff747dc3031871f9a1c36fe76fea9738f220f117d9e3d5c135f67faf3cc67434",
       "bytes": 6372
     },
     "sn49.1-12-bilingual": {
       "path": "/sutra-reader/data/texts/sn49.1-12-bilingual.json",
-      "sha256": "b90c573f7da31e1c9eb5b536d58a9a295e311a4dca6bf003a82c6f132cab6ece",
-      "bytes": 21863
+      "sha256": "84e9709a27d3626168a2358582ea1809b55c44b62668e8e302284ed8c8ab9b60",
+      "bytes": 22637
     },
     "sn49.1-12-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn49.1-12-ja-kansai.json",
-      "sha256": "724b5e8c7d456891092fc48ea3d350a843b5a3788ae0c39bc49abff4c93f81da",
+      "sha256": "2d6ff51f3827f0e35555ad8cc4acb4d1aab7e5ae620acf3f7e6331419073b6d9",
       "bytes": 13179
     },
     "sn49.23-34-bilingual": {
       "path": "/sutra-reader/data/texts/sn49.23-34-bilingual.json",
-      "sha256": "4c8059e396ab9d3bbb3bb36bd5a709228a0296cb6df5a234d0aa9f3afa2d82a9",
-      "bytes": 17764
+      "sha256": "36aa919801a4970c8462a3d3932a86ec0b798d1b436657e4b174dc0d76e8bdfb",
+      "bytes": 18166
     },
     "sn49.23-34-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn49.23-34-ja-kansai.json",
-      "sha256": "c2f180cbbba169bba6246a90c8cc636ec2ab4e5d19989bb8dc97f7773ac59a24",
+      "sha256": "f195d34a9f4c0387acea0dccbed2adb6050a5ba7d9683a3352502acb14efd779",
       "bytes": 8571
     },
     "sn51.11-bilingual": {
       "path": "/sutra-reader/data/texts/sn51.11-bilingual.json",
-      "sha256": "da7217e13d1184a0033170525e40f9e15369808db953160340ced5e673906d5b",
-      "bytes": 31740
+      "sha256": "e20a6e0ee58a579024a54a3d9a4e9301a37df58a7502b4cc628aa3c9039dc28e",
+      "bytes": 32136
     },
     "sn51.11-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn51.11-ja-kansai.json",
-      "sha256": "633674c2a8e5ada5886ada7bcda8a46991d0964505a199e09471bedabff14b21",
+      "sha256": "ceccde64e77f6b5b950cecf63122ceef8f14723bde9e4e287b2299a5a1b2f5d9",
       "bytes": 32151
     },
     "sn51.13-bilingual": {
       "path": "/sutra-reader/data/texts/sn51.13-bilingual.json",
-      "sha256": "c4766079b43785fa2e560f008ffc374ef0ae5c8f65c9fa87d0d59d432b2c11f7",
-      "bytes": 25047
+      "sha256": "ec1f6b0419a4cd29d7ed44a48be04ca84ed896341de122ad7f9f73e5953e06b1",
+      "bytes": 27265
     },
     "sn51.13-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn51.13-ja-kansai.json",
-      "sha256": "fb10c8cab8830ee9399ae26181beeb3d2e0f4c26d7266191d1775118ff0183a8",
+      "sha256": "af3aa35a1c02d494ff7116d5120643f273d32edf632b720a8fee6ce035e6311a",
       "bytes": 14371
     },
     "sn51.15-bilingual": {
       "path": "/sutra-reader/data/texts/sn51.15-bilingual.json",
-      "sha256": "adc004981c56904aabb501f21c81e9a81bf39d541dd97b9507f8a55613c8aa00",
-      "bytes": 25601
+      "sha256": "578fa0a7001ca0719777098e718a6519bb8b47178e332f480e04441efe98cefa",
+      "bytes": 25634
     },
     "sn51.15-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn51.15-ja-kansai.json",
-      "sha256": "24ddf0062f3777073b11645bcc3537dd0d89562d7c75b03f86fb504d4a511817",
+      "sha256": "0cd4898221a0ace27b0cb280730eeb08869e46180128ceaa6bfff21cf5bc0ee9",
       "bytes": 19178
     },
     "sn51.20-bilingual": {
       "path": "/sutra-reader/data/texts/sn51.20-bilingual.json",
-      "sha256": "70d32dd802bfab84167ad793c9122c8bb0f34039db193e65326290da068da7da",
-      "bytes": 41784
+      "sha256": "934329836305b59adb4dd8409aeb936ce9d741fb63f18ca0cdd6cdc056ec3db9",
+      "bytes": 44368
     },
     "sn51.20-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn51.20-ja-kansai.json",
-      "sha256": "5762ab8afa47994db53a5fae302e040a873020c56313d5e9e4c782459f29a237",
+      "sha256": "9d0309c5b7d58704570f5f434f23fd332883f39106ef487ffe069ff868427a1e",
       "bytes": 41294
     },
     "sn51.22-bilingual": {
       "path": "/sutra-reader/data/texts/sn51.22-bilingual.json",
-      "sha256": "b7333192cd4b7fbf40f345cddfce4ef28828a62d44c045e47084ada681963277",
-      "bytes": 22916
+      "sha256": "564bf6375cf7834f9ccc5defa0fdc4361a254c1bd64b1b5a25eddf5907acb110",
+      "bytes": 24048
     },
     "sn51.22-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn51.22-ja-kansai.json",
-      "sha256": "50789ac8185002ea02f58108f988963f102d9308b6cee4dc9fb5b6ef6c090511",
+      "sha256": "0ae75c9bbefd9c8fcf9d36a14d9b4cabbb36586eff84b0d3433d4da164e7a9fd",
       "bytes": 15357
     },
     "sn54.13-bilingual": {
       "path": "/sutra-reader/data/texts/sn54.13-bilingual.json",
-      "sha256": "bcf8337b51c159c75917a26c4fc70e484667fc5e426df4718fdb89f62b14d2ea",
-      "bytes": 38640
+      "sha256": "f089c110b0de607d8463a47c361876066631cfde15e1a3235fe387caabcdd39a",
+      "bytes": 38673
     },
     "sn54.13-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn54.13-ja-kansai.json",
-      "sha256": "22f49b97ed6c6cf11fc142ad1f66708d96dc707832afbb30e2c1f413d70c752f",
+      "sha256": "22316f076beb533886cf194327888bac970ce29f3d6cacfba8b294087690d216",
       "bytes": 41646
     },
     "sn55.1-bilingual": {
       "path": "/sutra-reader/data/texts/sn55.1-bilingual.json",
-      "sha256": "336a16691a1c8da91b0d4e8723848ad5ae3278511f10d111f9be1afa27a15145",
-      "bytes": 21684
+      "sha256": "6059cfead92ed1ae3d9112aea888e76a4413f3e6a87723ff993e2f1872c77f47",
+      "bytes": 23758
     },
     "sn55.1-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn55.1-ja-kansai.json",
-      "sha256": "32b60503ef6928a5271c8b0ae42a699e7965e25ab14fd4495af5fce5a10d5596",
+      "sha256": "ca8a1fe251292880a7eac152e8f7502d028d0b3f369a89efd2a76a5fcbd757d8",
       "bytes": 11932
     },
     "sn55.5-bilingual": {
       "path": "/sutra-reader/data/texts/sn55.5-bilingual.json",
-      "sha256": "70f6829e17df7be69a8a36a4ade3f3d14b1ea69b2732b76dad3972c04a4557aa",
-      "bytes": 16592
+      "sha256": "d5089854bf0fb4a1b25ea33c4492ac6ebb0051060ccbb2d6732096b35d295767",
+      "bytes": 16625
     },
     "sn55.5-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn55.5-ja-kansai.json",
-      "sha256": "7f3e1d7b3fc6ddce31afcdd403b6ac4f78be939fe95d11bb0d6ae21697570831",
+      "sha256": "3ae7829c886c1768cf314f2ca28fec3391bcb7fbf098eaec285af46e3df0d7ed",
       "bytes": 10673
     },
     "sn56.11-bilingual": {
       "path": "/sutra-reader/data/texts/sn56.11-bilingual.json",
-      "sha256": "612288ad46769846efacd666dd760a4d064c7abafabb3831edff4612f9b559c4",
-      "bytes": 36990
+      "sha256": "8d27b2240eb299de6293986b227c203708aa588c6b3824872322625249d07491",
+      "bytes": 38780
     },
     "sn56.11-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn56.11-ja-kansai.json",
-      "sha256": "e5803832d3988eeca008e479339f5ef1d247468d7bbc33073248fad04937dc38",
+      "sha256": "19a595b22dbf62b80f059b483ee298857dd14eda3c43a14cee5abbfff3dfec76",
       "bytes": 32079
     },
     "sn56.21-bilingual": {
       "path": "/sutra-reader/data/texts/sn56.21-bilingual.json",
-      "sha256": "d39d4025c4811c2fb4cb2368c815eafe28827ddb731a1b9075b81187690e9606",
-      "bytes": 12408
+      "sha256": "9749f635031e5bf03a22af0bfd662c7a4260408443fe5917ec91c826bedf6f02",
+      "bytes": 12441
     },
     "sn56.21-ja-kansai": {
       "path": "/sutra-reader/data/texts/sn56.21-ja-kansai.json",
-      "sha256": "73290dd4a849471008e7e8b709c00113bfd7abc38c739ce474a90218ba48786e",
+      "sha256": "5403d30c852b528db347c18e4ba508516ebb58a53e5aee6403f53a1342f58790",
       "bytes": 9706
     },
     "t1558+t1542-original": {
       "path": "/sutra-reader/data/texts/t1558+t1542-original.json",
-      "sha256": "f4211c95c177ae8c32f9340ca3268a9c5bd8742c6b46b7b740be7ecf7b7353b8",
-      "bytes": 4177
+      "sha256": "08cac345cd27c1895294623a3c49151b1d16fee9c616bc83f82260b1f528ce92",
+      "bytes": 4210
     },
     "t251-original": {
       "path": "/sutra-reader/data/texts/t251-original.json",
-      "sha256": "2c63b0ff53249ed042bb0430ac6651ba4c9b7a11a84de2a8629e2c6c69d501c1",
-      "bytes": 8999
+      "sha256": "373250fd89c37c3b6af9fb8abbf88722a42bbbe23805bef31e3ae7416122c363",
+      "bytes": 9403
     },
     "ud1.10-bilingual": {
       "path": "/sutra-reader/data/texts/ud1.10-bilingual.json",
-      "sha256": "c7edd22470ce5ae3248b3928beef7de931880943aff1ddab19f4c42b5513af63",
-      "bytes": 38035
+      "sha256": "f07cac47f5fd38f9c7a3eb57bf436102bc8c93803e8e5657b772ef41cf229f07",
+      "bytes": 38435
     },
     "ud1.10-ja-kansai": {
       "path": "/sutra-reader/data/texts/ud1.10-ja-kansai.json",
-      "sha256": "f4cfda85641805fecd5c5c3a94b7c0cf0d491f3c68044264e89545028a3af310",
+      "sha256": "7febd9deb79fe236bd63f758f5f5d5c9ea1127aeb791beea96816c38237813a0",
       "bytes": 33899
     }
   },
@@ -16890,13 +17712,72 @@
     "four-jhanas/index.html": "8fba953f592c569e30703b0c2300ae3061176e484819721edfef7a9a6adf05ff",
     "five-roots-powers/index.html": "a3c5324b1d696280476fe56e759a48707b33a5c3ab66d7226b99a7d0c27abcfc",
     "seven-factors/index.html": "68c97eefe6335c38ac9b11a7892e90d837251dedd08b13239c60c9de26d2e34c",
-    "scripts/build-sutra-reader.py": "d5be5b743a70aa44c105f32d660b1f240ffd4476673e4d3432511596b7b6d34e",
+    "scripts/build-sutra-reader.py": "ac608b0ae055434ff13f4427ec156803a9bc2ef67c52d4d5291707d0f7fd1707",
     "scripts/requirements-sutra-reader.txt": "ac1e496af82a4843e442dca389f9cf00c7ba4e5adf25f70c0ac2e4de7f4e60d8",
     "guide-book-assets.json": "f12b5f27a591dda0bbf44c04c2a400b468a745386e80333cdbf67cb040f07157",
     "play/collection/catalog.js": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
-    "game_antigravity/ui-translations.js": "3d453f084b502029379784bbf41d5f82a4d65715f1c4802fcb37a2d37e040714",
+    "game_antigravity/ui-translations.js": "4d60cdefceaba3d126fd7600a6ee22fb839fb36f2821b0a97ea3998d896c778c",
     "four-truths/bilingual/source-research.json": "24fdd760e3f78c056a6bf626410dbaf4a8d1928d6053c1f851796313fb580d6a",
+    "sutra-reader/agama/parse_html.py": "2d2320fc10c949e2d949529faa0cb4d76e6271ffd7a4a14f9251b68adb4adc8d",
     "scripture-bilingual/guide-map.json": "79ae2f2fa65be090e0f11d48e3b149c80fc34c8e36e400cba2587e30cd1379f5",
+    "sutra-reader/agama/retrieval.json": "5762c382a827f7814c6a358c3ca2676c5d7d65480d76c4920263c61b13cbe9df",
+    "sutra-reader/agama/sources/da5.html": "86c23a1b8c2a4f01fec8930a4bfdce167c76d6e99600a86f3eed677bc510bf80",
+    "sutra-reader/agama/sources/da9.html": "71f39386ff11b62130122c7f4a5ceceacc19c49aa7a6f43183bdcb59ed98c21b",
+    "sutra-reader/agama/sources/ea12.1.html": "ced9b9f46ed4e7a1f498db526e8ae9f237249f56d59f29057959ae55dfe12124",
+    "sutra-reader/agama/sources/ea28.7.html": "c89876b7b20f7690d2e27b77a6bfdabd58c85c45fb64da3ce634afdba3eba889",
+    "sutra-reader/agama/sources/ma102.html": "461b4e734fdc1990764ab68d079fd12e9f2f8e7d4983dc5c69f805db9bbf01da",
+    "sutra-reader/agama/sources/ma16.html": "f6839916799e80a27da5f5418049012693095b55eea5f7353a5d9845bcefa0cb",
+    "sutra-reader/agama/sources/ma189.html": "13d0b24252ea9a867c4cd6b56139159c82c8f52d7f6ef754338a220e4e6a3424",
+    "sutra-reader/agama/sources/ma200.html": "7c11b9244f6edc2b3de98368116d888dbd9aa83b1218475976594bc9ca6cb81f",
+    "sutra-reader/agama/sources/ma30.html": "74d9e5b2006d89bcd945fa258a95304920e3dfc56a94d7a72a1b9ecd7849ee6f",
+    "sutra-reader/agama/sources/ma42.html": "a89ab53b35a9c74a62dbd6243d23a72cf8dd94c2bc00a2371369053f0875ec4d",
+    "sutra-reader/agama/sources/ma95.html": "4621f595a41b9de34c80508fa68c71839b159c66bea4c86160c75bae3b6bb243",
+    "sutra-reader/agama/sources/ma98.html": "19ccb01c01f44b5bd1f19914441846d08d60a33f7a159fa554f29f1c6fff8847",
+    "sutra-reader/agama/sources/sa1039.html": "bfa6a47349ab8fcc98c9f6f9c5d080ad49ef1688e4f79956d84bffb3c9581022",
+    "sutra-reader/agama/sources/sa198.html": "e4bd31e82f925e0d7230eb07e8c8846bb2c4dbf4cc6de8455e5c77deb27172d3",
+    "sutra-reader/agama/sources/sa241.html": "c27663e6fb40983113b770b280e67ee59f85870aeb4ec2641bb4a4efc9988124",
+    "sutra-reader/agama/sources/sa245.html": "7e84a9ac7e66ef1da288cdfe263ee2390415ad72e3f63c59f33949e3c242635e",
+    "sutra-reader/agama/sources/sa250.html": "61584d8eb459d9b82fa22c954ea5653ada9714407b190f33b2fab112c23d834b",
+    "sutra-reader/agama/sources/sa254.html": "7f4f553ca9d9da521d300001ccb0c63c75e331cd1e03b11daef24c7c14a98bf0",
+    "sutra-reader/agama/sources/sa262.html": "1b56f2c7174c176de5c0ceb05d83ddbafe1b2967576ef4764f8259ef41f335f1",
+    "sutra-reader/agama/sources/sa266.html": "e83c41664b441c9cf2c5d88e06d479bd414a768a15e04b921e21e7119e780ef5",
+    "sutra-reader/agama/sources/sa273.html": "ae23df4fea2c3adbf0d50d934406610c3692323f054ca93be5a93f14749f6328",
+    "sutra-reader/agama/sources/sa297.html": "126633f2a3634091140ec600fba92d549d03b6a7c4050a05edf289cfc7a1c414",
+    "sutra-reader/agama/sources/sa304.html": "654b36b09a6ca7cbf406b6fd90d83b47fbb426d4a421975911b73a98b27e6f43",
+    "sutra-reader/agama/sources/sa322.html": "0f7472ee6982f6a8caf855059886a778fa3ac6c4a747f823ae585180ad0698ea",
+    "sutra-reader/agama/sources/sa379.html": "b906ba7f205b8ecb0a485d9dc0a6c515a94805674723dd0a68e4c9eb0f564d3e",
+    "sutra-reader/agama/sources/sa455.html": "e4def2b4a8a430b0a6bf9b630d58c37beaef554709f426c2b24b6fc00936a1f9",
+    "sutra-reader/agama/sources/sa464.html": "45fafee47c1adb052ff5ab72f0b828bf988686cc75ca6b8cf0d55dd29a003af5",
+    "sutra-reader/agama/sources/sa483.html": "3fe202d5ac87a5ee93bf881a368b8ed1d0623e502a1d2acf92e24ad4742e94be",
+    "sutra-reader/agama/sources/sa490.html": "2df9e107f06f2ce3083b4b9a95691a4c775525ccbb1bb0b4986393f0e5ceee9b",
+    "sutra-reader/agama/sources/sa554.html": "b5ceecd9204f5a56de591ac91ce1dfb134484b887c94268f93ec8d0948e40871",
+    "sutra-reader/agama/sources/sa560.html": "dc3d38d6620de45c4527bfbdfbf531576bcf917d59e1fdf5eb0207f0f495c61f",
+    "sutra-reader/agama/sources/sa561.html": "ff31ed400187f336a92d63b77fb296fd54fbecb12a720691684b54bac7e9279c",
+    "sutra-reader/agama/sources/sa58.html": "38c1dad2a320a53df7105fa777798ef0a5255dfb656a8da7d1fd26d648249255",
+    "sutra-reader/agama/sources/sa61.html": "f9d55e1ca411649a8f41538ffe0fd1caed05b533b89e1f0d20511133ab2beddb",
+    "sutra-reader/agama/sources/sa621.html": "6d0f09251bd266cd32fcd2dd4cc145b6a3019b4a916fdba115d0187791914289",
+    "sutra-reader/agama/sources/sa646.html": "dbedf18051e6ee3b20b4a5002a18402d69dec4fde13e9635cc4a12bbf0a7fdc1",
+    "sutra-reader/agama/sources/sa647.html": "eeb91ddebd87e5b52994d28fbc0017e171a554c1866949af093c1b7d4f62c699",
+    "sutra-reader/agama/sources/sa654.html": "8b042d262ee0f5402e1a2bf1e9c42493b0f5cb6c66b8952763c8c359602d9a39",
+    "sutra-reader/agama/sources/sa675.html": "23ed2f38779c277595b695ebf908b7e7d948fc1bcdcdfc1376e6eca0878546e4",
+    "sutra-reader/agama/sources/sa71.html": "1a34e67ee5d916a6bb7fe78852134d4ea1bc127c9b56c71f2c09dec0c234d712",
+    "sutra-reader/agama/sources/sa713.html": "b63b7a312c8f2f2b50a0e19188d3d92fb82792621b2c733fde477ba09acd92a8",
+    "sutra-reader/agama/sources/sa714.html": "0545842537084ffedf9cbecaa20060caefb7d5c66de5ed4803c5ff13dfb63b83",
+    "sutra-reader/agama/sources/sa715.html": "300f757a5a857efdbe431c46fe61f250370b25304ef76bac47c17d4bd8159dc3",
+    "sutra-reader/agama/sources/sa748.html": "975d7d7216772c4a5b6d4e37ad0a256ecbe392ac3168e144b76ccb265136d569",
+    "sutra-reader/agama/sources/sa749.html": "b131f3caf981261ab25dce8f9b65b189bdb18269900b67bf02166654d1c5f281",
+    "sutra-reader/agama/sources/sa771.html": "a9157c95eebfca45b2b8457153451f7dddd7a7923d497b0bec36fbe3a5d24251",
+    "sutra-reader/agama/sources/sa777.html": "9d902786ed1f6920c70592ab2dd28f7f9d8d292ecee5d0ff3eef3d91b913ec3c",
+    "sutra-reader/agama/sources/sa784.html": "60a23cf19e1e304a2dea481cdd9176c90994348e8860cea032fa9e3d843a179b",
+    "sutra-reader/agama/sources/sa785.html": "03487e6d84e10e5ad88433c9e3041d2fc6b148062e7d52bfa57845b27707a14d",
+    "sutra-reader/agama/sources/sa801.html": "b7c5c9ca4af07cbf90daf5ac97c2102bbc80db4f6d83d1d9d87461ab10f845a7",
+    "sutra-reader/agama/sources/sa802.html": "4c80d91b02c8b782629b7d4ea01faed133d0d031332b0913081de586494a27b9",
+    "sutra-reader/agama/sources/sa803.html": "487a635f9cbae66c194012f96c799300c67f80c03ffaef82651572668f97579c",
+    "sutra-reader/agama/sources/sa810.html": "e94cf550a7fb4ddef69ed5d4b440b266cfb3e7eb56a81087e9ec4758d5f120fd",
+    "sutra-reader/agama/sources/sa843.html": "a65a8857d5d777b346196d2d1bd88595c1f88fba11116cbcece175ad9c188459",
+    "sutra-reader/agama/sources/sa877.html": "44baf67ed6861d430e0c94525d19aa5c4c391e7f5485b6b03d9053a53e7dfd82",
+    "sutra-reader/agama/sources/sa879.html": "4deafaf483d1aec41f6ee809803a399e04d86ee5d0e6d6b3b93672991acc7261",
+    "sutra-reader/agama/sources/sa892.html": "07e51f6c279469a19103531bbd887464d6f0420bb66d21cee862eb573a88d4d2",
     "scripture-bilingual/data/an10.176.json": "bab54cb098261e966202c80215c6020b39786aa2e58138e8448ca15d1f74fefc",
     "scripture-bilingual/data/an10.53.json": "7dde4ecc60ed37d55d5bd13ce33a97ce570c49b7903e78aa5bdd6fb504a25b70",
     "scripture-bilingual/data/an11.1.json": "516b003fe9192123fb6264f5c9fca801da24dd8865b1c4c745a622858688d3d0",
@@ -16966,7 +17847,7 @@
     "four-truths/bilingual/sn56.11.json": "469d227c29f0d7cfd80040d1090d9f32708639f92245da0254c90ec1370c110d",
     "four-truths/bilingual/sn56.21.json": "f647e33153baf5f43995742fa68764ad5eef638245cb7ff233a852e92d33eb75",
     "scripture-bilingual/data/ud1.10.json": "b07ab0bfc71fe9a3dedb5adf0607fe41e1475cfc4f801041da2ab2f7015856c2",
-    "sutra-reader/japanese/manifest.json": "2b6e0785feb4ad114b4f1ab3796e64d4ffc801659b6a54ccb2fa75e23e2dcfe3",
+    "sutra-reader/japanese/manifest.json": "3cb0d9c76a865a30293b936b5e82bd33a11e07aa275bffa3a8e891651bd45aa2",
     "sutra-reader/japanese/texts/an10.176-ja-kansai.json": "cb19e2cc6edeaac249b3c3ed99ce05526a586a8d58122b2d4a75017b5252bfd9",
     "sutra-reader/japanese/texts/an10.53-ja-kansai.json": "6c5e249fde676050c2a5c018505ee2aa75195b479cbde2ec7aeb426a72947cc7",
     "sutra-reader/japanese/texts/an11.1-ja-kansai.json": "88e3058538da5bbee2e88aa57989c3d924bf2544cfc91e81785b99ac33ac44e3",

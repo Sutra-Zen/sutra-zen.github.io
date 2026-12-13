@@ -22,7 +22,7 @@ export function renderCityFacialHairImage(){const p=CITY_LORD_HAIR.placement;ret
 export function renderCitySVGImages(){return `<image href="${TACTICS_ART.path}" x="0" y="0" width="${TACTICS_ART.width}" height="${TACTICS_ART.height}"/>${renderCityFacialHairImage()}`;}
 const titles=new Map(CATALOG.map(b=>[b.id,b.title]));
 const TEXT={
- scroll:'俯視六門城池，可上下左右平移查看；沒有棋格或戰鬥操作。',
+ scroll:'俯視心靈城池，可上下左右平移查看；沒有棋格或戰鬥操作。',
  alt:'水彩俯視六門貓城概念圖，橘虎斑小貓城主戴小皇冠、八字鬍、下巴短鬍子與披肩，念守門貓和黑白、三花雙使分開扮演城喻角色。',
  travellerAlt:'金黃交領長袍的小橘貓旅人握槳坐在木船上，與皇冠鬍子城主、念守門人分開。',
  traveller:'旅人回到城池',readingOnly:'城景是閱讀回饋，不判定證果、斷結或取得禪定。',
@@ -34,7 +34,7 @@ const TEXT={
  statuses:['城景已在眼前，故事讓局部雲霧逐處散開。','四聖諦已讀完，法輪碼頭點亮。','五陰已讀完，城體、四大廣場與城主登場。','五陰與六處齊備，六道城門顯現。']
 };
 export const CITY_COPY={
- 'zh-Hant':{...TEXT,progress:(count,total)=>`閱讀進度 ${count}／${total} 本`,pageTitle:'六門城池',pageIntro:'讀過的故事，讓城景慢慢清楚。點選標牌，對照城喻與相關繪本。',trial:'試玩版',backMap:'回到海圖',continue:'繼續閱讀',start:'開始閱讀四聖諦',next:'接著閱讀',revisit:'重讀四聖諦',continuePrefix:'接續',pageSuffix:'頁',labelsToggle:'城內標牌',zoom:'放大平移',overview:'看完整城池',sourceIndex:'城中對應與原經',reviewOptions:'審稿預覽選項',readingOnly:TEXT.readingOnly,close:'關閉',relatedBook:'相關繪本',reread:'重新閱讀',scripture:'查看城喻原經',missingPrefix:'尚需完成',sourceNote:'場景依SN35.245六門城喻改編；方位、衣裝與建設是教學美術。',unavailableStorage:'此瀏覽器暫時無法保存紀錄，仍可閱讀。',labels:{eye:{wide:'眼門',compact:'眼門'},ear:{wide:'耳門',compact:'耳門'},nose:{wide:'鼻門',compact:'鼻門'},tongue:{wide:'舌門',compact:'舌門'},body:{wide:'身門',compact:'身門'},mind:{wide:'意門',compact:'意門'},guardian:{wide:'念-守門人',compact:'念-守門人'},plaza:{wide:'地水火風四大廣場',compact:'地水火風\n四大廣場'},lord:{wide:'識・城主',compact:'識'},messengers:{wide:'止・觀使者',compact:'止・觀使者'},message:{wide:'如實消息・涅槃',compact:'如實消息・涅槃'},road:{wide:'八正道',compact:'八正道'},town:{wide:'城池',compact:'城池'},dock:{wide:'法輪碼頭',compact:'法輪碼頭'}}},
+ 'zh-Hant':{...TEXT,progress:(count,total)=>`閱讀進度 ${count}／${total} 本`,pageTitle:'心靈城池',pageIntro:'讀過的故事，讓城景慢慢清楚。點選標牌，對照城喻與相關繪本。',trial:'試玩版',backMap:'回到海圖',continue:'繼續閱讀',start:'開始閱讀四聖諦',next:'接著閱讀',revisit:'重讀四聖諦',continuePrefix:'接續',pageSuffix:'頁',labelsToggle:'城內標牌',zoom:'放大平移',overview:'看完整城池',sourceIndex:'城中對應與原經',reviewOptions:'審稿預覽選項',readingOnly:TEXT.readingOnly,close:'關閉',relatedBook:'相關繪本',reread:'重新閱讀',scripture:'查看城喻原經',missingPrefix:'尚需完成',sourceNote:'場景依SN35.245六門城喻改編；方位、衣裝與建設是教學美術。',unavailableStorage:'此瀏覽器暫時無法保存紀錄，仍可閱讀。',labels:{eye:{wide:'眼門',compact:'眼門'},ear:{wide:'耳門',compact:'耳門'},nose:{wide:'鼻門',compact:'鼻門'},tongue:{wide:'舌門',compact:'舌門'},body:{wide:'身門',compact:'身門'},mind:{wide:'意門',compact:'意門'},guardian:{wide:'念-守門人',compact:'念-守門人'},plaza:{wide:'地水火風四大廣場',compact:'地水火風\n四大廣場'},lord:{wide:'識・城主',compact:'識'},messengers:{wide:'止・觀使者',compact:'止・觀使者'},message:{wide:'如實消息・涅槃',compact:'如實消息・涅槃'},road:{wide:'八正道',compact:'八正道'},town:{wide:'城池',compact:'城池'},dock:{wide:'法輪碼頭',compact:'法輪碼頭'}}},
  'zh-Hans':null,en:null,ja:null
 };
 const WIDE_LABELS={town:[8,8],eye:[50,7],ear:[88,24],nose:[87,69],tongue:[48,88],body:[13,69],mind:[12,24],guardian:[31,74],messengers:[78,58],plaza:[39,46],lord:[60,32],message:[64.6918,60],road:[65,94],dock:[14,94]};

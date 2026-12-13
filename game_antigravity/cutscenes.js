@@ -6,8 +6,8 @@ import { STORY_SCENES } from '../play/story/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
 import { PROLOGUE_EVENTS } from '../play/story/handoff.js?v=reader-corrections-20261212-1';
-import { t, onLocaleChange } from './i18n.js?v=game-four-languages-20261212-1';
-import { getStoryText } from './story-i18n.js?v=game-four-languages-20261212-1';
+import { t, onLocaleChange } from './i18n.js?v=north-coast-20261213-1';
+import { getStoryText } from './story-i18n.js?v=north-coast-20261213-1';
 
 const TITLE_CAT_ART = new URL('../play/assets/CC1A7C32-0620-4DB2-BCD2-A9457A83C259.jpeg', import.meta.url).href;
 const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
@@ -273,6 +273,8 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       onEnterWorld?.({ skipped: true, replay });
     };
 
+    const secondaryText = primaryText === '略過並前往地圖' ? null : '略過並前往地圖';
+
     playCrawl({
       kind: 'prologue',
       label: '阿含歷史序章',
@@ -284,9 +286,13 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       primaryText,
       primaryAttr: 'data-ag-enter-title',
       onPrimary: finishToNext,
-      secondaryText: '略過並前往地圖',
-      secondaryAttr: 'data-ag-skip-world',
-      onSecondary: skipStraightToMap,
+      ...(secondaryText
+        ? {
+            secondaryText,
+            secondaryAttr: 'data-ag-skip-world',
+            onSecondary: skipStraightToMap,
+          }
+        : {}),
       onEnded: finishToNext,
     });
   }

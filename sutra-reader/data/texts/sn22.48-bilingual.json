@@ -67,7 +67,27 @@
       ],
       "kind": "prose",
       "zhHant": "比丘們！凡任何色，不論過去、未來、現在，或內、或外，或粗、或細，或下劣、或勝妙，或遠、或近，這被稱為色蘊。",
-      "zhHans": "比丘们！凡任何色，不论过去、未来、现在，或内、或外，或粗、或细，或下劣、或胜妙，或远、或近，这被称为色蕴。"
+      "zhHans": "比丘们！凡任何色，不论过去、未来、现在，或内、或外，或粗、或细，或下劣、或胜妙，或远、或近，这被称为色蕴。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 53,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 53,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn22.48-u005",
@@ -122,7 +142,27 @@
       ],
       "kind": "prose",
       "zhHant": "比丘們！凡任何色，不論過去、未來、現在……（中略）或遠、或近，有煩惱的、會被執取的，這被稱為色取蘊。",
-      "zhHans": "比丘们！凡任何色，不论过去、未来、现在……（中略）或远、或近，有烦恼的、会被执取的，这被称为色取蕴。"
+      "zhHans": "比丘们！凡任何色，不论过去、未来、现在……（中略）或远、或近，有烦恼的、会被执取的，这被称为色取蕴。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 25,
+            "end": 50,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 25,
+            "end": 50,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn22.48-u009",
@@ -208,6 +248,7 @@
       }
     }
   ],
+  "hasExcerptHighlights": true,
   "conversion": {
     "engine": "opencc-python-reimplemented",
     "version": "0.1.7",
@@ -466,6 +507,6 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

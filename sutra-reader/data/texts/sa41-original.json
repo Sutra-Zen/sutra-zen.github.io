@@ -14,6 +14,7 @@
     "zh-Hans"
   ],
   "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
       "id": "sa41-six-senses-q01-p001",
@@ -45,7 +46,27 @@
       "sourceLocator": "six-senses/index.html#sa41 blockquote[1] p[4]",
       "sourceCard": "six-senses#sa41",
       "excerptGroup": "six-senses#sa41",
-      "zhHans": "「云何色如实知？诸所有色，一切四大及四大造色，是名色，如是色如实知。云何色集如实知？于色喜爱，是名色集，如是色集如实知。云何色味如实知？谓色因缘生喜乐，是名色味，如是色味如实知。云何色患如实知？若色无常、苦、变易法，是名色患，如是色患如实知。云何色离如实知？若于色调伏欲贪、断欲贪、越欲贪，是名色离，如是色离如实知。"
+      "zhHans": "「云何色如实知？诸所有色，一切四大及四大造色，是名色，如是色如实知。云何色集如实知？于色喜爱，是名色集，如是色集如实知。云何色味如实知？谓色因缘生喜乐，是名色味，如是色味如实知。云何色患如实知？若色无常、苦、变易法，是名色患，如是色患如实知。云何色离如实知？若于色调伏欲贪、断欲贪、越欲贪，是名色离，如是色离如实知。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 1,
+            "end": 34,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 1,
+            "end": 34,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sa41-six-senses-q01-p005",
@@ -256,6 +277,6 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }
