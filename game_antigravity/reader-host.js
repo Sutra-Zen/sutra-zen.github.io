@@ -5,14 +5,14 @@ import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
 import { canReadGameBook, canReviewGameBook } from '../play/route/eligibility.js?v=joy-walk-game-1';
 import { entryComplete, getRequiredStoryEvent } from '../play/story/flow.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
-import { t, onLocaleChange } from './i18n.js?v=game-four-languages-20261212-1';
+import { t, onLocaleChange } from './i18n.js?v=north-coast-20261213-1';
 
 const BOOK_IDS = new Set(CATALOG.map(book => book.id));
 const BASE = new URL('./', import.meta.url);
 const VIEW_PATHS = new Map(['reader', 'city', 'shelf'].map(kind => [new URL(kind + '.html', BASE).pathname, kind]));
 const MAP_PATH = new URL('index.html', BASE).pathname;
 const OWNER_KEY = 'sutrazenAGView';
-const READER_CACHE_VERSION = 'game-playtest-20261212-1';
+const READER_CACHE_VERSION = 'north-coast-20261213-1';
 
 export function connectReaderHost() {
   try {
@@ -56,7 +56,7 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
   let active = null, waiting = null, destroyed = false;
   const ownerURL = new URL(location.href);
   let underlay = [], previousFocus = null;
-  const frameTitle = kind => t(kind === 'reader' ? '佛法繪本閱讀畫面' : kind === 'city' ? '六門城池' : '繪本書架');
+  const frameTitle = kind => t(kind === 'reader' ? '佛法繪本閱讀畫面' : kind === 'city' ? '心靈城池' : '繪本書架');
   const stopLocale = onLocaleChange(() => { if (active) active.frame.title = frameTitle(active.kind); });
   const insetStyle = document.createElement('style');
   insetStyle.textContent = ':root{' + ['top', 'right', 'bottom', 'left'].map(edge => '--ag-host-env-' + edge + ':env(safe-area-inset-' + edge + ',0px)').join(';') + '}';

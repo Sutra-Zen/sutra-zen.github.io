@@ -18,7 +18,7 @@ const BASE=new URL(process.env.OCEAN_CONTEXT_QA_BASE || 'http://127.0.0.1:3074')
 assert(new URL(BASE).protocol==='http:' && ['127.0.0.1','localhost'].includes(new URL(BASE).hostname),'A loopback HTTP static server is required');
 await fs.mkdir(OUT,{recursive:true});
 const sha=async path=>crypto.createHash('sha256').update(await fs.readFile(path)).digest('hex');
-assert.equal(OCEAN_CONTEXT_RECORDS.length,18,'The accepted contexts exclude the complete mouth occlusion owner');
+assert.equal(OCEAN_CONTEXT_RECORDS.length,22,'The accepted contexts cover all northern peaks, northern joins, and coasts excluding the mouth occlusion owner');
 assert(!OCEAN_CONTEXT_RECORDS.some(r=>r.id==='fjord-sea-mouth'),'Do not expose legacy cliffs/sky beneath the mouth painting');
 const mouth=PREPARED_ART.assets.scenery['fjord-sea-mouth'];
 const sourceFiles=['game_antigravity/ocean-context.js','game_antigravity/ocean-context-data.js','game_antigravity/northern-water-gates.js','game_antigravity/world.js',...OCEAN_CONTEXT_RECORDS.map(r=>'game25D/earth-roads/prepared/'+r.source),'game25D/earth-roads/prepared/'+mouth.file];

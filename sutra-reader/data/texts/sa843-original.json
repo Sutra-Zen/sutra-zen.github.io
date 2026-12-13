@@ -13,15 +13,88 @@
     "zh-Hant",
     "zh-Hans"
   ],
-  "availability": "excerpt",
+  "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
-      "id": "sa843-four-purities-six-recollections-q01-p001",
-      "zhHant": "如汝所說，流者，謂八聖道。入流分者有四種，謂親近善男子、聽正法、內正思惟、法次法向。入流者成就四法，謂於佛不壞淨、於法不壞淨、於僧不壞淨、聖戒成就。",
-      "sourceLocator": "four-purities-six-recollections/index.html#sa843 blockquote[1] p[1]",
-      "sourceCard": "four-purities-six-recollections#sa843",
-      "excerptGroup": "four-purities-six-recollections#sa843",
-      "zhHans": "如汝所说，流者，谓八圣道。入流分者有四种，谓亲近善男子、听正法、内正思惟、法次法向。入流者成就四法，谓于佛不坏净、于法不坏净、于僧不坏净、圣戒成就。"
+      "id": "sa843-t-p001",
+      "zhHant": "如是我聞：",
+      "kind": "prose",
+      "zhHans": "如是我闻："
+    },
+    {
+      "id": "sa843-t-p002",
+      "zhHant": "一時，佛住舍衛國祇樹給孤獨園。",
+      "kind": "prose",
+      "zhHans": "一时，佛住舍卫国祇树给孤独园。"
+    },
+    {
+      "id": "sa843-t-p003",
+      "zhHant": "爾時，世尊告尊者舍利弗：「所謂流者。何等為流？」",
+      "kind": "prose",
+      "zhHans": "尔时，世尊告尊者舍利弗：「所谓流者。何等为流？」"
+    },
+    {
+      "id": "sa843-t-p004",
+      "zhHant": "舍利弗白佛言：「世尊所說流者，謂八聖道。」",
+      "kind": "prose",
+      "zhHans": "舍利弗白佛言：「世尊所说流者，谓八圣道。」"
+    },
+    {
+      "id": "sa843-t-p005",
+      "zhHant": "復問舍利弗：「謂入流分。何等為入流分？」",
+      "kind": "prose",
+      "zhHans": "复问舍利弗：「谓入流分。何等为入流分？」"
+    },
+    {
+      "id": "sa843-t-p006",
+      "zhHant": "舍利弗白佛言：「世尊！有四種入流分。何等為四？謂親近善男子、聽正法、內正思惟、法次法向。」",
+      "kind": "prose",
+      "zhHans": "舍利弗白佛言：「世尊！有四种入流分。何等为四？谓亲近善男子、听正法、内正思惟、法次法向。」"
+    },
+    {
+      "id": "sa843-t-p007",
+      "zhHant": "復問舍利弗：「入流者成就幾法？」",
+      "kind": "prose",
+      "zhHans": "复问舍利弗：「入流者成就几法？」"
+    },
+    {
+      "id": "sa843-t-p008",
+      "zhHant": "舍利弗白佛言：「有四分成就入流者。何等為四？謂於佛不壞淨、於法不壞淨、於僧不壞淨、聖戒成就。」",
+      "kind": "prose",
+      "zhHans": "舍利弗白佛言：「有四分成就入流者。何等为四？谓于佛不坏净、于法不坏净、于僧不坏净、圣戒成就。」"
+    },
+    {
+      "id": "sa843-t-p009",
+      "zhHant": "佛告舍利弗：「如汝所說，流者，謂八聖道。入流分者有四種，謂親近善男子、聽正法、內正思惟、法次法向。入流者成就四法，謂於佛不壞淨、於法不壞淨、於僧不壞淨、聖戒成就。」",
+      "kind": "prose",
+      "zhHans": "佛告舍利弗：「如汝所说，流者，谓八圣道。入流分者有四种，谓亲近善男子、听正法、内正思惟、法次法向。入流者成就四法，谓于佛不坏净、于法不坏净、于僧不坏净、圣戒成就。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 6,
+            "end": 82,
+            "topics": [
+              "four-purities-six-recollections"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 6,
+            "end": 82,
+            "topics": [
+              "four-purities-six-recollections"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa843-t-p010",
+      "zhHant": "佛說此經已，尊者舍利弗聞佛所說，歡喜奉行。",
+      "kind": "prose",
+      "zhHans": "佛说此经已，尊者舍利弗闻佛所说，欢喜奉行。"
     }
   ],
   "sources": [
@@ -53,8 +126,19 @@
     }
   },
   "provenance": {
-    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
-    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "extraction": "Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.",
+    "coverageBasis": "Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.",
+    "fullTextSource": {
+      "rawSourcePath": "sutra-reader/agama/sources/sa843.html",
+      "sha256": "a65a8857d5d777b346196d2d1bd88595c1f88fba11116cbcece175ad9c188459",
+      "bytes": 2958,
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/lzh/sutta/sa/sa801-900/sa843.html",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/lzh/sutta/sa/sa801-900/sa843.html",
+      "pageUrl": "https://suttacentral.net/sa843/lzh/taisho",
+      "provider": "SuttaCentral / CBETA Taishō Tripiṭaka"
+    },
     "sourceExcerpts": [
       {
         "topicId": "four-purities-six-recollections",
@@ -95,6 +179,13 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "paratext": {
+    "footer": [
+      "This Chinese translation of the Saṁyuktāgama of the Sarvāstivāda (說一切有部) school was done by Guṇabhadra (求那跋陀羅) in the Song state (宋), dated to 435–443 CE.",
+      "The text is from CBETA, which is based on the Taishō edition of the Chinese canon.",
+      "Prepared for SuttaCentral by Bhikkhu Sujato."
+    ]
+  },
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

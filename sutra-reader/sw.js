@@ -1,5 +1,5 @@
 /* Offline support is deliberately limited to /sutra-reader/ clients. */
-const RELEASE = 'sutra-reader-20261212-2';
+const RELEASE = 'sutra-reader-20261213-1';
 const ROOT = new URL('./', self.location.href);
 const SHELL_CACHE = `sutrazen-reader-shell-${RELEASE}`;
 const DATA_CACHE = 'sutrazen-reader-verified-texts-v1';
@@ -35,7 +35,11 @@ self.addEventListener('install', event => {
     await self.skipWaiting();
   })());
 });
-self.addEventListener('activate', event => event.waitUntil(self.clients.claim()));
+self.addEventListener('activate', event => event.waitUntil((async () => {
+  const keys = await caches.keys();
+  await Promise.all(keys.filter(key => key.startsWith('sutrazen-reader-shell-') && key !== SHELL_CACHE).map(key => caches.delete(key)));
+  await self.clients.claim();
+})()));
 self.addEventListener('message', event => {
   if (event.data?.type !== 'sutra-reader:cache-text' || !event.source?.url?.startsWith(ROOT.href)) return;
   try {

@@ -3,7 +3,7 @@
 // owned by world.js. This module never reads/writes saves or plans a route.
 import { CONTINUOUS_SCENE, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { NORTHSEA_ISLAND_LAYOUT } from '../game25D/northsea/layout.js?v=northern-sea-row-2';
-import { t, onLocaleChange } from './i18n.js?v=game-four-languages-20261212-1';
+import { t, onLocaleChange } from './i18n.js?v=north-coast-20261213-1';
 
 export const SCROLL_OVERVIEW_VERSION = 'parchment-overview-20261212-1';
 export const SCROLL_OVERVIEW_SIZE = Object.freeze({ width: CONTINUOUS_SCENE.width, height: CONTINUOUS_SCENE.height });

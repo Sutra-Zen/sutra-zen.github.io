@@ -13,15 +13,52 @@
     "zh-Hant",
     "zh-Hans"
   ],
-  "availability": "excerpt",
+  "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
-      "id": "sa675-five-roots-powers-q01-p001",
+      "id": "sa675-t-p001",
+      "zhHant": "如是我聞：",
+      "kind": "prose",
+      "zhHans": "如是我闻："
+    },
+    {
+      "id": "sa675-t-p002",
+      "zhHant": "一時，佛住舍衛國祇樹給孤獨園。",
+      "kind": "prose",
+      "zhHans": "一时，佛住舍卫国祇树给孤独园。"
+    },
+    {
+      "id": "sa675-t-p003",
       "zhHant": "爾時，世尊告諸比丘……如上說。差別者：「彼信力，當知是四不壞淨。精進力者，當知是四正斷。念力者，當知四念處。定力者，當知是四禪。慧力者，當知是四聖諦。」",
-      "sourceLocator": "five-roots-powers/index.html#sa675 blockquote[1] p[1]",
-      "sourceCard": "five-roots-powers#sa675",
-      "excerptGroup": "five-roots-powers#sa675",
-      "zhHans": "尔时，世尊告诸比丘……如上说。差别者：「彼信力，当知是四不坏净。精进力者，当知是四正断。念力者，当知四念处。定力者，当知是四禅。慧力者，当知是四圣谛。」"
+      "kind": "prose",
+      "zhHans": "尔时，世尊告诸比丘……如上说。差别者：「彼信力，当知是四不坏净。精进力者，当知是四正断。念力者，当知四念处。定力者，当知是四禅。慧力者，当知是四圣谛。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 76,
+            "topics": [
+              "five-roots-powers"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 76,
+            "topics": [
+              "five-roots-powers"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa675-t-p004",
+      "zhHant": "佛說此經已，諸比丘聞佛所說，歡喜奉行。",
+      "kind": "prose",
+      "zhHans": "佛说此经已，诸比丘闻佛所说，欢喜奉行。"
     }
   ],
   "sources": [
@@ -53,8 +90,19 @@
     }
   },
   "provenance": {
-    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
-    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "extraction": "Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.",
+    "coverageBasis": "Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.",
+    "fullTextSource": {
+      "rawSourcePath": "sutra-reader/agama/sources/sa675.html",
+      "sha256": "23ed2f38779c277595b695ebf908b7e7d948fc1bcdcdfc1376e6eca0878546e4",
+      "bytes": 1754,
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/lzh/sutta/sa/sa601-700/sa675.html",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/lzh/sutta/sa/sa601-700/sa675.html",
+      "pageUrl": "https://suttacentral.net/sa675/lzh/taisho",
+      "provider": "SuttaCentral / CBETA Taishō Tripiṭaka"
+    },
     "sourceExcerpts": [
       {
         "topicId": "five-roots-powers",
@@ -94,6 +142,13 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "paratext": {
+    "footer": [
+      "This Chinese translation of the Saṁyuktāgama of the Sarvāstivāda (說一切有部) school was done by Guṇabhadra (求那跋陀羅) in the Song state (宋), dated to 435–443 CE.",
+      "The text is from CBETA, which is based on the Taishō edition of the Chinese canon.",
+      "Prepared for SuttaCentral by Bhikkhu Sujato."
+    ]
+  },
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

@@ -1,5 +1,5 @@
-import { getLanguage, setLanguage, onLanguageChange, localized, t } from './i18n.js?v=sutra-reader-20261212-2';
-import { getState, setPrefs, getPosition, getResume, savePosition } from './state.js?v=sutra-reader-20261212-2';
+import { getLanguage, setLanguage, onLanguageChange, localized, t } from './i18n.js?v=sutra-reader-20261213-1';
+import { getState, setPrefs, getPosition, getResume, savePosition } from './state.js?v=sutra-reader-20261213-1';
 
 const $ = id => document.getElementById(id);
 const app = $('reader-app'), scroll = $('reading-scroll'), content = $('content');
@@ -276,11 +276,36 @@ function addRuby(node, paragraph) {
   }
   node.append(document.createTextNode(text.slice(cursor)));
 }
+function activeExcerptSpans(text, topicId, field) {
+  const allSpans = (text?.paragraphs || []).flatMap(p => p.excerptSpans?.[field] || []);
+  if (!allSpans.length) return () => [];
+  const hasTopicMatch = Boolean(topicId) && allSpans.some(sp => Array.isArray(sp.topics) && sp.topics.includes(topicId));
+  return paragraph => {
+    const raw = paragraph?.excerptSpans?.[field];
+    if (!Array.isArray(raw) || !raw.length) return [];
+    return hasTopicMatch ? raw.filter(sp => !sp.topics?.length || sp.topics.includes(topicId)) : raw;
+  };
+}
+function appendHighlightedText(node, text, spans) {
+  if (!Array.isArray(spans) || !spans.length) { node.textContent = text; return; }
+  let cursor = 0;
+  for (const sp of spans) {
+    const start = Math.max(cursor, Math.min(text.length, Number(sp.start) || 0));
+    const end = Math.max(start, Math.min(text.length, Number(sp.end) || 0));
+    if (end <= start) continue;
+    if (start > cursor) node.append(document.createTextNode(text.slice(cursor, start)));
+    node.append(el('mark', 'game-excerpt', text.slice(start, end)));
+    cursor = end;
+  }
+  if (cursor < text.length) node.append(document.createTextNode(text.slice(cursor)));
+}
 function renderParagraphs(parent) {
-  const { text, variant, route } = current;
+  const { text, variant, route, topic } = current;
   const language = readingLanguage(route);
   const jaPaired = language === 'ja' && prefs.showJaEn && isJaAligned(text);
   app.classList.toggle('ja-paired', jaPaired);
+  const zhField = language === 'zh-Hans' ? 'zhHans' : 'zhHant';
+  const spansFor = activeExcerptSpans(text, topic?.id, zhField);
   let previousGroup = null;
   const separatedExcerpts = text.availability === 'excerpt' && new Set(text.paragraphs.map(item => item.excerptGroup).filter(Boolean)).size > 1;
   text.paragraphs.forEach(paragraph => {
@@ -299,7 +324,12 @@ function renderParagraphs(parent) {
       if (jaPaired && paragraph.en?.trim() && paragraph.englishAligned !== false) { const en = el('p', 'text-en', paragraph.en); en.lang = 'en'; unit.append(en); unit.classList.add('is-ja-paired'); }
     } else {
       const zh = language === 'zh-Hans' ? paragraph.zhHans || paragraph.zhHant : paragraph.zhHant || paragraph.zhHans;
-      if (zh?.trim() && (variant.kind === 'agama' || prefs.showZh)) { const p = el('p', 'text-zh', zh); p.lang = language; unit.append(p); }
+      if (zh?.trim() && (variant.kind === 'agama' || prefs.showZh)) {
+        const p = el('p', 'text-zh'); p.lang = language;
+        const fieldMatchesText = (zhField === 'zhHans' && paragraph.zhHans) || (zhField === 'zhHant' && paragraph.zhHant);
+        appendHighlightedText(p, zh, fieldMatchesText ? spansFor(paragraph) : []);
+        unit.append(p);
+      }
       if (variant.kind !== 'agama' && prefs.showEn && paragraph.en?.trim()) { const p = el('p', 'text-en', paragraph.en); p.lang = 'en'; unit.append(p); }
     }
     // Single-sided source omissions retain the stable paragraph even when that side is hidden.
@@ -325,6 +355,16 @@ function renderArticle() {
   deck.push(t(variant.availability === 'excerpt' ? 'excerpt' : 'full'));
   if (route.body === 'en' && getLanguage() !== 'en') deck.push(t('englishText'));
   heading.append(el('p', 'article-deck', deck.join(' · ')));
+  const language = readingLanguage(route);
+  if ((language === 'zh-Hant' || language === 'zh-Hans') && (variant.kind === 'agama' || prefs.showZh)) {
+    const zhField = language === 'zh-Hans' ? 'zhHans' : 'zhHant';
+    const spansFor = activeExcerptSpans(text, topic?.id, zhField);
+    if ((text.paragraphs || []).some(p => spansFor(p).length > 0)) {
+      const legend = el('p', 'article-legend');
+      legend.append(el('mark', 'game-excerpt', t('excerptLegendMark')), document.createTextNode(t('excerptLegendTail')));
+      heading.append(legend);
+    }
+  }
   if (getLanguage() === 'ja' && variant.kind === 'japanese' && entry.originalJapanesePending?.length) heading.append(el('p', 'article-deck', t('originalJapanesePending')));
   addSources(heading, text, entry); content.append(heading);
   const scripture = el('article', 'scripture'); scripture.setAttribute('aria-label', currentTitle()); renderParagraphs(scripture); content.append(scripture, el('p', 'article-end', t('end')));

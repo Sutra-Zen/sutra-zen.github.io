@@ -10,6 +10,7 @@ import copy
 import hashlib
 import json
 import re
+import sys
 from collections import defaultdict
 from pathlib import Path
 from urllib.parse import urljoin
@@ -18,13 +19,17 @@ from lxml import html
 from opencc import OpenCC
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'sutra-reader/agama'))
+from parse_html import annotate_excerpt_spans, parse_agama_html  # noqa: E402
+
 DATA = ROOT / 'sutra-reader/data'
 REPORT = ROOT / 'docs/reader'
 CC = OpenCC('t2s')
 LANGS = ('zh-Hant', 'zh-Hans', 'en', 'ja')
 EXTENDED = {'t1558+t1542', 'paper', 'bhavanakrama'}
 # These local quotations retain their discourse opening and closing; no missing
-# text has been supplied. Other local snippets remain conservatively excerpted.
+# text has been supplied. Other Āgama discourses are loaded in full from the
+# pinned Taishō/CBETA snapshots in sutra-reader/agama/sources/.
 COMPLETE_INLINE = {'ea25.1', 'sa46', 'sa41', 'sa55', 't251',
                    'sa298', 'sa45', 'sa285', 'sa287', 'sa289', 'sa291',
                    'sa292', 'sa360', 'sa468'}
@@ -77,7 +82,7 @@ def local_url(value, topic):
 
 
 def number(uid):
-    m = re.fullmatch(r'(sa|ma|ea|da|sn|mn|dn|an|ud)(.+)', uid)
+    m = re.fullmatch(r'(sa|ma|ea|da|sn|mn|dn|an|ud)(\d.*)', uid)
     if m:
         return m[1].upper() + ' ' + m[2].replace('-', '–')
     return 'T 251' if uid == 't251' else uid
@@ -225,21 +230,64 @@ def bilingual_text(path, excerpts):
         else:
             paragraphs.append(p)
     assert d['units'] and any(p.get('en') or p.get('zhHant') for p in paragraphs)
+    highlighted = annotate_excerpt_spans(paragraphs, excerpts)
     return {'id': d['id'] + '-bilingual', 'uid': d['id'], 'kind': 'bilingual',
             'title': titles(d.get('titleZh', number(d['id'])), d.get('titleEn')),
             'number': number(d['id']), 'availability': 'full',
             'languages': [l for l, k in [('zh-Hant','zhHant'), ('zh-Hans','zhHans'), ('en','en')]
                           if any(p.get(k, '').strip() for p in paragraphs)],
             'paragraphs': paragraphs, 'sources': source_list(d),
+            'hasExcerptHighlights': highlighted > 0,
             'conversion': CONVERSION, 'sourceDataset': {k: v for k, v in d.items() if k != 'units'},
             'provenance': {'path': path, 'sha256': digest((ROOT / path).read_bytes()),
                            'sourceExcerpts': excerpts}}
 
 
-def original_text(uid, cards):
+def original_text(uid, cards, agama_sources=None):
     readable = [c for c in cards if c['paragraphs']]
     if not readable:
         return None
+    source_excerpts = [excerpt(c) for c in cards]
+    agama_rec = (agama_sources or {}).get(uid)
+    if agama_rec:
+        raw_path = ROOT / 'sutra-reader/agama/sources' / (uid + '.html')
+        raw_bytes = raw_path.read_bytes()
+        assert digest(raw_bytes) == agama_rec['sha256'], (uid, 'archived agama HTML sha256 mismatch')
+        parsed = parse_agama_html(raw_bytes, uid)
+        paragraphs = [converted(p) for p in parsed['paragraphs']]
+        highlighted = annotate_excerpt_spans(paragraphs, source_excerpts)
+        readable.sort(key=lambda c: sum(len(p['zhHant']) for p in c['paragraphs']), reverse=True)
+        chosen = readable[0]
+        result = {
+            'id': uid + '-original', 'uid': uid,
+            'kind': 'agama', 'title': titles(chosen['title'], number(uid), number(uid)),
+            'number': number(uid), 'languages': ['zh-Hant', 'zh-Hans'],
+            'availability': 'full',
+            'hasExcerptHighlights': highlighted > 0,
+            'paragraphs': paragraphs,
+            'sources': unique_sources([s for c in cards for s in c['sources']]),
+            'conversion': CONVERSION,
+            'provenance': {
+                'extraction': 'Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.',
+                'coverageBasis': 'Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.',
+                'fullTextSource': {
+                    'rawSourcePath': 'sutra-reader/agama/sources/' + uid + '.html',
+                    'sha256': agama_rec['sha256'],
+                    'bytes': agama_rec['bytes'],
+                    'repository': agama_rec['repository'],
+                    'revision': agama_rec['revision'],
+                    'repositoryPath': agama_rec['repositoryPath'],
+                    'rawUrl': agama_rec['rawUrl'],
+                    'pageUrl': agama_rec['pageUrl'],
+                    'provider': agama_rec['provider'],
+                },
+                'sourceExcerpts': source_excerpts,
+            },
+        }
+        if parsed['footer']:
+            result['paratext'] = {'footer': parsed['footer']}
+        return result
+
     # Prefer the complete local transcription, otherwise the longest local
     # excerpt. Keep every other exact card quotation in provenance. When an
     # excerpt adds characters not present in that transcription, show it as a
@@ -263,15 +311,17 @@ def original_text(uid, cards):
             paragraphs.append(item)
             body += item['zhHant']
     assert paragraphs
+    highlighted = annotate_excerpt_spans(paragraphs, source_excerpts) if uid in COMPLETE_INLINE else 0
     return {'id': uid + '-original', 'uid': uid,
             'kind': 'agama', 'title': titles(chosen['title'], number(uid), number(uid)),
             'number': number(uid), 'languages': ['zh-Hant', 'zh-Hans'],
             'availability': 'full' if uid in COMPLETE_INLINE else 'excerpt',
+            'hasExcerptHighlights': highlighted > 0,
             'paragraphs': paragraphs, 'sources': unique_sources([s for c in cards for s in c['sources']]),
             'conversion': CONVERSION,
             'provenance': {'extraction': 'Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.',
                            'coverageBasis': 'Complete selected local transcription with discourse opening/closing, or complete T251 text.' if uid in COMPLETE_INLINE else 'Only the selected guide quotations are present; no full-text claim.',
-                           'sourceExcerpts': [excerpt(c) for c in cards]}}
+                           'sourceExcerpts': source_excerpts}}
 
 
 def unique_sources(sources):
@@ -306,9 +356,19 @@ def build():
     mappings = {k: v['cards'] for k, v in raw_map['guides'].items()}
     mappings['four-truths'] = four_truths_mappings()
     cards, inputs = extract_cards(catalog, mappings)
-    for dependency in ['scripts/build-sutra-reader.py', 'scripts/requirements-sutra-reader.txt', 'guide-book-assets.json', 'play/collection/catalog.js', 'game_antigravity/ui-translations.js', 'four-truths/bilingual/source-research.json']:
+    for dependency in ['scripts/build-sutra-reader.py', 'scripts/requirements-sutra-reader.txt', 'guide-book-assets.json', 'play/collection/catalog.js', 'game_antigravity/ui-translations.js', 'four-truths/bilingual/source-research.json', 'sutra-reader/agama/parse_html.py']:
         inputs[dependency] = digest((ROOT / dependency).read_bytes())
     inputs['scripture-bilingual/guide-map.json'] = digest((ROOT / 'scripture-bilingual/guide-map.json').read_bytes())
+    agama_retrieval_path = ROOT / 'sutra-reader/agama/retrieval.json'
+    agama_sources = {}
+    if agama_retrieval_path.exists():
+        agama_retrieval = json.loads(agama_retrieval_path.read_text(encoding='utf-8'))
+        inputs['sutra-reader/agama/retrieval.json'] = digest(agama_retrieval_path.read_bytes())
+        for rec in agama_retrieval.get('records', []):
+            uid = rec['uid']
+            agama_sources[uid] = rec
+            src_rel = f'sutra-reader/agama/sources/{uid}.html'
+            inputs[src_rel] = digest((ROOT / src_rel).read_bytes())
     by_uid = defaultdict(list)
     for c in cards:
         by_uid[c['sourceUid']].append(c)
@@ -316,7 +376,7 @@ def build():
     for uid, selected in by_uid.items():
         if all(c['mapping'].get('suttaUid') == uid for c in selected) and uid not in EXTENDED:
             continue  # Same southern discourse: one full bilingual edition.
-        text = original_text(uid, selected)
+        text = original_text(uid, selected, agama_sources)
         if text:
             texts[text['id']] = text
     selected_pali = sorted({c['mapping']['suttaUid'] for c in cards if c['mapping'].get('suttaUid')})
@@ -444,14 +504,14 @@ def coverage_report(index, texts, cards):
             'japaneseEnglishAlignedTextCount': sum(t.get('japanese', {}).get('alignedEnglish', False) for t in texts.values()),
             'topics': topics, 'japanesePending': missing, 'conversion': {**CONVERSION, 'reviewedTerms': TERM_REVIEW},
             'preservation': {'bilingual': 'All original unit IDs, characters, single-sided omissions, source mappings, supplementary source IDs, notes, licenses and paratext retained. Colophons appear at their original afterUnitId when supplied.',
-                             'original': 'Every source card quotation and its original DOM locator retained in provenance; shared actual source UID uses one text file. No picture-book narration is used.',
-                             'full': 'Full bilingual datasets are the previously audited complete datasets; Chinese full local transcriptions are explicitly enumerated. All other Chinese source-card quotations are labeled excerpt.',
+                             'original': 'Every canonical Āgama discourse is presented in full (from verified local transcriptions or pinned Taishō/CBETA HTML snapshots). Original guide-card quotations and DOM locators are retained in provenance and underlined in-text via excerptSpans. No picture-book narration is used.',
+                             'full': 'Full bilingual datasets are the previously audited complete datasets; all canonical Chinese Āgama discourses and T 251 are full texts with game-related excerpts underlined. Only the Kongō-ji academic citation (anban) and treatise extensions remain labeled excerpt.',
                              'japanese': 'Only verified official full modern Japanese editions are readable. No inferred paragraph alignment with English; missing translations remain in the catalog.'}}
 
 
 def markdown_report(report):
     rows = ['# 純粹讀經來源涵蓋表', '', f'資料版本：`{report["version"]}`。十四主題、{report["sourceCardCount"]} 張原來源卡全部納入；同經卡片合併目錄、保留原卡及關係證據。', '',
-            '「全文／節錄／僅來源」按合併後選經條目計算，只要有一個完整可讀版本就列全文；各漢譯版本本身仍逐篇標示節錄。延伸資料另計。日譯不以繪本字幕替代。', '',
+            '所有正經漢譯阿含經皆收錄大正藏／CBETA 核實全文，並以底線標示本主題繪本與遊戲對應節錄段落；僅《安般守意經》金剛寺學術引文及延伸論書維持節錄標示。日譯不以繪本字幕替代。', '',
             '| 主題 | 原卡 | 選經 | 全文 | 節錄 | 僅來源 | 現代日譯全文 | 日譯待備 | 延伸 |',
             '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |']
     for t in report['topics']:
@@ -459,10 +519,10 @@ def markdown_report(report):
         rows.append(f'| {t["title"]} | {t["sourceCards"]} | {t["scriptureEntries"]} | {c["full"]} | {c["excerpt"]} | {c["source-only"]} | {c["japaneseFull"]} | {c["japanesePreparing"]} | {c["extensions"]} |')
     rows += ['', f'共用正文 {report["textCount"]} 份：完整南傳中英 {report["bilingualTextCount"]} 篇、完整現代日譯 {report["japaneseTextCount"]} 篇。已核實日英同段對齊 {report["japaneseEnglishAlignedTextCount"]} 篇。日譯原段落無相同 Bilara ID，因此不按序號硬配。', '',
              f'另有 {report.get("originalScriptureJapanesePendingCount", 0)} 份實際漢譯經文底本尚未取得可核實的現代日語全文。上表日譯全文為該條目已核實的南傳平行／同經日譯，不能當作原阿含的日譯。每條目的 `originalJapanesePending`、本報告 `originalWitnessPending` 保留各漢譯底本與權威來源查核結果；SAT 漢文原典不標作現代日文。', '',
-             '## 來源與重跑', '', '正文由 `python3 -B scripts/build-sutra-reader.py` 從既有專頁原文及本地對讀 JSON 擷取。依 `scripts/requirements-sutra-reader.txt` 安裝建置依賴；`--check` 驗證可重現。執行時只讀本站靜態 JSON。', '',
+             '## 來源與重跑', '', '正文由 `python3 -B scripts/build-sutra-reader.py` 從既有專頁原文、本地對讀 JSON 及固定提交之 `sutra-reader/agama/sources/` 大正藏漢譯原文擷取。依 `scripts/requirements-sutra-reader.txt` 安裝建置依賴；`--check` 驗證可重現。執行時只讀本站靜態 JSON。', '',
              '- 十三專頁以 `scripture-bilingual/guide-map.json` 的每張卡為索引，四聖諦獨立來源研究及三份 JSON 另行納入。',
              '- 原文、題記、省略、單邊缺段、MN10 內 DN22 英文補讀的逐段出處及既有授權全部保留。來源關係逐卡保留 same、parallel、related、none 及原有詳細證據；不依主題猜配。',
-             '- 漢譯以原來源卡引文為底本；完整本優先，其他原卡的精確節錄及 DOM 定位另保留。相同 UID 共用一份正文。直接南傳經卡只提供既有完整中英版，不重列同經節錄版。',
+             '- 漢譯阿含經皆收錄大正藏／CBETA 核實全文，並保留原來源卡精確節錄與 DOM 定位於 `provenance.sourceExcerpts`，同時於正文中以底線標示繪本／遊戲相關節錄段落。相同 UID 共用一份正文。直接南傳經卡只提供既有完整中英版，不重列同經節錄版。',
              '- 論書、研究論文列延伸資料；《心經》按原經名呈現。《安般守意經》金剛寺版仍以其實際經名列為漢譯節錄。',
              '- 簡體僅為 OpenCC 0.1.7 `t2s` 字形轉換顯示；繁體原字永遠保留。術語抽核記於 `coverage.json`，不是新增核定譯文。', '', '## 逐篇版本', '']
     for t in report['topics']:
@@ -494,6 +554,13 @@ def validate(index, texts):
         for p in text['paragraphs']:
             if p.get('zhHant'):
                 assert p['zhHans'] == CC.convert(p['zhHant'])
+            if 'excerptSpans' in p:
+                for field in ('zhHant', 'zhHans'):
+                    body = p.get(field, '')
+                    prev_end = 0
+                    for sp in p['excerptSpans'].get(field, []):
+                        assert prev_end <= sp['start'] < sp['end'] <= len(body), (text['id'], p['id'], field, sp)
+                        prev_end = sp['end']
     mn=texts['mn10-bilingual']
     assert len([p for p in mn['paragraphs'] if p.get('enSourceUid') == 'dn22']) == 32
     for topic in index['topics']:
@@ -505,7 +572,7 @@ def validate(index, texts):
                 assert v['textId'] in texts
     assert next(t for t in index['topics'] if t['id']=='four-jhanas')['entries'][0]['variants'][0]['kind']=='bilingual'
     sa322=next(e for t in index['topics'] if t['id']=='six-senses' for e in t['entries'] if e['sourceUid']=='sa322')
-    assert len(sa322['variants'])==1 and sa322['variants'][0]['kind']=='agama'
+    assert len(sa322['variants'])==1 and sa322['variants'][0]['kind']=='agama' and sa322['variants'][0]['availability']=='full'
 
 
 def main():

@@ -13,15 +13,58 @@
     "zh-Hant",
     "zh-Hans"
   ],
-  "availability": "excerpt",
+  "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
-      "id": "sa892-six-senses-q01-p001",
+      "id": "sa892-t-p001",
+      "zhHant": "如是我聞：",
+      "kind": "prose",
+      "zhHans": "如是我闻："
+    },
+    {
+      "id": "sa892-t-p002",
+      "zhHant": "一時，佛住舍衛國祇樹給孤獨園。",
+      "kind": "prose",
+      "zhHans": "一时，佛住舍卫国祇树给孤独园。"
+    },
+    {
+      "id": "sa892-t-p003",
+      "zhHant": "爾時，世尊告諸比丘：「有內六入處。云何為六？謂眼內入處，耳、鼻、舌、身、意內入處。於此六法觀察忍，名為信行，超昇離生，離凡夫地，未得須陀洹果，乃至未命終，要得須陀洹果。若此諸法增上觀察忍，名為法行，超昇離生，離凡夫地，未得須陀洹果，乃至未命終，要得須陀洹果。若此諸法如實正智觀察，三結已盡、已知，謂身見、戒取、疑，是名須陀洹。不墮決定惡趣，定趣三菩提，七有天人往生，究竟苦邊。此等諸法正智觀察，不起諸漏，離欲解脫，名阿羅漢。諸漏已盡，所作已作，離諸重擔，逮得己利，盡諸有結，正智心善解脫。」",
+      "kind": "prose",
+      "zhHans": "尔时，世尊告诸比丘：「有内六入处。云何为六？谓眼内入处，耳、鼻、舌、身、意内入处。于此六法观察忍，名为信行，超升离生，离凡夫地，未得须陀洹果，乃至未命终，要得须陀洹果。若此诸法增上观察忍，名为法行，超升离生，离凡夫地，未得须陀洹果，乃至未命终，要得须陀洹果。若此诸法如实正智观察，三结已尽、已知，谓身见、戒取、疑，是名须陀洹。不堕决定恶趣，定趣三菩提，七有天人往生，究竟苦边。此等诸法正智观察，不起诸漏，离欲解脱，名阿罗汉。诸漏已尽，所作已作，离诸重担，逮得己利，尽诸有结，正智心善解脱。」"
+    },
+    {
+      "id": "sa892-t-p004",
+      "zhHant": "佛說此經已，諸比丘聞佛所說，歡喜奉行。",
+      "kind": "prose",
+      "zhHans": "佛说此经已，诸比丘闻佛所说，欢喜奉行。"
+    },
+    {
+      "id": "sa892-t-p005",
       "zhHant": "如內六入處，如是外六入處、六識身、六觸身、六受身、六想身、六思身、六愛身、六界身、五陰，亦如上說。",
-      "sourceLocator": "six-senses/index.html#sa892 blockquote[1] p[1]",
-      "sourceCard": "six-senses#sa892",
-      "excerptGroup": "six-senses#sa892",
-      "zhHans": "如内六入处，如是外六入处、六识身、六触身、六受身、六想身、六思身、六爱身、六界身、五阴，亦如上说。"
+      "kind": "prose",
+      "zhHans": "如内六入处，如是外六入处、六识身、六触身、六受身、六想身、六思身、六爱身、六界身、五阴，亦如上说。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 49,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 49,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -53,8 +96,19 @@
     }
   },
   "provenance": {
-    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
-    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "extraction": "Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.",
+    "coverageBasis": "Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.",
+    "fullTextSource": {
+      "rawSourcePath": "sutra-reader/agama/sources/sa892.html",
+      "sha256": "07e51f6c279469a19103531bbd887464d6f0420bb66d21cee862eb573a88d4d2",
+      "bytes": 3197,
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/lzh/sutta/sa/sa801-900/sa892.html",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/lzh/sutta/sa/sa801-900/sa892.html",
+      "pageUrl": "https://suttacentral.net/sa892/lzh/taisho",
+      "provider": "SuttaCentral / CBETA Taishō Tripiṭaka"
+    },
     "sourceExcerpts": [
       {
         "topicId": "six-senses",
@@ -95,6 +149,13 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "paratext": {
+    "footer": [
+      "This Chinese translation of the Saṁyuktāgama of the Sarvāstivāda (說一切有部) school was done by Guṇabhadra (求那跋陀羅) in the Song state (宋), dated to 435–443 CE.",
+      "The text is from CBETA, which is based on the Taishō edition of the Chinese canon.",
+      "Prepared for SuttaCentral by Bhikkhu Sujato."
+    ]
+  },
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

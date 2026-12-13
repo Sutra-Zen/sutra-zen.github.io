@@ -13,15 +13,52 @@
     "zh-Hant",
     "zh-Hans"
   ],
-  "availability": "excerpt",
+  "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
-      "id": "sa654-five-roots-powers-q01-p001",
+      "id": "sa654-t-p001",
+      "zhHant": "如是我聞：",
+      "kind": "prose",
+      "zhHans": "如是我闻："
+    },
+    {
+      "id": "sa654-t-p002",
+      "zhHant": "一時，佛住舍衛國祇樹給孤獨園。",
+      "kind": "prose",
+      "zhHans": "一时，佛住舍卫国祇树给孤独园。"
+    },
+    {
+      "id": "sa654-t-p003",
       "zhHant": "爾時，世尊告諸比丘：「有五根。何等為五？謂信根、精進根、念根、定根、慧根。此五根，一切皆為慧根所攝受。譬如堂閣眾材，棟為其首，皆依於棟，以攝持故。如是五根，慧為其首，以攝持故。」",
-      "sourceLocator": "five-roots-powers/index.html#sa654 blockquote[1] p[1]",
-      "sourceCard": "five-roots-powers#sa654",
-      "excerptGroup": "five-roots-powers#sa654",
-      "zhHans": "尔时，世尊告诸比丘：「有五根。何等为五？谓信根、精进根、念根、定根、慧根。此五根，一切皆为慧根所摄受。譬如堂阁众材，栋为其首，皆依于栋，以摄持故。如是五根，慧为其首，以摄持故。」"
+      "kind": "prose",
+      "zhHans": "尔时，世尊告诸比丘：「有五根。何等为五？谓信根、精进根、念根、定根、慧根。此五根，一切皆为慧根所摄受。譬如堂阁众材，栋为其首，皆依于栋，以摄持故。如是五根，慧为其首，以摄持故。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 89,
+            "topics": [
+              "five-roots-powers"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 89,
+            "topics": [
+              "five-roots-powers"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa654-t-p004",
+      "zhHant": "佛說此經已，諸比丘聞佛所說，歡喜奉行。",
+      "kind": "prose",
+      "zhHans": "佛说此经已，诸比丘闻佛所说，欢喜奉行。"
     }
   ],
   "sources": [
@@ -53,8 +90,19 @@
     }
   },
   "provenance": {
-    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
-    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "extraction": "Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.",
+    "coverageBasis": "Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.",
+    "fullTextSource": {
+      "rawSourcePath": "sutra-reader/agama/sources/sa654.html",
+      "sha256": "8b042d262ee0f5402e1a2bf1e9c42493b0f5cb6c66b8952763c8c359602d9a39",
+      "bytes": 1854,
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/lzh/sutta/sa/sa601-700/sa654.html",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/lzh/sutta/sa/sa601-700/sa654.html",
+      "pageUrl": "https://suttacentral.net/sa654/lzh/taisho",
+      "provider": "SuttaCentral / CBETA Taishō Tripiṭaka"
+    },
     "sourceExcerpts": [
       {
         "topicId": "five-roots-powers",
@@ -94,6 +142,13 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "paratext": {
+    "footer": [
+      "This Chinese translation of the Saṁyuktāgama of the Sarvāstivāda (說一切有部) school was done by Guṇabhadra (求那跋陀羅) in the Song state (宋), dated to 435–443 CE.",
+      "The text is from CBETA, which is based on the Taishō edition of the Chinese canon.",
+      "Prepared for SuttaCentral by Bhikkhu Sujato."
+    ]
+  },
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

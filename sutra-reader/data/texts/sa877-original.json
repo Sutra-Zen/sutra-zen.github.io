@@ -13,15 +13,52 @@
     "zh-Hant",
     "zh-Hans"
   ],
-  "availability": "excerpt",
+  "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
-      "id": "sa877-right-effort-q01-p001",
-      "zhHant": "有四正斷。何等為四？一者斷斷，二者律儀斷，三者隨護斷，四者修斷。云何為斷斷？謂比丘亦已起惡不善法斷，生欲、方便、精勤、心攝受，是為斷斷。云何律儀斷？未起惡不善法不起，生欲、方便、精勤、攝受，是名律儀斷。云何隨護斷？未起善法令起，生欲、方便、精勤攝受，是名隨護斷。云何修斷？已起善法增益修習，生欲、方便、精勤、攝受，是為修斷。",
-      "sourceLocator": "right-effort/index.html#sa877 blockquote[1] p[1]",
-      "sourceCard": "right-effort#sa877",
-      "excerptGroup": "right-effort#sa877",
-      "zhHans": "有四正断。何等为四？一者断断，二者律仪断，三者随护断，四者修断。云何为断断？谓比丘亦已起恶不善法断，生欲、方便、精勤、心摄受，是为断断。云何律仪断？未起恶不善法不起，生欲、方便、精勤、摄受，是名律仪断。云何随护断？未起善法令起，生欲、方便、精勤摄受，是名随护断。云何修断？已起善法增益修习，生欲、方便、精勤、摄受，是为修断。"
+      "id": "sa877-t-p001",
+      "zhHant": "如是我聞：",
+      "kind": "prose",
+      "zhHans": "如是我闻："
+    },
+    {
+      "id": "sa877-t-p002",
+      "zhHant": "一時，佛住舍衛國祇樹給孤獨園。",
+      "kind": "prose",
+      "zhHans": "一时，佛住舍卫国祇树给孤独园。"
+    },
+    {
+      "id": "sa877-t-p003",
+      "zhHant": "爾時，世尊告諸比丘：「有四正斷。何等為四？一者斷斷，二者律儀斷，三者隨護斷，四者修斷。云何為斷斷？謂比丘亦已起惡不善法斷，生欲、方便、精勤、心攝受，是為斷斷。云何律儀斷？未起惡不善法不起，生欲、方便、精勤、攝受，是名律儀斷。云何隨護斷？未起善法令起，生欲、方便、精勤攝受，是名隨護斷。云何修斷？已起善法增益修習，生欲、方便、精勤、攝受，是為修斷。」",
+      "kind": "prose",
+      "zhHans": "尔时，世尊告诸比丘：「有四正断。何等为四？一者断断，二者律仪断，三者随护断，四者修断。云何为断断？谓比丘亦已起恶不善法断，生欲、方便、精勤、心摄受，是为断断。云何律仪断？未起恶不善法不起，生欲、方便、精勤、摄受，是名律仪断。云何随护断？未起善法令起，生欲、方便、精勤摄受，是名随护断。云何修断？已起善法增益修习，生欲、方便、精勤、摄受，是为修断。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 10,
+            "end": 174,
+            "topics": [
+              "right-effort"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 10,
+            "end": 174,
+            "topics": [
+              "right-effort"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa877-t-p004",
+      "zhHant": "佛說此經已，諸比丘聞佛所說，歡喜奉行。",
+      "kind": "prose",
+      "zhHans": "佛说此经已，诸比丘闻佛所说，欢喜奉行。"
     }
   ],
   "sources": [
@@ -53,8 +90,19 @@
     }
   },
   "provenance": {
-    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
-    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "extraction": "Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.",
+    "coverageBasis": "Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.",
+    "fullTextSource": {
+      "rawSourcePath": "sutra-reader/agama/sources/sa877.html",
+      "sha256": "44baf67ed6861d430e0c94525d19aa5c4c391e7f5485b6b03d9053a53e7dfd82",
+      "bytes": 2356,
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/lzh/sutta/sa/sa801-900/sa877.html",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/lzh/sutta/sa/sa801-900/sa877.html",
+      "pageUrl": "https://suttacentral.net/sa877/lzh/taisho",
+      "provider": "SuttaCentral / CBETA Taishō Tripiṭaka"
+    },
     "sourceExcerpts": [
       {
         "topicId": "right-effort",
@@ -95,6 +143,13 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "paratext": {
+    "footer": [
+      "This Chinese translation of the Saṁyuktāgama of the Sarvāstivāda (說一切有部) school was done by Guṇabhadra (求那跋陀羅) in the Song state (宋), dated to 435–443 CE.",
+      "The text is from CBETA, which is based on the Taishō edition of the Chinese canon.",
+      "Prepared for SuttaCentral by Bhikkhu Sujato."
+    ]
+  },
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

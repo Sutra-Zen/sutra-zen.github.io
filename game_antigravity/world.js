@@ -10,20 +10,20 @@ import { PRIMARY_BOOK_LANDMARK } from '../play/worldmap-v4/data.js?v=joy-walk-ga
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
 import { ENDING_FINISHED_ID } from '../play/story/flow.js?v=joy-walk-game-1';
-import { renderSprite } from '../play/city/modules/scene.js?v=game-four-languages-20261212-1';
+import { renderSprite } from '../play/city/modules/scene.js?v=city-labels-top-20261213-1';
 import { createJoystick } from '../game3D/joystick.js?v=joy-walk-world-1';
 import { createPaintedProjection } from '../game25D/painted-traveller.js?v=title-north-books-1';
 import { getLiveWorldProgress } from '../game25D/world/progression.js?v=title-north-books-1';
 import { REGIONAL_LANDMARKS } from '../game25D/regions.js?v=title-north-books-1';
 import { CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
-import { createAntigravityTerrain } from './terrain-patch.js?v=harbor-approach-20261212-1';
+import { createAntigravityTerrain } from './terrain-patch.js?v=harbor-water-continuity-20261213-2';
 import { resolveAcceleratedUrl } from './webp-accel.js?v=game-four-languages-20261212-1';
-import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261212-2';
+import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
 import { createStorybookTraveller } from './traveller.js?v=game-four-languages-20261212-1';
 import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=title-north-books-1';
-import { createScrollOverview } from './scroll-overview.js?v=game-four-languages-20261212-1';
+import { createScrollOverview } from './scroll-overview.js?v=north-coast-20261213-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
 import { NORTHSEA_CHART } from '../game25D/northsea/layout.js?v=northern-sea-row-2';
@@ -34,7 +34,7 @@ import { getCoveredRegionView } from '../game25D/region-camera.js?v=faith-fjord-
 import { getRegionExitLabelPlacement } from '../game25D/region-wayfinding.js?v=edge-wayfinding-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { t, onLocaleChange, translateStatic } from './i18n.js?v=game-four-languages-20261212-1';
+import { t, onLocaleChange, translateStatic } from './i18n.js?v=north-coast-20261213-1';
 
 const POSITION_KEY = 'sutrazen.play.continuous-position.v1';
 const BOOKS_BY_ID = new Map(CATALOG.map(b => [b.id, b]));
@@ -143,7 +143,7 @@ export function createWorldController({
           {
             id: 'city',
             kind: 'service',
-            label: '六門城池',
+            label: '心靈城池',
             point: cityAccess.point,
             available: true,
             copy: '走進小貓的心靈城池，觀察六門與旅途的成長變化。',
@@ -783,7 +783,7 @@ export function createWorldController({
       if (m.kind === 'service' && access.canEnter) {
         setCta({
           icon: '🏰',
-          text: '走進六門城池',
+          text: '走進心靈城池',
           sub: '觀察身心城池的變化',
           mode: 'enter',
           action: () => {
@@ -1759,7 +1759,7 @@ export function createWorldController({
     }
     if (goBtn) {
       goBtn.disabled = !a.canEnter;
-      goBtn.textContent = t(m.kind === 'service' ? '🏰 前往六門城池' : '🧭 沿路前往此站');
+      goBtn.textContent = t(m.kind === 'service' ? '🏰 前往心靈城池' : '🧭 沿路前往此站');
     }
     if (reviewBtn) {
       const canReadNow = Boolean(m.bookId && a.canEnter);
@@ -2241,6 +2241,54 @@ export function createWorldController({
         width: '843.44px',
         height: '213.92px',
       },
+      {
+        cls: 'ag-coast-fjord-north-west-upright',
+        url: new URL('./assets/coast-fjord-north-west-upright-patch.webp?v=north-coast-20261213-1', import.meta.url).href,
+        left: '220px',
+        top: '1608px',
+        width: '1002px',
+        height: '329px',
+      },
+      {
+        cls: 'ag-coast-sandsea-north-west-upright',
+        url: new URL('./assets/coast-sandsea-north-west-upright-patch.webp?v=north-coast-20261213-1', import.meta.url).href,
+        left: '2333px',
+        top: '1668px',
+        width: '1187px',
+        height: '369px',
+      },
+      {
+        cls: 'ag-coast-sandsea-north-east-upright',
+        url: new URL('./assets/coast-sandsea-north-east-upright-patch.webp?v=north-coast-20261213-1', import.meta.url).href,
+        left: '3420px',
+        top: '1748px',
+        width: '1252px',
+        height: '339px',
+      },
+      {
+        cls: 'ag-coast-bamboo-mid-upright',
+        url: new URL('./assets/coast-bamboo-mid-upright-patch.webp?v=north-coast-20261213-1', import.meta.url).href,
+        left: '7900px',
+        top: '2012px',
+        width: '1150px',
+        height: '323px',
+      },
+      {
+        cls: 'ag-coast-bamboo-wisdom-west-upright',
+        url: new URL('./assets/coast-bamboo-wisdom-west-upright-patch.webp?v=north-coast-20261213-1', import.meta.url).href,
+        left: '9004px',
+        top: '1999px',
+        width: '1306px',
+        height: '292px',
+      },
+      {
+        cls: 'ag-coast-wisdom-north-east-upright',
+        url: new URL('./assets/coast-wisdom-north-east-upright-patch.webp?v=north-coast-20261213-1', import.meta.url).href,
+        left: '10980px',
+        top: '2024px',
+        width: '926px',
+        height: '362px',
+      },
     ];
     for (const host of [world, overviewArtHost]) {
       const artRoot = host?.querySelector?.('.continuous-art');
@@ -2263,6 +2311,13 @@ export function createWorldController({
           zIndex: '2',
         });
         artRoot.append(patch);
+      }
+      // Trim only the two unused sky-cloud corners at the top edge of sandsea
+      // mainland (atlas x=2588..2748 and x=4529..4679, y=1901..1956) so retired
+      // ocean-context windows never expose sky slivers above the coastal rocks.
+      const sandseaPiece = artRoot.querySelector('.continuous-piece[data-region="sandsea"]');
+      if (sandseaPiece) {
+        sandseaPiece.style.clipPath = 'polygon(0px 46px, 160px 46px, 210px 0px, 1890px 0px, 1940px 56px, 100% 56px, 100% 100%, 0% 100%)';
       }
     }
 

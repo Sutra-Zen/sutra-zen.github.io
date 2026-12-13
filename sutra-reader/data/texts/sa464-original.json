@@ -13,15 +13,142 @@
     "zh-Hant",
     "zh-Hans"
   ],
-  "availability": "excerpt",
+  "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
-      "id": "sa464-anapana-q01-p001",
-      "zhHant": "修習於止，終成於觀，修習觀已，亦成於止。謂聖弟子止、觀俱修，得諸解脫界。",
-      "sourceLocator": "anapana/index.html#sa464 blockquote[1] p[1]",
-      "sourceCard": "anapana#sa464",
-      "excerptGroup": "anapana#sa464",
-      "zhHans": "修习于止，终成于观，修习观已，亦成于止。谓圣弟子止、观俱修，得诸解脱界。"
+      "id": "sa464-t-p001",
+      "zhHant": "如是我聞：",
+      "kind": "prose",
+      "zhHans": "如是我闻："
+    },
+    {
+      "id": "sa464-t-p002",
+      "zhHant": "一時，佛住拘睒彌國瞿師羅園。",
+      "kind": "prose",
+      "zhHans": "一时，佛住拘睒弥国瞿师罗园。"
+    },
+    {
+      "id": "sa464-t-p003",
+      "zhHant": "爾時，尊者阿難往詣上座上座名者所，詣已，恭敬問訊，問訊已，退坐一面，問上座上座名者言：「若比丘於空處、樹下、閑房思惟，當以何法專精思惟？」",
+      "kind": "prose",
+      "zhHans": "尔时，尊者阿难往诣上座上座名者所，诣已，恭敬问讯，问讯已，退坐一面，问上座上座名者言：「若比丘于空处、树下、闲房思惟，当以何法专精思惟？」"
+    },
+    {
+      "id": "sa464-t-p004",
+      "zhHant": "上座答言：「尊者阿難！於空處、樹下、閑房思惟者，當以二法專精思惟，所謂止、觀。」",
+      "kind": "prose",
+      "zhHans": "上座答言：「尊者阿难！于空处、树下、闲房思惟者，当以二法专精思惟，所谓止、观。」"
+    },
+    {
+      "id": "sa464-t-p005",
+      "zhHant": "尊者阿難復問上座：「修習於止，多修習已，當何所成，修習於觀，多修習已，當何所成？」",
+      "kind": "prose",
+      "zhHans": "尊者阿难复问上座：「修习于止，多修习已，当何所成，修习于观，多修习已，当何所成？」"
+    },
+    {
+      "id": "sa464-t-p006",
+      "zhHant": "上座答言：「尊者阿難！修習於止，終成於觀，修習觀已，亦成於止。謂聖弟子止、觀俱修，得諸解脫界。」",
+      "kind": "prose",
+      "zhHans": "上座答言：「尊者阿难！修习于止，终成于观，修习观已，亦成于止。谓圣弟子止、观俱修，得诸解脱界。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 11,
+            "end": 48,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 11,
+            "end": 48,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa464-t-p007",
+      "zhHant": "阿難復問上座：「云何諸解脫界？」",
+      "kind": "prose",
+      "zhHans": "阿难复问上座：「云何诸解脱界？」"
+    },
+    {
+      "id": "sa464-t-p008",
+      "zhHant": "上座答言：「尊者阿難！若斷界、無欲界、滅界，是名諸解脫界。」",
+      "kind": "prose",
+      "zhHans": "上座答言：「尊者阿难！若断界、无欲界、灭界，是名诸解脱界。」"
+    },
+    {
+      "id": "sa464-t-p009",
+      "zhHant": "尊者阿難復問上座：「云何斷界？乃至滅界？」",
+      "kind": "prose",
+      "zhHans": "尊者阿难复问上座：「云何断界？乃至灭界？」"
+    },
+    {
+      "id": "sa464-t-p010",
+      "zhHant": "上座答言：「尊者阿難！斷一切行，是名斷界；斷除愛欲，是無欲界，一切行滅，是名滅界。」",
+      "kind": "prose",
+      "zhHans": "上座答言：「尊者阿难！断一切行，是名断界；断除爱欲，是无欲界，一切行灭，是名灭界。」"
+    },
+    {
+      "id": "sa464-t-p011",
+      "zhHant": "時，尊者阿難聞上座所說，歡喜隨喜，往詣五百比丘所，恭敬問訊，退坐一面，白五百比丘言：「若比丘於空處、樹下、閑房思惟時，當以何法專精思惟？」",
+      "kind": "prose",
+      "zhHans": "时，尊者阿难闻上座所说，欢喜随喜，往诣五百比丘所，恭敬问讯，退坐一面，白五百比丘言：「若比丘于空处、树下、闲房思惟时，当以何法专精思惟？」"
+    },
+    {
+      "id": "sa464-t-p012",
+      "zhHant": "時，五百比丘答尊者阿難：「當以二法專精思惟，乃至滅界，如上座所說。」",
+      "kind": "prose",
+      "zhHans": "时，五百比丘答尊者阿难：「当以二法专精思惟，乃至灭界，如上座所说。」"
+    },
+    {
+      "id": "sa464-t-p013",
+      "zhHant": "時，尊者阿難聞五百比丘所說，歡喜隨喜，往詣佛所，稽首佛足，退坐一面，白佛言：「世尊！若比丘空處、樹下、閑房思惟，當以何法專精思惟？」",
+      "kind": "prose",
+      "zhHans": "时，尊者阿难闻五百比丘所说，欢喜随喜，往诣佛所，稽首佛足，退坐一面，白佛言：「世尊！若比丘空处、树下、闲房思惟，当以何法专精思惟？」"
+    },
+    {
+      "id": "sa464-t-p014",
+      "zhHant": "佛告阿難：「若比丘空處、樹下、閑房思惟，當以二法專精思惟，乃至滅界，如五百比丘所說。」",
+      "kind": "prose",
+      "zhHans": "佛告阿难：「若比丘空处、树下、闲房思惟，当以二法专精思惟，乃至灭界，如五百比丘所说。」"
+    },
+    {
+      "id": "sa464-t-p015",
+      "zhHant": "時，尊者阿難白佛言：「奇哉！世尊！大師及諸弟子皆悉同法、同句、同義、同味，我今詣上座名上座者，問如此義，亦以此義、此句、此味答我，如今世尊所說，我復詣五百比丘所，亦以此義、此句、此味而問，彼五百比丘亦以此義、此句、此味答，如今世尊所說。是故當知，師及弟子一切同法、同義、同句、同味。」",
+      "kind": "prose",
+      "zhHans": "时，尊者阿难白佛言：「奇哉！世尊！大师及诸弟子皆悉同法、同句、同义、同味，我今诣上座名上座者，问如此义，亦以此义、此句、此味答我，如今世尊所说，我复诣五百比丘所，亦以此义、此句、此味而问，彼五百比丘亦以此义、此句、此味答，如今世尊所说。是故当知，师及弟子一切同法、同义、同句、同味。」"
+    },
+    {
+      "id": "sa464-t-p016",
+      "zhHant": "佛告阿難：「汝知彼上座為何如比丘？」",
+      "kind": "prose",
+      "zhHans": "佛告阿难：「汝知彼上座为何如比丘？」"
+    },
+    {
+      "id": "sa464-t-p017",
+      "zhHant": "阿難白佛：「不知。世尊！」",
+      "kind": "prose",
+      "zhHans": "阿难白佛：「不知。世尊！」"
+    },
+    {
+      "id": "sa464-t-p018",
+      "zhHant": "佛告阿難：「上座者是阿羅漢，諸漏已盡，已捨重擔，正智心善解脫，彼五百比丘亦皆如是。」",
+      "kind": "prose",
+      "zhHans": "佛告阿难：「上座者是阿罗汉，诸漏已尽，已舍重担，正智心善解脱，彼五百比丘亦皆如是。」"
+    },
+    {
+      "id": "sa464-t-p019",
+      "zhHant": "佛說此經已，尊者阿難聞佛所說，歡喜奉行。",
+      "kind": "prose",
+      "zhHans": "佛说此经已，尊者阿难闻佛所说，欢喜奉行。"
     }
   ],
   "sources": [
@@ -53,8 +180,19 @@
     }
   },
   "provenance": {
-    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
-    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "extraction": "Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.",
+    "coverageBasis": "Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.",
+    "fullTextSource": {
+      "rawSourcePath": "sutra-reader/agama/sources/sa464.html",
+      "sha256": "45fafee47c1adb052ff5ab72f0b828bf988686cc75ca6b8cf0d55dd29a003af5",
+      "bytes": 5806,
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/lzh/sutta/sa/sa401-500/sa464.html",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/lzh/sutta/sa/sa401-500/sa464.html",
+      "pageUrl": "https://suttacentral.net/sa464/lzh/taisho",
+      "provider": "SuttaCentral / CBETA Taishō Tripiṭaka"
+    },
     "sourceExcerpts": [
       {
         "topicId": "anapana",
@@ -95,6 +233,13 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "paratext": {
+    "footer": [
+      "This Chinese translation of the Saṁyuktāgama of the Sarvāstivāda (說一切有部) school was done by Guṇabhadra (求那跋陀羅) in the Song state (宋), dated to 435–443 CE.",
+      "The text is from CBETA, which is based on the Taishō edition of the Chinese canon.",
+      "Prepared for SuttaCentral by Bhikkhu Sujato."
+    ]
+  },
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

@@ -13,23 +13,96 @@
     "zh-Hant",
     "zh-Hans"
   ],
-  "availability": "excerpt",
+  "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
-      "id": "sa483-four-jhanas-q01-p001",
-      "zhHant": "「云何食念？謂五欲因緣生念。云何無食念？謂比丘離欲、離惡不善法，有覺有觀，離生喜樂，初禪具足住，是名無食念。云何無食無食念？謂比丘有覺有觀息，內淨一心，無覺無觀，定生喜樂，第二禪具足住，是名無食無食念。",
-      "sourceLocator": "four-jhanas/index.html#sa483 blockquote[1] p[1]",
-      "sourceCard": "four-jhanas#sa483",
-      "excerptGroup": "four-jhanas#sa483",
-      "zhHans": "「云何食念？谓五欲因缘生念。云何无食念？谓比丘离欲、离恶不善法，有觉有观，离生喜乐，初禅具足住，是名无食念。云何无食无食念？谓比丘有觉有观息，内净一心，无觉无观，定生喜乐，第二禅具足住，是名无食无食念。"
+      "id": "sa483-t-p001",
+      "zhHant": "如是我聞：",
+      "kind": "prose",
+      "zhHans": "如是我闻："
     },
     {
-      "id": "sa483-four-jhanas-q02-p001",
+      "id": "sa483-t-p002",
+      "zhHant": "一時，佛住舍衛國祇樹給孤獨園。",
+      "kind": "prose",
+      "zhHans": "一时，佛住舍卫国祇树给孤独园。"
+    },
+    {
+      "id": "sa483-t-p003",
+      "zhHant": "爾時，世尊告諸比丘：「有食念者、有無食念者、有無食無食念者；有食樂者、無食樂者、有無食無食樂者；有食捨者、有無食捨者、有無食無食捨者；有食解脫者、有無食解脫者、有無食無食解脫者。",
+      "kind": "prose",
+      "zhHans": "尔时，世尊告诸比丘：「有食念者、有无食念者、有无食无食念者；有食乐者、无食乐者、有无食无食乐者；有食舍者、有无食舍者、有无食无食舍者；有食解脱者、有无食解脱者、有无食无食解脱者。"
+    },
+    {
+      "id": "sa483-t-p004",
+      "zhHant": "「云何食念？謂五欲因緣生念。云何無食念？謂比丘離欲、離惡不善法，有覺有觀，離生喜樂，初禪具足住，是名無食念。云何無食無食念？謂比丘有覺有觀息，內淨一心，無覺無觀，定生喜樂，第二禪具足住，是名無食無食念。",
+      "kind": "prose",
+      "zhHans": "「云何食念？谓五欲因缘生念。云何无食念？谓比丘离欲、离恶不善法，有觉有观，离生喜乐，初禅具足住，是名无食念。云何无食无食念？谓比丘有觉有观息，内净一心，无觉无观，定生喜乐，第二禅具足住，是名无食无食念。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 1,
+            "end": 101,
+            "topics": [
+              "four-jhanas"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 1,
+            "end": 101,
+            "topics": [
+              "four-jhanas"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa483-t-p005",
+      "zhHant": "「云何有食樂？謂五欲因緣生樂、生喜，是名有食樂。云何無食樂？謂息有覺有觀，內淨一心，無覺無觀，定生喜樂，是名無食樂。云何無食無食樂？謂比丘離喜貪，捨心住正念正知，安樂住彼聖說捨，是名無食無食樂。",
+      "kind": "prose",
+      "zhHans": "「云何有食乐？谓五欲因缘生乐、生喜，是名有食乐。云何无食乐？谓息有觉有观，内净一心，无觉无观，定生喜乐，是名无食乐。云何无食无食乐？谓比丘离喜贪，舍心住正念正知，安乐住彼圣说舍，是名无食无食乐。"
+    },
+    {
+      "id": "sa483-t-p006",
       "zhHant": "「云何有食捨？謂五欲因緣生捨，是名有食捨。云何無食捨？謂彼比丘離喜貪，捨心住正念正知，安樂住彼聖說捨，第三禪具足住，是名無食捨。云何無食無食捨？謂比丘離苦息樂，憂喜先已離，不苦不樂捨，淨念一心，第四禪具足住，是名無食無食捨。",
-      "sourceLocator": "four-jhanas/index.html#sa483 blockquote[2] p[1]",
-      "sourceCard": "four-jhanas#sa483",
-      "excerptGroup": "four-jhanas#sa483",
-      "zhHans": "「云何有食舍？谓五欲因缘生舍，是名有食舍。云何无食舍？谓彼比丘离喜贪，舍心住正念正知，安乐住彼圣说舍，第三禅具足住，是名无食舍。云何无食无食舍？谓比丘离苦息乐，忧喜先已离，不苦不乐舍，净念一心，第四禅具足住，是名无食无食舍。"
+      "kind": "prose",
+      "zhHans": "「云何有食舍？谓五欲因缘生舍，是名有食舍。云何无食舍？谓彼比丘离喜贪，舍心住正念正知，安乐住彼圣说舍，第三禅具足住，是名无食舍。云何无食无食舍？谓比丘离苦息乐，忧喜先已离，不苦不乐舍，净念一心，第四禅具足住，是名无食无食舍。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 1,
+            "end": 112,
+            "topics": [
+              "four-jhanas"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 1,
+            "end": 112,
+            "topics": [
+              "four-jhanas"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa483-t-p007",
+      "zhHant": "「云何有食解脫？謂色俱行。云何無食解脫？謂無色俱行。云何無食無食解脫？謂彼比丘貪欲不染、解脫，瞋恚、愚癡心不染、解脫，是名無食無食解脫。」",
+      "kind": "prose",
+      "zhHans": "「云何有食解脱？谓色俱行。云何无食解脱？谓无色俱行。云何无食无食解脱？谓彼比丘贪欲不染、解脱，瞋恚、愚痴心不染、解脱，是名无食无食解脱。」"
+    },
+    {
+      "id": "sa483-t-p008",
+      "zhHant": "佛說此經已，諸比丘聞佛所說，歡喜奉行。",
+      "kind": "prose",
+      "zhHans": "佛说此经已，诸比丘闻佛所说，欢喜奉行。"
     }
   ],
   "sources": [
@@ -61,8 +134,19 @@
     }
   },
   "provenance": {
-    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
-    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "extraction": "Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.",
+    "coverageBasis": "Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.",
+    "fullTextSource": {
+      "rawSourcePath": "sutra-reader/agama/sources/sa483.html",
+      "sha256": "3fe202d5ac87a5ee93bf881a368b8ed1d0623e502a1d2acf92e24ad4742e94be",
+      "bytes": 4185,
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/lzh/sutta/sa/sa401-500/sa483.html",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/lzh/sutta/sa/sa401-500/sa483.html",
+      "pageUrl": "https://suttacentral.net/sa483/lzh/taisho",
+      "provider": "SuttaCentral / CBETA Taishō Tripiṭaka"
+    },
     "sourceExcerpts": [
       {
         "topicId": "four-jhanas",
@@ -107,6 +191,13 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "paratext": {
+    "footer": [
+      "This Chinese translation of the Saṁyuktāgama of the Sarvāstivāda (說一切有部) school was done by Guṇabhadra (求那跋陀羅) in the Song state (宋), dated to 435–443 CE.",
+      "The text is from CBETA, which is based on the Taishō edition of the Chinese canon.",
+      "Prepared for SuttaCentral by Bhikkhu Sujato."
+    ]
+  },
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

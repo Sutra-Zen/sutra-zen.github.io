@@ -142,8 +142,8 @@ assert entry('five-aggregates','sa55')['cardIds']==['sa55','sn22-48']
 dn2=entry('four-jhanas','dn2')
 assert not any(v['kind']=='agama' for v in dn2['variants'])
 sa322=entry('six-senses','sa322')
-assert len(sa322['variants'])==1 and sa322['variants'][0]['availability']=='excerpt'
-assert len(texts[sa322['variants'][0]['textId']]['paragraphs'])==2
+assert len(sa322['variants'])==1 and sa322['variants'][0]['availability']=='full'
+assert len(texts[sa322['variants'][0]['textId']]['paragraphs'])>=12 and texts[sa322['variants'][0]['textId']].get('hasExcerptHighlights') is True
 four=next(t for t in index['topics'] if t['id']=='four-truths')
 assert len(four['entries'])==4
 assert len([d for d in texts.values() if d['kind']=='bilingual' and d['uid'] in ['sn56.21','mn28','sn56.11']])==3
@@ -153,6 +153,34 @@ assert len(dn22)==32 and all(p.get('sourceNote') for p in dn22)
 assert any(s.get('role')=='supplement' and '/dn22/' in s['url'] for s in mn['sources'])
 heart=texts['t251-original']
 assert len(heart['paragraphs'])==1, 'Full Heart Sutra must not append repeat source-card excerpts'
+
+# Verify all 57 archived Taishō/CBETA Āgama full-text HTML snapshots and excerptSpans.
+import sys
+sys.path.insert(0, str(ROOT / 'sutra-reader/agama'))
+from parse_html import parse_agama_html
+agama_retrieval = read('sutra-reader/agama/retrieval.json')
+agama_counts = {'fullArchivedAgamas': len(agama_retrieval['records']), 'highlightedTexts': 0, 'highlightedParagraphs': 0}
+for rec in agama_retrieval['records']:
+    uid = rec['uid']
+    raw = (ROOT / 'sutra-reader/agama/sources' / (uid + '.html')).read_bytes()
+    assert sha(raw) == rec['sha256'], (uid, 'agama html sha256')
+    parsed = parse_agama_html(raw, uid)
+    d = texts[uid + '-original']
+    assert d['availability'] == 'full', uid
+    assert [p['zhHant'] for p in d['paragraphs']] == [p['zhHant'] for p in parsed['paragraphs']], (uid, 'agama body mismatch')
+    assert d.get('hasExcerptHighlights') is True, (uid, 'missing game excerpt highlights')
+for d in texts.values():
+    if d.get('hasExcerptHighlights'):
+        agama_counts['highlightedTexts'] += 1
+    for p in d['paragraphs']:
+        if 'excerptSpans' in p:
+            agama_counts['highlightedParagraphs'] += 1
+            for field in ('zhHant', 'zhHans'):
+                body = p.get(field, '')
+                prev = 0
+                for sp in p['excerptSpans'].get(field, []):
+                    assert prev <= sp['start'] < sp['end'] <= len(body), (d['id'], p['id'], field, sp)
+                    prev = sp['end']
 
 # Compare the entire official Japanese body directly with archived HTML. Only
 # reference anchors and Unicode whitespace are excluded, not any scripture.
@@ -190,7 +218,7 @@ for uid, edition in ja_manifest['editions'].items():
         assert ''.join(fragment.itertext()) == paragraph['ja'], (uid,paragraph['id'])
         ja_counts['rubyMarks'] += len(fragment.xpath('.//ruby'))
     footer = [''.join(p.itertext()).strip() for p in article.xpath('.//footer/p')]
-    assert [norm(p) for p in footer] == [norm(p) for p in d['paratext']['footer']], uid
+    assert [norm(p) for p in footer] == [norm(p['ja']) if isinstance(p, dict) else norm(p) for p in d['paratext']['footer']], uid
     ja_counts['bodyParagraphsAndHeadings'] += len(body)
     ja_counts['footerParagraphs'] += len(footer)
 for pending in ja_manifest['originalWitnessPending']:
@@ -200,11 +228,12 @@ for pending in ja_manifest['originalWitnessPending']:
     assert pending['japaneseAuthorityOriginalReference']['isModernJapaneseTranslation'] is False
 
 result={'status':'pass','version':index['version'],'counts':counts,
+        'agamaFullText':agama_counts,
         'japanese':ja_counts,
         'specialCases':{'SA46_SN22.79':'two distinct texts, parallel mapping retained',
                         'SA55_SN22.48':'merged source-card aliases, body shared',
                         'DN2':'bilingual / Japanese only; no invented Agama',
-                        'SA322':'two-paragraph Agama excerpt; relation none retained',
+                        'SA322':'full Taisho Agama discourse with game-excerpt underline spans; relation none retained',
                         'FourTruths':'five cards, four entries, three complete bilingual datasets',
                         'MN10':'59 original units, 18 colophons, 32 explicitly attributed DN22 English supplements'},
         'limitations':['Checks retained source character and metadata fidelity, not independent philological certification of every existing guide quotation.',

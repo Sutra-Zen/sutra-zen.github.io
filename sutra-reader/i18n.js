@@ -96,6 +96,8 @@ const rows = {
   relation: ['對讀關係', '对读关系', 'Text relationship', '経典の対応関係'],
   unknownRoute: ['找不到這個閱讀位置，請重新選篇。', '找不到这个阅读位置，请重新选篇。', 'This reading location is unavailable. Please choose a text.', 'この読書位置が見つかりません。経典を選び直してください。'],
   catalogError: ['目錄暫時無法載入，請重試。', '目录暂时无法载入，请重试。', 'The contents could not be loaded. Please try again.', '目次を読み込めませんでした。再試行してください。'],
+  excerptLegendMark: ['底線段落', '底线段落', 'Underlined passages', '下線部'],
+  excerptLegendTail: ['為本主題繪本與遊戲所引用之經文節錄。', '为本主题绘本与游戏所引用之经文节录。', ' mark the scripture excerpts featured in this topic’s picture book and game.', 'は本テーマの絵本・ゲームで引用されている箇所です。'],
 };
 
 export const TRANSLATIONS = Object.freeze(Object.fromEntries(Object.entries(rows).map(([key, values]) => [key, Object.freeze(Object.fromEntries(SUPPORTED_LANGS.map((lang, i) => [lang, values[i]])))])));

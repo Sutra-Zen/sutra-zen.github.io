@@ -9,12 +9,12 @@ import { entryComplete } from '../play/story/flow.js?v=joy-walk-game-1';
 import { CANONICAL_EXPLANATIONS, MODULE_EXPLANATIONS } from '../play/city/explanations.js?v=joy-walk-game-1';
 import { cityStore, CITY_LAYOUT_EVENT } from '../play/city/modules/store.js?v=joy-walk-game-1';
 import { MODULE_UI as U } from '../play/city/modules/text.js?v=joy-walk-game-1';
-import { initializeModularCity } from '../play/city/modules/scene.js?v=game-four-languages-20261212-1';
-import { initializeCityThoughts } from '../play/city/thoughts.js?v=game-four-languages-20261212-1';
-import { T } from '../play/city/text.js?v=peninsula-journey-1';
+import { initializeModularCity } from '../play/city/modules/scene.js?v=city-labels-top-20261213-1';
+import { initializeCityThoughts } from '../play/city/thoughts.js?v=city-labels-top-20261213-1';
+import { T } from '../play/city/text.js?v=city-labels-top-20261213-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=game-playtest-20261212-1';
-import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=game-four-languages-20261212-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=north-coast-20261213-1';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=north-coast-20261213-1';
 import { getCityCanonicalEdition } from './city-source-i18n.js?v=game-four-languages-20261212-1';
 
 const hostedSession = connectReaderHost();

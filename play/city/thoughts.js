@@ -1,6 +1,6 @@
 // Fictional city inner voices. Separate from scripture and reading completion.
 import {STORY_ACTORS} from '../story/data.js?v=joy-walk-game-1';
-import {renderSprite} from './modules/scene.js?v=game-four-languages-20261212-1';
+import {renderSprite} from './modules/scene.js?v=city-labels-top-20261213-1';
 import {cityGrowthStage} from './modules/growth.js?v=joy-walk-game-1';
 const COPY=Object.freeze({
  label:'城池角色對話',close:'關閉對話',

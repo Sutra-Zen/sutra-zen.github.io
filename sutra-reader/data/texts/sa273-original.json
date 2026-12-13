@@ -13,15 +13,125 @@
     "zh-Hant",
     "zh-Hans"
   ],
-  "availability": "excerpt",
+  "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
-      "id": "sa273-six-senses-q01-p001",
-      "zhHant": "比丘！譬如兩手和合相對作聲。如是緣眼、色，生眼識，三事和合觸，觸俱生受、想、思。",
-      "sourceLocator": "six-senses/index.html#sa273 blockquote[1] p[1]",
-      "sourceCard": "six-senses#sa273",
-      "excerptGroup": "six-senses#sa273",
-      "zhHans": "比丘！譬如两手和合相对作声。如是缘眼、色，生眼识，三事和合触，触俱生受、想、思。"
+      "id": "sa273-t-p001",
+      "zhHant": "雜阿含經卷第十一\n宋天竺三藏求那跋陀羅譯",
+      "kind": "paratext",
+      "paratext": true,
+      "zhHans": "杂阿含经卷第十一\n宋天竺三藏求那跋陀罗译"
+    },
+    {
+      "id": "sa273-t-p002",
+      "zhHant": "如是我聞：",
+      "kind": "prose",
+      "zhHans": "如是我闻："
+    },
+    {
+      "id": "sa273-t-p003",
+      "zhHant": "一時，佛住舍衛國祇樹給孤獨園。",
+      "kind": "prose",
+      "zhHans": "一时，佛住舍卫国祇树给孤独园。"
+    },
+    {
+      "id": "sa273-t-p004",
+      "zhHant": "時，有異比丘獨靜思惟：「云何為我？我何所為？何等是我？我何所住？」從禪覺已，往詣佛所，稽首禮足，退住一面，白佛言：「世尊！我獨一靜處，作是思惟：『云何為我？我何所為？何法是我？我於何住？』」",
+      "kind": "prose",
+      "zhHans": "时，有异比丘独静思惟：「云何为我？我何所为？何等是我？我何所住？」从禅觉已，往诣佛所，稽首礼足，退住一面，白佛言：「世尊！我独一静处，作是思惟：『云何为我？我何所为？何法是我？我于何住？』」"
+    },
+    {
+      "id": "sa273-t-p005",
+      "zhHant": "佛告比丘：「今當為汝說於二法。諦聽，善思，云何為二？眼色為二。耳聲、鼻香、舌味、身觸、意法為二，是名二法。比丘！若有說言：『沙門瞿曇所說二法，此非為二，我今捨此，更立二法。』彼但有言數，問已不知，增其疑惑，以非境界故。所以者何？緣眼、色，生眼識。",
+      "kind": "prose",
+      "zhHans": "佛告比丘：「今当为汝说于二法。谛听，善思，云何为二？眼色为二。耳声、鼻香、舌味、身触、意法为二，是名二法。比丘！若有说言：『沙门瞿昙所说二法，此非为二，我今舍此，更立二法。』彼但有言数，问已不知，增其疑惑，以非境界故。所以者何？缘眼、色，生眼识。"
+    },
+    {
+      "id": "sa273-t-p006",
+      "zhHant": "「比丘！彼眼者，是肉形、是內、是因緣、是堅、是受，是名眼肉形內地界。比丘！若眼肉形，若內、若因緣、津澤、是受，是名眼肉形內水界。比丘！若彼眼肉形，若內、若因緣、明暖、是受，是名眼肉形內火界。比丘！若彼眼肉形，若內、若因緣、輕飄動搖、是受，是名眼肉形內風界。",
+      "kind": "prose",
+      "zhHans": "「比丘！彼眼者，是肉形、是内、是因缘、是坚、是受，是名眼肉形内地界。比丘！若眼肉形，若内、若因缘、津泽、是受，是名眼肉形内水界。比丘！若彼眼肉形，若内、若因缘、明暖、是受，是名眼肉形内火界。比丘！若彼眼肉形，若内、若因缘、轻飘动摇、是受，是名眼肉形内风界。"
+    },
+    {
+      "id": "sa273-t-p007",
+      "zhHant": "「比丘！譬如兩手和合相對作聲。如是緣眼、色，生眼識，三事和合觸，觸俱生受、想、思。此等諸法非我、非常，是無常之我，非恒、非安隱、變易之我。所以者何？比丘！謂生、老、死、沒、受生之法。",
+      "kind": "prose",
+      "zhHans": "「比丘！譬如两手和合相对作声。如是缘眼、色，生眼识，三事和合触，触俱生受、想、思。此等诸法非我、非常，是无常之我，非恒、非安隐、变易之我。所以者何？比丘！谓生、老、死、没、受生之法。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 1,
+            "end": 41,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 1,
+            "end": 41,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa273-t-p008",
+      "zhHant": "「比丘！諸行如幻、如炎，剎那時頃盡朽，不實來實去。是故，比丘！於空諸行當知、當喜、當念：『空諸行常、恒、住、不變易法空，無我、我所。』譬如明目士夫，手執明燈，入於空室，彼空室觀察。",
+      "kind": "prose",
+      "zhHans": "「比丘！诸行如幻、如炎，刹那时顷尽朽，不实来实去。是故，比丘！于空诸行当知、当喜、当念：『空诸行常、恒、住、不变易法空，无我、我所。』譬如明目士夫，手执明灯，入于空室，彼空室观察。"
+    },
+    {
+      "id": "sa273-t-p009",
+      "zhHant": "「如是，比丘！於一切空行、空心觀察歡喜，於空法行，常、恒、住、不變易法，空我、我所。如眼，耳、鼻、舌、身、意法因緣生意識，三事和合觸，觸俱生受、想、思，此諸法無我、無常，乃至空我、我所。比丘！於意云何？眼是常、為非常耶？」",
+      "kind": "prose",
+      "zhHans": "「如是，比丘！于一切空行、空心观察欢喜，于空法行，常、恒、住、不变易法，空我、我所。如眼，耳、鼻、舌、身、意法因缘生意识，三事和合触，触俱生受、想、思，此诸法无我、无常，乃至空我、我所。比丘！于意云何？眼是常、为非常耶？」"
+    },
+    {
+      "id": "sa273-t-p010",
+      "zhHant": "答言：「非常。世尊！」",
+      "kind": "prose",
+      "zhHans": "答言：「非常。世尊！」"
+    },
+    {
+      "id": "sa273-t-p011",
+      "zhHant": "復問：「若無常者，是苦耶？」",
+      "kind": "prose",
+      "zhHans": "复问：「若无常者，是苦耶？」"
+    },
+    {
+      "id": "sa273-t-p012",
+      "zhHant": "答言：「是苦。世尊！」",
+      "kind": "prose",
+      "zhHans": "答言：「是苦。世尊！」"
+    },
+    {
+      "id": "sa273-t-p013",
+      "zhHant": "復問：「若無常、苦，是變易法，多聞聖弟子寧於中見我、異我、相在不？」",
+      "kind": "prose",
+      "zhHans": "复问：「若无常、苦，是变易法，多闻圣弟子宁于中见我、异我、相在不？」"
+    },
+    {
+      "id": "sa273-t-p014",
+      "zhHant": "答言：「不也，世尊！」",
+      "kind": "prose",
+      "zhHans": "答言：「不也，世尊！」"
+    },
+    {
+      "id": "sa273-t-p015",
+      "zhHant": "「耳、鼻、舌、身、意亦復如是。如是多聞聖弟子於眼生厭，厭故不樂，不樂故解脫，解脫知見：『我生已盡，梵行已立，所作已作，自知不受後有。』耳、鼻、舌、身、意亦復如是。」",
+      "kind": "prose",
+      "zhHans": "「耳、鼻、舌、身、意亦复如是。如是多闻圣弟子于眼生厌，厌故不乐，不乐故解脱，解脱知见：『我生已尽，梵行已立，所作已作，自知不受后有。』耳、鼻、舌、身、意亦复如是。」"
+    },
+    {
+      "id": "sa273-t-p016",
+      "zhHant": "時，彼比丘聞世尊說合手聲譬經教已，獨一靜處，專精思惟，不放逸住，乃至自知不受後有。成阿羅漢。",
+      "kind": "prose",
+      "zhHans": "时，彼比丘闻世尊说合手声譬经教已，独一静处，专精思惟，不放逸住，乃至自知不受后有。成阿罗汉。"
     }
   ],
   "sources": [
@@ -53,8 +163,19 @@
     }
   },
   "provenance": {
-    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
-    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "extraction": "Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.",
+    "coverageBasis": "Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.",
+    "fullTextSource": {
+      "rawSourcePath": "sutra-reader/agama/sources/sa273.html",
+      "sha256": "ae23df4fea2c3adbf0d50d934406610c3692323f054ca93be5a93f14749f6328",
+      "bytes": 6754,
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/lzh/sutta/sa/sa201-300/sa273.html",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/lzh/sutta/sa/sa201-300/sa273.html",
+      "pageUrl": "https://suttacentral.net/sa273/lzh/taisho",
+      "provider": "SuttaCentral / CBETA Taishō Tripiṭaka"
+    },
     "sourceExcerpts": [
       {
         "topicId": "six-senses",
@@ -95,6 +216,13 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "paratext": {
+    "footer": [
+      "This Chinese translation of the Saṁyuktāgama of the Sarvāstivāda (說一切有部) school was done by Guṇabhadra (求那跋陀羅) in the Song state (宋), dated to 435–443 CE.",
+      "The text is from CBETA, which is based on the Taishō edition of the Chinese canon.",
+      "Prepared for SuttaCentral by Bhikkhu Sujato."
+    ]
+  },
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

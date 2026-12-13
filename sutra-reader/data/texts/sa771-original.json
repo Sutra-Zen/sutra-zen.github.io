@@ -13,15 +13,70 @@
     "zh-Hant",
     "zh-Hans"
   ],
-  "availability": "excerpt",
+  "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
-      "id": "sa771-eightfold-path-q01-p001",
-      "zhHant": "希有諸人民，能度於彼岸，\n一切諸世間，徘徊遊此岸。\n於此正法律，能善隨順者，\n斯等能度彼，生死難度岸。",
-      "sourceLocator": "eightfold-path/index.html#sa771 blockquote[1] p[1]",
-      "sourceCard": "eightfold-path#sa771",
-      "excerptGroup": "eightfold-path#sa771",
-      "zhHans": "希有诸人民，能度于彼岸，\n一切诸世间，徘徊游此岸。\n于此正法律，能善随顺者，\n斯等能度彼，生死难度岸。"
+      "id": "sa771-t-p001",
+      "zhHant": "如是我聞：",
+      "kind": "prose",
+      "zhHans": "如是我闻："
+    },
+    {
+      "id": "sa771-t-p002",
+      "zhHant": "一時，佛住舍衛國祇樹給孤獨園。",
+      "kind": "prose",
+      "zhHans": "一时，佛住舍卫国祇树给孤独园。"
+    },
+    {
+      "id": "sa771-t-p003",
+      "zhHant": "時，有生聞婆羅門來詣佛所，與世尊面相問訊慰勞，問訊慰勞已，退坐一面，白佛言：「瞿曇！謂非彼岸及彼岸。瞿曇！云何非彼岸？云何彼岸？」",
+      "kind": "prose",
+      "zhHans": "时，有生闻婆罗门来诣佛所，与世尊面相问讯慰劳，问讯慰劳已，退坐一面，白佛言：「瞿昙！谓非彼岸及彼岸。瞿昙！云何非彼岸？云何彼岸？」"
+    },
+    {
+      "id": "sa771-t-p004",
+      "zhHant": "佛告婆羅門：「邪見者，非彼岸。正見者，是彼岸。邪志、邪語、邪業、邪命、邪方便、邪念、邪定非彼岸。正見是彼岸，正志、正語、正業、正命、正方便、正念、正定是彼岸。」",
+      "kind": "prose",
+      "zhHans": "佛告婆罗门：「邪见者，非彼岸。正见者，是彼岸。邪志、邪语、邪业、邪命、邪方便、邪念、邪定非彼岸。正见是彼岸，正志、正语、正业、正命、正方便、正念、正定是彼岸。」"
+    },
+    {
+      "id": "sa771-t-p005",
+      "zhHant": "爾時，世尊即說偈言：",
+      "kind": "prose",
+      "zhHans": "尔时，世尊即说偈言："
+    },
+    {
+      "id": "sa771-t-p006",
+      "zhHant": "「希有諸人民，　　能度於彼岸，\n　一切諸世間，　　徘徊遊此岸。\n　於此正法律，　　能善隨順者，\n　斯等能度彼，　　生死難度岸。」",
+      "kind": "verse",
+      "zhHans": "「希有诸人民，　　能度于彼岸，\n　一切诸世间，　　徘徊游此岸。\n　于此正法律，　　能善随顺者，\n　斯等能度彼，　　生死难度岸。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 64,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 64,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa771-t-p007",
+      "zhHant": "時，生聞婆羅門聞佛所說，歡喜隨喜，從座起去。",
+      "kind": "prose",
+      "zhHans": "时，生闻婆罗门闻佛所说，欢喜随喜，从座起去。"
     }
   ],
   "sources": [
@@ -53,8 +108,19 @@
     }
   },
   "provenance": {
-    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
-    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "extraction": "Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.",
+    "coverageBasis": "Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.",
+    "fullTextSource": {
+      "rawSourcePath": "sutra-reader/agama/sources/sa771.html",
+      "sha256": "a9157c95eebfca45b2b8457153451f7dddd7a7923d497b0bec36fbe3a5d24251",
+      "bytes": 2813,
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/lzh/sutta/sa/sa701-800/sa771.html",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/lzh/sutta/sa/sa701-800/sa771.html",
+      "pageUrl": "https://suttacentral.net/sa771/lzh/taisho",
+      "provider": "SuttaCentral / CBETA Taishō Tripiṭaka"
+    },
     "sourceExcerpts": [
       {
         "topicId": "eightfold-path",
@@ -95,6 +161,13 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "paratext": {
+    "footer": [
+      "This Chinese translation of the Saṁyuktāgama of the Sarvāstivāda (說一切有部) school was done by Guṇabhadra (求那跋陀羅) in the Song state (宋), dated to 435–443 CE.",
+      "The text is from CBETA, which is based on the Taishō edition of the Chinese canon.",
+      "Prepared for SuttaCentral by Bhikkhu Sujato."
+    ]
+  },
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

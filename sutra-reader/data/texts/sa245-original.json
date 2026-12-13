@@ -13,23 +13,78 @@
     "zh-Hant",
     "zh-Hans"
   ],
-  "availability": "excerpt",
+  "availability": "full",
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
-      "id": "sa245-six-senses-q01-p001",
-      "zhHant": "比丘見已，知喜不讚歎、不樂著堅實。",
-      "sourceLocator": "six-senses/index.html#sa245 blockquote[1] p[1]",
-      "sourceCard": "six-senses#sa245",
-      "excerptGroup": "six-senses#sa245",
-      "zhHans": "比丘见已，知喜不赞叹、不乐著坚实。"
+      "id": "sa245-t-p001",
+      "zhHant": "如是我聞：",
+      "kind": "prose",
+      "zhHans": "如是我闻："
     },
     {
-      "id": "sa245-six-senses-q01-p002",
-      "zhHant": "耳、鼻、舌、身、意亦復如是。",
-      "sourceLocator": "six-senses/index.html#sa245 blockquote[1] p[2]",
-      "sourceCard": "six-senses#sa245",
-      "excerptGroup": "six-senses#sa245",
-      "zhHans": "耳、鼻、舌、身、意亦复如是。"
+      "id": "sa245-t-p002",
+      "zhHant": "一時，佛住拘留搜調伏駮牛聚落。",
+      "kind": "prose",
+      "zhHans": "一时，佛住拘留搜调伏駮牛聚落。"
+    },
+    {
+      "id": "sa245-t-p003",
+      "zhHant": "爾時，世尊告諸比丘：「我今當為汝等說法，初語亦善，中語亦善，後語亦善，善義善味，純一滿淨，清白梵行，謂四品法經。諦聽，善思，當為汝說。",
+      "kind": "prose",
+      "zhHans": "尔时，世尊告诸比丘：「我今当为汝等说法，初语亦善，中语亦善，后语亦善，善义善味，纯一满净，清白梵行，谓四品法经。谛听，善思，当为汝说。"
+    },
+    {
+      "id": "sa245-t-p004",
+      "zhHant": "「何等為四品法經？有眼識色可愛、可念、可樂、可著，比丘見已，歡喜、讚歎、樂著、堅住，有眼識色不可愛、不可念、不可樂著、苦厭。比丘見已，瞋恚、嫌薄。如是比丘於魔不得自在，乃至不得解脫魔繫。耳、鼻、舌、身、意亦復如是。",
+      "kind": "prose",
+      "zhHans": "「何等为四品法经？有眼识色可爱、可念、可乐、可著，比丘见已，欢喜、赞叹、乐著、坚住，有眼识色不可爱、不可念、不可乐著、苦厌。比丘见已，瞋恚、嫌薄。如是比丘于魔不得自在，乃至不得解脱魔系。耳、鼻、舌、身、意亦复如是。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 93,
+            "end": 107,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 93,
+            "end": 107,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa245-t-p005",
+      "zhHant": "「有眼識色可愛、可念、可樂、可著，比丘見已，知喜不讚歎、不樂著堅實，有眼識色不可愛、念、樂、著，比丘見已，不瞋恚、嫌薄。如是比丘不隨魔，自在，乃至解脫魔繫。耳、鼻、舌、身、意亦復如是。是名比丘四品法經。」",
+      "kind": "prose",
+      "zhHans": "「有眼识色可爱、可念、可乐、可著，比丘见已，知喜不赞叹、不乐著坚实，有眼识色不可爱、念、乐、著，比丘见已，不瞋恚、嫌薄。如是比丘不随魔，自在，乃至解脱魔系。耳、鼻、舌、身、意亦复如是。是名比丘四品法经。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 17,
+            "end": 34,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 17,
+            "end": 34,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -61,8 +116,19 @@
     }
   },
   "provenance": {
-    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
-    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "extraction": "Complete Classical Chinese (Taishō/CBETA) discourse parsed from pinned SuttaCentral sc-data HTML; original guide-card excerpts preserved in sourceExcerpts and underlined in-text.",
+    "coverageBasis": "Complete Taishō/CBETA canonical discourse from pinned sc-data snapshot.",
+    "fullTextSource": {
+      "rawSourcePath": "sutra-reader/agama/sources/sa245.html",
+      "sha256": "7e84a9ac7e66ef1da288cdfe263ee2390415ad72e3f63c59f33949e3c242635e",
+      "bytes": 2916,
+      "repository": "https://github.com/suttacentral/sc-data",
+      "revision": "23faa2d0b212c8825e9dd6854556e02afe064a53",
+      "repositoryPath": "html_text/lzh/sutta/sa/sa201-300/sa245.html",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/23faa2d0b212c8825e9dd6854556e02afe064a53/html_text/lzh/sutta/sa/sa201-300/sa245.html",
+      "pageUrl": "https://suttacentral.net/sa245/lzh/taisho",
+      "provider": "SuttaCentral / CBETA Taishō Tripiṭaka"
+    },
     "sourceExcerpts": [
       {
         "topicId": "six-senses",
@@ -108,6 +174,13 @@
       }
     ]
   },
-  "version": "reader-53bf595caff15780",
-  "contentVersion": "reader-53bf595caff15780"
+  "paratext": {
+    "footer": [
+      "This Chinese translation of the Saṁyuktāgama of the Sarvāstivāda (說一切有部) school was done by Guṇabhadra (求那跋陀羅) in the Song state (宋), dated to 435–443 CE.",
+      "The text is from CBETA, which is based on the Taishō edition of the Chinese canon.",
+      "Prepared for SuttaCentral by Bhikkhu Sujato."
+    ]
+  },
+  "version": "reader-cec0bcbc647d7f77",
+  "contentVersion": "reader-cec0bcbc647d7f77"
 }

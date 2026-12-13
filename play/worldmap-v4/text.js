@@ -13,7 +13,7 @@ export const T={
  title:'佛陀的解憂之旅',eyebrow:'沿著海岸，讀進故事裡。',preview:'試玩版',
  description:'從右下的法輪出發。湖灣、花田與橋梁，連起十四本繪本的旅程。',
  route:'依序旅程',free:'自由選讀',continue:'繼續閱讀',start:'開始旅程',restart:'重新閱讀',
- returnJourney:'回繪本旅程',returnMap:'回世界地圖',sourceMap:'原修道地圖',shelf:'收集書架',city:'六門城池',
+ returnJourney:'回繪本旅程',returnMap:'回世界地圖',sourceMap:'原修道地圖',shelf:'收集書架',city:'心靈城池',
  linesOn:'查看互通連線',linesOff:'收起互通連線',labels:'地名標牌',zoomIn:'放大平移',zoomOut:'回到全景',locate:'定位閱讀處',
  collection:n=>`已讀 ${n}／14 本`,firstComplete:'第一段旅程完成',unknown:'尚未揭曉的旅程',
  unfinished:'薄霧中的地景',available:'現在可以出發',earned:'這本已讀完',reading:'閱讀中',

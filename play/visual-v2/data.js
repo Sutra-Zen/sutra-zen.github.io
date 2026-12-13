@@ -32,7 +32,7 @@ export const CITY_SPOTS = [
  {id:'town',title:'城池・身體',x:50,y:8,copy:'城池譬喻四大所成、受滋養且會變壞的身體。場景的地理位置與造型是教學設計。'}
 ];
 export const COPY = {
- mapTitle:'一張海圖，十四個相遇',cityTitle:'走進六門城池',celebrateTitle:'帶著讀過的故事，回到城池',
+ mapTitle:'一張海圖，十四個相遇',cityTitle:'走進心靈城池',celebrateTitle:'帶著讀過的故事，回到城池',
  descriptions:{map:'點選島上的小圖，再決定從哪本繪本出發。這一段旅程先走四聖諦、五陰與六處。',city:'沿著石徑探索。點選門樓、人物或廣場，才展開它的法義。',celebrate:'小貓回到熟悉的碼頭，發現城池正悄悄改變。'},
  feedback:['遠處的城池，正等著我們。','岸邊的小徑亮了，下一座島正在等你。','泉水與草木更鮮明了，帶著故事繼續前行。','六門燈火亮起。第一段旅程完成，世界還很遼闊。']
 };
