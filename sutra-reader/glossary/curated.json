@@ -1,0 +1,881 @@
+{
+  "version": "glossary-20261213-1",
+  "paliTerms": {
+    "buddha": {
+      "zhHant": ["n. 佛陀；覺者", "巴利專詞（Buddha）。意為「覺醒者、徹底覺悟真理者」，指釋迦牟尼佛。"],
+      "en": ["The Awakened One", "Pāli title meaning 'Awakened One'—referring to Siddhattha Gotama, who discovered and taught the Four Noble Truths."],
+      "ja": ["ブッダ・覚者（かくしゃ）", "パーリ語で「目覚めた人」。真理（四聖諦）を悟ったお釈迦さまを指します。"],
+      "jaForms": ["ブッダ"]
+    },
+    "dhamma": {
+      "zhHant": ["n. 法；佛法；真理；現象", "巴利專詞（Dhamma）。可指佛陀所說的教法、宇宙自然法則，或一切身心現象（諸法）。"],
+      "en": ["Teaching, truth, or phenomenon", "Pāli key term (Skt. Dharma). Depending on context, means the Buddha's teaching, natural law, or any mental/physical phenomenon."],
+      "ja": ["ダンマ・法（ほう）", "パーリ語の重要語。文脈により、仏陀の教え、真理、または心身のあらゆる現象（諸法）を指します。"],
+      "jaForms": ["ダンマ"]
+    },
+    "saṅgha": {
+      "zhHant": ["n. 僧伽；僧團；聖弟子眾", "巴利專詞（Saṅgha）。指遵循佛陀教法修行的出家僧團，或已證得四向四果的聖弟子僧（聖僧）。"],
+      "en": ["Spiritual community / monastic order", "Pāli term for the Buddhist monastic community (bhikkhus and bhikkhunīs), or specifically the noble community of awakened disciples."],
+      "ja": ["サンガ・僧伽（そうぎゃ）", "パーリ語で「和合衆」。仏陀の教えに従って修行する出家者の共同体、または聖なる弟子たちの集いを指します。"],
+      "jaForms": ["サンガ"]
+    },
+    "samādhi": {
+      "zhHant": ["n. 定；三摩地；心一境性", "巴利專詞（Samādhi）。指心專注安住、不散亂的清淨定力（正定），是修四禪與發起觀智的重要基礎。"],
+      "en": ["Mental stillness / immersion", "Pāli term for unified, settled concentration of mind (Right Immersion), foundational to the four jhānas and liberating insight."],
+      "ja": ["サマーディ・定（じょう）／三昧", "パーリ語の修行用語。心が散乱せず静かに一つに定まった深い集中状態（正定）を指します。"],
+      "jaForms": ["サマーディ"]
+    },
+    "māra": {
+      "zhHant": ["n. 魔羅；波旬；死魔與煩惱魔", "巴利專詞（Māra）。在阿含與尼柯耶中象徵誘惑、恐懼、貪愛與生死束縛的力量，常試圖阻礙行者邁向解脫。"],
+      "en": ["Māra (lord of illusion & death)", "Pāli name for the personification of temptation, fear, defilement, and the pull of rebirth who tries to hinder practitioners."],
+      "ja": ["マーラ・波旬（はじゅん）／悪魔", "パーリ語で誘惑・煩悩・死を象徴する存在。修行者が解脱へ向かうのを妨げる心の働きとしても描かれます。"],
+      "jaForms": ["マーラ", "パーピマント"]
+    },
+    "sāvatthī": {
+      "zhHant": ["n. 舍衛城（地名）", "古印度憍薩羅國首都（巴利 Sāvatthī）。佛陀在此城南的祇園精舍安居說法二十餘年，大量阿含與尼柯耶經典皆說於此。"],
+      "en": ["Sāvatthī (capital of Kosala)", "Ancient capital of the Kosala kingdom where the Buddha spent over twenty rains retreats at Jeta's Grove monastery."],
+      "ja": ["サーヴァッティー（舎衛城）", "古代インド・コーサラ国の都。祇園精舎があり、仏陀が最も多くの教えを説かれた場所です。"],
+      "jaForms": ["サーヴァッティー"]
+    },
+    "ānanda": {
+      "zhHant": ["n. 阿難尊者（人名）", "佛陀的堂弟與長年侍者（巴利 Ānanda），被譽為「多聞第一」，在第一次結集誦出諸多經藏。"],
+      "en": ["Venerable Ānanda", "The Buddha's cousin and longtime personal attendant, renowned for his extraordinary memory; he recited the discourses at the First Council."],
+      "ja": ["アーナンダ（阿難）", "仏陀のいとこであり長年仕えた侍者。「多聞第一」と称され、第一結集で経典を暗誦しました。"],
+      "jaForms": ["アーナンダ"]
+    },
+    "sāriputta": {
+      "zhHant": ["n. 舍利弗尊者（人名）", "佛陀兩大上首弟子之一（巴利 Sāriputta），被譽為「智慧第一」，善於條理分明地剖析佛法。"],
+      "en": ["Venerable Sāriputta", "One of the Buddha's two chief disciples, celebrated as foremost in wisdom and lucid analytical teaching of the Dhamma."],
+      "ja": ["サーリプッタ（舎利弗）", "仏陀の二大弟子の一人。「智慧第一」と称され、教えを明晰に説き明かすことで知られます。"],
+      "jaForms": ["サーリプッタ"]
+    },
+    "anāthapiṇḍika": {
+      "zhHant": ["n. 給孤獨長者（人名）", "舍衛城著名在家居士（巴利 Anāthapiṇḍika，原名須達多），因常周濟孤苦而得名，購地興建祇園精舍供養佛陀與僧團。"],
+      "en": ["Anāthapiṇḍika ('Feeder of the Poor')", "A devoted wealthy householder of Sāvatthī who purchased Jeta's Grove to build the Buddha's main monastery."],
+      "ja": ["アナータピンディカ（給孤独長者）", "舎衛城の篤信の在家信者。貧しい人々を助けたことからこの名があり、祇園精舎を寄進しました。"],
+      "jaForms": ["アナータピンディカ"]
+    },
+    "jeta": {
+      "zhHant": ["n. 祇陀太子（人名）；祇樹給孤獨園", "憍薩羅國太子（巴利 Jeta），將園林出讓並捐獻林木予給孤獨長者建精舍，故稱「祇樹給孤獨園」（祇園精舍）。"],
+      "en": ["Prince Jeta (of Jeta's Grove)", "Prince of Kosala whose grove outside Sāvatthī became Jeta's Grove (Jetavana), the Buddha's most frequent residence."],
+      "ja": ["ジェータ（祇陀太子）", "コーサラ国の王子。その庭園が祇園精舎（ジェータ林）として仏陀と僧団に寄進されました。"],
+      "jaForms": ["ジェータ"]
+    },
+    "vāseṭṭha": {
+      "zhHant": ["n. 婆私吒（人名／姓氏）", "古印度婆羅門姓氏與青年婆羅門名（巴利 Vāseṭṭha），亦為末羅族稱呼；《起源經》（DN 27）中與婆羅墮闍一同向佛陀求法。"],
+      "en": ["Vāseṭṭha (Brahmin clan & disciple)", "A young brahmin who ordained under the Buddha (featured in DN 27 on social origins), and also a clan title used for the Mallas."],
+      "ja": ["ヴァーセッタ（婆私吒）", "バラモンの名・氏族名。DN 27で仏陀に教えを問うた青年であり、マッラ族への呼びかけにも用いられます。"],
+      "jaForms": ["ヴァーセッタ"]
+    },
+    "bhāradvāja": {
+      "zhHant": ["n. 婆羅墮闍（人名／姓氏）", "古印度著名的婆羅門大姓（巴利 Bhāradvāja），《起源經》（DN 27）中與婆私吒同行出家的青年。"],
+      "en": ["Bhāradvāja (Brahmin clan & disciple)", "A prominent ancient brahmin clan name; in DN 27, a young brahmin companion of Vāseṭṭha training for ordination."],
+      "ja": ["バーラドヴァージャ（婆羅堕闍）", "古代インドの名門バラモン氏族名。DN 27でヴァーセッタと共に出家修行する青年として登場します。"],
+      "jaForms": ["バーラドヴァージャ"]
+    },
+    "bāhiya": {
+      "zhHant": ["n. 巴希亞／婆醯迦（人名）", "穿著樹皮衣的苦行者（巴利 Bāhiya Dārucīriya），於《自說經》Ud 1.10 聽聞佛陀「見唯是見」的簡短開示即證阿羅漢果。"],
+      "en": ["Bāhiya of the Bark Cloth", "An earnest ascetic in Ud 1.10 who attained awakening immediately upon hearing the Buddha's brief instruction: 'in the seen will be merely the seen.'"],
+      "ja": ["バーヒヤ（婆醯迦）", "樹皮の衣を着た修行者。Ud 1.10で仏陀から「見られたものには見られたものだけがある」と教えを聞き、即座に悟りを開きました。"],
+      "jaForms": ["バーヒヤ"]
+    },
+    "kālāma": {
+      "zhHant": ["n. 迦藍人／卡拉瑪族（部族名）", "居住在拘薩羅國羈舍子村（Kesamutta）的部族（巴利 Kālāma）；佛陀在《迦藍經》（AN 3.65）教導他們不盲信傳聞，應以智慧親證善惡。"],
+      "en": ["The Kālāmas (people of Kesamutta)", "Inhabitants of the town of Kesamutta to whom the Buddha delivered AN 3.65 on wise, experiential inquiry rather than blind reliance on hearsay."],
+      "ja": ["カーラーマ（迦藍族）", "ケーサムッタの町に住む一族。AN 3.65で仏陀は、伝聞を盲信せず自ら善悪を見極める智慧を説かれました。"],
+      "jaForms": ["カーラーマ"]
+    },
+    "kesamutta": {
+      "zhHant": ["n. 羈舍子村（地名）", "迦藍族所居之城鎮（巴利 Kesamutta），為《迦藍經》（AN 3.65）的說法地點。"],
+      "en": ["Kesamutta (town of the Kālāmas)", "The Kosalan town where the Buddha gave the famous Kālāma Sutta (AN 3.65) on free inquiry."],
+      "ja": ["ケーサムッタ", "カーラーマ族が暮らしていた町。AN 3.65が説かれた場所です。"],
+      "jaForms": ["ケーサムッタ"]
+    },
+    "ariṭṭha": {
+      "zhHant": ["n. 阿梨吒（人名）", "比丘名（巴利 Ariṭṭha），在《蛇喻經》（MN 22）及《入出息相應》（SN 54.6）登場，引出佛陀以捕蛇喻、筏喻等重要開示。"],
+      "en": ["Ariṭṭha (name of a mendicant)", "A monk appearing in discourses such as MN 22 (the simile of the snake and raft) and SN 54.6 (breath meditation)."],
+      "ja": ["アリッタ（阿梨吒）", "比丘の名。蛇の喩えや筏の喩え（MN 22）や呼吸の瞑想（SN 54.6）の経典に登場します。"],
+      "jaForms": ["アリッタ"]
+    },
+    "soṇa": {
+      "zhHant": ["n. 二十億耳尊者／梭納（人名）", "原善彈琴的比丘（巴利 Soṇa Koḷivisa），因過度苦行欲退心，佛陀在 AN 6.55 以「調琴喻」（弦過緊過鬆皆不成聲）教導中道精進。"],
+      "en": ["Venerable Soṇa (of the lute simile)", "A former lute player whose over-exertion prompted the Buddha's famous simile of tuning a lute neither too tight nor too loose (AN 6.55)."],
+      "ja": ["ソーナ（二十億耳）", "琴の名手だった比丘。過度な精進で苦しんでいた際、仏陀から「琴の弦の喩え」（AN 6.55）で中道のバランスを教わりました。"],
+      "jaForms": ["ソーナ"]
+    },
+    "jīvaka": {
+      "zhHant": ["n. 耆婆（人名）", "摩揭陀國名醫（巴利 Jīvaka Komārabhacca），佛陀與僧團的御醫，在《沙門果經》（DN 2）引領阿闍世王拜見佛陀。"],
+      "en": ["Jīvaka (royal physician)", "Renowned physician to King Bimbisāra, King Ajātasattu, and the Buddha's Saṅgha; he guides Ajātasattu to the Buddha in DN 2."],
+      "ja": ["ジーヴァカ（耆婆）", "マガダ国の名医であり仏陀の侍医。DN 2で悩めるアジャータサットゥ王を仏陀のもとへ案内します。"],
+      "jaForms": ["ジーヴァカ", "ジーヴァカ・コーマーラバッチャ", "コーマーラバッチャ・ジーヴァカ"]
+    },
+    "komārabhacca": {
+      "zhHant": ["n. 童子養育者（耆婆之稱號）", "巴利稱號（Komārabhacca），意為「由王子撫養者」或「兒科名醫」，常與名醫耆婆並稱。"],
+      "en": ["Komārabhacca (epithet of Jīvaka)", "Epithet of the physician Jīvaka, meaning 'raised by the prince' or 'pediatrician'."],
+      "ja": ["コーマーラバッチャ", "名医ジーヴァカの尊称。「王子に育てられた者」あるいは「小児科医」を意味します。"],
+      "jaForms": ["コーマーラバッチャ"]
+    },
+    "ajātasattu": {
+      "zhHant": ["n. 阿闍世王（人名）", "摩揭陀國國王（巴利 Ajātasattu），頻婆娑羅王之子；於《沙門果經》（DN 2）月夜拜見佛陀，請教出家修行的現世利益。"],
+      "en": ["King Ajātasattu of Magadha", "Ruler of Magadha who visited the Buddha on a full-moon night in DN 2 (Sāmaññaphala Sutta) to ask about the fruits of the contemplative life."],
+      "ja": ["アジャータサットゥ（阿闍世王）", "マガダ国の王。DN 2（沙門果経）の満月の夜に仏陀を訪ね、出家修行の現世における果報を尋ねました。"],
+      "jaForms": ["アジャータサットゥ"]
+    },
+    "videha": {
+      "zhHant": ["n. 韋提希（部族／母族名）", "古印度北方部族名（巴利 Videha）；阿闍世王母系出自韋提希族，故稱「韋提希子」。"],
+      "en": ["Videha (ancient kingdom / maternal clan)", "An ancient northern Indian realm; King Ajātasattu is called 'son of the Vedehī' after his mother's lineage."],
+      "ja": ["ヴェーデーヒー（韋提希）", "古代インドのヴィデーハ国に由来する名。アジャータサットゥ王の母の出自を指します。"],
+      "jaForms": ["ヴェーデーヒー"]
+    },
+    "udāyibhadda": {
+      "zhHant": ["n. 優陀夷跋陀羅（人名）", "阿闍世王之子（巴利 Udāyibhadda）；在《沙門果經》（DN 2）中，阿闍世王看見僧團寂靜安詳而心生祝福，願兒子亦具此平靜。"],
+      "en": ["Prince Udāyibhadda", "Son of King Ajātasattu, whom the king wishes might possess the same calm peace as the silent Saṅgha in DN 2."],
+      "ja": ["ウダヤバッダ（優陀夷跋陀羅）", "アジャータサットゥ王の王子。DN 2で王は静寂な僧団を見て、息子にもこの安らぎを願います。"],
+      "jaForms": ["ウダヤバッダ"]
+    },
+    "cunda": {
+      "zhHant": ["n. 純陀（人名）", "經中人物名（巴利 Cunda），包括向佛陀請教十種清淨善業的銀匠純陀（AN 10.176），以及大純陀尊者。"],
+      "en": ["Cunda (silversmith / monk)", "Name of figures in the discourses, notably the silversmith Cunda in AN 10.176 (on the ten wholesome deeds of purification) and Venerable Mahācunda."],
+      "ja": ["チュンダ（純陀）", "銀細工師チュンダ（十善業道を説かれたAN 10.176）や、仏弟子マハー・チュンダの名。"],
+      "jaForms": ["チュンダ", "マハー・チュンダ"]
+    },
+    "pāvā": {
+      "zhHant": ["n. 波婆城（地名）", "末羅族城鎮（巴利 Pāvā），《十善業道經》（AN 10.176）與《等誦經》（DN 33）的說法地。"],
+      "en": ["Pāvā (town of the Mallas)", "A town of the Mallian republic where the Buddha stayed in Cunda's mango grove (AN 10.176, DN 33)."],
+      "ja": ["パーヴァー（波婆城）", "マッラ族の町。AN 10.176やDN 33が説かれた場所です。"],
+      "jaForms": ["パーヴァー"]
+    },
+    "malla": {
+      "zhHant": ["n. 末羅族（部族名）", "古印度十六大國之一的共和部族（巴利 Malla），居於波婆城與拘尸那羅一帶。"],
+      "en": ["The Mallas (republican clan)", "An ancient Indian republic centered around Pāvā and Kusinārā, respectful supporters of the Buddha."],
+      "ja": ["マッラ（末羅族）", "パーヴァーやクシナーラーを拠点とした古代インドの共和部族です。"],
+      "jaForms": ["マッラ"]
+    },
+    "channa": {
+      "zhHant": ["n. 闡陀／車匿（人名）", "比丘名（巴利 Channa），在 SN 22.90 向阿難尊者請法，聽聞「迦旃延經」的中道緣起開示而破除我執。"],
+      "en": ["Venerable Channa", "A monk who in SN 22.90 struggled to let go of 'I am' until Ānanda taught him the Buddha's discourse to Kaccānagotta on the middle way."],
+      "ja": ["チャンナ（闡陀）", "比丘の名。SN 22.90で「私がある」という執着に苦しみ、アーナンダから縁起の中道の教えを聞いて悟りました。"],
+      "jaForms": ["チャンナ"]
+    },
+    "ñātika": {
+      "zhHant": ["n. 那提迦村（地名）", "跋耆國境內村鎮（巴利 Ñātika），內有磚堂精舍，佛陀在此開示「法鏡」（四不壞淨）以安眾心。"],
+      "en": ["Ñātika (village of the Brick Hall)", "A village in the Vajjian territory with a Brick Hall where the Buddha taught the 'Mirror of the Dhamma' (SN 55.8)."],
+      "ja": ["ナーティカ（那提迦村）", "レンガ堂のある村。仏陀が「法の鏡」（四不壊浄）を説かれた場所です。"],
+      "jaForms": ["ナーティカ"]
+    },
+    "rājagaha": {
+      "zhHant": ["n. 王舍城（地名）", "古印度摩揭陀國首都（巴利 Rājagaha），附近有竹林精舍、靈鷲山、耆婆芒果園，亦為第一次結集所在地。"],
+      "en": ["Rājagaha (capital of Magadha)", "Ancient capital of Magadha surrounded by five hills, home to the Bamboo Grove, Vulture's Peak, and the First Council."],
+      "ja": ["ラージャガハ（王舎城）", "古代マガダ国の都。竹林精舎や霊鷲山があり、第一結集が開かれた地でもあります。"],
+      "jaForms": ["ラージャガハ"]
+    },
+    "kosambī": {
+      "zhHant": ["n. 憍賞彌（地名）", "古印度跋蹉國首都（巴利 Kosambī），有瞿師羅園精舍。"],
+      "en": ["Kosambī (capital of Vaṁsa)", "Major ancient city on the Yamunā river, site of Ghosita's Monastery."],
+      "ja": ["コーサンビー（憍賞弥）", "古代インドの主要都市。ゴーシタ園精舎がある場所です。"],
+      "jaForms": ["コーサンビー"]
+    },
+    "ghosita": {
+      "zhHant": ["n. 瞿師羅（人名）；瞿師羅園", "憍賞彌城長者（巴利 Ghosita），捐獻精舍供養佛陀與僧團。"],
+      "en": ["Ghosita (patron of Kosambī)", "A wealthy merchant of Kosambī who donated Ghosita's Monastery (Ghositārāma) to the Saṅgha."],
+      "ja": ["ゴーシタ（瞿師羅）", "コーサンビーの長者。僧団にゴーシタ園精舎を寄進しました。"],
+      "jaForms": ["ゴーシタ"]
+    },
+    "varanasi": {
+      "zhHant": ["n. 波羅奈／瓦拉納西（地名）", "古印度迦尸國首都（巴利 Bārāṇasī），城郊即為佛陀初轉法輪的鹿野苑（仙人墜落處）。"],
+      "en": ["Varanasi (Bārāṇasī)", "Ancient city beside the Ganges near Isipatana (Deer Park), where the Buddha gave his first discourse."],
+      "ja": ["バーラーナシー（波羅奈）", "ガンジス川沿いの古都。郊外の鹿野苑（イシパタナ）で仏陀は初転法輪を行いました。"],
+      "jaForms": ["バーラーナシー"]
+    },
+    "isipatana": {
+      "zhHant": ["n. 仙人墜落處／鹿野苑（地名）", "波羅奈城外鹿野苑（巴利 Isipatana），佛陀悟道後於此向五比丘初轉法輪，宣說四聖諦與八正道。"],
+      "en": ["Isipatana (Deer Park)", "The deer park outside Varanasi where the Buddha delivered his first teaching—the Turning of the Wheel of Dhamma (SN 56.11)."],
+      "ja": ["イシパタナ（仙人堕処・鹿野苑）", "バーラーナシー郊外の鹿野苑。仏陀が五比丘に初めて四聖諦・八正道を説かれた聖地です。"],
+      "jaForms": ["イシパタナ"]
+    },
+    "koṇḍañña": {
+      "zhHant": ["n. 憍陳如尊者（人名）", "五比丘之首（巴利 Aññāta Koṇḍañña），於鹿野苑聞佛初轉法輪即生遠塵離垢法眼，成為僧團首位證果的弟子。"],
+      "en": ["Venerable Koṇḍañña", "Senior of the five ascetics at Deer Park and the very first disciple to realize the Dhamma-eye upon hearing the Buddha's first discourse."],
+      "ja": ["コンダンニャ（憍陳如）", "五比丘の長老。初転法輪を聞いて最初に法眼（真理を見る目）を開いた最初の仏弟子です。"],
+      "jaForms": ["コンダンニャ"]
+    },
+    "kosala": {
+      "zhHant": ["n. 憍薩羅國（國名）", "古印度北方強國（巴利 Kosala），首都舍衛城，波斯匿王統治於此，佛陀一生中大半歲月在此遊化。"],
+      "en": ["Kosala (ancient kingdom)", "Powerful northern Indian kingdom ruled by King Pasenadi, whose capital Sāvatthī was the Buddha's primary base."],
+      "ja": ["コーサラ（憍薩羅国）", "舎衛城を都とした古代インドの大国。パセーナディ王が治め、仏陀が長く滞在されました。"],
+      "jaForms": ["コーサラ"]
+    },
+    "magadha": {
+      "zhHant": ["n. 摩揭陀國（國名）", "古印度東方強國（巴利 Magadha），首都王舍城，頻婆娑羅王與阿闍世王相繼統治，佛陀於境內菩提伽耶證悟成佛。"],
+      "en": ["Magadha (ancient kingdom)", "Major kingdom of eastern India (capital Rājagaha), where the Buddha awakened at Bodh Gayā and taught extensively."],
+      "ja": ["マガダ（摩掲陀国）", "王舎城を都とした古代インドの大国。仏陀が悟りを開かれたブッダガヤもこの地域にあります。"],
+      "jaForms": ["マガダ"]
+    },
+    "pasenadi": {
+      "zhHant": ["n. 波斯匿王（人名）", "憍薩羅國國王（巴利 Pasenadi），與佛陀同年，常前往祇園精舍請益佛法，是佛陀重要的護法君主。"],
+      "en": ["King Pasenadi of Kosala", "King of Kosala and devoted lay disciple of the Buddha, featured in many conversations on ethics, governance, and practice."],
+      "ja": ["パセーナディ（波斯匿王）", "コーサラ国の王。仏陀と同い年の篤信の帰依者で、しばしば教えを尋ねました。"],
+      "jaForms": ["パセーナディ"]
+    },
+    "sakyan": {
+      "zhHant": ["n./adj. 釋迦族（的）", "佛陀所出身的古印度部族（巴利 Sakya），居於迦毘羅衛一帶。"],
+      "en": ["Sakyan (the Buddha's clan)", "Member of the Sakya republic in the Himalayan foothills, the clan into which Siddhattha Gotama was born."],
+      "ja": ["シャーキャ族（釈迦族）", "仏陀が生まれた古代インドの部族。カピラヴァットゥを拠点としていました。"],
+      "jaForms": ["シャーキャ"]
+    },
+    "pūraṇa": {
+      "zhHant": ["n. 富蘭那迦葉（人名）", "佛陀時代「六師外道」之一（巴利 Pūraṇa Kassapa），主張無作論（否認善惡業果），於《沙門果經》（DN 2）被提及。"],
+      "en": ["Pūraṇa Kassapa", "One of the six rival ascetic teachers of the Buddha's era (DN 2), known for denying moral agency and ethical consequences."],
+      "ja": ["プーラナ・カッサパ（富蘭那迦葉）", "仏陀と同時代の六師外道の一人。善悪の行為の果報を否定する無道徳論を唱えました（DN 2）。"],
+      "jaForms": ["プーラナ・カッサパ"]
+    },
+    "kassapa": {
+      "zhHant": ["n. 迦葉（人名／姓氏）", "古印度常見尊名（巴利 Kassapa），如頭陀第一的摩訶迦葉尊者，或六師外道之一的富蘭那迦葉。"],
+      "en": ["Kassapa (clan / disciple name)", "A respected ancient name, borne notably by Venerable Mahākassapa (foremost in austere practices) and also by Pūraṇa Kassapa."],
+      "ja": ["カッサパ（迦葉）", "古代インドの名。「頭陀第一」のマハー・カッサパ尊者や、六師外道のプーラナ・カッサパなどの名です。"],
+      "jaForms": ["カッサパ", "マハー・カッサパ"]
+    },
+    "gosāla": {
+      "zhHant": ["n. 末伽梨拘舍羅（人名）", "六師外道之一（巴利 Makkhali Gosāla），邪命外道（阿耆毘迦派）領袖，主張宿命定命論（無因無緣）。"],
+      "en": ["Makkhali Gosāla", "Leader of the Ājīvika ascetics and one of the six rival teachers in DN 2, teaching strict fatalism."],
+      "ja": ["マッカリ・ゴーサーラ（末伽梨拘舎羅）", "六師外道の一人でアージーヴィカ派の指導者。すべては宿命で決まっていると説きました（DN 2）。"],
+      "jaForms": ["マッカリ・ゴーサーラ", "ゴーサーラ"]
+    },
+    "ajita": {
+      "zhHant": ["n. 阿耆多翅舍欽婆羅（人名）", "六師外道之一（巴利 Ajita Kesakambala），主張唯物斷滅論，認為死後一切歸無。"],
+      "en": ["Ajita of the Hair Blanket", "One of the six rival teachers in DN 2 (Ajita Kesakambala), advocating strict materialism and annihilation at death."],
+      "ja": ["アジタ・ケーサカンバラ（阿耆多翅舎欽婆羅）", "六師外道の一人。唯物論・断滅論を説き、死後は何も残らないと主張しました（DN 2）。"],
+      "jaForms": ["アジタ・ケーサカンバラ", "アジタ"]
+    },
+    "pakudha": {
+      "zhHant": ["n. 婆浮陀伽旃延（人名）", "六師外道之一（巴利 Pakudha Kaccāyana），主張七要素恆常不變論（地水火風苦樂命）。"],
+      "en": ["Pakudha Kaccāyana", "One of the six rival teachers in DN 2, who taught that seven uncreated, immutable substances make up reality."],
+      "ja": ["パクダ・カッチャーヤナ（婆浮陀伽旃延）", "六師外道の一人。地・水・火・風・苦・楽・命の七要素は不変であると説きました（DN 2）。"],
+      "jaForms": ["パクダ・カッチャーヤナ", "パクダ"]
+    },
+    "kaccāyana": {
+      "zhHant": ["n. 伽旃延（姓氏）", "古印度姓氏（巴利 Kaccāyana），如六師外道之一婆浮陀伽旃延，亦為大迦旃延尊者姓氏。"],
+      "en": ["Kaccāyana (clan name)", "Ancient clan name borne by Pakudha Kaccāyana (DN 2) as well as the Buddha's disciple Mahākaccāna."],
+      "ja": ["カッチャーヤナ（伽旃延）", "古代インドの氏族名。パクダ・カッチャーヤナや大迦旃延尊者（マハー・カッチャーヤナ）の名に見られます。"],
+      "jaForms": ["マハー・カッチャーヤナ"]
+    },
+    "sañjaya": {
+      "zhHant": ["n. 刪闍耶毗羅胝子（人名）", "六師外道之一（巴利 Sañjaya Belaṭṭhiputta），以「鰻魚般閃避」的懷疑詭辯著稱，也是舍利弗與目犍連歸佛前的老師。"],
+      "en": ["Sañjaya Belaṭṭhiputta", "One of the six rival teachers in DN 2, famous for radical skepticism and evasive 'eel-wriggling' replies."],
+      "ja": ["サンチャヤ・ベーラッタプッタ（刪闍耶）", "六師外道の一人。問いに明確な答えを避ける懐疑論者として知られます（DN 2）。"],
+      "jaForms": ["サンチャヤ・ベーラッタプッタ", "サンチャヤ"]
+    },
+    "belaṭṭhiputta": {
+      "zhHant": ["n. 毗羅胝子（人名）", "六師外道之一刪闍耶的父系／母系稱號（巴利 Belaṭṭhiputta）。"],
+      "en": ["Belaṭṭhiputta", "Patronymic / surname of the skeptic teacher Sañjaya Belaṭṭhiputta in DN 2."],
+      "ja": ["ベーラッタプッタ", "六師外道の懐疑論者サンチャヤの姓です。"],
+      "jaForms": []
+    },
+    "komudī": {
+      "zhHant": ["n. 迦提月望日／白蓮滿月夜", "古印度雨季安居結束後的滿月之夜（巴利 Komudī，白睡蓮盛開之月），《沙門果經》（DN 2）即發生於此清朗月夜。"],
+      "en": ["Komudī (White-Lotus Full Moon)", "The full moon night at the end of the four-month rains retreat (when white lotuses bloom), setting of DN 2."],
+      "ja": ["コームディー（白蓮の満月）", "雨安居の終わりを告げる満月の夜。白い蓮が咲く季節に由来し、DN 2の舞台となりました。"],
+      "jaForms": ["コームディー"]
+    },
+    "migāra": {
+      "zhHant": ["n. 鹿母（毗舍佉之稱號）", "舍衛城東園「鹿母講堂」（Migāramātupāsāda），為女居士毗舍佉（因令公公彌伽羅歸信佛法而被尊稱「鹿母」）所建。"],
+      "en": ["Migāra's Mother (Visākhā)", "Refers to Visākhā, foremost laywoman patron in Sāvatthī, who built the stilt longhouse monastery in the Eastern Park."],
+      "ja": ["ミガーラマータル（鹿母・ヴィサーカー）", "舎衛城の篤信の女性信者ヴィサーカーの尊称。東園に鹿母講堂を寄進しました。"],
+      "jaForms": ["ミガーラマータル"]
+    },
+    "mahākoṭṭhita": {
+      "zhHant": ["n. 大拘絺羅尊者（人名）", "佛陀弟子（巴利 Mahākoṭṭhita），被譽為「四無礙解第一」，常與舍利弗尊者深論止觀、五蘊與緣起。"],
+      "en": ["Venerable Mahākoṭṭhita", "A senior disciple renowned as foremost in analytical mastery, famous for deep Dharma dialogues with Sāriputta."],
+      "ja": ["マハー・コッティカ（大拘絺羅）", "分析的な理解力に優れた仏弟子。サーリプッタとの深い法談で知られます。"],
+      "jaForms": ["マハー・コッティカ"]
+    },
+    "koṭṭhita": {
+      "zhHant": ["n. 拘絺羅尊者（人名）", "即大拘絺羅尊者（巴利 Koṭṭhita / Mahākoṭṭhita），佛陀座下以敏銳分析見長的長老弟子。"],
+      "en": ["Venerable Koṭṭhita", "Short form of Mahākoṭṭhita, a senior monk skilled in doctrinal analysis."],
+      "ja": ["コッティカ（拘絺羅）", "マハー・コッティカ尊者の略称。"],
+      "jaForms": []
+    },
+    "sanaṅkumāra": {
+      "zhHant": ["n. 常童子梵天（神名）", "古印度傳說中的大梵天（巴利 Brahmā Sanaṅkumāra），在《起源經》（DN 27）中被引用稱讚「具足明行者於人天中最尊」。"],
+      "en": ["Brahmā Sanaṅkumāra ('Ever-Youthful')", "A lofty deity quoted by the Buddha in DN 27 as praising those accomplished in knowledge and ethical conduct."],
+      "ja": ["サナンクマーラ（常童子梵天）", "DN 27で仏陀が引用した梵天。知識と実践（明行）を具えた者こそ最も尊いと讃えました。"],
+      "jaForms": ["サナンクマーラ"]
+    },
+    "ubbhaṭaka": {
+      "zhHant": ["n. 優婆吒迦講堂（地名）", "末羅族在波婆城新建的集會講堂（巴利 Ubbhaṭaka），佛陀受邀為其落成開堂並由舍利弗宣說《等誦經》（DN 33）。"],
+      "en": ["Ubbhaṭaka (meeting hall in Pāvā)", "The newly built civic assembly hall of the Mallas in Pāvā, inaugurated by the Buddha in DN 33."],
+      "ja": ["ウッバタカ（新講堂）", "パーヴァーのマッラ族が新築した集会堂。DN 33の舞台です。"],
+      "jaForms": ["ウッバタカ"]
+    },
+    "akaniṭṭha": {
+      "zhHant": ["n. 色究竟天（天界名）", "五淨居天之最高天（巴利 Akaniṭṭha），為不還果（阿那含）聖者所生之處，於此究竟解脫不復還來欲界。"],
+      "en": ["Akaniṭṭha (highest Pure Abode)", "The highest of the five Pure Abodes (Suddhāvāsa), heavenly realms where non-returners are reborn and attain final liberation."],
+      "ja": ["アカニッタ（色究竟天）", "五浄居天の最高位。不還果（阿那含）を得た聖者が生まれ、そこで完全な解脱に達する天界です。"],
+      "jaForms": ["アカニッタ"]
+    },
+    "aviha": {
+      "zhHant": ["n. 無煩天（天界名）", "五淨居天之首（巴利 Aviha），屬色界第四禪，為三果不還聖者所居之清淨天界。"],
+      "en": ["Aviha (first Pure Abode)", "The first of the five Pure Abodes, subtle-material heavenly realms inhabited only by non-returners."],
+      "ja": ["アヴィハ（無煩天）", "五浄居天の最初の天界。不還果の聖者が生まれる清らかな領域です。"],
+      "jaForms": ["アヴィハ"]
+    },
+    "atappa": {
+      "zhHant": ["n. 無熱天（天界名）", "五淨居天之一（巴利 Atappa），意為無煩惱熱惱之處，為三果不還聖者所居。"],
+      "en": ["Atappa (Untroubled Pure Abode)", "Second of the five Pure Abodes for non-returners, free from affliction or distress."],
+      "ja": ["アタッパ（無熱天）", "五浄居天の第二の天界。煩悩の熱から離れた安らかな領域です。"],
+      "jaForms": ["アタッパ"]
+    },
+    "kammāsadamma": {
+      "zhHant": ["n. 劍磨瑟曇鎮（地名）", "古印度俱盧國城鎮（巴利 Kammāsadamma），佛陀於此宣說著名的《念處經》（MN 10）與《大緣經》（DN 15）。"],
+      "en": ["Kammāsadamma (town of the Kurus)", "A market town in the Kuru country where the Buddha delivered profound teachings including the Satipaṭṭhāna Sutta (MN 10)."],
+      "ja": ["カンマーサダンマ（剣磨瑟曇）", "クル国の町。仏陀が『念処経』（MN 10）をはじめ深遠な教えを説かれた地です。"],
+      "jaForms": ["カンマーサダンマ"]
+    },
+    "rāhula": {
+      "zhHant": ["n. 羅睺羅尊者（人名）", "佛陀出家前所生之子（巴利 Rāhula），童年出家，被譽為「密行第一」，佛陀常以親切譬喻（如鏡喻、呼吸念）教導他。"],
+      "en": ["Venerable Rāhula", "The Buddha's son who ordained as a young novice; celebrated for his eagerness to learn and disciplined practice."],
+      "ja": ["ラーフラ（羅睺羅）", "仏陀の息子で幼くして出家した弟子。「密行第一」と称され、素直に教えを学ぶ姿で知られます。"],
+      "jaForms": ["ラーフラ"]
+    },
+    "saṅgārava": {
+      "zhHant": ["n. 商伽羅婆（人名）", "婆羅門名（巴利 Saṅgārava），於 SN 46.55 請問為何有時熟記的誦文也會忘失，佛陀因而以「五種濁水喻」詳解五蓋。"],
+      "en": ["Saṅgārava (a brahmin)", "A brahmin in SN 46.55 whose question about forgetting memorized chants prompted the Buddha's five water similes for the five hindrances."],
+      "ja": ["サンガーラヴァ（商伽羅婆）", "バラモンの名。SN 46.55で暗唱が浮かばない理由を尋ね、仏陀は五蓋を五つの水の喩えで説かれました。"],
+      "jaForms": ["サンガーラヴァ"]
+    },
+    "suppāraka": {
+      "zhHant": ["n. 蘇波羅迦港（地名）", "古印度西岸海港（巴利 Suppāraka），巴希亞尊者（Ud 1.10）最初即居於此處海濱，後千里跋涉赴舍衛城求法。"],
+      "en": ["Suppāraka (western seaport)", "An ancient western Indian coastal port where Bāhiya lived before traveling across India to meet the Buddha (Ud 1.10)."],
+      "ja": ["スッパーラカ", "古代インド西岸の港町。バーヒヤ（Ud 1.10）が仏陀に会う前に暮らしていた地です。"],
+      "jaForms": ["スッパーラカ"]
+    },
+    "ājīvaka": {
+      "zhHant": ["n. 阿耆毘迦派／邪命外道", "古印度苦行宗派（巴利 Ājīvaka），以末伽梨拘舍羅為代表，主張宿命定命論。"],
+      "en": ["Ājīvika (ancient ascetic sect)", "A major rival ascetic movement of the Buddha's time, associated with strict fatalism."],
+      "ja": ["アージーヴィカ（邪命外道）", "仏陀の時代に栄えた宿命論を説く苦行派。"],
+      "jaForms": ["アージーヴィカ"]
+    },
+    "mahāmoggallāna": {
+      "zhHant": ["n. 大目犍連尊者（人名）", "佛陀兩大上首弟子之一（巴利 Mahāmoggallāna），被譽為「神通第一」，與舍利弗尊者並稱雙賢。"],
+      "en": ["Venerable Mahāmoggallāna", "One of the Buddha's two chief disciples alongside Sāriputta, renowned as foremost in psychic powers."],
+      "ja": ["マハー・モッガッラーナ（大目犍連）", "仏陀の二大弟子の一人。「神通第一」と称されます。"],
+      "jaForms": ["マハー・モッガッラーナ", "モッガッラーナ"]
+    },
+    "mahākassapa": {
+      "zhHant": ["n. 大迦葉尊者（人名）", "佛陀十大弟子之一（巴利 Mahākassapa），被譽為「頭陀第一」，佛陀般涅槃後主持第一次經典結集。"],
+      "en": ["Venerable Mahākassapa", "Senior disciple foremost in austere practices, who convened and presided over the First Buddhist Council."],
+      "ja": ["マハー・カッサパ（大迦葉）", "「頭陀第一」の大弟子。仏陀の入滅後、第一結集を主宰しました。"],
+      "jaForms": ["マハー・カッサパ"]
+    },
+    "mahākaccāna": {
+      "zhHant": ["n. 大迦旃延尊者（人名）", "佛陀十大弟子之一（巴利 Mahākaccāna），被譽為「論議第一」，擅長將佛陀簡短偈頌詳加闡釋。"],
+      "en": ["Venerable Mahākaccāna", "Senior disciple renowned as foremost in elaborating in detail the meaning of the Buddha's brief statements."],
+      "ja": ["マハー・カッチャーヤナ（大迦旃延）", "仏陀の簡潔な言葉を詳しく解き明かすことに最も優れた大弟子です。"],
+      "jaForms": ["マハー・カッチャーヤナ"]
+    },
+    "mahākappina": {
+      "zhHant": ["n. 摩訶劫賓那尊者（人名）", "佛陀座下長老弟子（巴利 Mahākappina），擅長教授教誡比丘。"],
+      "en": ["Venerable Mahākappina", "A senior disciple celebrated as foremost in advising and instructing fellow mendicants."],
+      "ja": ["マハー・カッピナ（摩訶劫賓那）", "比丘たちへの指導に優れた長老弟子。"],
+      "jaForms": ["マハー・カッピナ"]
+    },
+    "mahācunda": {
+      "zhHant": ["n. 大純陀尊者（人名）", "舍利弗尊者之弟（巴利 Mahācunda），常在經中與舍利弗共住並開示修行法門。"],
+      "en": ["Venerable Mahācunda", "Younger brother of Venerable Sāriputta and an accomplished senior monk in the early Saṅgha."],
+      "ja": ["マハー・チュンダ（大純陀）", "サーリプッタの弟であり、優れた長老弟子の一人です。"],
+      "jaForms": ["マハー・チュンダ"]
+    },
+    "anuruddha": {
+      "zhHant": ["n. 阿那律尊者（人名）", "佛陀堂弟與十大弟子之一（巴利 Anuruddha），被譽為「天眼第一」，精於四念處與定慧修行。"],
+      "en": ["Venerable Anuruddha", "Cousin of the Buddha, renowned as foremost in the divine eye and deeply dedicated to the four establishments of mindfulness."],
+      "ja": ["アヌルッダ（阿那律）", "仏陀のいとこ。「天眼第一」と称され、四念処の実践に長けていました。"],
+      "jaForms": ["アヌルッダ"]
+    },
+    "revata": {
+      "zhHant": ["n. 離婆多尊者（人名）", "舍利弗尊者之幼弟（巴利 Revata Khadiravaniya），喜居林間獨修，被譽為「林住第一」。"],
+      "en": ["Venerable Revata", "Youngest brother of Sāriputta, celebrated as foremost among forest-dwelling contemplatives."],
+      "ja": ["レーヴァタ（離婆多）", "サーリプッタの末弟。森での静かな修行を好んだ「林住第一」の弟子です。"],
+      "jaForms": ["レーヴァタ"]
+    },
+    "kaccānagotta": {
+      "zhHant": ["n. 迦旃延氏尊者（人名）", "比丘名（巴利 Kaccānagotta），向佛陀請問「何為正見」，佛陀宣說著名的《迦旃延經》（SN 12.15）離於有無二邊的中道緣起。"],
+      "en": ["Venerable Kaccānagotta", "The monk whose question about Right View elicited the classic middle-way teaching on dependent origination beyond 'existence' and 'non-existence' (SN 12.15)."],
+      "ja": ["カッチャーナゴッタ（迦旃延氏）", "「正見とは何か」と仏陀に尋ね、有無の二辺を離れた縁起の中道（SN 12.15）を引き出した比丘です。"],
+      "jaForms": ["カッチャーナ"]
+    },
+    "kaccāna": {
+      "zhHant": ["n. 迦旃延（人名）", "經中對迦旃延氏尊者的簡稱（巴利 Kaccāna）。"],
+      "en": ["Venerable Kaccāna", "Short form of address for Kaccānagotta or Mahākaccāna."],
+      "ja": ["カッチャーナ（迦旃延）", "カッチャーナゴッタ尊者への呼びかけ。"],
+      "jaForms": []
+    },
+    "sineru": {
+      "zhHant": ["n. 須彌山（山名）", "古印度宇宙觀中的中心聖山（巴利 Sineru / 梵文 Sumeru），經中常以之比喻高大穩固，甚至連須彌山終亦無常。"],
+      "en": ["Mount Sineru (Sumeru)", "The immense mythical central mountain of ancient Indian cosmology, used in similes for vast scale and stability."],
+      "ja": ["シネール（須弥山）", "古代インドの世界観で世界の中心にそびえる巨大な山。揺るぎなさや壮大さの喩えに使われます。"],
+      "jaForms": ["シネール"]
+    },
+    "jambukhādaka": {
+      "zhHant": ["n. 閻浮車遊行者（人名）", "外道遊行者（巴利 Jambukhādaka），於 SN 38 向舍利弗尊者一連請教涅槃、阿羅漢與修行之道。"],
+      "en": ["Jambukhādaka (a wanderer)", "A wandering ascetic whose friendly doctrinal inquiries to Sāriputta form the Jambukhādaka Saṁyutta (SN 38)."],
+      "ja": ["ジャンブカーダカ（閻浮車）", "サーリプッタに涅槃や修行の要を尋ねた遊行者（SN 38）。"],
+      "jaForms": ["ジャンブカーダカ"]
+    },
+    "sālā": {
+      "zhHant": ["n. 娑羅村（地名）", "憍薩羅國婆羅門村（巴利 Sālā），亦指娑羅樹。"],
+      "en": ["Sālā (a brahmin village in Kosala)", "A brahmin village in Kosala where the Buddha taught several discourses on mindfulness and ethics."],
+      "ja": ["サーラー（娑羅村）", "コーサラ国のバラモン村の名。"],
+      "jaForms": ["サーラー"]
+    },
+    "sāketa": {
+      "zhHant": ["n. 沙祇城（地名）", "古印度憍薩羅國大城（巴利 Sāketa），城外有安禪林（Añjana Grove），《五根相應》SN 48.43 說於此。"],
+      "en": ["Sāketa (ancient Kosalan city)", "Major city of Kosala near the Añjana Forest, setting of SN 48.43 on the five faculties and powers."],
+      "ja": ["サーケータ（沙祇城）", "コーサラ国の主要都市。郊外のアンジャナ林で五根・五力の教え（SN 48.43）が説かれました。"],
+      "jaForms": ["サーケータ"]
+    },
+    "añjana": {
+      "zhHant": ["n. 安禪林（地名）", "沙祇城外的樹林精舍（巴利 Añjana Grove）。"],
+      "en": ["Añjana Grove (forest near Sāketa)", "A peaceful grove outside Sāketa where the Buddha stayed and taught."],
+      "ja": ["アンジャナ林", "サーケータ郊外の林。仏陀が滞在し教えを説かれた場所です。"],
+      "jaForms": ["アンジャナ"]
+    },
+    "uruvelakappa": {
+      "zhHant": ["n. 優樓頻螺聚落（地名）", "末羅族城鎮（巴利 Uruvelakappa）。"],
+      "en": ["Uruvelakappa (a Mallian town)", "A town of the Mallas visited by the Buddha."],
+      "ja": ["ウルヴェーラカッパ", "マッラ族の町の名。"],
+      "jaForms": ["ウルヴェーラカッパ"]
+    },
+    "uṇṇābha": {
+      "zhHant": ["n. 溫那婆（人名）", "婆羅門名（巴利 Uṇṇābha），在 SN 51.15 向阿難尊者請問「如何以欲斷欲」，阿難舉「到公園後欲求自然平息」為喻。"],
+      "en": ["Uṇṇābha (a brahmin)", "A brahmin in SN 51.15 who asked Ānanda how desire can be used to abandon desire, receiving the simile of walking to a park."],
+      "ja": ["ウンナーバ（温那婆）", "バラモンの名。SN 51.15で「欲を用いて欲を断つ」ことの意味をアーナンダに尋ねました。"],
+      "jaForms": ["ウンナーバ"]
+    },
+    "vajji": {
+      "zhHant": ["n. 跋耆族（部族名）", "古印度十六大國之一的共和聯盟（巴利 Vajji），以毘舍離為中心，佛陀讚嘆其和合集會的「七不退法」。"],
+      "en": ["The Vajjis (republican confederacy)", "An ancient Indian confederacy centered at Vesālī, praised by the Buddha for its harmonious assemblies."],
+      "ja": ["ヴァッジ（跋耆族）", "ヴェーサーリーを中心とした古代インドの共和制部族連合。"],
+      "jaForms": ["ヴァッジ"]
+    },
+    "koṭi": {
+      "zhHant": ["n. 拘利村（地名）；俱胝（大數）", "巴利 Koṭi：作地名時指跋耆國拘利村（Koṭigāma）；作數詞時意為千萬（一俱胝）。"],
+      "en": ["Koṭi (village name / 'ten million')", "In DN/SN, refers to the village of Koṭigāma on the Ganges; as a numeral, means ten million."],
+      "ja": ["コーティ（拘利村／千万）", "ガンジス川沿いの村（コーティガーマ）の名、または数詞で「千万」を意味します。"],
+      "jaForms": ["コーティ"]
+    },
+    "ganges": {
+      "zhHant": ["n. 恆河（河名）", "流經印度北部的聖河（巴利 Gaṅgā），經中常以恆河傾流向東入海比喻八正道自然導向涅槃。"],
+      "en": ["The Ganges (Gaṅgā)", "Great river of northern India; used in the Buddha's similes for how the Noble Eightfold Path naturally slopes toward liberation."],
+      "ja": ["ガンガー（ガンジス川・恒河）", "北インドを東へ流れる大河。八正道が自然に涅槃へ向かう喩えとして経典によく登場します。"],
+      "jaForms": ["ガンガー"]
+    },
+    "brahmin": {
+      "zhHant": ["n. 婆羅門（古印度祭司階級）；真婆羅門", "巴利 Brāhmaṇa。原指古印度四種姓之首的祭司學者；佛陀則重新定義：唯有清淨無染、斷除煩惱者，才是真正的婆羅門。"],
+      "en": ["Brahmin (priestly class / spiritual ideal)", "Member of ancient India's hereditary priestly caste (Pāli: brāhmaṇa), which the Buddha redefined ethically as one who has washed away all evil."],
+      "ja": ["ブラーフマナ（婆羅門）", "古代インドの祭司階級。仏陀は生まれではなく、清らかな行いと悟りによってこそ真のバラモンとなると説かれました。"],
+      "jaForms": ["ブラーフマナ"]
+    },
+    "brahma": {
+      "zhHant": ["n. 梵天；清淨高尚", "巴利 Brahmā。指色界初禪天主（大梵天），也常用「梵」形容清淨崇高的德行（如梵行、四梵住）。"],
+      "en": ["Brahmā (creator deity / sublime)", "A high celestial being of the realm of luminous form (Pāli: Brahmā); also used as a prefix meaning 'sublime' (as in brahmavihāra)."],
+      "ja": ["ブラフマー（梵天）", "色界初禅の天主。また「梵行」「四梵住」のように清浄で崇高な境地を指す語にも使われます。"],
+      "jaForms": ["ブラフマー"]
+    },
+    "gotama": {
+      "zhHant": ["n. 喬達摩／瞿曇（佛陀姓氏）", "釋迦牟尼佛的本姓（巴利 Gotama），經中婆羅門與外道常稱佛陀為「沙門喬達摩」。"],
+      "en": ["Gotama (the Buddha's family name)", "The Buddha's clan surname (Skt. Gautama), commonly used by brahmins and wanderers when addressing him as 'the ascetic Gotama'."],
+      "ja": ["ゴータマ（喬達摩・瞿曇）", "お釈迦さまの姓。バラモンや他派の修行者は仏陀を「沙門ゴータマ」と呼びかけます。"],
+      "jaForms": ["ゴータマ"]
+    },
+    "kuru": {
+      "zhHant": ["n. 俱盧國（地名）", "古印度西北大國（巴利 Kuru），當地民風淳厚善思，佛陀在此宣說《四念處經》等深法。"],
+      "en": ["Kuru (ancient northern realm)", "An ancient northern Indian land renowned in the discourses for its thoughtful inhabitants, where the Satipaṭṭhāna Sutta was taught."],
+      "ja": ["クル（倶盧国）", "北インドの古国。思慮深い人々が住む地とされ、『念処経』などの深い教えが説かれました。"],
+      "jaForms": ["クル"]
+    },
+    "nigantha": {
+      "zhHant": ["n. 尼乾子（耆那教祖師／行者）", "巴利 Nigaṇṭha（意為「離繫者」），指耆那教修行者；尼乾若提子（Nigaṇṭha Nātaputta）即耆那教大雄，為六師外道之一。"],
+      "en": ["Nigaṇṭha (Jain ascetic)", "Pāli term ('free from bonds') for Jain ascetics; Nigaṇṭha Nātaputta is Mahāvīra, the founder of Jainism."],
+      "ja": ["ニガンタ（尼乾子・ジャイナ教徒）", "パーリ語で「束縛を離れた者」を意味するジャイナ教の修行者。ニガンタ・ナータプッタはジャイナ教の祖マハーヴィーラです。"],
+      "jaForms": ["ニガンタ・ナータプッタ", "ニガンタ"]
+    },
+    "gijjhakūṭa": {
+      "zhHant": ["n. 靈鷲山（山名）", "王舍城外名山（巴利 Gijjhakūṭa），因山頂山形似鷲鳥而得名，是佛陀常年靜修說法之地。"],
+      "en": ["Vulture's Peak (Gijjhakūṭa)", "A famous hill overlooking Rājagaha where the Buddha frequently meditated and taught."],
+      "ja": ["ギッジャクータ（霊鷲山）", "王舎城の郊外にある名山。仏陀が好んで瞑想し、多くの教えを説かれた場所です。"],
+      "jaForms": ["ギッジャクータ"]
+    },
+    "yojana": {
+      "zhHant": ["n. 由旬（古印度長度單位）", "巴利 Yojana，古印度行軍一日的距離單位，約相當於 7 至 14 公里。"],
+      "en": ["Yojana (ancient league)", "Ancient Indian measure of distance (roughly 7–14 km / 4.5–9 miles), originally a day's march."],
+      "ja": ["ヨージャナ（由旬）", "古代インドの距離の単位。およそ7〜14キロメートルに相当します。"],
+      "jaForms": ["ヨージャナ"]
+    },
+    "kappa": {
+      "zhHant": ["n. 劫（極長的時間單位）", "巴利 Kappa（梵文 Kalpa），古印度形容宇宙成住壞空週期的極長歲月。"],
+      "en": ["Eon / aeon (kappa)", "Pāli term (Skt. kalpa) for an unimaginably vast cosmic cycle of world-expansion and contraction."],
+      "ja": ["カッパ（劫）", "パーリ語で宇宙の生成と消滅にわたる極めて長い時間の単位。"],
+      "jaForms": ["カッパ"]
+    },
+    "sutta": {
+      "zhHant": ["n. 經；契經", "巴利 Sutta（梵文 Sūtra），原意為「線」，比喻貫穿佛陀教法的經典篇章。"],
+      "en": ["Discourse / Sutta", "Pāli word (literally 'thread') referring to a canonical discourse of the Buddha or his senior disciples."],
+      "ja": ["スッタ（経・契経）", "パーリ語で原意は「糸」。仏陀の教えを織り貫いた経典を指します。"],
+      "jaForms": ["スッタ"]
+    },
+    "gāthā": {
+      "zhHant": ["n. 偈頌；詩偈", "巴利 Gāthā，經中便於誦持記憶的韻文詩句。"],
+      "en": ["Verse / stanza (gāthā)", "Pāli term for poetic verses embedded in or forming Buddhist discourses."],
+      "ja": ["ガーター（偈・詩頌）", "パーリ語で韻文の詩句。教えの要点を覚えやすくまとめた詩を指します。"],
+      "jaForms": ["ガーター"]
+    },
+    "udāna": {
+      "zhHant": ["n. 自說；感興語", "巴利 Udāna，指佛陀因法喜充滿、自然流露而吟誦出的感興偈頌。"],
+      "en": ["Inspired utterance (udāna)", "Pāli term for spontaneous, joyful verses uttered by the Buddha out of deep insight."],
+      "ja": ["ウダーナ（自説・感興語）", "パーリ語で、深い法悦から自然に発せられた感興の詩句を指します。"],
+      "jaForms": ["ウダーナ"]
+    },
+    "jātaka": {
+      "zhHant": ["n. 本生故事", "巴利 Jātaka，講述佛陀過去生行菩薩道積德修行的故事體裁。"],
+      "en": ["Birth story (jātaka)", "Stories of the Buddha's past lives as a bodhisatta cultivating wisdom and virtue."],
+      "ja": ["ジャータカ（本生譚）", "お釈迦さまの前世における修行の物語。"],
+      "jaForms": ["ジャータカ"]
+    },
+    "khattiya": {
+      "zhHant": ["n. 剎帝利（王族／武士階級）", "古印度四種姓之一（巴利 Khattiya），指負責治國與守護土地的貴族王室。"],
+      "en": ["Aristocrat / warrior-ruler (khattiya)", "Ancient Indian royal and governing class (Skt. kṣatriya)."],
+      "ja": ["カッティヤ（刹帝利）", "古代インドの王族・武士階級。"],
+      "jaForms": ["カッティヤ"]
+    },
+    "vessa": {
+      "zhHant": ["n. 吠舍（農商階級）", "古印度四種姓之一（巴利 Vessa），指從事農牧、手工業與商業的庶民階級。"],
+      "en": ["Merchant / farmer class (vessa)", "Ancient Indian agricultural and mercantile class (Skt. vaiśya)."],
+      "ja": ["ヴェッサ（吠舎）", "古代インドの農民・商人階級。"],
+      "jaForms": ["ヴェッサ"]
+    },
+    "sudda": {
+      "zhHant": ["n. 首陀羅（勞動階級）", "古印度四種姓之一（巴利 Sudda），指從事勞動與侍奉工作的基層民眾。"],
+      "en": ["Worker / servant class (sudda)", "Ancient Indian laboring class (Skt. śūdra)."],
+      "ja": ["スッダ（首陀羅）", "古代インドの労働階級。"],
+      "jaForms": ["スッダ"]
+    },
+    "kadam": {
+      "zhHant": ["n. 迦曇波樹（印度香花喬木）", "南亞原生喬木（Neolamarckia cadamba），開球狀金黃香花，經中偶見於林園景致。"],
+      "en": ["Kadam tree", "A fragrant South Asian flowering tree (Neolamarckia cadamba) mentioned in Indian landscapes."],
+      "ja": ["カダム樹", "芳香のある球状の花をつける南アジアの高木。"],
+      "jaForms": []
+    },
+    "chakram": {
+      "zhHant": ["n. 輪寶；飛輪", "古印度圓環狀投擲兵器（梵文 Cakra），在佛經中亦引申為轉輪聖王的「輪寶」或正法之輪。"],
+      "en": ["Chakram / razor-rimmed wheel", "Ancient Indian circular throwing weapon; related to the cakra (wheel) imagery in Indian texts."],
+      "ja": ["チャクラム（輪宝・円盤武器）", "古代インドの円盤状の武器。"],
+      "jaForms": []
+    }
+  },
+  "dhammaNotes": {
+    "mendicant": "〔比丘／出家乞食行者〕Bhikkhu 的現代英譯，原意為「托缽乞食、專志修道的出家修行者」。",
+    "suffering": "〔苦（Dukkha）〕四聖諦之「苦諦」；不僅指痛苦，更包含一切無常、逼迫、難以長久圓滿的身心不安。",
+    "origin": "〔集（Samudaya）〕四聖諦之「集諦」；指苦生起的根源，核心在於渴愛與執取。",
+    "cessation": "〔滅（Nirodha）〕四聖諦之「滅諦」；指渴愛與苦的徹底止息，即涅槃。",
+    "path": "〔道（Magga）〕四聖諦之「道諦」；指導向離苦解脫的實踐之道（八正道）。",
+    "noble": "〔聖（Ariya）〕非指世俗血統貴族，而是指內心清淨、邁向或已證解脫的聖潔之道（如四聖諦、八聖道）。",
+    "truth": "〔諦（Sacca）〕真實不虛的真理，如苦、集、滅、道四聖諦。",
+    "eightfold": "〔八正道〕正見、正志、正語、正業、正命、正精進、正念、正定八條相輔相成的離苦修道。",
+    "aggregate": "〔蘊／陰（Khandha）〕聚集、積聚之意；指構成身心經驗的「五蘊」（色、受、想、行、識）。",
+    "form": "〔色（Rūpa）〕五蘊之首；指一切物質、身體與四大元素所構成的有形現象。",
+    "feeling": "〔受（Vedanā）〕五蘊之一、十二因緣之一；指身心接觸境界當下生起的苦受、樂受或不苦不樂受。",
+    "perception": "〔想（Saññā）〕五蘊之一；指心辨識特徵、賦予名稱與概念印記的認知作用。",
+    "choice": "〔行（Saṅkhāra）〕Sujato 對「行蘊／造作」的譯法；指身、語、意帶有意志的造作與心理習慣。",
+    "consciousness": "〔識（Viññāṇa）〕五蘊之一；指眼耳鼻舌身意六識對境界的了別覺知作用。",
+    "mindfulness": "〔念／正念（Sati）〕如實清明地覺察當下身心現象（四念處：觀身、受、心、法），不放逸也不隨念頭漂走。",
+    "immersion": "〔定／正定（Samādhi）〕Sujato 對「三摩地／禪定」的譯法；指心沉靜專注、安住於一境的狀態（四禪）。",
+    "absorption": "〔禪那／定（Jhāna）〕指離五蓋後心進入深沉專注的四個層次（初禪至四禪）。",
+    "rapture": "〔喜（Pīti）〕初禪、二禪與喜覺支中的身心歡喜愉悅感，較「樂受」更帶有振奮與充盈感。",
+    "bliss": "〔樂（Sukha）〕禪定中身心輕柔安適的愉悅感受，在三禪中更為細膩平靜。",
+    "tranquility": "〔輕安（Passaddhi）〕七覺支之一；指身心的緊張與躁動平息，變得輕快舒緩、柔軟安適。",
+    "equanimity": "〔捨（Upekkhā）〕七覺支與四禪、四無量心之核心；非冷漠，而是不偏不倚、平等清明、不貪不瞋的平衡心。",
+    "awakening": "〔覺悟／菩提（Bodhi）〕徹底看清緣起與四聖諦、從無明與煩惱中醒覺；七覺支即「導向覺悟的七種要素」。",
+    "extinguishment": "〔涅槃（Nibbāna）〕Sujato 對 Nibbāna 的直譯；原意如「火焰因燃料耗盡而熄滅」，指貪、瞋、癡之火徹底止息的清涼解脫。",
+    "extinguished": "〔般涅槃／熄滅〕指煩惱火熄滅、解脫生死輪迴的安穩境地。",
+    "craving": "〔愛／渴愛（Taṇhā）〕十二因緣之一；如口渴般的強烈貪求（欲愛、有愛、無有愛），是招感苦果的直接推手。",
+    "grasping": "〔取／執取（Upādāna）〕Sujato 對「取」的常用譯法；指緊抓五蘊或欲樂、見解不放，如同添柴助燃生命之火。",
+    "clinging": "〔取／執取（Upādāna）〕十二因緣中由「愛」生「取」；指內心牢牢黏著、不肯放手的執著。",
+    "fuel": "〔薪柴／執取（Upādāna）〕巴利語 Upādāna 兼具「薪柴」與「執取」雙關；煩惱如火，執取即其燃料。",
+    "dependent": "〔緣起（Paṭiccasamuppāda）〕「此有故彼有，此生故彼生」；一切現象皆依條件相依而生滅，無獨立永恆之主宰。",
+    "origination": "〔緣起／集起〕指苦與生命現象依因緣條件次第生起的法則（十二因緣）。",
+    "condition": "〔緣／條件（Paccaya）〕促成某一身心現象生起的助緣或依託條件。",
+    "contact": "〔觸（Phassa）〕根（感官）、境（外塵）、識三者和合相遇，進而生起苦樂之「受」。",
+    "sense": "〔處／六處（Āyatana）〕指眼、耳、鼻、舌、身、意六根（內入處）與色、聲、香、味、觸、法六塵（外入處）。",
+    "field": "〔處／入處（Āyatana）〕Sujato 對「六處」的譯法（six sense fields），比喻生起感受與心識活動的場域。",
+    "base": "〔處／足／基礎〕可指六處（sense bases）、四如意足（bases of psychic power）或禪定所依的基礎。",
+    "element": "〔界（Dhātu）〕指地、水、火、風四大界，或十八界（六根、六塵、六識）等基本構成要素。",
+    "impermanent": "〔無常（Anicca）〕三法印之一；一切因緣和合之法皆在生滅變化中，無一恆常不變。",
+    "impermanence": "〔無常（Anicca）〕徹底觀察一切現象生滅變異的實相，是破除執著的關鍵智慧。",
+    "not-self": "〔無我（Anattā）〕三法印之一；五蘊六處皆因緣和合、無法由「我」完全主宰，故不應執為「我」或「我所有」。",
+    "emptiness": "〔空（Suññatā）〕指一切現象皆無永恆獨立的「我」與「我所」，離於自性執著。",
+    "signless": "〔無相（Animitta）〕三解脫門之一；心不抓取外境與概念的相狀而安住解脫。",
+    "view": "〔見（Diṭṭhi）〕正見（如實知四聖諦與因果緣起）或邪見（如身見、常見、斷見）。",
+    "thought": "〔志／思惟（Saṅkappa）〕八正道之「正志／正思惟」：出離、無瞋、無害的清淨意向。",
+    "speech": "〔語（Vācā）〕八正道之「正語」：離妄語、兩舌、惡口、綺語。",
+    "action": "〔業（Kamma）〕八正道之「正業」（不殺、不盜、不邪淫），亦指由意志造作的身語意行為與因果業力。",
+    "livelihood": "〔命（Ājīva）〕八正道之「正命」：以正當、不傷害眾生的方式謀生。",
+    "effort": "〔精進（Vāyāma）〕八正道之「正精進」與「四正勤」：防未生惡、斷已生惡、生未生善、長已生善。",
+    "energy": "〔精進（Viriya）〕五根五力之「勤根／勤力」與「精進覺支」；指穩定、不急不緩地投入善法的心力。",
+    "wisdom": "〔慧（Paññā）〕五根五力之「慧根／慧力」；如實照見無常、苦、無我與四聖諦的洞察力。",
+    "understanding": "〔正智／明瞭（Sampajañña / Paññā）〕清醒而如實地理解身心緣起實相。",
+    "faith": "〔信（Saddhā）〕五根五力之「信根／信力」；非盲從，而是基於理解與體驗對佛、法、僧及修道生起的清淨信心。",
+    "confidence": "〔淨信（Pasāda）〕如「四不壞淨」（對佛、法、僧、聖戒不動搖的清淨信賴）。",
+    "faculty": "〔根（Indriya）〕指「五根」（信、進、念、定、慧）或「六根」（眼耳鼻舌身意），具有增上主導的作用。",
+    "power": "〔力（Bala）〕指「五力」（信、進、念、定、慧），表示五根成熟堅固後，不為煩惱所動搖的力量。",
+    "fetter": "〔結（Saṁyojana）〕將眾生繫縛在生死輪迴中的「十結」（如身見、疑、戒禁取、欲貪、瞋恚、慢、掉舉、無明等）。",
+    "hindrance": "〔蓋（Nīvaraṇa）〕覆蓋清淨心、障礙禪定與智慧的「五蓋」（貪欲、瞋恚、惛沉睡眠、掉舉惡作、疑）。",
+    "defilement": "〔漏／煩惱（Āsava / Kilesa）〕染污內心的煩惱習氣；在 Sujato 譯文中常對應「漏」（欲漏、有漏、無明漏）。",
+    "greed": "〔貪（Lobha）〕三不善根之一；對欲樂與順境生起的貪愛抓取。",
+    "hate": "〔瞋（Dosa）〕三不善根之一；對逆境生起的排斥、憤怒與惡意。",
+    "delusion": "〔癡（Moha）〕三不善根之一；對因果與四聖諦愚昧迷闇、看不清實相。",
+    "lust": "〔貪欲／染欲（Rāga）〕強烈的感官欲染與執愛。",
+    "aversion": "〔瞋恚／厭惡（Paṭigha）〕面對不喜境界時的抗拒與排斥反應。",
+    "sloth": "〔惛沉（Thīna）〕五蓋之一；心智沉重、缺乏明覺與振作之力。",
+    "dullness": "〔惛沉（Thīna）〕Sujato 對「惛沉」的譯法，常與 drowsiness（睡眠）合稱「惛沉睡眠蓋」。",
+    "drowsiness": "〔睡眠（Middha）〕五蓋之一，身心倦怠昏睡、無法清晰覺知。",
+    "restlessness": "〔掉舉（Uddhacca）〕五蓋與十結之一；內心散亂躁動、無法安住當下。",
+    "remorse": "〔惡作／追悔（Kukkucca）〕五蓋之一；對過去所做或未做之事反覆懊惱自責，令心不安。",
+    "doubt": "〔疑（Vicikicchā）〕五蓋與三結之一；對三寶、因果與修道猶豫不決、無法踏實修行。",
+    "ignorance": "〔無明（Avijjā）〕十二因緣之首與十結之末；不知苦、集、滅、道四聖諦的根本迷妄。",
+    "conceit": "〔慢（Māna）〕十結之一；以「我」為中心與他人比較高下（「我勝、我等、我劣」）的微細執著。",
+    "underlying": "〔隨眠（Anusaya）〕指潛伏在內心深處、遇緣即起作用的微細煩惱傾向（七隨眠）。",
+    "tendency": "〔隨眠／傾向（Anusaya）〕如貪欲隨眠、瞋恚隨眠、我慢隨眠等深層心理慣性。",
+    "sensual": "〔欲（Kāma）〕指感官享樂（色聲香味觸五欲）以及對五欲的貪求。",
+    "pleasure": "〔欲樂／樂（Kāma / Sukha）〕經中區分短暫易生患的「五欲之樂」與清淨離欲的「禪定之樂」。",
+    "renunciation": "〔出離（Nekkhamma）〕放下對五欲享樂的貪戀，令心轉向清淨自在。",
+    "seclusion": "〔遠離（Viveka）〕身遠離喧囂、心遠離五蓋煩惱，是進入初禪的起點。",
+    "skillful": "〔善（Kusala）〕Sujato 對「善法」的譯法；指有益自他、清淨無害、能導向解脫的心念與行為。",
+    "unskillful": "〔不善（Akusala）〕Sujato 對「不善法」的譯法；指夾雜貪瞋癡、傷害自他並增長痛苦的煩惱行為。",
+    "ethics": "〔戒（Sīla）〕戒定慧三學之基；指清淨自律的身口意準則，令心無悔而易生定。",
+    "ethical": "〔持戒的／有戒行的〕指言行清淨合度、不傷己傷人。",
+    "precept": "〔戒條／學處（Sikkhāpada）〕如五戒、八戒等守護身心清淨的學習準則。",
+    "generosity": "〔布施／捨（Cāga / Dāna）〕六念之一（念施）；練習慷慨分享、放下慳吝抓取。",
+    "merit": "〔福德（Puñña）〕由布施、持戒、慈悲等善行所累積的清淨安樂善果。",
+    "purification": "〔清淨（Visuddhi）〕如戒清淨、心清淨、見清淨，層層洗去內心染污。",
+    "recollection": "〔隨念（Anussati）〕如「六念」（念佛、念法、念僧、念戒、念施、念天），藉憶念清淨功德安頓恐懼與散亂。",
+    "diligence": "〔不放逸（Appamāda）〕佛陀最後遺教核心；時刻保持警覺守護自心，不讓煩惱趁隙而入。",
+    "heedfulness": "〔不放逸（Appamāda）〕常保正念與覺醒，謹慎守護身口意善法。",
+    "meditation": "〔禪修／修習（Bhāvanā / Jhāna）〕涵養定力與如實觀照的身心訓練。",
+    "serenity": "〔止（Samatha）〕止觀雙修之「止」；透過專注安住令心平靜明澈、降伏五蓋。",
+    "insight": "〔觀（Vipassanā）〕止觀雙修之「觀」；以平靜明覺如實觀察無常、苦、無我之實相。",
+    "breathing": "〔入出息／安那般那（Ānāpāna）〕以自然呼吸為所緣，修習十六勝行，圓滿四念處與七覺支。",
+    "zeal": "〔欲／善法欲（Chanda）〕四如意足之「欲神足」；非貪欲，而是積極想學習善法、邁向解脫的清淨意願。",
+    "investigation": "〔擇法（Dhammavicaya）〕七覺支之「擇法覺支」；以清明智慧辨別善與不善法、觀察身心緣起。",
+    "discernment": "〔智慧／簡擇（Paññā / Vicaya）〕明辨實相與善惡的洞察力。",
+    "psychic": "〔神足／如意足（Iddhi）〕如「四如意足」（欲、勤、心、觀四種定力基礎），培養調柔堪能的心力。",
+    "compassion": "〔悲（Karuṇā）〕四無量心之一；見眾生受苦而生起欲拔其苦的溫柔悲憫。",
+    "love": "〔慈（Mettā）〕四無量心之「慈心」；對一切眾生無怨無害、真誠祝願其平安快樂的友善之心。",
+    "joy": "〔喜／隨喜（Muditā / Pāmojja）〕既指四無量心之「隨喜」（為他人善樂而喜），也指修行無悔生起的「悅」。",
+    "rebirth": "〔再生／後有（Punabbhava）〕受無明與渴愛推動，死後再度相續生起的生命流轉。",
+    "existence": "〔有（Bhava）〕十二因緣之一；由「取」生「有」，指欲界、色界、無色界生命的形成與存在狀態。",
+    "becoming": "〔有（Bhava）〕指生命在業力與執取推動下持續生成的歷程。",
+    "transmigration": "〔輪迴（Saṁsāra）〕眾生在無明與貪愛牽引下，於生死苦海中無始流轉。",
+    "sorrow": "〔憂（Soka）〕十二因緣「老死」所伴隨的內心憂傷沉重。",
+    "lamentation": "〔悲（Parideva）〕遭逢失落痛苦時的哀號哭泣。",
+    "distress": "〔惱（Upāyāsa）〕極度壓抑焦灼、令身心疲憊的煩惱苦悶。",
+    "death": "〔死（Maraṇa）〕十二因緣之末；一切有生必有老死，唯有離愛斷取方能超出老死憂悲苦惱。",
+    "deathless": "〔不死／甘露（Amata）〕涅槃的別稱；超出一切生滅變異的究竟安穩。",
+    "liberation": "〔解脫（Vimutti）〕徹底斷除貪瞋癡與十結，從一切苦與生死輪迴中自在釋放。",
+    "release": "〔解脫（Vimokkha / Vimutti）〕心從煩惱執著的束縛中鬆開釋放。",
+    "freedom": "〔解脫（Vimutti）〕如心解脫（離貪）、慧解脫（離無明）。",
+    "dispassion": "〔離欲／離貪（Virāga）〕看清無常苦迫後，對昔日貪戀之境自然褪色、不再染著。",
+    "detachment": "〔厭離／離著〕不執取、不黏著於無常生滅的現象。",
+    "stream-enterer": "〔預流果／須陀洹（Sotāpanna）〕四果之初果；已斷前三結（身見、疑、戒禁取），如入聖道江流，必趣涅槃不墮惡道。",
+    "once-returner": "〔一來果／斯陀含（Sakadāgāmi）〕四果之二果；薄化貪瞋癡，至多再返此世一次即盡苦邊。",
+    "non-returner": "〔不還果／阿那含（Anāgāmi）〕四果之三果；已斷五下分結，不復還來欲界受生。",
+    "perfected": "〔阿羅漢（Arahant）〕Sujato 對阿羅漢的譯法；已斷盡十結煩惱、究竟解脫的應供聖者。",
+    "venerable": "〔尊者（Āyasmā）〕僧團中對比丘的禮貌尊稱，意為「長老、具壽」。",
+    "reverend": "〔賢友／尊者（Āvuso）〕平輩或長老對比丘的親切稱呼。",
+    "ascetic": "〔沙門（Samaṇa）〕出家離俗、致力平息煩惱的修行者。",
+    "wanderer": "〔遊行者（Paribbājaka）〕古印度四處雲遊參學論道的出家修行者。",
+    "householder": "〔居士／家主（Gahapati）〕在世俗社會成家立業、護持三寶與修行的在家信眾。",
+    "monastery": "〔精舍／僧園（Ārāma / Vihāra）〕供佛陀與比丘眾靜修安居的園林住處。",
+    "grove": "〔林園（Vana）〕古印度城郊清靜樹林，佛陀與僧團常在林間坐禪說法。",
+    "almsfood": "〔乞食所得之食（Piṇḍapāta）〕出家人每日托缽向在家居士化緣所得的簡樸飲食，藉此少欲知足、與眾結緣。",
+    "almsround": "〔托缽乞食〕出家人清晨持缽入村乞食的日常行儀。",
+    "self": "〔我（Attā）〕經中多用以剖析凡夫錯認五蘊為永恆不變之「我」的執見。",
+    "mind": "〔心／意（Citta / Mano）〕認識、感受、思考與安住禪定的心意識作用。",
+    "body": "〔身（Kāya）〕四念處之「身念處」所觀對象，亦指眼耳鼻舌身之「身處」。",
+    "world": "〔世間（Loka）〕在早期佛法中不僅指外在宇宙，更特指透過「六根六塵」經驗到的整個身心世界。",
+    "wheel": "〔法輪（Dhammacakka）〕佛陀於鹿野苑「轉法輪」，象徵四聖諦教法如車輪滾動，開啟眾生智慧。",
+    "raft": "〔筏（Kulla）〕《蛇喻經》名喻：佛法如渡河之筏，助人渡過煩惱之河，抵達彼岸後亦不應背負執取。",
+    "lute": "〔琴（Vīṇā）〕《二十億耳經》（AN 6.55）名喻：琴弦過緊易斷、過鬆無聲，修行精進須如調琴般不急不緩。",
+    "citadel": "〔城池／邊城（Nagara）〕《六門城喻》（SN 35.245）名喻：以六門堅城喻身心、守門人喻正念、雙使者喻止觀。",
+    "gatekeeper": "〔守門人（Dovārika）〕《六門城喻》中比喻「正念」，守望六根之門，防阻煩惱入侵。",
+    "flood": "〔暴流（Ogha）〕比喻欲、有、見、無明四股將眾生捲入生死苦海的強大煩惱洪流。",
+    "arrow": "〔毒箭（Salla）〕《箭喻經》（SN 36.6）名喻：身痛為第一支箭，因抗拒悲嘆而起的心理折磨則是自己射向自己的第二支毒箭。",
+    "foam": "〔泡沫（Pheṇa）〕《沫聚經》（SN 22.95）名喻：色蘊如水上浮沫，看似成形卻虛幻易散。",
+    "bubble": "〔水泡（Bubbuḷa）〕《沫聚經》名喻：受蘊如雨打水面生的水泡，生滅迅速無常。",
+    "mirage": "〔陽燄／海市蜃樓（Marīci）〕《沫聚經》名喻：想蘊如炎夏曠野陽燄，遠望似水實無實體。",
+    "illusion": "〔幻術（Māyā）〕《沫聚經》名喻：識蘊如幻師魔術，看似真實卻皆依因緣變現。"
+  },
+  "extraEnglish": {
+    "almsfood": ["n. 托缽所得之食；化緣飯食", "〔乞食（Piṇḍapāta）〕出家人清晨持缽向在家居士化緣所得的簡樸飲食。"],
+    "almsround": ["n. 托缽乞食；出外化緣", "〔托缽行儀〕比丘清晨持缽走入村鎮化緣的日常修行。"],
+    "unenveloped": ["adj. 未被包圍的；未被覆蓋遮蔽的", "經中形容心遠離煩惱纏縛、不被貪愛與無明層層裹覆的清明狀態。"],
+    "unachieved": ["adj. 尚未達成的；未曾證得的", "如精進修行以求證得「尚未證得」的善法與解脫境地。"],
+    "unfreed": ["adj. 尚未解脫的；未得自在的", "形容內心仍受煩惱與結縛牽引、尚未解脫的狀態。"],
+    "unmesh": ["v. 解開網結；脫離纏網", "Sujato 譯詞，意指鬆開煩惱、執見與愛網的層層交纏。"],
+    "unmeshing": ["n./v. 解開糾結；脫網", "指解開煩惱網結、不再被妄想愛欲纏縛。"],
+    "bondservant": ["n. 奴僕；受契約束縛的僕役", "古印度社會中的家僕，經中偶用以比喻受煩惱或債務役使。"],
+    "unburdensome": ["adj. 不造成負擔的；輕省無累的", "形容清淨簡樸、不增添煩惱重擔的生活與教法。"],
+    "annihilationism": ["n. 斷滅論；斷見", "〔斷見（Ucchedavāda）〕二邊邪見之一，認為生命死後徹底歸無、否認因果相續；佛陀以中道緣起超越常、斷二邊。"],
+    "chowry": ["n. 拂塵（氂牛尾製儀仗）", "古印度王室與尊貴場合使用的長柄拂塵。"],
+    "omenology": ["n. 占兆學；相兆占卜術", "古印度解讀吉凶徵兆的方術，佛陀於戒行經文中教導比丘遠離此類邪命占卜。"],
+    "phlegmagogue": ["n. 祛痰藥；排痰劑", "古印度醫術中用以清除痰濕的藥方（出現於《沙門果經》所列世俗醫方）。"],
+    "unimmersed": ["adj. 未入定的；心未專注安住的", "〔未得定〕形容心尚未沉靜凝聚、猶在散亂中的狀態。"],
+    "shaveling": ["n. 禿頭沙門（貶稱）", "古印度部分驕慢婆羅門對剃髮出家沙門的輕蔑稱呼。"],
+    "abiding": ["n. 安住；住處；adj. 持久的", "〔住（Vihāra）〕經中常指「四梵住」「四禪住」等內心安住的清淨境地。"],
+    "uninfatuated": ["adj. 不迷戀的；不昏醉執著的", "指面對順境與欲樂時保持清醒，不為之迷醉染著。"],
+    "establishing": ["n. 建立；安立；住處", "〔念處（Satipaṭṭhāna）〕Sujato 將「四念處」譯為 four establishings of mindfulness，指將正念穩固安立於身、受、心、法。"],
+    "unyoking": ["n. 解軛；脫離枷鎖", "〔離軛（Visamyoga）〕比喻卸下欲、有、見、無明四重煩惱重軛，得大解脫。"],
+    "finger-tallier": ["n. 屈指計數者；心算會計師", "古印度以手指關節迅速記數算帳的職業（見於《沙門果經》所舉世俗技藝）。"],
+    "stream-enterer": ["n. 預流果聖者；須陀洹", "〔預流（Sotāpanna）〕四果之初果；已斷身見、疑、戒禁取三結，必趣涅槃不退轉。"],
+    "once-returner": ["n. 一來果聖者；斯陀含", "〔一來（Sakadāgāmi）〕四果之二果；貪瞋癡大幅薄弱，至多再返此世一次即究竟解脫。"],
+    "non-returner": ["n. 不還果聖者；阿那含", "〔不還（Anāgāmi）〕四果之三果；已斷五下分結，不復還來欲界。"],
+    "not-self": ["n./adj. 無我；非我", "〔無我（Anattā）〕三法印之一；五蘊六處皆因緣生滅、不由我主宰，故非「我」亦非「我所有」。"],
+    "there'll": ["contr. there will（將會有）"],
+    "it'd": ["contr. it would / it had（它將會／它曾經）"]
+  },
+  "overrideEnglish": {
+    "a": ["art. 一個、任一（不定冠詞）"],
+    "an": ["art. 一個、任一（用於母音前）"],
+    "the": ["art. 這、那（定冠詞）"],
+    "i": ["pron. 我"],
+    "me": ["pron. 我（受格）"],
+    "my": ["pron. 我的"],
+    "mine": ["pron. 我的（所有物）"],
+    "you": ["pron. 你、你們"],
+    "your": ["pron. 你的、你們的"],
+    "he": ["pron. 他"],
+    "him": ["pron. 他（受格）"],
+    "his": ["pron. 他的"],
+    "she": ["pron. 她"],
+    "her": ["pron. 她（受格）；她的"],
+    "it": ["pron. 它、這件事"],
+    "its": ["pron. 它的"],
+    "we": ["pron. 我們"],
+    "us": ["pron. 我們（受格）"],
+    "our": ["pron. 我們的"],
+    "they": ["pron. 他們、它們"],
+    "them": ["pron. 他們、它們（受格）"],
+    "their": ["pron. 他們的、它們的"],
+    "this": ["pron./det. 這、這個"],
+    "that": ["pron./det. 那、那個；conj. 引導子句"],
+    "these": ["pron./det. 這些"],
+    "those": ["pron./det. 那些"],
+    "be": ["v. 是、存在、成為"],
+    "is": ["v. 是、存在（be 的第三人稱單數現在式）"],
+    "am": ["v. 是、存在（be 的第一人稱單數現在式）"],
+    "are": ["v. 是、存在（be 的現在式）"],
+    "was": ["v. 是、曾經（be 的過去式）"],
+    "were": ["v. 是、曾經（be 的過去式）"],
+    "been": ["v. 是、成為（be 的過去分詞）"],
+    "of": ["prep. 的、屬於、關於"],
+    "in": ["prep. 在……之中、在……裡面"],
+    "on": ["prep. 在……之上、關於；adv. 繼續"],
+    "at": ["prep. 在（地點／時間）、朝向"],
+    "to": ["prep. 向、到、對於；不定詞標記"],
+    "for": ["prep. 為了、對於、持續；conj. 因為"],
+    "by": ["prep. 藉由、被、在……旁"],
+    "with": ["prep. 與、帶著、以……方式"],
+    "from": ["prep. 從、自、源自"],
+    "as": ["prep. 作為；conj. 當……時、如同、因為"],
+    "or": ["conj. 或者、還是"],
+    "and": ["conj. 和、與、而且"],
+    "but": ["conj. 但是、然而；prep. 除了"],
+    "if": ["conj. 如果、假如、是否"],
+    "so": ["adv. 如此、這麼；conj. 所以、因此"],
+    "no": ["det. 沒有、絕非；adv. 不"],
+    "not": ["adv. 不、非"],
+    "up": ["adv. 向上、起來；prep. 沿著向上"],
+    "do": ["v. 做、實行；aux. 助動詞"],
+    "does": ["v. 做（do 的第三人稱單數）；aux. 助動詞"],
+    "did": ["v. 做（do 的過去式）；aux. 助動詞"],
+    "don't": ["contr. do not（不、不要）"],
+    "doesn't": ["contr. does not（不、沒有）"],
+    "didn't": ["contr. did not（當時沒有）"],
+    "can't": ["contr. cannot（不能、無法）"],
+    "couldn't": ["contr. could not（無法、未能）"],
+    "won't": ["contr. will not（不會、不願）"],
+    "wouldn't": ["contr. would not（不會、不願）"],
+    "shouldn't": ["contr. should not（不應該）"],
+    "isn't": ["contr. is not（不是）"],
+    "aren't": ["contr. are not（不是）"],
+    "wasn't": ["contr. was not（當時不是）"],
+    "weren't": ["contr. were not（當時不是）"],
+    "hasn't": ["contr. has not（尚未、沒有）"],
+    "haven't": ["contr. have not（尚未、沒有）"],
+    "hadn't": ["contr. had not（過去未曾）"],
+    "i'm": ["contr. I am（我是）"],
+    "i've": ["contr. I have（我已經）"],
+    "i'll": ["contr. I will（我將、我會）"],
+    "i'd": ["contr. I would / I had（我會／我曾）"],
+    "you're": ["contr. you are（你是、你們是）"],
+    "you've": ["contr. you have（你已經）"],
+    "you'll": ["contr. you will（你將會）"],
+    "you'd": ["contr. you would / you had（你會／你曾）"],
+    "he's": ["contr. he is / he has（他是／他已）"],
+    "he'd": ["contr. he would / he had（他會／他曾）"],
+    "he'll": ["contr. he will（他將會）"],
+    "she's": ["contr. she is / she has（她是／她已）"],
+    "it's": ["contr. it is / it has（它是／它已）"],
+    "it'll": ["contr. it will（它將會）"],
+    "we're": ["contr. we are（我們是）"],
+    "we've": ["contr. we have（我們已經）"],
+    "we'll": ["contr. we will（我們將會）"],
+    "we'd": ["contr. we would / we had（我們會／我們曾）"],
+    "they're": ["contr. they are（他們是）"],
+    "they've": ["contr. they have（他們已經）"],
+    "they'll": ["contr. they will（他們將會）"],
+    "they'd": ["contr. they would / they had（他們會／他們曾）"],
+    "that's": ["contr. that is / that has（那就是）"],
+    "what's": ["contr. what is（什麼是）"],
+    "there's": ["contr. there is（有、那裡有）"],
+    "who's": ["contr. who is / who has（誰是）"],
+    "let's": ["contr. let us（讓我們）"],
+    "four": ["num. 四、四個"],
+    "five": ["num. 五、五個"],
+    "six": ["num. 六、六個"],
+    "seven": ["num. 七、七個"],
+    "eight": ["num. 八、八個"],
+    "ten": ["num. 十、十個"],
+    "twelve": ["num. 十二、十二個"],
+    "right": ["adj. 正確的、正當的；n. 右邊、正道", "〔正（Sammā）〕八正道之「正」：如實契合離苦解脫的中道與圓滿方向（正見、正念、正定等）。"],
+    "wrong": ["adj. 錯誤的、偏邪的；n. 過錯", "〔邪（Micchā）〕偏離四聖諦與離苦之道的錯誤知見或行為（邪見、邪精進等）。"],
+    "feeling": ["n. 感受、知覺、體會", "〔受（Vedanā）〕五蘊之一、十二因緣之一；指身心接觸境界當下生起的苦受、樂受或不苦不樂受。"],
+    "clinging": ["n./v. 緊抓、黏著不放", "〔取／執取（Upādāna）〕十二因緣中由「愛」生「取」；指內心牢牢黏著、不肯放手的執著。"],
+    "mendicant": ["n. 托缽修行者；adj. 托缽化緣的", "〔比丘（Bhikkhu）〕Sujato 對比丘的現代英譯，指放下俗務、托缽乞食、專志修道的出家行者。"],
+    "sn": ["abbr. 《相應部》（Saṁyutta Nikāya）", "巴利五部尼柯耶之一，與漢譯《雜阿含經》相應。"],
+    "mn": ["abbr. 《中部》（Majjhima Nikāya）", "巴利五部尼柯耶之一，與漢譯《中阿含經》相應。"],
+    "dn": ["abbr. 《長部》（Dīgha Nikāya）", "巴利五部尼柯耶之一，與漢譯《長阿含經》相應。"],
+    "an": ["abbr. 《增支部》（Aṅguttara Nikāya）", "巴利五部尼柯耶之一，與漢譯《增壹阿含經》相應。"],
+    "ud": ["abbr. 《自說經》（Udāna）", "巴利《小部》經典之一，收錄佛陀因法喜流露的感興偈頌與因緣。"]
+  },
+  "extraForms": {
+    "kālāmas": "kālāma",
+    "mallas": "malla",
+    "mallian": "malla",
+    "māras": "māra",
+    "vāseṭṭhas": "vāseṭṭha",
+    "sakyans": "sakyan",
+    "kosalans": "kosala",
+    "vajjis": "vajji",
+    "venerables": "venerable",
+    "bondservants": "bondservant",
+    "finger-talliers": "finger-tallier",
+    "stream-enterers": "stream-enterer",
+    "unmeshes": "unmesh",
+    "chowries": "chowry",
+    "phlegmagogues": "phlegmagogue",
+    "abidings": "abiding",
+    "establishings": "establishing",
+    "unyokings": "unyoking",
+    "brahmins": "brahmin"
+  }
+}

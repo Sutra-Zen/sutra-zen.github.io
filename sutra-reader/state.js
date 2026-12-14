@@ -1,7 +1,7 @@
 // Deliberately isolated from game progress and picture-book bookmarks.
 export const STORAGE_KEY = 'sutrazen.reader.v1';
 export const DEFAULT_PREFS = Object.freeze({
-  theme: 'warm', font: 21, showZh: true, showEn: true, ruby: true, showJaEn: false,
+  theme: 'warm', font: 21, showZh: true, showEn: true, ruby: true, showJaEn: false, wordLookup: true,
 });
 let memoryState = null;
 
@@ -10,7 +10,7 @@ function cleanPrefs(value = {}) {
   const prefs = { ...DEFAULT_PREFS };
   if (['white', 'warm', 'night'].includes(value.theme)) prefs.theme = value.theme;
   if ([18, 21, 24, 28].includes(value.font)) prefs.font = value.font;
-  for (const key of ['showZh', 'showEn', 'ruby', 'showJaEn']) if (typeof value[key] === 'boolean') prefs[key] = value[key];
+  for (const key of ['showZh', 'showEn', 'ruby', 'showJaEn', 'wordLookup']) if (typeof value[key] === 'boolean') prefs[key] = value[key];
   if (!prefs.showZh && !prefs.showEn) prefs.showZh = true;
   return prefs;
 }
