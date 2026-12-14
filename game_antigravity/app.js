@@ -1,13 +1,13 @@
 // Main orchestrator for game_antigravity:
 // Warm storybook title screen + optional standalone scripture reader + cutscenes +
 // live 2.5D continuous world + live overlay 78-event mainline story & ending.
-import './webp-accel.js?v=game-four-languages-20261212-1';
+import { prewarmPreparedWebpCache } from './webp-accel.js?v=webgl-fallback-20261214-1';
 import { store } from '../play/collection/store.js?v=joy-walk-game-1';
 import { TRAIN_SCENE_IDS } from '../play/opening/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { exportJourneyBackup, restoreJourneyBackup, resetJourney } from '../play/journey-save.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
-import { createStoryOverlay } from './story-overlay.js?v=north-coast-20261213-1';
+import { createStoryOverlay } from './story-overlay.js?v=webgl-fallback-20261214-1';
 import { createCutsceneController } from './cutscenes.js?v=north-coast-20261213-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
@@ -182,8 +182,8 @@ let loadProgressMessage = { pct: 5, source: '正在準備地圖與小貓……',
 let loadErrorMessage = null;
 
 function updateLoadProgressUI(pct, message, vars = {}) {
-  loadProgressMessage = { pct, source: message || loadProgressMessage.source, vars };
-  const clamped = Math.max(5, Math.min(100, Math.round(pct)));
+  const clamped = Math.max(loadProgressMessage.pct || 5, Math.min(100, Math.round(pct)));
+  loadProgressMessage = { pct: clamped, source: message || loadProgressMessage.source, vars };
   if (loadingFill) loadingFill.style.width = `${clamped}%`;
   if (loadingPct) loadingPct.textContent = `${clamped}%`;
   if (loadingCopy && message) loadingCopy.textContent = t(message, vars);
@@ -196,29 +196,72 @@ function updateLoadProgressUI(pct, message, vars = {}) {
   }
 }
 
+const LOAD_ERROR_HINTS = Object.freeze({
+  'zh-Hant': '若網路暫時中斷或裝置瀏覽器受限，可重新載入、回到標題頁，或先前往純粹讀經。',
+  'zh-Hans': '若网络暂时中断或设备浏览器受限，可重新加载、回到标题页，或先前往纯粹读经。',
+  en: 'If your connection was interrupted or your browser is restricted, you can reload, return to the title screen, or open the Sutra Reader.',
+  ja: '通信が一時的に途切れた場合やブラウザ制限がある場合は、再読み込み・タイトルへ戻る・経典リーダーをご利用いただけます。',
+});
+
 function renderLoadError() {
   if (!loadErrorMessage) return;
+  document.body.dataset.agWorldState = 'error';
+  hudRoot.hidden = true;
   if (preloadLabel) preloadLabel.textContent = t(loadErrorMessage);
   const loadingBox = $('#wisdom-loading');
   if (!loadingBox) return;
   loadingBox.hidden = false;
+  const card = document.createElement('div');
+  card.className = 'ag-loading__card';
   const heading = document.createElement('h2');
   heading.textContent = t(loadErrorMessage);
-  const paragraph = document.createElement('p');
+  const hint = document.createElement('p');
+  hint.className = 'ag-loading__hint';
+  hint.textContent = LOAD_ERROR_HINTS[getLanguage()] || LOAD_ERROR_HINTS['zh-Hant'];
+  const actions = document.createElement('div');
+  actions.className = 'ag-loading__actions';
   const retry = document.createElement('button');
   retry.type = 'button';
   retry.className = 'ag-gold-btn';
   retry.textContent = t('重新載入');
   retry.addEventListener('click', () => location.reload());
-  paragraph.append(retry);
-  loadingBox.replaceChildren(heading, paragraph);
+  const backTitle = document.createElement('button');
+  backTitle.type = 'button';
+  backTitle.className = 'ag-soft-btn';
+  backTitle.textContent = t('回到標題頁');
+  backTitle.addEventListener('click', () => {
+    const url = new URL(location.href);
+    url.searchParams.set('screen', 'title');
+    url.hash = '';
+    history.replaceState(null, '', url.href);
+    showTitleScreen();
+  });
+  const openReader = document.createElement('button');
+  openReader.type = 'button';
+  openReader.className = 'ag-soft-btn';
+  openReader.textContent = readerEntryLabel(getLanguage());
+  openReader.addEventListener('click', () => {
+    showTitleScreen({ playPrologueOnStart: false });
+    openHostedSutraReader();
+  });
+  actions.append(retry, backTitle, openReader);
+  card.append(heading, hint, actions);
+  loadingBox.replaceChildren(card);
 }
 
 function ensureWorld() {
   if (worldPromise) return worldPromise;
   document.body.dataset.agWorldState = 'loading';
   if (preloadPill) preloadPill.hidden = false;
-  worldPromise = import('./world.js?v=north-coast-20261213-1').then(({ createWorldController }) => {
+  // Begin parallel HTTP cache warming immediately so world textures download
+  // concurrently with terrain module initialization instead of waiting afterward.
+  prewarmPreparedWebpCache((loaded, total) => {
+    if (!world && !loadErrorMessage) {
+      const pct = Math.round(6 + (loaded / Math.max(1, total)) * 28);
+      updateLoadProgressUI(pct, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total });
+    }
+  });
+  worldPromise = import('./world.js?v=webgl-fallback-20261214-1').then(({ createWorldController }) => {
     world = createWorldController({
       onLoadProgress: (loaded, total, label, vars = {}) => {
         const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;
@@ -228,6 +271,7 @@ function ensureWorld() {
         titleScreen?.classList.add('is-world-preloaded');
         if (preloadPill) preloadPill.dataset.state = 'ready';
         updateLoadProgressUI(100, '繪本世界已就緒 ✦');
+        window.dispatchEvent(new Event('sutrazen:world-ready'));
         if (inWorld) {
           revealWorldAfterReady();
         }
@@ -262,6 +306,7 @@ const cutscenes = createCutsceneController({
 });
 
 function revealWorldAfterReady() {
+  hudRoot.hidden = false;
   world.refreshProgress();
   const completionId = pendingCompletionId;
   pendingCompletionId = null;
@@ -302,7 +347,6 @@ function enterLiveWorld({ updateHash = true } = {}) {
   }
   titleScreen.hidden = true;
   titleScreen.removeAttribute('data-prologue');
-  hudRoot.hidden = false;
   document.body.dataset.agScreen = 'world';
   try {
     musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t });
@@ -311,6 +355,7 @@ function enterLiveWorld({ updateHash = true } = {}) {
   if (world?.isReady) {
     revealWorldAfterReady();
   } else {
+    hudRoot.hidden = true;
     $('#wisdom-loading').hidden = false;
     void ensureWorld();
   }

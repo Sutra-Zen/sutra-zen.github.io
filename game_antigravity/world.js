@@ -17,11 +17,11 @@ import { getLiveWorldProgress } from '../game25D/world/progression.js?v=title-no
 import { REGIONAL_LANDMARKS } from '../game25D/regions.js?v=title-north-books-1';
 import { CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
-import { createAntigravityTerrain } from './terrain-patch.js?v=harbor-water-continuity-20261213-2';
-import { resolveAcceleratedUrl } from './webp-accel.js?v=game-four-languages-20261212-1';
+import { createAntigravityTerrain } from './terrain-patch.js?v=webgl-fallback-20261214-1';
+import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js?v=webgl-fallback-20261214-1';
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
-import { createStorybookTraveller } from './traveller.js?v=game-four-languages-20261212-1';
+import { createStorybookTraveller } from './traveller.js?v=webgl-fallback-20261214-1';
 import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=title-north-books-1';
 import { createScrollOverview } from './scroll-overview.js?v=north-coast-20261213-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
@@ -2101,35 +2101,65 @@ export function createWorldController({
 
   // Immediately begin preloading the continuous picture-book world in the background!
   async function preloadAndStart() {
-    onLoadProgress?.(8, 100, '正在載入海面與地形資料…');
-    // Watch #wisdom-loading p mutations triggered by mountContinuousArtwork to report smooth progress.
-    const loadingText = $('#wisdom-loading p');
-    let progressObserver = null;
-    let lastArtworkLoaded = 0;
-    if (loadingText) {
-      progressObserver = new MutationObserver(() => {
-        const txt = loadingText.textContent || '';
-        const match = txt.match(/地景準備中\s*(\d+)\s*\/\s*(\d+)/);
-        if (!match) return;
-        const loaded = Number(match[1]);
-        const total = Math.max(1, Number(match[2]));
-        if (loaded <= lastArtworkLoaded) return;
-        lastArtworkLoaded = loaded;
-        const pct = Math.round(12 + (loaded / total) * 68);
-        onLoadProgress?.(pct, 100, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total });
+    let highWaterPct = 8;
+    const reportProgress = (pct, label, vars = {}) => {
+      const nextPct = Math.max(highWaterPct, Math.min(100, Math.round(pct)));
+      highWaterPct = nextPct;
+      onLoadProgress?.(nextPct, 100, label, vars);
+    };
+    reportProgress(8, '正在載入海面與地形資料…');
+
+    // Warm the browser HTTP cache in parallel without duplicating CPU image decoding.
+    prewarmPreparedWebpCache((loaded, total) => {
+      if (disposed || highWaterPct >= 38) return;
+      const pct = Math.round(10 + (loaded / Math.max(1, total)) * 28);
+      reportProgress(pct, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total });
+    });
+
+    // Track real DOM artwork mounting (world + overview copies: pieces + scenery + northern plates)
+    // so progress advances smoothly from 38% -> 90% instead of freezing at 80%.
+    const expectedMountNodes = 112;
+    let mountedNodes = 0;
+    const countMounted = node => {
+      if (!node || node.nodeType !== 1) return 0;
+      let n = 0;
+      if (node.matches?.('.continuous-scenery-plate, .continuous-northern-scenery, .continuous-piece')) n += 1;
+      if (node.children?.length) {
+        n += node.querySelectorAll('.continuous-scenery-plate, .continuous-northern-scenery, .continuous-piece').length;
+      }
+      return n;
+    };
+    const mountObserver = new MutationObserver(records => {
+      if (disposed) return;
+      let added = 0;
+      for (const rec of records) {
+        for (const node of rec.addedNodes) added += countMounted(node);
+      }
+      if (!added) return;
+      mountedNodes += added;
+      const clampedMounted = Math.min(mountedNodes, expectedMountNodes);
+      const pct = Math.round(38 + (clampedMounted / expectedMountNodes) * 52);
+      reportProgress(pct, '正在載入繪本世界地景（{loaded} / {total}）…', {
+        loaded: clampedMounted,
+        total: expectedMountNodes,
       });
-      progressObserver.observe(loadingText, { childList: true, characterData: true, subtree: true });
+    });
+    for (const host of [world, overviewArtHost]) {
+      if (host) mountObserver.observe(host, { childList: true, subtree: true });
     }
 
-    artwork = await mountContinuousArtwork({
-      worldHost: world,
-      overviewHost: overviewArtHost,
-      terrain,
-    });
-    progressObserver?.disconnect();
+    try {
+      artwork = await mountContinuousArtwork({
+        worldHost: world,
+        overviewHost: overviewArtHost,
+        terrain,
+      });
+    } finally {
+      mountObserver.disconnect();
+    }
     if (disposed) return;
     scrollOverview = createScrollOverview({ host: overviewArtHost, loadStyles: false });
-    onLoadProgress?.(86, 100, '正在套用海面色階與手繪地景…');
+    reportProgress(92, '正在套用海面色階與手繪地景…');
 
     // Apply blotch-free uniform cobalt ocean tile to both world & overview copies (cache-busted for PWA)
     const uniformOceanRaw = new URL('./assets/uniform-ocean-tile.png?v=v15-ocean-2', import.meta.url).href;
@@ -2507,24 +2537,39 @@ export function createWorldController({
       if (Number.isFinite(hull.hullYaw)) initialYaw = hull.hullYaw;
     }
 
-    traveller = createStorybookTraveller(
-      THREE,
-      {
-        host: actorScaleWrap || actor,
-        projection,
-        heightAt: (x, z) => terrain.heightAt(x, z) ?? position.y,
-        initialPosition: position,
-        initialYaw,
-        phone: innerWidth < 650,
-        maxPixelRatio: 2,
-      },
-      { terrain, scene: C },
-    );
-
-    traveller.element.addEventListener('webglcontextlost', e => {
-      e.preventDefault();
-      if (!disposed) onError?.('小貓暫時無法顯示，請重新載入。');
+    const travellerOptions = () => ({
+      host: actorScaleWrap || actor,
+      projection,
+      heightAt: (x, z) => terrain.heightAt(x, z) ?? position.y,
+      initialPosition: position,
+      initialYaw,
+      phone: innerWidth < 650,
+      maxPixelRatio: 2,
     });
+
+    traveller = createStorybookTraveller(THREE, travellerOptions(), { terrain, scene: C });
+
+    if (traveller.isWebGL !== false) {
+      traveller.element.addEventListener('webglcontextlost', e => {
+        e.preventDefault();
+        if (disposed) return;
+        try {
+          const prevYaw = traveller.getYaw?.() ?? initialYaw;
+          traveller.dispose?.();
+          traveller = createStorybookTraveller(
+            THREE,
+            { ...travellerOptions(), initialPosition: { ...position }, initialYaw: prevYaw },
+            { terrain, scene: C, force2D: true },
+          );
+          const tsNow = performance.now();
+          traveller.update({ position, distance: 0, moving: false, dt: 0, now: tsNow, displayScale: view.scale, teleport: true, yaw: prevYaw });
+          traveller.render(tsNow);
+        } catch (fallbackErr) {
+          console.error(fallbackErr);
+          onError?.('小貓暫時無法顯示，請重新載入。');
+        }
+      });
+    }
 
     // 1-Tap nearby dock landing pill (prevents accidental disembark when sailing through narrow 淨信峽灣 harbor channel)
     const dockBtn = $('#ag-dock-action');
@@ -2609,6 +2654,7 @@ export function createWorldController({
         transport: terrain.isSailing(position) ? 'boat' : terrain.isChariot?.(position) ? 'chariot' : 'walk',
         speed: movementSpeed(),
         modelStyle: traveller?.getModelStyle?.() || 'storybook',
+        renderer: traveller?.inspect?.()?.renderer || (traveller?.isWebGL === false ? 'canvas2d' : 'webgl'),
         joystickVisible: !stickWrap?.hidden,
         overviewOpen: Boolean(overview?.open),
         oceanContexts: oceanContexts?.inspect?.() || null,
