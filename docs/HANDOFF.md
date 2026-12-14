@@ -1,6 +1,6 @@
-# 2026-12-13｜純粹讀經站內全螢幕承載、首頁風書架書封重設計與離線佛經詞庫（待審 PR）
+# 2026-12-13｜純粹讀經站內全螢幕承載、首頁風書架書封重設計與離線佛經詞庫
 
-接續已合併上線之 `main`（`609810c`，PR #205），於新分支 `feat/sutra-reader-glossary-and-embedded` 完成「純粹讀經」（`/sutra-reader/`）四項體驗升級，**尚未合併至 `main`，待作者審閱並授權後再合併上線**：
+接續 `main`（`609810c`，PR #205），依作者確認與授權，於分支 `feat/sutra-reader-glossary-and-embedded`（PR #206）完成「純粹讀經」（`/sutra-reader/`）四項體驗升級並合併發布至 `main`：
 
 - **A. 遊戲 PWA 內沉浸式全螢幕開啟（不跳出 PWA Scope）**：
   - `game_antigravity/reader-host.js` 新增 `kind: 'sutra-reader'` 承載支援，以全螢幕 `iframe#ag-hosted-view` 開啟 `/sutra-reader/?lang=...&return=ag&embedded=1`，並將父頁 URL 固定維持在 `/game_antigravity/?screen=sutra-reader`，避免 iOS/iPadOS/Android PWA 因離開 `/game_antigravity/` scope 而彈出 Safari 網址／分享列；內嵌關閉時發送 `sutra-reader:close` `postMessage` 回到遊戲封面且不誤啟動世界或序章。
