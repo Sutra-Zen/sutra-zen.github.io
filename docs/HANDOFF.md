@@ -1,6 +1,32 @@
+# 2026-12-13｜純粹讀經站內全螢幕承載、首頁風書架書封重設計與離線佛經詞庫（待審 PR）
+
+接續已合併上線之 `main`（`609810c`，PR #205），於新分支 `feat/sutra-reader-glossary-and-embedded` 完成「純粹讀經」（`/sutra-reader/`）四項體驗升級，**尚未合併至 `main`，待作者審閱並授權後再合併上線**：
+
+- **A. 遊戲 PWA 內沉浸式全螢幕開啟（不跳出 PWA Scope）**：
+  - `game_antigravity/reader-host.js` 新增 `kind: 'sutra-reader'` 承載支援，以全螢幕 `iframe#ag-hosted-view` 開啟 `/sutra-reader/?lang=...&return=ag&embedded=1`，並將父頁 URL 固定維持在 `/game_antigravity/?screen=sutra-reader`，避免 iOS/iPadOS/Android PWA 因離開 `/game_antigravity/` scope 而彈出 Safari 網址／分享列；內嵌關閉時發送 `sutra-reader:close` `postMessage` 回到遊戲封面且不誤啟動世界或序章。
+  - `game_antigravity/app.js` 於 `window.load` 預先註冊獨立 scope `/sutra-reader/` 的 `sutra-reader/sw.js`，下載／開啟遊戲 PWA 時即主動預快取閱讀器外殼與詞庫；`sutra-reader/index.html` 補齊 iOS/Android standalone PWA meta 與 `apple-touch-icon`，保留獨立網址與獨立 PWA 安裝能力。
+  - 殼快取與模組版本統一升級至 `sutra-reader-20261213-2`（涵蓋 `sutra-reader/` 與 `game_antigravity/{index,city,shelf,reader}.{html,js}`、`reader-host.js`）。
+- **B. 首頁風森林綠木層板書架與輕量無字書封**：
+  - 依作者附圖與首頁 `shelf.css` 風格重設 `sutra-reader/reader.css`、`reader.js`：森林綠書櫃、木紋層板（`.sutra-book::after`）、`.74` 精裝直式書封（書脊折痕、燙金內框、暗角漸層、`01 / 14` 編號、響應式 7/5/3/2 欄）與主題頁精裝書封橫幅（`.topic-hero`），暖紙／白底／夜間三主題皆已調校。
+  - 新增決定性建置腳本 `scripts/build-sutra-covers.py`，由既有 14 本無字高清寬圖裁切為 14 張 `320×432` `.webp` 書封（`sutra-reader/covers/*.webp`，共 `510.4 KB`，較原 25.8 MB 寬圖縮減約 98%，並對多格漫畫頁單格精準去白框裁切），由 `sutra-reader/sw.js` `MEDIA_CACHE` 快取供離線瞬開；原 `sutra-reader/data/index.json` 與既有圖片檔均未更動。
+- **C. 預快取佛經英漢＋巴利專詞詞庫（`sutra-reader/data/glossary.json`）**：
+  - 新增 `sutra-reader/glossary/curated.json` 與決定性建置／驗證腳本 `scripts/build-sutra-glossary.py`（結合 MIT 授權 ECDICT 轉繁簡台灣用語＋精選佛法脈絡釋義＋四語巴利專詞）。
+  - 產出 `sutra-reader/data/glossary.json`（版本 `glossary-20261213-1`，`3,171` 詞條、`137` 不規則詞形、`98` 日文片假名巴利專詞對映、`95` 巴利標記詞條、`260` 筆含「佛法脈絡」釋義；gzip 後約 `150 KB`），涵蓋全 69 篇中英白話共 `79,364` 個英文詞符（`missingTokens: 0`，100.00% 覆蓋），已納入 `sutra-reader/sw.js` `SHELL` 隨 App 預先快取（非懶載入）。
+- **D. 點字彈卡互動、英日巴利底線提示與閱讀設定開關**：
+  - 新增 `sutra-reader/glossary.js`：繁簡中文中英白話 `.text-en` 採**免切 DOM** 設計（`0` 個額外 `<span>`，以 `caretPositionFromPoint`／`caretRangeFromPoint` 即時取詞並配合 `CSS.highlights` 標亮）；英文／日文介面僅對精選巴利專詞加上細緻虛線底線（`.pali-term`）與頁首輕量提示，且完全保留日文 `<ruby>`／`<rt>` 結構。
+  - 詞卡顯示「一般釋義＋佛法脈絡」，依作者意見**不加發音鍵**；點英文詞／巴利詞彈卡時不收合工具列亦不翻頁，詞卡開啟時點中文段／空白處／卡外僅先關閉詞卡，再點一次才恢復原本收合工具列或翻頁行為。
+  - `sutra-reader/state.js`、`i18n.js`、`reader.js` 於 `Aa` 閱讀設定新增四語「點選英文查單字」（`wordLookup`）開關，**預設開啟**。
+
+### 驗證紀錄與限制
+- **靜態與資料稽核全數通過**：所有異動 JS `node --check` 通過；`scripts/build-sutra-glossary.py --check`（79,364 詞符 0 漏詞、3,171 詞條、153,534 bytes gzip）、`scripts/build-sutra-covers.py --check`（14 檔 320×432、510.4 KB）、`scripts/build-sutra-reader.py --check`、`scripts/check-sutra-reader-corpus.py`、`scripts/build-seo.py --check` 全數通過；`googlee0c995331ec518ae.html` SHA-256 保持不變；既有圖片路徑相對 `origin/main` 的 `M`/`D` 數為 `0`。
+- **瀏覽器實測與逐張目視檢查（Chromium headless）**：已於本地靜態伺服器實測並目視檢驗所有畫面——`/game_antigravity/?screen=title` 預註冊 `/sutra-reader/sw.js` 並預快取 `glossary.json`、站內全螢幕開啟與返回封面（不啟動世界）、桌機 `1280×820` 與手機 `390×844` 暖紙／夜間書架 14 書封完整解碼、主題頁書封橫幅、繁中暖紙與簡中夜間免切 DOM 點字彈卡（`0` 個 `.text-en span`、不透明實底卡片、無發音鍵）、先關詞卡再切工具列手勢、`Aa` 開關關閉與重開、以及英／日文巴利虛線底線與彈卡（`paliInsideRuby: 0`），全程 `0` console／page error。
+- **未驗證項目**：本次為 Linux 環境 Chromium headless 驗證，**尚未於實體 iPhone / iPad Safari、已安裝之系統主畫面 PWA 進行真機全螢幕無網址列、觸控取詞與原生雙指縮放實測**。
+
+---
+
 # 2026-12-13｜北海海岸與海面色差／航道、心靈城池／介面細節、讀經電子書全文收錄與重點底線
 
-接續 `origin/main`（`738f7a9`），依作者逐項回報與授權，於分支 `fix/northsea-coasts-and-seams` 一次完成四批共 12 項修正並準備開 PR 合併發布：
+接續 `origin/main`（`738f7a9`），依作者逐項回報與授權，於分支 `fix/northsea-coasts-and-seams` 一次完成四批共 12 項修正並已透過 PR #205（merge `609810c`）合併上線：
 
 - **A. 遊戲介面、命名與城池修正**：
   - 全面將「六門城池」更名為「心靈城池」（四語：`zh-Hant` 心靈城池、`zh-Hans` 心灵城池、`en` City of the Mind、`ja` 心の城），同步涵蓋大小地圖、HUD、總覽按鈕、城池頁面、書架與 `play/`，保留 SN 35.245「六門城喻」原典解說。

@@ -98,6 +98,16 @@ const rows = {
   catalogError: ['目錄暫時無法載入，請重試。', '目录暂时无法载入，请重试。', 'The contents could not be loaded. Please try again.', '目次を読み込めませんでした。再試行してください。'],
   excerptLegendMark: ['底線段落', '底线段落', 'Underlined passages', '下線部'],
   excerptLegendTail: ['為本主題繪本與遊戲所引用之經文節錄。', '为本主题绘本与游戏所引用之经文节录。', ' mark the scripture excerpts featured in this topic’s picture book and game.', 'は本テーマの絵本・ゲームで引用されている箇所です。'],
+  wordLookup: ['點選英文查單字', '点选英文查单词', 'Tap Pāli terms for glossary', 'パーリ語用語のタップ解説'],
+  glossaryTitle: ['詞彙釋義', '词汇释义', 'Glossary', '用語解説'],
+  glossaryGeneral: ['一般釋義', '一般释义', 'Meaning', '意味'],
+  glossaryDhamma: ['佛法脈絡', '佛法脉络', 'Buddhist context', '仏教・経典の文脈'],
+  lookupLegendZh: ['輕點英文單字可查一般釋義與佛法脈絡。', '轻点英文单词可查一般释义与佛法脉络。', 'Tap English words for definitions.', '英単語をタップすると解説を表示します。'],
+  lookupLegendPaliMark: ['虛線巴利專詞', '虚线巴利专词', 'Dotted Pāli terms', '点線のあるパーリ語'],
+  lookupLegendPaliTail: ['可輕點查看佛法脈絡釋義。', '可轻点查看佛法脉络释义。', ' can be tapped for Pāli & Buddhist notes.', 'をタップすると解説を表示します。'],
+  shelfKicker: ['SUTRAZEN · 經藏書架', 'SUTRAZEN · 经藏书架', 'SUTRAZEN · SUTRA SHELF', 'SUTRAZEN · 経典書架'],
+  shelfLead: ['挑選一冊主題，安靜對讀阿含與尼柯耶原典。', '挑选一册主题，安静对读阿含与尼柯耶原典。', 'Pick a volume from the shelf to read the early discourses.', '書架から一冊を選び、初期経典を静かに読む。'],
+  openVolume: ['進入選經 →', '进入选经 →', 'Open volume →', '経典を開く →'],
 };
 
 export const TRANSLATIONS = Object.freeze(Object.fromEntries(Object.entries(rows).map(([key, values]) => [key, Object.freeze(Object.fromEntries(SUPPORTED_LANGS.map((lang, i) => [lang, values[i]])))])));

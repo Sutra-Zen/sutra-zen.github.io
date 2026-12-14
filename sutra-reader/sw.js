@@ -1,11 +1,12 @@
 /* Offline support is deliberately limited to /sutra-reader/ clients. */
-const RELEASE = 'sutra-reader-20261213-1';
+const RELEASE = 'sutra-reader-20261213-2';
 const ROOT = new URL('./', self.location.href);
 const SHELL_CACHE = `sutrazen-reader-shell-${RELEASE}`;
 const DATA_CACHE = 'sutrazen-reader-verified-texts-v1';
 const MEDIA_CACHE = 'sutrazen-reader-covers-v1';
 const INDEX = new URL('data/index.json', ROOT).href;
 const SHELL = ['index.html', `reader.css?v=${RELEASE}`, `reader.js?v=${RELEASE}`,
+  `glossary.js?v=${RELEASE}`, `data/glossary.json?v=${RELEASE}`,
   `i18n.js?v=${RELEASE}`, `state.js?v=${RELEASE}`, `offline.js?v=${RELEASE}`,
   'manifest.webmanifest', 'manifest.zh-Hans.webmanifest', 'manifest.en.webmanifest', 'manifest.ja.webmanifest'];
 const shellUrls = new Set(SHELL.map(path => new URL(path, ROOT).href));
@@ -82,6 +83,12 @@ async function navigationResponse(request) {
 async function coverResponse(request) {
   const cached = await caches.match(request); if (cached) return cached;
   const response = await fetch(request); if (!response.ok) return response;
+  const reqUrl = new URL(request.url);
+  const isLocalCover = reqUrl.origin === ROOT.origin && reqUrl.pathname.startsWith(new URL('covers/', ROOT).pathname);
+  if (isLocalCover) {
+    try { await (await caches.open(MEDIA_CACHE)).put(request, response.clone()); } catch {}
+    return response;
+  }
   const index = await caches.match(INDEX);
   const images = index ? (await index.json()).topics.map(topic => new URL(topic.image, INDEX).href) : [];
   if (images.includes(request.url)) { try { await (await caches.open(MEDIA_CACHE)).put(request, response.clone()); } catch {} }

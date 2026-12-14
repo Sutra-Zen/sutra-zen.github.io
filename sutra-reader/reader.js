@@ -1,13 +1,51 @@
-import { getLanguage, setLanguage, onLanguageChange, localized, t } from './i18n.js?v=sutra-reader-20261213-1';
-import { getState, setPrefs, getPosition, getResume, savePosition } from './state.js?v=sutra-reader-20261213-1';
+import { getLanguage, setLanguage, onLanguageChange, localized, t } from './i18n.js?v=sutra-reader-20261213-2';
+import { getState, setPrefs, getPosition, getResume, savePosition } from './state.js?v=sutra-reader-20261213-2';
+import { preloadGlossary, lookupWord, extractWordAtPoint, decoratePaliTerms, createGlossaryPopover } from './glossary.js?v=sutra-reader-20261213-2';
 
+const RELEASE = 'sutra-reader-20261213-2';
+const SHELF_TONES = ['sz-gold', 'sz-blue', 'sz-blue', 'sz-ochre', 'sz-blue', 'sz-plum', 'sz-rust', 'sz-ochre', 'sz-rust', 'sz-blue', 'sz-plum', 'sz-sage', 'sz-blue', 'sz-rust'];
+function topicCoverUrl(topic) {
+  return new URL(`./covers/${topic.id}.webp?v=${RELEASE}`, location.href).href;
+}
+function attachTopicCoverImg(parent, topic) {
+  const image = el('img');
+  image.src = topicCoverUrl(topic);
+  image.width = 320;
+  image.height = 432;
+  image.alt = '';
+  image.decoding = 'async';
+  if (topic.image) {
+    image.addEventListener('error', () => {
+      if (image.dataset.fallback) return;
+      image.dataset.fallback = '1';
+      image.src = new URL(topic.image, new URL('./data/index.json', location.href)).href;
+    }, { once: true });
+  }
+  parent.append(image);
+}
 const $ = id => document.getElementById(id);
 const app = $('reader-app'), scroll = $('reading-scroll'), content = $('content');
 const appearanceDialog = $('appearance-dialog'), tocDialog = $('toc-dialog');
+const popover = createGlossaryPopover({ root: app, scrollHost: scroll, getLang: () => readingLanguage(), translate: t });
 let catalog = null, current = null, prefs = getState().prefs, renderToken = 0;
 let lastAnchor = null, scrollTimer = 0, restoring = false, openingControl = null;
 const textCache = new Map();
 const routeParams = ['topic', 'entry', 'text', 'body'];
+const isEmbedded = () => window.parent !== window && new URLSearchParams(location.search).get('embedded') === '1';
+function syncEmbeddedInsets() {
+  if (!isEmbedded()) return;
+  try {
+    if (window.parent.location.origin !== location.origin) return;
+    const parentStyle = window.parent.getComputedStyle(window.parent.document.documentElement);
+    for (const edge of ['top', 'right', 'bottom', 'left']) {
+      const val = parseFloat(parentStyle.getPropertyValue('--ag-host-env-' + edge)) || 0;
+      document.documentElement.style.setProperty('--ag-parent-safe-' + edge, val + 'px');
+    }
+  } catch {}
+}
+syncEmbeddedInsets();
+window.addEventListener('resize', syncEmbeddedInsets);
+window.visualViewport?.addEventListener('resize', syncEmbeddedInsets);
 const icon = name => {
   const paths = { arrow: 'm9 5 7 7-7 7', book: 'M12 6c-3-3-7-3-10-2v15c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2Zm0 0v15', back: 'm14 5-7 7 7 7', external: 'M14 3h7v7M10 14 21 3M21 14v7H3V3h7' };
   const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
@@ -63,6 +101,7 @@ function applyPrefs() {
   document.querySelector('meta[name="theme-color"]').content = { white: '#ffffff', warm: '#f6f1e7', night: '#232622' }[prefs.theme];
   app.classList.toggle('font-xl', prefs.font === 28);
   app.classList.toggle('ruby-hidden', !prefs.ruby);
+  app.classList.toggle('lookup-disabled', !prefs.wordLookup);
 }
 function applyLabels() {
   const language = getLanguage(); document.documentElement.lang = language;
@@ -73,14 +112,15 @@ function applyLabels() {
   $('previous-label').textContent = t('previous'); $('next-label').textContent = t('next');
 }
 function resetView(reading = false) {
-  current = null; lastAnchor = null; content.replaceChildren(); app.classList.remove('chrome-hidden', 'ja-paired');
+  popover.close();
+  current = null; lastAnchor = null; content.replaceChildren(); app.classList.remove('chrome-hidden', 'ja-paired', 'is-library');
   $('topbar').inert = false; $('bottombar').inert = false;
   app.classList.toggle('is-reading', reading); $('bottombar').hidden = !reading; $('toc-button').hidden = false;
   $('bar-title').textContent = t('reader'); scroll.scrollTop = 0; applyLabels();
 }
 function returnCover() {
-  persistPosition();
-  if (window.parent !== window && new URLSearchParams(location.search).get('embedded') === '1') {
+  persistPosition(); popover.close();
+  if (isEmbedded()) {
     window.parent.postMessage({ type: 'sutra-reader:close' }, location.origin); return;
   }
   const requested = new URLSearchParams(location.search).get('return');
@@ -99,7 +139,13 @@ function libraryTools(parent) {
 }
 function renderLibrary(message) {
   resetView();
-  const heading = el('section', 'library-heading'); heading.append(el('p', 'eyebrow', 'SUTRAZEN / READER'), el('h1', '', t('reader')), el('p', '', t('subtitle'))); libraryTools(heading); content.append(heading);
+  app.classList.add('is-library');
+  const heading = el('section', 'library-heading library-heading--shelf');
+  const headingCopy = el('div', 'library-heading-copy');
+  headingCopy.append(el('h1', '', t('reader')), el('p', '', t('subtitle')));
+  heading.append(headingCopy);
+  libraryTools(heading);
+  content.append(heading);
   if (message) content.append(el('p', 'setting-note', message));
   const resume = getResume();
   if (resume) {
@@ -110,20 +156,46 @@ function renderLibrary(message) {
       card.append(icon('book'), copy, icon('arrow')); content.append(card);
     }
   }
-  content.append(el('h2', 'section-heading', t('topics')));
-  const list = el('ol', 'topic-grid');
+  const shelf = el('section', 'sutra-shelf');
+  const shelfHead = el('div', 'sutra-shelf-head');
+  shelfHead.append(el('p', 'sutra-shelf-kicker', t('shelfKicker')), el('h2', '', t('topics')), el('p', 'sutra-shelf-lead', t('shelfLead')));
+  shelf.append(shelfHead);
+  const list = el('ol', 'sutra-books');
   catalog.topics.forEach((topic, i) => {
-    const item = el('li'); const card = button('', 'topic-card', () => navigate({ topic: topic.id }));
-    if (topic.image) { const image = el('img', 'topic-image'); image.src = new URL(topic.image, new URL('./data/index.json', location.href)).href; image.alt = ''; image.loading = 'lazy'; card.append(image); }
-    else card.append(el('span', 'topic-art', String(i + 1).padStart(2, '0')));
-    const copy = el('span', 'topic-meta'); copy.append(el('span', 'topic-number', `${String(i + 1).padStart(2, '0')} / 14`), el('span', 'topic-name', textTitle(topic.title)), el('span', 'topic-count', t('entries', { count: topic.entries.filter(entry => !entry.extension).length })));
-    card.append(copy, icon('arrow')); item.append(card); list.append(item);
-  }); content.append(list);
+    const item = el('li');
+    const tone = SHELF_TONES[i % SHELF_TONES.length];
+    const book = button('', `sutra-book ${tone}`, () => navigate({ topic: topic.id }));
+    const cover = el('span', 'sutra-cover');
+    attachTopicCoverImg(cover, topic);
+    const num = el('span', 'sutra-book-number');
+    num.setAttribute('aria-hidden', 'true');
+    num.append(document.createTextNode(String(i + 1).padStart(2, '0') + ' '), el('span', '', '/'), document.createTextNode(' ' + String(catalog.topics.length).padStart(2, '0')));
+    cover.append(num, el('span', 'sutra-book-title', textTitle(topic.title)));
+    const count = topic.entries.filter(entry => !entry.extension).length;
+    const meta = el('span', 'sutra-book-meta', `${t('entries', { count })} →`);
+    book.append(cover, meta);
+    item.append(book);
+    list.append(item);
+  });
+  shelf.append(list);
+  content.append(shelf);
 }
 function renderTopic(topic) {
   resetView(); current = { topic }; $('bar-title').textContent = textTitle(topic.title);
-  const heading = el('section', 'library-heading'); heading.append(el('p', 'eyebrow', t('chooseText')), el('h1', '', textTitle(topic.title)));
-  if (topic.guideUrl) { const link = sourceLink({ label: t('topicGuide'), url: topic.guideUrl }); link.className = 'text-link'; heading.append(link); }
+  const topicIndex = catalog.topics.findIndex(item => item.id === topic.id);
+  const tone = SHELF_TONES[(topicIndex >= 0 ? topicIndex : 0) % SHELF_TONES.length];
+  const heading = el('section', 'library-heading topic-hero');
+  const coverWrap = el('div', `topic-hero-cover ${tone}`);
+  attachTopicCoverImg(coverWrap, topic);
+  const num = el('span', 'sutra-book-number');
+  num.setAttribute('aria-hidden', 'true');
+  num.textContent = `${String(Math.max(1, topicIndex + 1)).padStart(2, '0')} / ${String(catalog.topics.length).padStart(2, '0')}`;
+  coverWrap.append(num);
+  heading.append(coverWrap);
+  const headingCopy = el('div', 'topic-hero-copy');
+  headingCopy.append(el('p', 'eyebrow', t('chooseText')), el('h1', '', textTitle(topic.title)));
+  if (topic.guideUrl) { const link = sourceLink({ label: t('topicGuide'), url: topic.guideUrl }); link.className = 'text-link'; headingCopy.append(link); }
+  heading.append(headingCopy);
   content.append(heading);
   for (const extension of [false, true]) {
     const entries = topic.entries.filter(entry => !!entry.extension === extension); if (!entries.length) continue;
@@ -307,6 +379,8 @@ function renderParagraphs(parent) {
   const zhField = language === 'zh-Hans' ? 'zhHans' : 'zhHant';
   const spansFor = activeExcerptSpans(text, topic?.id, zhField);
   let previousGroup = null;
+  let paliCount = 0;
+  let hasEnLines = false;
   const separatedExcerpts = text.availability === 'excerpt' && new Set(text.paragraphs.map(item => item.excerptGroup).filter(Boolean)).size > 1;
   text.paragraphs.forEach(paragraph => {
     if (!paragraphLanguage(paragraph, route, variant)) return;
@@ -318,10 +392,21 @@ function renderParagraphs(parent) {
     }
     const provenance = paragraph.sourceLabel || paragraph.supplementLabel || (paragraph.enSourceUid && paragraph.enSourceUid !== text.uid ? `${t('supplements')} · ${paragraph.enSourceUid.toUpperCase().replace(/^(DN|MN|SN|AN)(?=\d)/, '$1 ')}` : paragraph.sourceNote);
     if (provenance) unit.append(el('span', 'unit-provenance', textTitle(provenance)));
-    if (language === 'en') { if (paragraph.en?.trim()) unit.append(el('p', 'text-en', paragraph.en)); }
-    else if (language === 'ja') {
-      const ja = el('p', 'text-ja'); ja.lang = 'ja'; addRuby(ja, paragraph); unit.append(ja);
-      if (jaPaired && paragraph.en?.trim() && paragraph.englishAligned !== false) { const en = el('p', 'text-en', paragraph.en); en.lang = 'en'; unit.append(en); unit.classList.add('is-ja-paired'); }
+    if (language === 'en') {
+      if (paragraph.en?.trim()) {
+        const p = el('p', 'text-en', paragraph.en); p.lang = 'en';
+        paliCount += decoratePaliTerms(p, 'en');
+        unit.append(p);
+      }
+    } else if (language === 'ja') {
+      const ja = el('p', 'text-ja'); ja.lang = 'ja'; addRuby(ja, paragraph);
+      paliCount += decoratePaliTerms(ja, 'ja');
+      unit.append(ja);
+      if (jaPaired && paragraph.en?.trim() && paragraph.englishAligned !== false) {
+        const en = el('p', 'text-en', paragraph.en); en.lang = 'en';
+        paliCount += decoratePaliTerms(en, 'en');
+        unit.append(en); unit.classList.add('is-ja-paired');
+      }
     } else {
       const zh = language === 'zh-Hans' ? paragraph.zhHans || paragraph.zhHant : paragraph.zhHant || paragraph.zhHans;
       if (zh?.trim() && (variant.kind === 'agama' || prefs.showZh)) {
@@ -330,15 +415,21 @@ function renderParagraphs(parent) {
         appendHighlightedText(p, zh, fieldMatchesText ? spansFor(paragraph) : []);
         unit.append(p);
       }
-      if (variant.kind !== 'agama' && prefs.showEn && paragraph.en?.trim()) { const p = el('p', 'text-en', paragraph.en); p.lang = 'en'; unit.append(p); }
+      if (variant.kind !== 'agama' && prefs.showEn && paragraph.en?.trim()) {
+        const p = el('p', 'text-en', paragraph.en); p.lang = 'en';
+        hasEnLines = true;
+        unit.append(p);
+      }
     }
     // Single-sided source omissions retain the stable paragraph even when that side is hidden.
     if (!unit.querySelector('p')) { unit.classList.add('omitted-unit'); unit.hidden = true; }
     parent.append(unit);
   });
+  return { paliCount, hasEnLines };
 }
 function isJaAligned(text) { return (text.japanese?.alignedEnglish === true || text.alignedEnglish === true || text.englishAligned === true) && text.paragraphs.some(paragraph => paragraph.ja?.trim() && paragraph.en?.trim()); }
 function renderArticle() {
+  popover.close();
   content.replaceChildren(); app.classList.add('is-reading'); $('bottombar').hidden = false;
   const { topic, entry, variant, text, route } = current;
   const heading = el('header', 'article-heading');
@@ -366,8 +457,19 @@ function renderArticle() {
     }
   }
   if (getLanguage() === 'ja' && variant.kind === 'japanese' && entry.originalJapanesePending?.length) heading.append(el('p', 'article-deck', t('originalJapanesePending')));
+  const scripture = el('article', 'scripture'); scripture.setAttribute('aria-label', currentTitle());
+  const { paliCount, hasEnLines } = renderParagraphs(scripture);
+  if (prefs.wordLookup) {
+    if ((language === 'zh-Hant' || language === 'zh-Hans') && hasEnLines) {
+      heading.append(el('p', 'article-legend article-legend--lookup', t('lookupLegendZh')));
+    } else if ((language === 'en' || language === 'ja') && paliCount > 0) {
+      const lookupLegend = el('p', 'article-legend article-legend--lookup');
+      lookupLegend.append(el('span', 'pali-term-sample', t('lookupLegendPaliMark')), document.createTextNode(t('lookupLegendPaliTail')));
+      heading.append(lookupLegend);
+    }
+  }
   addSources(heading, text, entry); content.append(heading);
-  const scripture = el('article', 'scripture'); scripture.setAttribute('aria-label', currentTitle()); renderParagraphs(scripture); content.append(scripture, el('p', 'article-end', t('end')));
+  content.append(scripture, el('p', 'article-end', t('end')));
   const endLinks = el('div', 'library-tools'); endLinks.append(button(t('toc'), 'text-link', openToc), button(t('cover'), 'text-link', returnCover)); content.append(endLinks);
   $('bar-title').textContent = currentTitle(); applyLabels(); updateProgress();
 }
@@ -428,6 +530,7 @@ function updateProgress() {
 }
 function page(direction) {
   if (!current?.text || appearanceDialog.open || tocDialog.open) return;
+  popover.close();
   const line = prefs.font * (getLanguage() === 'ja' ? 2.15 : 1.95);
   const top = $('topbar').getBoundingClientRect().height, bottom = $('bottombar').getBoundingClientRect().height;
   const distance = Math.max(line, scroll.clientHeight - top - bottom - line);
@@ -439,12 +542,12 @@ function showChrome(show) {
   for (const bar of [$('topbar'), $('bottombar')]) bar.inert = !show;
   $('announcement').textContent = t(show ? 'showControls' : 'hideControls');
 }
-function closePanels() { if (appearanceDialog.open) appearanceDialog.close(); if (tocDialog.open) tocDialog.close(); }
+function closePanels() { popover.close(); if (appearanceDialog.open) appearanceDialog.close(); if (tocDialog.open) tocDialog.close(); }
 function dialogHeader(dialog, title, id) {
   dialog.replaceChildren(); const header = el('header', 'dialog-header'); const h = el('h2', '', title); h.id = id;
   const close = button('×', 'icon-button', () => dialog.close()); close.setAttribute('aria-label', t('close')); header.append(h, close); dialog.append(header);
 }
-function openDialog(dialog, control) { showChrome(true); openingControl = control || document.activeElement; dialog.showModal(); }
+function openDialog(dialog, control) { popover.close(); showChrome(true); openingControl = control || document.activeElement; dialog.showModal(); }
 function settingGroup(dialog, label, options, currentValue, action, className = '') {
   const group = el('fieldset', 'setting-group'); group.append(el('legend', '', label)); const choices = el('div', `setting-options ${className}`);
   options.forEach(([value, label]) => { const choice = button(label, 'setting-option' + (className === 'theme-options' ? ' theme-option' : ''), () => action(value)); choice.setAttribute('aria-pressed', String(value === currentValue)); choice.dataset.value = value; if (className === 'theme-options') choice.dataset.theme = value; choices.append(choice); }); group.append(choices); dialog.append(group);
@@ -463,6 +566,7 @@ function renderAppearance() {
   const switches = [];
   if (current?.text && current.variant.kind === 'bilingual' && language.startsWith('zh')) switches.push(['showZh', t('showZh')], ['showEn', t('showEn')]);
   if (current?.text && language === 'ja') { switches.push(['ruby', t('ruby')]); if (isJaAligned(current.text)) switches.push(['showJaEn', t('showJaEn')]); }
+  switches.push(['wordLookup', t('wordLookup')]);
   if (switches.length) {
     const group = el('fieldset', 'setting-group'); group.append(el('legend', '', t('textVersions')));
     switches.forEach(([key, label]) => {
@@ -499,6 +603,26 @@ function openToc() {
   }
   tocDialog.append(button(t('allTopics'), 'secondary-button', () => navigate({})), button(t('cover'), 'secondary-button', returnCover)); openDialog(tocDialog, $('toc-button'));
 }
+function tryLookupTap(event) {
+  if (!prefs.wordLookup || !current?.text) return false;
+  const language = readingLanguage();
+  // 1. Curated Pāli terms in English / Japanese modes
+  if (language === 'en' || language === 'ja') {
+    const paliEl = event.target.closest?.('.pali-term');
+    if (!paliEl) return false;
+    const hit = lookupWord(paliEl.textContent, paliEl.dataset.term);
+    if (!hit) return false;
+    return popover.show({ ...hit, rect: paliEl.getBoundingClientRect(), spanEl: paliEl });
+  }
+  // 2. Any English word in Chinese bilingual mode (.text-en) via zero-DOM caret extraction
+  const enPara = event.target.closest?.('.text-en');
+  if (!enPara) return false;
+  const extracted = extractWordAtPoint(event.clientX, event.clientY, enPara);
+  if (!extracted) return false;
+  const hit = lookupWord(extracted.word);
+  if (!hit) return false;
+  return popover.show({ ...hit, rect: extracted.rect, range: extracted.range });
+}
 $('back-button').addEventListener('click', () => { const route = readRoute(); if (route.entry) navigate({ topic: route.topic }); else if (route.topic) navigate({}); else returnCover(); });
 $('appearance-button').addEventListener('click', openAppearance); $('toc-button').addEventListener('click', openToc);
 $('previous-button').addEventListener('click', () => page(-1)); $('next-button').addEventListener('click', () => page(1));
@@ -509,23 +633,35 @@ for (const dialog of [appearanceDialog, tocDialog]) {
 scroll.addEventListener('scroll', () => { updateProgress(); if (!restoring) { lastAnchor = captureAnchor(); clearTimeout(scrollTimer); scrollTimer = setTimeout(persistPosition, 180); } }, { passive: true });
 let pointer = null;
 scroll.addEventListener('pointerdown', event => {
-  if (event.button !== 0 || !event.isPrimary || event.target.closest('button,a,input,select,textarea,summary,details,[contenteditable]')) { pointer = null; return; }
-  pointer = { x: event.clientX, y: event.clientY, time: performance.now(), scroll: scroll.scrollTop, moved: false, selected: !window.getSelection()?.isCollapsed };
+  if (event.button !== 0 || !event.isPrimary || event.target.closest('button,a,input,select,textarea,summary,details,[contenteditable],#glossary-popover')) { pointer = null; return; }
+  pointer = { x: event.clientX, y: event.clientY, time: performance.now(), scroll: scroll.scrollTop, moved: false, selected: !window.getSelection()?.isCollapsed, popoverWasOpen: popover.isOpen() };
 }, { passive: true });
 scroll.addEventListener('pointermove', event => { if (pointer && Math.hypot(event.clientX - pointer.x, event.clientY - pointer.y) > 9) pointer.moved = true; }, { passive: true });
 scroll.addEventListener('pointercancel', () => { pointer = null; }, { passive: true });
 scroll.addEventListener('pointerup', event => {
   const start = pointer; pointer = null;
   if (!start || !current?.text || start.selected || start.moved || performance.now() - start.time > 380 || Math.abs(scroll.scrollTop - start.scroll) > 3 || appearanceDialog.open || tocDialog.open || !window.getSelection()?.isCollapsed) return;
-  if (event.target.closest('button,a,input,select,textarea,summary,details,[contenteditable]')) return;
+  if (event.target.closest('button,a,input,select,textarea,summary,details,[contenteditable],#glossary-popover')) return;
   const focused = document.activeElement; if (focused?.matches('input,textarea,select,[contenteditable]')) return;
+  if (tryLookupTap(event)) return;
+  if (start.popoverWasOpen || popover.isOpen()) { popover.close(); return; }
   const rect = scroll.getBoundingClientRect(); const x = (event.clientX - rect.left) / rect.width;
   if (x < .18) page(-1); else if (x > .82) page(1); else showChrome(app.classList.contains('chrome-hidden'));
 }, { passive: true });
 document.addEventListener('keydown', event => {
   if (appearanceDialog.open || tocDialog.open || event.target.matches('input,select,textarea,[contenteditable]')) return;
   if (!current?.text) return;
-  if (event.key === 'Escape') showChrome(true);
+  if (event.key === 'Escape') {
+    if (popover.isOpen()) { popover.close(); return; }
+    showChrome(true); return;
+  }
+  if ((event.key === 'Enter' || event.key === ' ') && prefs.wordLookup && event.target.classList?.contains('pali-term')) {
+    event.preventDefault();
+    const paliEl = event.target;
+    const hit = lookupWord(paliEl.textContent, paliEl.dataset.term);
+    if (hit) popover.show({ ...hit, rect: paliEl.getBoundingClientRect(), spanEl: paliEl });
+    return;
+  }
   if ((event.key === 'Tab') && app.classList.contains('chrome-hidden')) showChrome(true);
   if (event.shiftKey || event.ctrlKey || event.metaKey || event.altKey || !window.getSelection()?.isCollapsed) return;
   if (event.key === 'PageDown' || event.key === 'ArrowRight') { event.preventDefault(); page(1); }
@@ -539,6 +675,7 @@ onLanguageChange(() => { persistPosition(); closePanels(); renderRoute(readRoute
 document.fonts?.ready.then(() => { if (current?.text && lastAnchor) restoreAnchor(lastAnchor); });
 async function boot() {
   applyPrefs(); applyLabels();
+  await preloadGlossary(RELEASE);
   await refreshCatalogAndRender(readRoute(), {}, false);
 }
 boot();

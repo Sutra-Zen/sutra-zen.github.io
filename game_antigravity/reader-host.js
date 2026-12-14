@@ -5,14 +5,17 @@ import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
 import { canReadGameBook, canReviewGameBook } from '../play/route/eligibility.js?v=joy-walk-game-1';
 import { entryComplete, getRequiredStoryEvent } from '../play/story/flow.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
-import { t, onLocaleChange } from './i18n.js?v=north-coast-20261213-1';
+import { readerEntryLabel } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
+import { t, getLanguage, onLocaleChange } from './i18n.js?v=north-coast-20261213-1';
 
 const BOOK_IDS = new Set(CATALOG.map(book => book.id));
 const BASE = new URL('./', import.meta.url);
 const VIEW_PATHS = new Map(['reader', 'city', 'shelf'].map(kind => [new URL(kind + '.html', BASE).pathname, kind]));
+const SUTRA_READER_BASE = new URL('../sutra-reader/', import.meta.url);
+const SUTRA_READER_PATHS = new Set([SUTRA_READER_BASE.pathname, new URL('index.html', SUTRA_READER_BASE).pathname]);
 const MAP_PATH = new URL('index.html', BASE).pathname;
 const OWNER_KEY = 'sutrazenAGView';
-const READER_CACHE_VERSION = 'north-coast-20261213-1';
+const READER_CACHE_VERSION = 'sutra-reader-20261213-2';
 
 export function connectReaderHost() {
   try {
@@ -56,7 +59,7 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
   let active = null, waiting = null, destroyed = false;
   const ownerURL = new URL(location.href);
   let underlay = [], previousFocus = null;
-  const frameTitle = kind => t(kind === 'reader' ? '佛法繪本閱讀畫面' : kind === 'city' ? '心靈城池' : '繪本書架');
+  const frameTitle = kind => kind === 'sutra-reader' ? readerEntryLabel(getLanguage()) : t(kind === 'reader' ? '佛法繪本閱讀畫面' : kind === 'city' ? '心靈城池' : '繪本書架');
   const stopLocale = onLocaleChange(() => { if (active) active.frame.title = frameTitle(active.kind); });
   const insetStyle = document.createElement('style');
   insetStyle.textContent = ':root{' + ['top', 'right', 'bottom', 'left'].map(edge => '--ag-host-env-' + edge + ':env(safe-area-inset-' + edge + ',0px)').join(';') + '}';
@@ -66,6 +69,10 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
     let url;
     try { url = new URL(raw, location.href); } catch { return null; }
     if (url.origin !== location.origin) return null;
+    if (SUTRA_READER_PATHS.has(url.pathname)) {
+      url.searchParams.set('embedded', '1');
+      return { url, kind: 'sutra-reader', bookId: null };
+    }
     const kind = VIEW_PATHS.get(url.pathname) || ([MAP_PATH, BASE.pathname].includes(url.pathname) ? 'map' : null);
     if (!kind || kind === 'reader' && !BOOK_IDS.has(url.searchParams.get('book'))) return null;
     if (kind === 'reader') url.searchParams.set('v', READER_CACHE_VERSION);
@@ -109,12 +116,13 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
     }
     underlay = [];
   }
-  function deactivate(url, { completedId = null, blockedBookId = null } = {}) {
+  function deactivate(url, { completedId = null, blockedBookId = null, fromKind = null } = {}) {
+    const closingKind = fromKind || active?.kind || null;
     removeFrame();
     mark(null);
     restoreUnderlay();
-    onReturn?.({ url, completedId, blockedBookId });
-    syncMusic();
+    onReturn?.({ url, completedId, blockedBookId, fromKind: closingKind });
+    if (closingKind !== 'sutra-reader') syncMusic();
     if (document.activeElement === document.body && previousFocus?.isConnected && previousFocus.getClientRects().length && !previousFocus.closest('[inert]') && !document.querySelector('dialog[open],[data-journey-ending]')) previousFocus.focus({ preventScroll: true });
     previousFocus = null;
   }
@@ -128,13 +136,18 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
     frame.title = frameTitle(next.kind);
     frame.allow = 'autoplay; fullscreen';
     frame.allowFullscreen = true;
-    Object.assign(frame.style, { position: 'fixed', inset: '0', width: '100%', height: '100%', border: '0', zIndex: '10000', background: '#071015', colorScheme: 'dark' });
+    const isSutraReader = next.kind === 'sutra-reader';
+    Object.assign(frame.style, {
+      position: 'fixed', inset: '0', width: '100%', height: '100%', border: '0', zIndex: '10000',
+      background: isSutraReader ? '#f6f1e7' : '#071015',
+      colorScheme: isSutraReader ? 'light dark' : 'dark',
+    });
     if (CSS.supports('height', '100dvh')) frame.style.height = '100dvh';
     active = { ...next, frame, record };
     document.body.append(frame);
     mark(next.kind);
     onOpen?.({ kind: next.kind, bookId: next.bookId });
-    syncMusic(gesture);
+    if (!isSutraReader) syncMusic(gesture);
     frame.src = next.url.href;
     return true;
   }
@@ -143,9 +156,17 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
     const next = target(raw);
     if (!next || next.kind === 'map') return false;
     if (next.kind === 'reader' && !canRead(next.bookId)) { onBlocked?.(next.bookId); return false; }
-    const record = { owner, url: next.url.href, returnURL: location.href };
+    const returnURL = location.href;
+    const record = { owner, url: next.url.href, returnURL };
     if (!activate(record, { gesture })) return false;
-    history.pushState({ [OWNER_KEY]: record }, '', next.url.href);
+    let pushHref = next.url.href;
+    if (next.kind === 'sutra-reader') {
+      // Keep the parent URL strictly inside /game_antigravity/ PWA scope.
+      const scoped = new URL(BASE.href);
+      scoped.searchParams.set('screen', 'sutra-reader');
+      pushHref = scoped.href;
+    }
+    history.pushState({ [OWNER_KEY]: record }, '', pushHref);
     return true;
   }
   function navigate(child, raw, { gesture = false } = {}) {
@@ -184,6 +205,15 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
     syncMusic(gesture);
     return true;
   }
+  function onMessage(event) {
+    if (destroyed || !active || active.kind !== 'sutra-reader') return;
+    if (event.origin !== location.origin || event.source !== active.frame.contentWindow) return;
+    if (event.data?.type !== 'sutra-reader:close') return;
+    const ret = new URL(active.record?.returnURL || BASE.href);
+    if (ret.searchParams.get('screen') === 'sutra-reader') ret.searchParams.set('screen', 'title');
+    history.replaceState(null, '', ret.href);
+    deactivate(ret, { fromKind: 'sutra-reader' });
+  }
   function pop() {
     if (destroyed) return;
     waiting = null;
@@ -198,6 +228,7 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
     }
     if (active) deactivate(new URL(location.href));
   }
+  window.addEventListener('message', onMessage);
   window.addEventListener('popstate', pop);
   const api = Object.freeze({
     open,
@@ -224,6 +255,7 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
     destroy() {
       if (destroyed) return;
       destroyed = true;
+      window.removeEventListener('message', onMessage);
       window.removeEventListener('popstate', pop);
       stopLocale();
       removeFrame();mark(null);restoreUnderlay();

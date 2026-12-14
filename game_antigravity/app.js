@@ -11,7 +11,7 @@ import { createStoryOverlay } from './story-overlay.js?v=north-coast-20261213-1'
 import { createCutsceneController } from './cutscenes.js?v=north-coast-20261213-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { createReaderHost } from './reader-host.js?v=north-coast-20261213-1';
+import { createReaderHost } from './reader-host.js?v=sutra-reader-20261213-2';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=north-coast-20261213-1';
 import { readerEntryLabel, openSutraReader } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 
@@ -50,11 +50,13 @@ let musicInstance = null;
 let world = null;
 let worldPromise = null;
 let prologueBeforeJourney = false;
+let hostOpenedFromTitle = false;
 const viewHost = createReaderHost({
   store,
   storyStore,
   getMusic: () => musicInstance || (musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t })),
   onOpen: ({ kind }) => {
+    hostOpenedFromTitle = kind === 'sutra-reader' && !inWorld;
     inWorld = false;
     world?.savePosition();
     world?.setInteractive(false);
@@ -66,7 +68,14 @@ const viewHost = createReaderHost({
     hudRoot.hidden = true;
     document.body.dataset.agScreen = kind;
   },
-  onReturn: ({ completedId }) => {
+  onReturn: ({ completedId, fromKind }) => {
+    if (fromKind === 'sutra-reader' && hostOpenedFromTitle) {
+      hostOpenedFromTitle = false;
+      showTitleScreen({ playPrologueOnStart: prologueBeforeJourney });
+      titleReaderBtn?.focus({ preventScroll: true });
+      return;
+    }
+    hostOpenedFromTitle = false;
     if (completedId) pendingCompletionId = completedId;
     enterLiveWorld({ updateHash: false });
     if (!storyOverlay.isOpen && !cutscenes.isPlaying) $('#wisdom-stage')?.focus({ preventScroll: true });
@@ -371,10 +380,18 @@ titleStartBtn?.addEventListener('click', () => {
   } else enterLiveWorld();
 });
 
-titleReaderBtn?.addEventListener('click', () => {
+function openHostedSutraReader() {
   world?.setInteractive(false);
-  openSutraReader({ lang: getLanguage(), returnTo: 'ag' });
-});
+  const url = new URL('../sutra-reader/', location.href);
+  url.searchParams.set('lang', getLanguage());
+  url.searchParams.set('return', 'ag');
+  url.searchParams.set('embedded', '1');
+  if (!viewHost.open(url.href, { gesture: true })) {
+    openSutraReader({ lang: getLanguage(), returnTo: 'ag' });
+  }
+}
+
+titleReaderBtn?.addEventListener('click', openHostedSutraReader);
 
 titleReplayBtn?.addEventListener('click', () => {
   void ensureWorld();
@@ -557,14 +574,31 @@ onLocaleChange(refreshAppLanguage);
 
 // Initial screen boot:
 // - Returning from reader/city/shelf (#map or ?completed=) enters map directly.
+// - Explicit ?screen=sutra-reader restores the embedded full-screen reader directly.
 // - Explicit ?screen=title shows Title Screen directly.
 // - Ordinary launches offer the cover first; Start retains the original intro.
 translateStatic(document);
 refreshAppLanguage();
-if (screenParam !== 'title' && (initialHash === 'map' || Boolean(completedParam))) {
+if (screenParam === 'sutra-reader') {
+  showTitleScreen({ playPrologueOnStart: false });
+  openHostedSutraReader();
+} else if (screenParam !== 'title' && (initialHash === 'map' || Boolean(completedParam))) {
   enterLiveWorld({ updateHash: false });
 } else {
   showTitleScreen({ playPrologueOnStart: screenParam !== 'title' });
+}
+
+// Pre-register the reader's isolated /sutra-reader/ service worker so the reader shell
+// and ~150 KB glossary precache when the game PWA is opened, without intercepting game routes.
+if ('serviceWorker' in navigator && window.isSecureContext) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker
+      .register(new URL('../sutra-reader/sw.js', import.meta.url), {
+        scope: new URL('../sutra-reader/', import.meta.url).pathname,
+        updateViaCache: 'none',
+      })
+      .catch(() => {});
+  }, { once: true });
 }
 
 window.SutraZenAntigravityApp = Object.freeze({
