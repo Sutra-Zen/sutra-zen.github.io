@@ -674,7 +674,13 @@ html.ag-standalone #wisdom-stage {
 /* ---------- Live Map HUD Layout ---------- */
 body[data-ag-screen="title"] #wisdom-labels,
 body[data-ag-screen="prologue"] #wisdom-labels,
-body[data-ag-screen="cutscene"] #wisdom-labels {
+body[data-ag-screen="cutscene"] #wisdom-labels,
+body[data-ag-world-state="idle"] #wisdom-labels,
+body[data-ag-world-state="loading"] #wisdom-labels,
+body[data-ag-world-state="error"] #wisdom-labels,
+body[data-ag-world-state="idle"] .continuous-boarding-hint,
+body[data-ag-world-state="loading"] .continuous-boarding-hint,
+body[data-ag-world-state="error"] .continuous-boarding-hint {
   opacity: 0;
   pointer-events: none;
 }
@@ -1059,27 +1065,53 @@ body.ag-story-open #ag-hud {
 .ag-loading {
   position: absolute;
   inset: 0;
-  z-index: 50;
+  z-index: 80;
   display: grid;
   place-items: center;
   padding: 24px;
-  background: rgba(18, 38, 36, 0.92);
+  background: rgba(16, 34, 32, 0.97);
 }
 
 .ag-loading__card {
-  width: min(380px, 88vw);
-  padding: 26px 30px;
+  width: min(460px, 92vw);
+  padding: 26px 28px;
   border-radius: 20px;
   border: 1px solid var(--ag-border);
   background: var(--ag-panel-strong);
   text-align: center;
-  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.5);
 }
 
 .ag-loading__card h2 {
   margin: 0 0 14px;
   font-size: 20px;
+  line-height: 1.4;
   color: #fff6dc;
+  text-wrap: balance;
+}
+
+.ag-loading__hint {
+  margin: 0 0 18px !important;
+  color: var(--ag-muted);
+  font-size: 13.5px;
+  line-height: 1.65;
+  text-align: center !important;
+  text-wrap: balance;
+}
+
+.ag-loading__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.ag-loading__actions .ag-gold-btn,
+.ag-loading__actions .ag-soft-btn {
+  min-height: 44px;
+  padding: 10px 18px;
+  font-size: 14px;
 }
 
 .ag-progress-track {
@@ -1114,7 +1146,8 @@ body.ag-story-open #ag-hud {
   margin-top: 10px;
 }
 
-.ag-loading__card p {
+.ag-loading__card p,
+.ag-loading__copy {
   margin: 0;
   color: var(--ag-muted);
   font-size: 13.5px;

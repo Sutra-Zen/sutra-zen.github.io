@@ -224,4 +224,74 @@ export function resolveAcceleratedUrl(url) {
   return window.__agWebpAccelInstalled ? rewriteSingleUrl(url) : url;
 }
 
+let preparedPrewarmState = null;
+
+// Warm the browser HTTP + decoded MemoryCache for all prepared world WebP textures in parallel
+// while terrain modules initialize, so mountContinuousArtwork's serial loops hit decoded cache.
+export function prewarmPreparedWebpCache(onProgress) {
+  if (typeof Image !== 'function') {
+    return { done: Promise.resolve(), total: 0, loaded: 0 };
+  }
+  if (!preparedPrewarmState) {
+    const useWebp = Boolean(window.__agWebpAccelInstalled);
+    const urls = [];
+    for (const [pngPath, webpRel] of Object.entries(WEBP_MAP)) {
+      if (!webpRel.startsWith('prepared/')) continue;
+      if (useWebp) {
+        const target = new URL(webpRel, WEBP_BASE);
+        target.searchParams.set('v', QUERY_VERSION);
+        urls.push(target.href);
+      } else {
+        urls.push(new URL(`..${pngPath}`, import.meta.url).href);
+      }
+    }
+    const listeners = new Set();
+    const retained = [];
+    const state = { total: urls.length, loaded: 0, listeners, done: null };
+    let cursor = 0;
+    const concurrency = Math.min(10, urls.length);
+    const worker = async () => {
+      while (cursor < urls.length) {
+        const idx = cursor++;
+        const img = new Image();
+        img.decoding = 'async';
+        img.src = urls[idx];
+        retained.push(img);
+        try {
+          if (typeof img.decode === 'function') await img.decode();
+          else {
+            await new Promise(resolve => {
+              if (img.complete) { resolve(); return; }
+              img.onload = img.onerror = resolve;
+            });
+          }
+        } catch {
+          // Non-fatal: mountContinuousArtwork will load normally.
+        }
+        state.loaded += 1;
+        for (const fn of state.listeners) {
+          try { fn(state.loaded, state.total); } catch {}
+        }
+      }
+    };
+    state.done = Promise.all(Array.from({ length: concurrency }, worker)).then(() => {
+      state.listeners.clear();
+    });
+    // Release temporary Image handles once the live world DOM owns the rendered textures.
+    window.addEventListener('sutrazen:world-ready', () => {
+      state.done.then(() => { retained.length = 0; }).catch(() => {});
+    }, { once: true });
+    preparedPrewarmState = state;
+  }
+  if (typeof onProgress === 'function') {
+    if (preparedPrewarmState.loaded > 0) {
+      onProgress(preparedPrewarmState.loaded, preparedPrewarmState.total);
+    }
+    if (preparedPrewarmState.loaded < preparedPrewarmState.total) {
+      preparedPrewarmState.listeners.add(onProgress);
+    }
+  }
+  return preparedPrewarmState;
+}
+
 installWebpAccelerator();

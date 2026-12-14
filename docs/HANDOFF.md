@@ -1,6 +1,28 @@
+# 2026-12-14｜地圖 WebGL 自動降級 Canvas 2D 小貓、平行預熱加速與載入錯誤逃生口
+
+接續 `main`（`cd03e57`，PR #206），依作者回報 Gemini 瀏覽器試玩於 `#map` 載入至 `80%` 後因無 WebGL 內容而跳出「繪本世界暫時無法載入」（`0` 個 `<canvas>`）並伴隨背景 HUD／地標透出與長時間停滯 80% 之問題，於分支 `fix/world-webgl-fallback-and-fast-load` 完成修正並經作者授權合併發布：
+
+- **A. 無 WebGL 環境自動無縫切換 Canvas 2D 繪本小貓／船／法輪車（`game_antigravity/traveller.js`、`world.js`）**：
+  - 查明地圖主體為純 DOM/CSS 手繪地景，僅角色層 `createPaintedTraveller` 建立 `THREE.WebGLRenderer` 時在禁用 WebGL 或無硬體加速瀏覽器拋出 `Error creating WebGL context.` 導致整張地圖初始化中斷。
+  - `game_antigravity/traveller.js` 實作同座標投影、同操作介面的 `createCanvas2DStorybookTraveller`（含手繪風橘貓步行／擺尾、木船航行、法輪車行駛與地面接觸陰影）；`createStorybookTraveller` 優先使用原本 3D WebGL 模型，僅於 WebGL 建立失敗（並清理殘留 `<canvas>`）或執行中 `webglcontextlost` 時自動無縫切換至 Canvas 2D（`renderer: 'canvas2d'`、`modelStyle: 'storybook-2d'`），不中斷探索與關卡流程。
+- **B. 消除 80% 串列卡頓、平行預熱加速與啟動耗時優化（`game_antigravity/webp-accel.js`、`app.js`、`world.js`、`terrain-patch.js`、`story-overlay.js`、`index.html`、`shelf.html`）**：
+  - 查明 `game25D/earth-roads/scenery.js` `mountScenery()` 原逐張串列 `await e.decode()` 43 張地景圖（實境＋總覽共兩份），且 `story-overlay.js` 於開頁 300–1500ms 即搶頻寬預熱劇情立繪；在不改動 `game25D/` 前提下，於 `game_antigravity/webp-accel.js` 新增共享平行預熱函式 `prewarmPreparedWebpCache()`（並發 10 同時下載並解碼全部 69 張已準備 `.webp` 至記憶體快取，於 `sutrazen:world-ready` 後釋放暫存參照），並於 `app.js` `ensureWorld()` 載入 `world.js` 同時立即啟動。
+  - `game_antigravity/world.js` 改以 `MutationObserver` 實時追蹤地景掛載進度（單調遞增 5%→38%→90%→92%→100%），徹底消除原 80% 停滯；同時將 `story-overlay.js` 劇情立繪預熱延後至 `sutrazen:world-ready` 之後。
+  - `game_antigravity/terrain-patch.js` 為 `bridgePoint()` 補上智慧王都瀑布木橋保守邊界盒早退，避免對全圖無關區域路線重複取樣（實測 `createAntigravityTerrain` 由 `~4.3s` 降至 `~2.5s`，路線結果完全一致）。
+  - 將 `#ag-loading-copy` 改為 `<span class="ag-loading__copy">`，避免舊版 `artwork.js` 直接寫入「地景準備中」覆蓋四語本地化進度文字。
+- **C. 載入／錯誤遮罩徹底隱藏底層 HUD 與地標牌，並補齊錯誤畫面逃生口（`game_antigravity/app.js`、`styles.css`）**：
+  - `enterLiveWorld()` 在 `world.isReady` 前保持 `#ag-hud` 隱藏，待 `revealWorldAfterReady()` 才顯示；`styles.css` 於 `data-ag-world-state="idle|loading|error"` 時一併隱藏 `#wisdom-labels` 與 `.continuous-boarding-hint` 並提高 `.ag-loading` 不透明度與 `z-index: 80`，且替錯誤卡標題套用 `max-width: 460px` 與 `text-wrap: balance` 避免單字孤行。
+  - `renderLoadError()` 補齊四語錯誤說明與三個出口按鈕：**「重新載入」**、**「回到標題頁」**、**「純粹讀經」**（直接站內全螢幕開啟讀經器），避免在受限環境陷入無限重試。
+- **驗證紀錄與限制**：
+  - 靜態稽核通過：全異動 JS `node --check`、`scripts/build-seo.py --check`、`googlee0c995331ec518ae.html` SHA-256（`05359eab...`）、`node scripts/check-harbor-approach.mjs`（7/7 改善、`landPlanExactlyUnchanged: true`）、既有圖片檔相對 `origin/main` `M`/`D` 數為 `0`。
+  - 本地 Chromium headless 實測並目視檢驗截圖：`--disable-webgl --disable-webgl2` 模式下單調推進載入至 `ready`（`canvases: 1`、`renderer: 'canvas2d'`、`modelStyle: 'storybook-2d'`、`0` 非 WebGL console/page 錯誤）、載入期 `hudHidden: true` 且 `labelsOpacity: 0`、方向鍵步行（`0.42`）、點擊「法輪遺跡」自動步行抵達再點主按鈕進入 `four-truths.enter.01` 劇情對話皆正常；一般 WebGL 模式維持 `renderer: 'webgl'`／`modelStyle: 'storybook'` 無退化；模擬 `world.js` 載入失敗時錯誤卡乾淨呈現三個逃生按鈕且點「純粹讀經」可站內開啟。
+  - 未驗證項目：本次為 Linux 環境 Chromium headless 驗證，尚未於實體 iPhone / iPad Safari 或 Gemini 實際沙盒環境複測；另 `game25D/*/terrain.js` 模組層級幾何初始化屬共用引擎既有設計（未改動 `game25D/`），低算力單核環境下仍需數秒至數十秒，待後續若需進一步壓低可再評估改動 `game25D/`。
+
+---
+
 # 2026-12-13｜純粹讀經站內全螢幕承載、首頁風書架書封重設計與離線佛經詞庫
 
-接續 `main`（`609810c`，PR #205），依作者確認與授權，於分支 `feat/sutra-reader-glossary-and-embedded`（PR #206）完成「純粹讀經」（`/sutra-reader/`）四項體驗升級並合併發布至 `main`：
+接續 `main`（`609810c`，PR #205），依作者確認與授權，於分支 `feat/sutra-reader-glossary-and-embedded`（PR #206，merge `cd03e57`）完成「純粹讀經」（`/sutra-reader/`）四項體驗升級並已透過 Pages run `49188729667` 合併發布上線：
 
 - **A. 遊戲 PWA 內沉浸式全螢幕開啟（不跳出 PWA Scope）**：
   - `game_antigravity/reader-host.js` 新增 `kind: 'sutra-reader'` 承載支援，以全螢幕 `iframe#ag-hosted-view` 開啟 `/sutra-reader/?lang=...&return=ag&embedded=1`，並將父頁 URL 固定維持在 `/game_antigravity/?screen=sutra-reader`，避免 iOS/iPadOS/Android PWA 因離開 `/game_antigravity/` scope 而彈出 Safari 網址／分享列；內嵌關閉時發送 `sutra-reader:close` `postMessage` 回到遊戲封面且不誤啟動世界或序章。

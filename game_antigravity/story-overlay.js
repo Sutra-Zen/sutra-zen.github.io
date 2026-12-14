@@ -124,15 +124,26 @@ export function createStoryOverlay({
   const storyStage = doubtHost ? createStoryStage({ host: doubtHost, t, getLanguage }) : null;
   let portraitGateSeq = 0;
 
-  // Warm all speaker portraits (Kitten, Rabbit, Mara, Doubt) & v1.6 story-stage sprites in background
+  // Defer background story portrait & stage sprite warming until the world map is ready
+  // so initial #map artwork loading gets full network & image-decoder bandwidth.
+  let storyMediaWarmed = false;
   const warmAllStoryMedia = () => {
+    if (storyMediaWarmed) return;
+    storyMediaWarmed = true;
     warmAllStoryPortraits();
     warmStoryStageAssets();
   };
-  if (typeof requestIdleCallback === 'function') {
-    requestIdleCallback(warmAllStoryMedia, { timeout: 1500 });
+  const scheduleStoryWarm = () => {
+    if (typeof requestIdleCallback === 'function') {
+      requestIdleCallback(warmAllStoryMedia, { timeout: 2500 });
+    } else {
+      setTimeout(warmAllStoryMedia, 500);
+    }
+  };
+  if (document.body.dataset.agWorldState === 'ready') {
+    scheduleStoryWarm();
   } else {
-    setTimeout(warmAllStoryMedia, 300);
+    window.addEventListener('sutrazen:world-ready', scheduleStoryWarm, { once: true });
   }
 
   const getRouteState = () => {

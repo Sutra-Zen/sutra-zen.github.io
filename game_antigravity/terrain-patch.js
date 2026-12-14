@@ -431,6 +431,10 @@ export function createAntigravityTerrain(base) {
 
   function bridgePoint(point) {
     if (!point || !Number.isFinite(point.x) || !Number.isFinite(point.z)) return point;
+    // Only points near WISDOM_BRIDGE_SUPPORT (atlas x:9635..10660, y:2445..2620) can ever hit wisdom-bridge-water.
+    const approxX = point.x * 24;
+    const approxY = point.z * 24 * Math.SQRT1_2;
+    if (approxX < 9500 || approxX > 10800 || approxY < 2250 || approxY > 2800) return point;
     const current = sample(point.x, point.z, { radius: .2 });
     if (current.blockedReason !== 'wisdom-bridge-water') return point;
     const pixel = current.pixel || atlasPoint(point.x, point.z);
