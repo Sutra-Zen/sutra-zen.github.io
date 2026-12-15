@@ -1,7 +1,7 @@
-import {STORY_ACTORS,STORY_SCENES,STORY_UI as T,canonicalStoryId} from './data.js?v=reader-corrections-20261212-1';
+import {STORY_ACTORS,STORY_SCENES,STORY_UI as T,canonicalStoryId} from './data.js?v=ux-polish-20261215-2';
 import {storyStore} from './store.js?v=joy-walk-game-1';
 import {pendingStory} from './pending.js?v=joy-walk-game-1';
-import {renderSprite} from '../city/modules/scene.js?v=game-four-languages-20261212-1';
+import {renderSprite} from '../city/modules/scene.js?v=ux-polish-20261215-2';
 
 export function initializeStoryDialogue({host,onAction,onClose,onDismiss,onScene,getCompletionFeedback,preparePortrait=null,t=source=>source,eventText=(id,source)=>source,actorName=(id,source)=>source}={}){
  if(!host)throw Error('Missing story dialogue host.');

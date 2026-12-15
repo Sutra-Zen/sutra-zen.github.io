@@ -2994,5 +2994,75 @@ export const UI_TRANSLATIONS = {
     "zh-Hans": "奶奶兔",
     "en": "Grandma Rabbit",
     "ja": "うさぎのおばあちゃん"
+  },
+  "🗺️ 地圖": {
+    "zh-Hans": "🗺️ 地图",
+    "en": "🗺️ Map",
+    "ja": "🗺️ 地図"
+  },
+  "📚 書架": {
+    "zh-Hans": "📚 书架",
+    "en": "📚 Shelf",
+    "ja": "📚 本棚"
+  },
+  "地圖與書架切換及設定": {
+    "zh-Hans": "地图与书架切换及设定",
+    "en": "Map, shelf, and settings",
+    "ja": "地図・本棚の切替と設定"
+  },
+  "地圖與書架檢視": {
+    "zh-Hans": "地图与书架检视",
+    "en": "Map and shelf view",
+    "ja": "地図と本棚の表示"
+  },
+  "貼上備份 JSON": {
+    "zh-Hans": "粘贴备份 JSON",
+    "en": "Paste Backup JSON",
+    "ja": "バックアップJSONを貼付"
+  },
+  "貼上先前匯出的 JSON 備份內容：": {
+    "zh-Hans": "粘贴先前导出的 JSON 备份内容：",
+    "en": "Paste your previously exported JSON backup:",
+    "ja": "以前に書き出したJSONバックアップを貼り付けてください："
+  },
+  "還原這段備份": {
+    "zh-Hans": "还原这段备份",
+    "en": "Restore Backup",
+    "ja": "このバックアップを復元"
+  },
+  "取消": {
+    "zh-Hans": "取消",
+    "en": "Cancel",
+    "ja": "キャンセル"
+  },
+  "請先貼上備份 JSON 內容。": {
+    "zh-Hans": "请先粘贴备份 JSON 内容。",
+    "en": "Please paste your backup JSON first.",
+    "ja": "先にバックアップJSONを貼り付けてください。"
+  },
+  "確定清除並重新開始": {
+    "zh-Hans": "确定清除并重新开始",
+    "en": "Clear & Restart",
+    "ja": "消去してやり直す"
+  },
+  "字幕速度 {rate}x": {
+    "zh-Hans": "字幕速度 {rate}x",
+    "en": "Text speed {rate}x",
+    "ja": "字幕速度 {rate}x"
+  },
+  "下一段": {
+    "zh-Hans": "下一段",
+    "en": "Next",
+    "ja": "次へ"
+  },
+  "直接看片尾經文": {
+    "zh-Hans": "直接看片尾经文",
+    "en": "Jump to Closing Verse",
+    "ja": "結びの経文へ"
+  },
+  "重看旅程結局": {
+    "zh-Hans": "重看旅程结局",
+    "en": "Replay Ending",
+    "ja": "エンディングをもう一度見る"
   }
 };

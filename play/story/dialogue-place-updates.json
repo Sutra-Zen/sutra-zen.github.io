@@ -304,6 +304,55 @@
         "setting": "大地圖｜七覺支雪峰・準備返回滅諦山",
         "condition": "第十三本《七覺支》首次讀畢，且前十二本皆完成。小貓仍在七覺支雪峰，聽路人提起滅諦山門已開，準備回去看看。按下完成本章對話，回到自由地圖後可前往滅諦山花海。"
       }
+    },
+    {
+      "eventId": "anapana.exit.02",
+      "before": {
+        "button": "前往下一站",
+        "sourceButton": "前往下一站"
+      },
+      "after": {
+        "button": "繼續",
+        "sourceButton": "繼續"
+      }
+    }
+  ],
+  "additions": [
+    {
+      "afterEventId": "anapana.exit.02",
+      "id": "anapana.mara-rush.01",
+      "stage": "09.30.03",
+      "actorId": "mara",
+      "text": "大家都在往前衝，你停下來不焦慮嗎？",
+      "button": "繼續",
+      "sourceButton": "繼續",
+      "type": "伏筆",
+      "condition": "緊接 09.30.02（anapana.exit.02）後的中段波旬閃現短對話，呼應第14站結尾。",
+      "setting": "大地圖｜安那般那與止觀竹林・讀畢返回",
+      "source": "https://sutra-zen.github.io/anapana/",
+      "bookId": "anapana",
+      "phase": "outro",
+      "silent": false,
+      "presentation": "map",
+      "allowMapReturn": true
+    },
+    {
+      "afterEventId": "anapana.mara-rush.01",
+      "id": "anapana.mara-rush.02",
+      "stage": "09.30.04",
+      "actorId": "traveler",
+      "text": "對啊，我還不急著先找回家的路嗎？……但心裡有個直覺，想把這趟旅程先走完，再回家。",
+      "button": "前往下一站",
+      "sourceButton": "前往下一站",
+      "type": "伏筆",
+      "condition": "緊接 09.30.03，小貓回應波旬後繼續前往四如意足船塢。",
+      "setting": "大地圖｜安那般那與止觀竹林・讀畢返回",
+      "source": "https://sutra-zen.github.io/anapana/",
+      "bookId": "anapana",
+      "phase": "outro",
+      "silent": false,
+      "presentation": "map",
+      "allowMapReturn": true
     }
   ]
 }

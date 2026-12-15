@@ -3,16 +3,18 @@
 // live 2.5D continuous world + live overlay 78-event mainline story & ending.
 import { prewarmPreparedWebpCache } from './webp-accel.js?v=webgl-fallback-20261214-1';
 import { store } from '../play/collection/store.js?v=joy-walk-game-1';
+import { routeOrder } from '../play/route/data.js?v=joy-walk-game-1';
 import { TRAIN_SCENE_IDS } from '../play/opening/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
+import { ENDING_FINISHED_ID } from '../play/story/flow.js?v=ux-polish-20261215-2';
 import { exportJourneyBackup, restoreJourneyBackup, resetJourney } from '../play/journey-save.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
-import { createStoryOverlay } from './story-overlay.js?v=polish-ux-20261215-1';
-import { createCutsceneController } from './cutscenes.js?v=polish-ux-20261215-1';
+import { createStoryOverlay } from './story-overlay.js?v=ux-polish-20261215-2';
+import { createCutsceneController } from './cutscenes.js?v=ux-polish-20261215-2';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { createReaderHost } from './reader-host.js?v=polish-ux-20261215-1';
-import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=polish-ux-20261215-1';
+import { createReaderHost } from './reader-host.js?v=ux-polish-20261215-2';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=ux-polish-20261215-2';
 import { readerEntryLabel, openSutraReader } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 
 const $ = sel => document.querySelector(sel);
@@ -148,7 +150,7 @@ const storyOverlay = createStoryOverlay({
 
 const celebrateBanner = $('#ag-celebrate-banner');
 const celebrateText = $('#ag-celebrate-text');
-const overviewBtn = $('#ag-btn-overview');
+const overviewBtn = $('#ag-btn-overview-shelf');
 let pendingCelebrateBookId = null;
 let celebrateTimer = 0;
 let ceremonyLaunchTimer = 0;
@@ -265,7 +267,7 @@ function ensureWorld() {
       updateLoadProgressUI(pct, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total });
     }
   });
-  worldPromise = import('./world.js?v=polish-ux-20261215-1').then(({ createWorldController }) => {
+  worldPromise = import('./world.js?v=ux-polish-20261215-2').then(({ createWorldController }) => {
     world = createWorldController({
       onLoadProgress: (loaded, total, label, vars = {}) => {
         const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;
@@ -456,10 +458,15 @@ titleReplayBtn?.addEventListener('click', () => {
 });
 
 // HUD buttons
-$('#ag-btn-overview')?.addEventListener('click', () => {
+$('#ag-btn-overview-map')?.addEventListener('click', () => {
   audioFx.unlock();
   audioFx.playSoftUi();
-  world?.openOverview();
+  world?.openOverview('panorama');
+});
+$('#ag-btn-overview-shelf')?.addEventListener('click', () => {
+  audioFx.unlock();
+  audioFx.playSoftUi();
+  world?.openOverview('dharma');
 });
 $('#ag-btn-city')?.addEventListener('click', () => {
   audioFx.unlock();
@@ -502,7 +509,17 @@ function syncSettingsUI() {
   for (const btn of document.querySelectorAll('.ag-lang-btn')) {
     btn.setAttribute('aria-pressed', String(btn.dataset.lang === prefs.lang));
   }
+  const replayEndingBtn = $('#ag-settings-replay-ending');
+  if (replayEndingBtn) {
+    const saved = store.get();
+    const canReplayEnding =
+      routeOrder.every(id => saved.completed.includes(id)) &&
+      storyStore.hasSeen(ENDING_FINISHED_ID);
+    replayEndingBtn.hidden = !canReplayEnding;
+  }
 }
+
+let settingsClosingByEsc = false;
 
 function openSettings() {
   audioFx.unlock();
@@ -513,12 +530,34 @@ function openSettings() {
     } catch {}
   }
   if (settingsStatus) settingsStatus.hidden = true;
-  if (!settingsDialog.open) settingsDialog.showModal();
+  if (!settingsDialog.open) {
+    settingsDialog.showModal();
+    $('#ag-settings-close')?.focus({ preventScroll: true });
+  }
 }
 
 titleSettingsBtn?.addEventListener('click', openSettings);
 $('#ag-btn-settings')?.addEventListener('click', openSettings);
 $('#ag-settings-close')?.addEventListener('click', () => settingsDialog.close());
+settingsDialog?.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  event.preventDefault();
+  event.stopPropagation();
+  event.stopImmediatePropagation();
+  settingsClosingByEsc = true;
+  if (document.activeElement && settingsDialog.contains(document.activeElement)) {
+    document.activeElement.blur();
+  }
+  if (settingsDialog.open) settingsDialog.close('escape');
+  setTimeout(() => { settingsClosingByEsc = false; }, 160);
+}, true);
+settingsDialog?.addEventListener('cancel', event => {
+  event.preventDefault();
+  event.stopPropagation();
+  settingsClosingByEsc = true;
+  if (settingsDialog.open) settingsDialog.close('cancel');
+  setTimeout(() => { settingsClosingByEsc = false; }, 160);
+});
 {
   let settingsPointerDownOutside = false;
   const isOutsideDialog = (dialog, event) => {
@@ -536,7 +575,12 @@ $('#ag-settings-close')?.addEventListener('click', () => settingsDialog.close())
 }
 
 for (const btn of document.querySelectorAll('.ag-lang-btn')) {
-  btn.addEventListener('click', () => {
+  btn.addEventListener('click', event => {
+    if (settingsClosingByEsc || !settingsDialog?.open) {
+      event.preventDefault();
+      event.stopPropagation();
+      return;
+    }
     const lang = btn.dataset.lang || 'zh-Hant';
     savePrefs({ lang });
     syncSettingsUI();
@@ -562,6 +606,12 @@ $('#ag-settings-replay')?.addEventListener('click', () => {
   void ensureWorld();
   document.body.dataset.agScreen = 'cutscene';
   cutscenes.startPrologue({ chainTrain: true, replay: true, onComplete: () => enterLiveWorld() });
+});
+
+$('#ag-settings-replay-ending')?.addEventListener('click', () => {
+  settingsDialog.close();
+  audioFx.playSoftUi();
+  storyOverlay.triggerEndingGate();
 });
 
 $('#ag-settings-return-title')?.addEventListener('click', () => {
@@ -599,13 +649,94 @@ $('#ag-settings-import')?.addEventListener('change', async e => {
   }
 });
 
-$('#ag-settings-reset')?.addEventListener('click', () => {
-  if (!window.confirm(t('確定要清除所有閱讀進度、對話紀錄與城池擺設，重新開始旅程嗎？'))) return;
+const pasteToggleBtn = $('#ag-settings-paste-toggle');
+const pasteBox = $('#ag-settings-paste-box');
+const pasteInput = $('#ag-settings-paste-input');
+
+function setPasteBoxOpen(open) {
+  if (!pasteBox) return;
+  pasteBox.hidden = !open;
+  pasteToggleBtn?.setAttribute('aria-expanded', String(open));
+  if (open) pasteInput?.focus({ preventScroll: true });
+}
+
+pasteToggleBtn?.addEventListener('click', () => {
+  audioFx.playSoftUi();
+  setPasteBoxOpen(Boolean(pasteBox?.hidden));
+});
+
+$('#ag-settings-paste-cancel')?.addEventListener('click', () => {
+  if (pasteInput) pasteInput.value = '';
+  setPasteBoxOpen(false);
+});
+
+$('#ag-settings-paste-apply')?.addEventListener('click', () => {
+  const raw = (pasteInput?.value || '').trim();
+  if (!raw) {
+    setSettingsStatus('請先貼上備份 JSON 內容。');
+    pasteInput?.focus({ preventScroll: true });
+    return;
+  }
+  try {
+    const result = restoreJourneyBackup(raw);
+    setSettingsStatus(result.ok ? '已還原旅程進度。' : '備份檔案格式不正確，未能還原。');
+    if (result.ok) {
+      if (pasteInput) pasteInput.value = '';
+      setPasteBoxOpen(false);
+      refreshTitleCopy();
+      world?.refreshProgress();
+    }
+  } catch {
+    setSettingsStatus('備份檔案格式不正確，未能還原。');
+  }
+});
+
+const confirmDialog = $('#ag-confirm-dialog');
+const confirmCancelBtn = $('#ag-confirm-cancel');
+const confirmCloseBtn = $('#ag-confirm-close');
+const confirmOkBtn = $('#ag-confirm-ok');
+
+function closeConfirmDialog() {
+  if (confirmDialog?.open) confirmDialog.close();
+}
+
+confirmCancelBtn?.addEventListener('click', closeConfirmDialog);
+confirmCloseBtn?.addEventListener('click', closeConfirmDialog);
+confirmDialog?.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  event.preventDefault();
+  event.stopPropagation();
+  closeConfirmDialog();
+}, true);
+{
+  let confirmOutside = false;
+  confirmDialog?.addEventListener('pointerdown', event => {
+    const r = confirmDialog.getBoundingClientRect();
+    confirmOutside = event.target === confirmDialog && (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom);
+  });
+  confirmDialog?.addEventListener('click', event => {
+    const r = confirmDialog.getBoundingClientRect();
+    const out = confirmOutside && event.detail > 0 && event.target === confirmDialog && (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom);
+    confirmOutside = false;
+    if (out) closeConfirmDialog();
+  });
+}
+
+confirmOkBtn?.addEventListener('click', () => {
   resetJourney();
   refreshTitleCopy();
   world?.refreshProgress();
-  settingsDialog.close();
+  closeConfirmDialog();
+  if (settingsDialog?.open) settingsDialog.close();
   showTitleScreen();
+});
+
+$('#ag-settings-reset')?.addEventListener('click', () => {
+  audioFx.playSoftUi();
+  if (confirmDialog) {
+    if (!confirmDialog.open) confirmDialog.showModal();
+    confirmCancelBtn?.focus({ preventScroll: true });
+  }
 });
 
 window.addEventListener('sutrazen:collection-progress', refreshTitleCopy);

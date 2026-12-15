@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="../play/visual-v2/preview.css">
   <link rel="stylesheet" href="../play/visual-v2/city-tactics.css?v=20261122-city-rewards">
   <link rel="stylesheet" href="../play/city/city.css?v=peninsula-journey-1">
-  <link rel="stylesheet" href="../play/city/modules/scene.css?v=city-labels-top-20261213-1">
+  <link rel="stylesheet" href="../play/city/modules/scene.css?v=ux-polish-20261215-2">
   <link rel="stylesheet" href="../play/city/thoughts.css?v=auto-city-1">
   <link rel="stylesheet" href="../play/game-theme.css?v=cyan-1">
   <style>
@@ -169,13 +169,19 @@
     }
     .mod-city:is([data-city-locale="en"], [data-city-locale="ja"]) .mod-city__world-label {
       width: max-content;
-      max-width: 180px;
+      max-width: 210px;
       white-space: normal;
-      overflow-wrap: anywhere;
+      word-break: normal;
+      overflow-wrap: break-word;
       text-align: center;
     }
-    .mod-city:is([data-city-locale="en"], [data-city-locale="ja"]) [data-city-slot="city-outline"] .mod-city__world-label {
-      width: 80px;
+    .mod-city[data-city-locale="en"] [data-city-slot="city-outline"] .mod-city__world-label {
+      width: max-content;
+      max-width: 215px;
+    }
+    .mod-city[data-city-locale="ja"] [data-city-slot="city-outline"] .mod-city__world-label {
+      width: max-content;
+      max-width: 150px;
     }
     @media (max-width: 600px) {
       .ag-city-bar {
@@ -228,6 +234,6 @@
     <button class="close-dialog" data-city-close aria-label="關閉">×</button>
     <div id="city-dialog-content"></div>
   </dialog>
-  <script type="module" src="./city.js?v=polish-ux-20261215-1"></script>
+  <script type="module" src="./city.js?v=ux-polish-20261215-2"></script>
 </body>
 </html>

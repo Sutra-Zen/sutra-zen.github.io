@@ -5,8 +5,9 @@ import { routeStatus } from '../play/route/selectors.js?v=joy-walk-game-1';
 import { canReviewGameBook } from '../play/route/eligibility.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=polish-ux-20261215-1';
-import { t, onLocaleChange, translateStatic } from './i18n.js?v=polish-ux-20261215-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=ux-polish-20261215-2';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=ux-polish-20261215-2';
+import { formatBookEstimate } from './book-reading-meta.js?v=ux-polish-20261215-2';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;
@@ -31,6 +32,7 @@ try {
 function render() {
   const saved = store.get();
   const route = routeStatus(saved.completed, saved.positions);
+  const lang = getLanguage();
   document.title = t('繪本書架｜佛陀的解憂之旅');
   countEl.textContent = t('已完成 {count} / 14 本・讀完的繪本都能隨時翻開複習', { count: route.count });
 
@@ -39,6 +41,7 @@ function render() {
       const done = canReviewGameBook(book.id, saved.completed);
       const isCurrent = route.nextBookId === book.id;
       const title = book.revealed ? t(book.title) : t('尚未揭曉');
+      const estimate = book.revealed ? formatBookEstimate(book.id, lang) : '';
       const coverUrl = new URL(book.cover, catalogBase).href;
       const coverMarkup = done
         ? `<img src="${coverUrl}" alt="${escape(t('《{title}》封面', { title }))}" loading="lazy">`
@@ -51,6 +54,7 @@ function render() {
         </div>
         <div class="ag-book-meta">
           <span class="ag-book-title">${escape(title)}</span>
+          ${estimate ? `<span class="ag-book-est">${escape(estimate)}</span>` : ''}
           <span class="ag-book-status">${statusText}</span>
         </div>
       `;

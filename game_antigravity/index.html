@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="../game25D/continuous/continuous.css?v=title-north-books-1">
   <link rel="stylesheet" href="../play/story/dialogue.css?v=polish-ux-20261215-1">
   <link rel="stylesheet" href="../play/story/doubt-stage.css?v=doubt-stage-1">
-  <link rel="stylesheet" href="./styles.css?v=polish-ux-20261215-1">
+  <link rel="stylesheet" href="./styles.css?v=ux-polish-20261215-2">
   <link rel="stylesheet" href="./story-stage.css?v=game-four-languages-20261212-1">
   <link rel="stylesheet" href="./ending-presentation.css?v=game-four-languages-20261212-1">
   <link rel="stylesheet" href="./scroll-overview.css?v=polish-ux-20261215-1">
@@ -66,8 +66,11 @@
         </section>
       </div>
 
-      <nav class="ag-top-right" aria-label="書架地圖與設定">
-        <button type="button" id="ag-btn-overview" class="ag-chip-btn ag-chip-btn--map">🗺️ 書架地圖</button>
+      <nav class="ag-top-right" aria-label="地圖與書架切換及設定">
+        <div id="ag-view-switcher" class="ag-view-switch" role="group" aria-label="地圖與書架檢視">
+          <button type="button" id="ag-btn-overview-map" class="ag-view-switch__btn" data-overview-tab="panorama">🗺️ 地圖</button>
+          <button type="button" id="ag-btn-overview-shelf" class="ag-view-switch__btn" data-overview-tab="dharma">📚 書架</button>
+        </div>
         <button type="button" id="ag-btn-settings" class="ag-icon-btn" aria-label="設定" title="設定">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
             <path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/>
@@ -192,7 +195,10 @@
 
       <section class="ag-overview__selection" aria-live="polite">
         <div class="ag-overview__selection-text">
-          <h3 id="map-place">法輪遺跡</h3>
+          <div class="ag-overview__selection-head">
+            <h3 id="map-place">法輪遺跡</h3>
+            <span id="map-reading-meta" class="ag-reading-meta" hidden></span>
+          </div>
           <p id="map-copy">點選書卷上的繪本節點，可直接閱讀已點亮的繪本，或讓小貓沿路前往。</p>
         </div>
         <div class="ag-overview__selection-actions">
@@ -238,6 +244,7 @@
       <h3>過場與畫面</h3>
       <div class="ag-settings__row">
         <button type="button" id="ag-settings-replay" class="ag-chip-btn">重看序章與電車</button>
+        <button type="button" id="ag-settings-replay-ending" class="ag-chip-btn" hidden>重看旅程結局</button>
         <button type="button" id="ag-settings-return-title" class="ag-chip-btn">回到標題頁</button>
       </div>
     </section>
@@ -250,6 +257,15 @@
           還原備份檔案
           <input type="file" id="ag-settings-import" accept="application/json,.json" hidden>
         </label>
+        <button type="button" id="ag-settings-paste-toggle" class="ag-chip-btn" aria-expanded="false" aria-controls="ag-settings-paste-box">貼上備份 JSON</button>
+      </div>
+      <div id="ag-settings-paste-box" class="ag-paste-box" hidden>
+        <label class="ag-paste-box__label" for="ag-settings-paste-input">貼上先前匯出的 JSON 備份內容：</label>
+        <textarea id="ag-settings-paste-input" class="ag-paste-input" rows="4" spellcheck="false" placeholder="{&quot;version&quot;: ...}"></textarea>
+        <div class="ag-settings__row">
+          <button type="button" id="ag-settings-paste-apply" class="ag-gold-btn ag-gold-btn--compact">還原這段備份</button>
+          <button type="button" id="ag-settings-paste-cancel" class="ag-chip-btn">取消</button>
+        </div>
       </div>
       <div class="ag-settings__row">
         <button type="button" id="ag-settings-reset" class="ag-danger-btn">清除進度重新開始</button>
@@ -265,7 +281,20 @@
     </section>
   </dialog>
 
+  <!-- In-game Reset Confirmation Dialog (replaces native window.confirm for PWA/WebView reliability) -->
+  <dialog id="ag-confirm-dialog" class="ag-settings ag-confirm-dialog" aria-labelledby="ag-confirm-title">
+    <header class="ag-settings__header">
+      <h2 id="ag-confirm-title">清除進度重新開始</h2>
+      <button type="button" id="ag-confirm-close" class="ag-icon-btn" aria-label="關閉">×</button>
+    </header>
+    <p id="ag-confirm-body" class="ag-confirm-dialog__body">確定要清除所有閱讀進度、對話紀錄與城池擺設，重新開始旅程嗎？</p>
+    <div class="ag-confirm-dialog__actions">
+      <button type="button" id="ag-confirm-cancel" class="ag-chip-btn">取消</button>
+      <button type="button" id="ag-confirm-ok" class="ag-danger-btn">確定清除並重新開始</button>
+    </div>
+  </dialog>
+
   <noscript>此遊戲需要啟用 JavaScript。<a href="../index.html#books">前往繪本書架</a></noscript>
-  <script type="module" src="./app.js?v=polish-ux-20261215-1"></script>
+  <script type="module" src="./app.js?v=ux-polish-20261215-2"></script>
 </body>
 </html>

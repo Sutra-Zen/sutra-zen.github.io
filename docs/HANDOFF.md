@@ -1,3 +1,32 @@
+# 2026-12-15｜P0 語系／英日城池與書架修正、頂部地圖／書架雙視圖切換、閱讀減壓、波旬中段伏筆與破關結局優化
+
+接續 `main`（`be21432`，PR #208），於分支 `feat/ux-polish-p0-reader-mara-ending` 完成下列六大項目並經作者授權合併發布（保留繁中／簡中／英／日四語支援、原經出處完整性與既有存檔相容性）：
+
+- **一、P0 功能與排版 Bug 修復**：
+  - **設定彈窗按 `Esc` 絕不誤切語系（`game_antigravity/app.js`）**：修正「旅程設定與存檔」開啟後焦點落於語系鈕或 `Escape` 鍵冒泡／觸發預設行為導致意外切換成「简体中文」的問題；開啟時改以安全焦點落在關閉鍵，並於 `keydown`（capture）與 `dialog` `cancel` 事件明確只關閉彈窗。
+  - **英文版心靈城池三處修復（`play/city/modules/scene.js`、`scene.css`、`game_antigravity/city.html`、`city.js`）**：於 `clampVisibleLabels()` 新增視窗邊界水平／底緣防裁切位移（`--city-label-clamp-x`、`--city-label-clamp-y`），讓左下角 `Dharma Wheel Dock` 與底緣 `City Boundary and Five Aggregates Corner` 完整保留於視窗內；放寬英／日文標籤最大寬度並設定 `word-break: normal; overflow-wrap: break-word` 消除 `Aggregate / s` 斷字；調整 `.mod-city__actor--lord` 互動框（`top: 387px; height: 94px`、內層精靈圖維持 `height: 150px` 與原像素位置）讓 `Earth, Water, Fire, and Air Plaza` 中心可直接點擊開啟原經卡片，且 `Consciousness · City Lord` 維持正常點擊。
+  - **日文介面兩處細節（`game_antigravity/reader.js`、`styles.css`）**：`activeLang === 'ja'` 時出處彈窗頂部書名改用日文引號 `『…』`；日文書架地圖（`本棚マップ`）內 `精進` 徽章與 `精進の平原` 標頭補上 `white-space: nowrap` 與適當寬度避免直排堆疊。
+- **二、主地圖頂部雙視圖切換 `[ 🗺️ 地圖 | 📚 書架 ]`（`game_antigravity/index.html`、`styles.css`、`app.js`、`world.js`、`ui-translations.js`）**：
+  - 將原本單一入口改為緊湊四語雙視圖切換膠囊（繁中 `🗺️ 地圖`｜`📚 書架`、簡中 `🗺️ 地图`｜`📚 书架`、EN `🗺️ Map`｜`📚 Shelf`、JA `🗺️ 地図`｜`📚 本棚`），點選直開對應分頁（`panorama` 山海古圖／`dharma` 三十七道品書架），並調校 `390px` 窄手機頂部 HUD 排版避免左右重疊。
+- **三、繪本閱讀減壓（`scripts/build-book-reading-meta.py`、`game_antigravity/book-reading-meta.js`、`reader.html`、`reader.css`、`reader.js`、`world.js`、`shelf.html`、`shelf.js`）**：
+  - 新增決定性統計建置腳本 `scripts/build-book-reading-meta.py`（支援 `--check`），依 14 冊實際插畫張數、幕數與四語每步口白字數／詞數（繁簡 `280` 字/分、日 `300` 字/分、英 `170` 詞/分）產出 `book-reading-meta.js`，並於地圖地標資訊卡（`#map-reading-meta`）、手機書架清單（`.ag-mm-est`）與獨立書架（`shelf.html` `.ag-book-est`）顯示四語「閱讀時間｜插畫張數」。
+  - 閱讀器新增頂部 `2px` 即時進度條（`#ag-reader-progress`）；右上角 `#ag-reader-pos` 改顯示幕數（`第 X / Y 幕`／`Scene X / Y`），原本精確步數移入 `#ag-toc-dialog`（`#ag-toc-step-meta`）；左下角 `▶ 自動播放` 上方新增 Kindle 式剩餘閱讀估算（`#ag-reader-eta`，如 `8% · 約剩 9 分鐘`、窄手機簡化為 `8% · 剩 9 分`、低於 1 分顯示「不到 1 分鐘」／`< 1 min`／`残り1分未満`），並於「純賞圖」模式一併隱藏。
+- **四、中段劇情伏筆：波旬閃現短對話四語同步（`play/story/dialogue-place-updates.json`、`scripts/build-game-dialogue.py`、`play/story/handoff.js`、`game_antigravity/story-i18n.js`、`story-stage.js`）**：
+  - 透過 `dialogue-place-updates.json` 的 `additions` 機制，在不改動原 `play/story/dialogue.json`（SHA-256 `4ba48943...` 逐位元組不變）與 `anapana.exit.01/.02`、`iddhipada.enter.01` 原文前提下，緊接 `anapana.exit.02` 之後安插兩句伏筆 `anapana.mara-rush.01`（波旬）與 `anapana.mara-rush.02`（小貓），補齊繁中／簡中／英／日四語譯文、更新 `STORY_SOURCE_MODULE_SHA256` 與波旬舞台插畫，並沿用 `preparePortrait` 頭像解碼閘門與 `mara-masked.webp`。
+- **五、破關結尾動畫微調（`play/ending/ending.js`、`ending.css`、`game_antigravity/story-overlay.js`、`index.html`、`app.js`）**：
+  - 維持首看隱藏略過鍵原則，新增低調 `1x / 1.5x / 2x` 倍速切換鈕與長按畫面 2 倍速；已看過結局（`ENDING_FINISHED_ID` 已記錄）重看（亦可由設定頁「重看旅程結局」觸發）時解鎖「下一段」與「直接看片尾經文」按鈕。
+  - 每段最短捲動下限由 `14000ms` 調降至 `8000ms`；第 2 幕「回家 →」路牌（`.journey-ending__home`）改為 `0.8s` `opacity` 淡入；繁中片尾經文卡片於 `360px` 窄手機改為自然換行（`white-space: normal; text-wrap: balance`）確認零水平溢出。
+- **六、P2 收尾項目（`play/worldmap-v4/completion-feedback.js`、`game_antigravity/index.html`、`app.js`、`styles.css`、`ui-translations.js`）**：
+  - 完讀結算卡「城池有新變化」框替建築縮圖加上柔暖徽章底框，無縮圖時略去空容器消除左側多餘留白。
+  - 「清除進度重新開始」改以遊戲內自訂 `<dialog id="ag-confirm-dialog">` 取代原生 `window.confirm()`；「還原備份」新增可展開之「貼上備份 JSON」輸入還原功能（四語同步）。
+  - 統一本次異動模組快取版本為 `?v=ux-polish-20261215-2`（含全站 `play/story/flow.js` 一致性對齊）。
+- **驗證紀錄與限制**：
+  - 靜態稽核全數通過：全異動 JS `node --check`、`python3 scripts/build-game-dialogue.py --check`（`80 compiled events / 78 original + 2 additions`）、`python3 scripts/build-book-reading-meta.py --check`（`14 books x 4 languages`）、`python3 scripts/build-story-portraits.py --check`、`python3 -B scripts/build-seo.py --check`、`node scripts/check-harbor-approach.mjs`（`7/7`、`landPlanExactlyUnchanged: true`）、`googlee0c995331ec518ae.html` 與 `play/story/dialogue.json` SHA-256 逐位元組不變、既有圖片檔異動數 `0`。
+  - 本地 Linux Chromium headless 實測並逐張目視檢驗截圖：桌機 `1280×800` 與手機 `390×844` 雙視圖切換無重疊、設定視窗 `Esc` 焦點在語系鍵上關閉維持 `zh-Hant`、貼上備份 JSON 與自訂清除確認彈窗運作正常、英文版 `city.html` 三處修復（`Dharma Wheel Dock` `left: 10px`、`City Boundary and Five Aggregates Corner` 兩行無斷字且 `bottom: 790px` 完整落於 `800px` 內、點擊 `Earth, Water, Fire, and Air Plaza` 直開 `SN 35.245` 彈窗且 `City Lord` 可點）、日文書架地圖 `精進の平原` 不直排與閱讀器出處彈窗 `『…』`、閱讀器 `2px` 進度條／幕數／左下角 Kindle 式剩餘時間／純賞圖隱藏／目錄精確步數、`anapana.mara-rush.01/.02` 波旬中段伏筆、完讀結算卡縮圖徽章框、破關結局首看倍速與重看解鎖跳段／片尾經文、`360px` 窄手機片尾經文卡零水平溢出（`scrollWidth === clientWidth === 308`）；全程 `0` console／page／HTTP 錯誤。
+  - 未驗證項目：本次為 Linux 環境 Chromium headless 驗證，尚未於實體 iPhone / iPad Safari、已安裝系統 PWA 或 Gemini 雲端沙盒環境實測。
+
+---
+
 # 2026-12-15｜強制頭像解碼閘門、序章與十四本孤字斷行修正、完讀城池按鈕與視窗互動優化
 
 接續 `main`（`21f66fc`，PR #207），依作者與 Gemini 試玩檢視結論並經作者授權合併發布，於分支 `fix/polish-portraits-wrap-reward-and-dialogs` 完成下列修正：

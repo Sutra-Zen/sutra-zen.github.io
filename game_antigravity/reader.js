@@ -7,14 +7,15 @@ import { store as localStore } from '../play/collection/store.js?v=joy-walk-game
 import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
 import { canReadGameBook, canReviewGameBook, canCompleteGameBook, getGameBookAccess } from '../play/route/eligibility.js?v=joy-walk-game-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { entryComplete } from '../play/story/flow.js?v=joy-walk-game-1';
+import { entryComplete } from '../play/story/flow.js?v=ux-polish-20261215-2';
 import { issueFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
 import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/migrations.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=polish-ux-20261215-1';
-import { t, getLanguage } from './i18n.js?v=polish-ux-20261215-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ux-polish-20261215-2';
+import { t, getLanguage } from './i18n.js?v=ux-polish-20261215-2';
+import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=ux-polish-20261215-2';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;
@@ -132,6 +133,9 @@ const READER_UI = {
 const ui = READER_UI[activeLang] || READER_UI['zh-Hant'];
 
 const frameEl = $('#ag-reader-frame');
+const progressEl = $('#ag-reader-progress');
+const progressFillEl = $('#ag-reader-progress-fill');
+const etaEl = $('#ag-reader-eta');
 const backLink = $('#ag-reader-back');
 const titleEl = $('#ag-reader-book-title');
 const posEl = $('#ag-reader-pos');
@@ -155,6 +159,7 @@ const sheetBook = $('#ag-sheet-book');
 const sheetVerse = $('#ag-sheet-verse');
 const sheetSource = $('#ag-sheet-source');
 const tocDialog = $('#ag-toc-dialog');
+const tocStepMetaEl = $('#ag-toc-step-meta');
 const tocList = $('#ag-toc-list');
 
 // A hosted access guard can return before the native book has loaded.
@@ -208,7 +213,11 @@ document.documentElement.lang = activeLang;
 document.title = `${displayBookTitle}｜${ui.siteName}`;
 titleEl.textContent = displayBookTitle;
 titleEl.title = displayBookTitle;
-sheetBook.textContent = activeLang === 'en' ? displayBookTitle : `《${displayBookTitle}》`;
+sheetBook.textContent = activeLang === 'en'
+  ? displayBookTitle
+  : activeLang === 'ja'
+    ? `『${displayBookTitle}』`
+    : `《${displayBookTitle}》`;
 backLink.href = returnHref();
 backLink.textContent = returnLabel();
 bindHostedNavigation(hostedSession, { beforeNavigate: saveCurrentPosition });
@@ -881,7 +890,12 @@ function syncOuterBandClearance() {
   // so they cover as little artwork as possible; only lift 「純賞圖」 above 「完成這本 ✓」 on the final page.
   const baseBottomPx = isShortLandscape ? 8 : 12;
   if (autoToggle) {
-    autoToggle.style.setProperty('--ag-auto-bottom', `calc(${baseBottomPx}px + env(safe-area-inset-bottom, 0px))`);
+    autoToggle.style.setProperty('--ag-auto-bottom', `calc(${baseBottomPx}px + var(--ag-effective-safe-bottom))`);
+  }
+  if (etaEl) {
+    const autoHeight = autoToggle && !autoToggle.hidden ? Math.ceil(autoToggle.getBoundingClientRect().height || (isShortLandscape ? 34 : 44)) : 0;
+    const etaBottom = autoHeight > 0 ? baseBottomPx + autoHeight + 5 : baseBottomPx;
+    etaEl.style.setProperty('--ag-eta-bottom', `calc(${etaBottom}px + var(--ag-effective-safe-bottom))`);
   }
   if (pureToggle) {
     let bottomPx = baseBottomPx;
@@ -889,19 +903,20 @@ function syncOuterBandClearance() {
       const nr = nextBtn.getBoundingClientRect();
       bottomPx = Math.max(bottomPx, Math.ceil(vh - nr.top + 8));
     }
-    pureToggle.style.setProperty('--ag-pure-bottom', `calc(${bottomPx}px + env(safe-area-inset-bottom, 0px))`);
+    pureToggle.style.setProperty('--ag-pure-bottom', `calc(${bottomPx}px + var(--ag-effective-safe-bottom))`);
   }
 
   // Reserve clean left & right breathing room on the bottom scripture band so text never collides
-  // with 「自動播放」(bottom-left) or 「純賞圖」(bottom-right).
+  // with 「自動播放」/ Kindle ETA (bottom-left) or 「純賞圖」(bottom-right).
   if (scriptureBand) {
     const pureActive = document.body.dataset.pure === 'true';
     if (!pureActive) {
       const sGap = isShortLandscape ? 8 : 12;
       const rightReserve =
         pureToggle && !pureToggle.hidden ? Math.max(88, Math.ceil(vw - pureToggle.getBoundingClientRect().left + sGap)) : 16;
-      const leftReserve =
-        autoToggle && !autoToggle.hidden ? Math.max(100, Math.ceil(autoToggle.getBoundingClientRect().right + sGap)) : 16;
+      const autoRight = autoToggle && !autoToggle.hidden ? Math.ceil(autoToggle.getBoundingClientRect().right + sGap) : 16;
+      const etaRight = etaEl && !etaEl.hidden ? Math.ceil(etaEl.getBoundingClientRect().right + sGap) : 16;
+      const leftReserve = Math.max(autoRight, etaRight, autoToggle && !autoToggle.hidden ? 100 : 16);
       const sym = Math.max(leftReserve, rightReserve);
       if (!isShortLandscape && vw >= 720 && vw - sym * 2 >= 760) {
         scriptureBand.style.setProperty('--ag-scripture-pad-r', `${sym}px`);
@@ -943,7 +958,7 @@ function collectOuterObstacles() {
   }
 
   if (!pure) {
-    for (const btn of [backLink, tocBtn, autoToggle, pureToggle]) {
+    for (const btn of [backLink, tocBtn, autoToggle, etaEl, pureToggle]) {
       if (!btn || btn.hidden) continue;
       const r = btn.getBoundingClientRect();
       if (r.width > 1 && r.height > 1) {
@@ -1396,8 +1411,29 @@ function syncFromIframe() {
   applyPureUI();
 
   if (pos) {
-    const positionText = `${pos.index + 1} / ${pos.total}`;
-    if (posEl.textContent !== positionText) posEl.textContent = positionText;
+    const select = frameDoc.getElementById('page-select');
+    const sceneTotal = select && select.options.length > 0
+      ? select.options.length
+      : (BOOK_READING_META[book.id]?.scenes || pos.total);
+    const sceneIndex = select && select.options.length > 0 && select.selectedIndex >= 0
+      ? select.selectedIndex + 1
+      : Math.min(sceneTotal, Math.max(1, Math.ceil(((pos.index + 1) / Math.max(1, pos.total)) * sceneTotal)));
+    const sceneText = activeLang === 'en'
+      ? `Scene ${sceneIndex} / ${sceneTotal}`
+      : `第 ${sceneIndex} / ${sceneTotal} 幕`;
+    if (posEl.textContent !== sceneText) posEl.textContent = sceneText;
+
+    const readingInfo = computeRemainingReading(book.id, pos.index, pos.total, activeLang);
+    const ratio = Math.max(0, Math.min(1, (pos.index + 1) / Math.max(1, pos.total)));
+    if (progressFillEl) progressFillEl.style.transform = `scaleX(${ratio.toFixed(4)})`;
+    if (progressEl) progressEl.setAttribute('aria-valuenow', String(readingInfo.percent));
+    if (etaEl) {
+      const compact = window.innerWidth <= 560;
+      const etaText = formatRemainingReading(book.id, pos.index, pos.total, activeLang, { compact });
+      if (etaEl.textContent !== etaText) etaEl.textContent = etaText;
+      if (etaEl.hidden) etaEl.hidden = false;
+    }
+
     const validEightfold = book.id !== EIGHTFOLD_BOOK_ID || pos.total === EIGHTFOLD_CURRENT_STEPS;
     if (validEightfold && pos.index !== lastSavedIndex && !finishing) {
       store.savePosition(book.id, pos.index);
@@ -1523,6 +1559,19 @@ function openToc() {
   if (!select) return;
   audioFx.playSoftUi();
   clearAutoTimer();
+  const pos = readInnerPosition();
+  if (tocStepMetaEl && pos) {
+    const info = computeRemainingReading(book.id, pos.index, pos.total, activeLang);
+    tocStepMetaEl.textContent =
+      activeLang === 'en'
+        ? `Step ${pos.index + 1} / ${pos.total} · ${info.percent}%`
+        : activeLang === 'ja'
+          ? `現在：${pos.index + 1} / ${pos.total} ステップ（${info.percent}%）`
+          : activeLang === 'zh-Hans'
+            ? `当前进度：第 ${pos.index + 1} / ${pos.total} 步（${info.percent}%）`
+            : `目前進度：第 ${pos.index + 1} / ${pos.total} 步（${info.percent}%）`;
+    tocStepMetaEl.hidden = false;
+  }
   tocList.replaceChildren();
   const options = [...select.options];
   options.forEach(opt => {
@@ -1571,7 +1620,14 @@ function handleKeydown(e) {
 }
 
 window.addEventListener('keydown', handleKeydown);
-window.addEventListener('resize', layoutInnerArtwork);
+window.addEventListener('resize', () => {
+  layoutInnerArtwork();
+  if (etaEl && !etaEl.hidden && currentState.total > 0) {
+    etaEl.textContent = formatRemainingReading(book.id, currentState.index, currentState.total, activeLang, {
+      compact: window.innerWidth <= 560,
+    });
+  }
+});
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) clearAutoTimer();
   else if (autoPlay) scheduleAutoPlay({ force: true });

@@ -18,11 +18,16 @@
       document.documentElement.classList.add('ag-standalone');
     }
   </script>
-  <link rel="stylesheet" href="./reader.css?v=polish-ux-20261215-1">
+  <link rel="stylesheet" href="./reader.css?v=ux-polish-20261215-2">
 </head>
 <body class="ag-reader-body" data-fit="contain" data-pure="false" data-illustrated="true">
   <!-- Same-origin original picture book iframe (loaded without ?collection=1) -->
   <iframe id="ag-reader-frame" class="ag-reader-frame" title="佛法繪本閱讀畫面"></iframe>
+
+  <!-- 2px Ultra-thin Reading Progress Bar -->
+  <div id="ag-reader-progress" class="ag-reader-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="閱讀進度">
+    <div id="ag-reader-progress-fill" class="ag-reader-progress__fill"></div>
+  </div>
 
   <!-- Minimal Floating Top Bar (left: return to map, right: book & page picker) -->
   <header id="ag-reader-topbar" class="ag-reader-topbar">
@@ -38,7 +43,8 @@
     </div>
   </header>
 
-  <!-- Bottom-left Auto-Play Toggle (symmetric with bottom-right Pure Art Toggle) -->
+  <!-- Bottom-left Kindle-style Progress & Auto-Play Toggle -->
+  <div id="ag-reader-eta" class="ag-reader-eta" aria-live="polite" hidden></div>
   <button type="button" id="ag-auto-toggle" class="ag-r-btn ag-auto-toggle" aria-pressed="false" title="自動依閱讀節奏翻頁">
     <span class="ag-auto-toggle__icon" aria-hidden="true">▶</span>
     <span class="ag-auto-toggle__label">自動播放</span>
@@ -96,13 +102,16 @@
   <dialog id="ag-toc-dialog" class="ag-sheet ag-sheet--toc" aria-labelledby="ag-toc-title">
     <div class="ag-sheet__box">
       <header class="ag-sheet__header">
-        <h2 id="ag-toc-title">選擇分鏡頁碼</h2>
+        <div>
+          <h2 id="ag-toc-title">選擇分鏡頁碼</h2>
+          <p id="ag-toc-step-meta" class="ag-sheet__eyebrow ag-toc-meta" hidden></p>
+        </div>
         <button type="button" id="ag-toc-close" class="ag-r-btn ag-r-btn--close" aria-label="關閉">×</button>
       </header>
       <div id="ag-toc-list" class="ag-toc-list"></div>
     </div>
   </dialog>
 
-  <script type="module" src="./reader.js?v=polish-ux-20261215-1"></script>
+  <script type="module" src="./reader.js?v=ux-polish-20261215-2"></script>
 </body>
 </html>

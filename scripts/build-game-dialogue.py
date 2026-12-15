@@ -115,14 +115,26 @@ def build():
             assert isinstance(patch['after'][field], str)
         event.update(patch['after'])
         patched.add(event_id)
-    assert len({event['id'] for event in events}) == 78
+    additions = corrections.get('additions', [])
+    for item in additions:
+        after_id = item['afterEventId']
+        idx = next((i for i, ev in enumerate(events) if ev['id'] == after_id), None)
+        assert idx is not None, f'Unknown afterEventId: {after_id}'
+        added = {k: v for k, v in item.items() if k != 'afterEventId'}
+        assert added['id'] not in events_by_id, f'Duplicate added event: {added["id"]}'
+        assert re.fullmatch(r'\d{2}\.\d{2}\.\d{2}', added['stage']), added['stage']
+        events.insert(idx + 1, added)
+        events_by_id[added['id']] = added
+    expected_total = 78 + len(additions)
+    assert len({event['id'] for event in events}) == expected_total
     assert [event['stage'] for event in events] == sorted(event['stage'] for event in events)
     assert all(event['id'].startswith(('prologue.', *BOOK_IDS)) for event in events)
     flows = {book_id: {'entry': [], 'outro': []} for book_id in BOOK_IDS}
     for event in events:
         if event['phase'] in ('entry', 'outro'):
             flows[event['bookId']][event['phase']].append(event['id'])
-    assert sum(len(flow['entry']) + len(flow['outro']) for flow in flows.values()) == 69
+    expected_chapter_events = 69 + sum(1 for item in additions if item.get('phase') in ('entry', 'outro'))
+    assert sum(len(flow['entry']) + len(flow['outro']) for flow in flows.values()) == expected_chapter_events
     by_id = {event['id']: event for event in events}
     assert all(event_id in by_id for event_id in LEGACY_EVENT_IDS.values())
     assert flows['four-fruits-ten-fetters']['outro'][-1] == ENDING_TRIGGER_ID
@@ -153,7 +165,7 @@ def main():
         assert OUTPUT.read_text() == js, 'Run scripts/build-game-dialogue.py to regenerate.'
     else:
         OUTPUT.write_text(js)
-    print('78 original events / 76 spoken / 2 silent / 14 book flows / 4 ending events')
+    print(f'{78 + len(json.loads(CORRECTIONS.read_bytes()).get("additions", []))} compiled events / 78 original + {len(json.loads(CORRECTIONS.read_bytes()).get("additions", []))} additions / 14 book flows / 4 ending events')
     print(json.dumps({book: {phase: len(ids) for phase, ids in flow.items()} for book, flow in flows.items()}, ensure_ascii=False))
 
 
