@@ -12,6 +12,17 @@
 /* Keep the same source/map pair in all readers, including narrow portrait screens. */
 .reading-links { flex-wrap:wrap; }
 .page:not(.text-scene):not(.afterword-scene) .story { text-align:left; }
+.page:not(.text-scene):not(.afterword-scene):not(.reader-framed-heart) :is(#caption,#reader-summary-caption),
+.page:not(.text-scene):not(.afterword-scene):not(.reader-framed-heart) :is(#caption,#reader-summary-caption) p {
+  text-wrap: balance;
+}
+.page:not(.text-scene):not(.afterword-scene):not(.reader-framed-heart) :is(#caption,#reader-summary-caption) p:has(.reader-balanced-line) {
+  white-space: normal;
+}
+.reader-balanced-line {
+  display: block;
+  text-wrap: balance;
+}
 .page.reader-standard-layout:not(.text-scene):not(.afterword-scene) .scripture { margin-top:0; }
 @media (orientation: portrait) {
   .page.reader-standard-layout:not(.text-scene):not(.afterword-scene) #caption {

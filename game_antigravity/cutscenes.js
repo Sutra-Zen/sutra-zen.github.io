@@ -6,8 +6,8 @@ import { STORY_SCENES } from '../play/story/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
 import { PROLOGUE_EVENTS } from '../play/story/handoff.js?v=reader-corrections-20261212-1';
-import { t, onLocaleChange } from './i18n.js?v=north-coast-20261213-1';
-import { getStoryText } from './story-i18n.js?v=north-coast-20261213-1';
+import { t, onLocaleChange } from './i18n.js?v=polish-ux-20261215-1';
+import { getStoryText } from './story-i18n.js?v=polish-ux-20261215-1';
 
 const TITLE_CAT_ART = new URL('../play/assets/CC1A7C32-0620-4DB2-BCD2-A9457A83C259.jpeg', import.meta.url).href;
 const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
@@ -108,12 +108,29 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     viewport.className = 'ag-cutscene__viewport';
     if (staticMode) viewport.tabIndex = 0;
 
+    const fillBalancedLines = (el, text) => {
+      const value = String(text ?? '');
+      if (!value.includes('\n')) {
+        el.textContent = value;
+        return;
+      }
+      const frag = document.createDocumentFragment();
+      value.split('\n').forEach((line, idx) => {
+        if (idx > 0) frag.append(document.createTextNode('\n'));
+        const span = document.createElement('span');
+        span.className = 'ag-cutscene__line';
+        span.textContent = line;
+        frag.append(span);
+      });
+      el.replaceChildren(frag);
+    };
+
     const copy = document.createElement('div');
     copy.className = 'ag-cutscene__copy';
     for (const [index, text] of paragraphs.entries()) {
       const p = document.createElement('p');
       if (paragraphIds[index]) p.dataset.storyEvent = paragraphIds[index];
-      p.textContent = paragraphIds[index] ? getStoryText(paragraphIds[index], text) : text;
+      fillBalancedLines(p, paragraphIds[index] ? getStoryText(paragraphIds[index], text) : text);
       copy.append(p);
     }
     viewport.append(copy);
@@ -188,7 +205,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       primaryBtn.textContent = t(primaryText);
       if (secondaryBtn) secondaryBtn.textContent = t(secondaryText);
       [...copy.children].forEach((paragraph, index) => {
-        paragraph.textContent = paragraphIds[index] ? getStoryText(paragraphIds[index], paragraphs[index]) : paragraphs[index];
+        fillBalancedLines(paragraph, paragraphIds[index] ? getStoryText(paragraphIds[index], paragraphs[index]) : paragraphs[index]);
       });
       // Remeasure at the current animation fraction; locale changes never
       // restart the crawl, mark the train seen or invoke a story action.

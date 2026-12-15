@@ -13,8 +13,8 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=sutra-reader-20261213-2';
-import { t, getLanguage } from './i18n.js?v=north-coast-20261213-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=polish-ux-20261215-1';
+import { t, getLanguage } from './i18n.js?v=polish-ux-20261215-1';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;

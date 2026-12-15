@@ -7,12 +7,12 @@ import { TRAIN_SCENE_IDS } from '../play/opening/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { exportJourneyBackup, restoreJourneyBackup, resetJourney } from '../play/journey-save.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
-import { createStoryOverlay } from './story-overlay.js?v=webgl-fallback-20261214-1';
-import { createCutsceneController } from './cutscenes.js?v=north-coast-20261213-1';
+import { createStoryOverlay } from './story-overlay.js?v=polish-ux-20261215-1';
+import { createCutsceneController } from './cutscenes.js?v=polish-ux-20261215-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { createReaderHost } from './reader-host.js?v=sutra-reader-20261213-2';
-import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=north-coast-20261213-1';
+import { createReaderHost } from './reader-host.js?v=polish-ux-20261215-1';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=polish-ux-20261215-1';
 import { readerEntryLabel, openSutraReader } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 
 const $ = sel => document.querySelector(sel);
@@ -131,6 +131,10 @@ const storyOverlay = createStoryOverlay({
     if (review) url.searchParams.set('review', '1');
     url.searchParams.set('from', 'map');
     navigateTo(url.href);
+  },
+  onNavigateCity: () => {
+    world?.refreshProgress();
+    navigateTo('./city.html');
   },
   onNavigateShelf: () => {
     world?.openOverview();
@@ -261,7 +265,7 @@ function ensureWorld() {
       updateLoadProgressUI(pct, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total });
     }
   });
-  worldPromise = import('./world.js?v=webgl-fallback-20261214-1').then(({ createWorldController }) => {
+  worldPromise = import('./world.js?v=polish-ux-20261215-1').then(({ createWorldController }) => {
     world = createWorldController({
       onLoadProgress: (loaded, total, label, vars = {}) => {
         const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;
@@ -515,6 +519,21 @@ function openSettings() {
 titleSettingsBtn?.addEventListener('click', openSettings);
 $('#ag-btn-settings')?.addEventListener('click', openSettings);
 $('#ag-settings-close')?.addEventListener('click', () => settingsDialog.close());
+{
+  let settingsPointerDownOutside = false;
+  const isOutsideDialog = (dialog, event) => {
+    const rect = dialog.getBoundingClientRect();
+    return event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom;
+  };
+  settingsDialog?.addEventListener('pointerdown', event => {
+    settingsPointerDownOutside = event.target === settingsDialog && isOutsideDialog(settingsDialog, event);
+  });
+  settingsDialog?.addEventListener('click', event => {
+    const shouldClose = settingsPointerDownOutside && event.detail > 0 && event.target === settingsDialog && isOutsideDialog(settingsDialog, event);
+    settingsPointerDownOutside = false;
+    if (shouldClose && settingsDialog.open) settingsDialog.close();
+  });
+}
 
 for (const btn of document.querySelectorAll('.ag-lang-btn')) {
   btn.addEventListener('click', () => {
@@ -596,6 +615,19 @@ window.addEventListener('pageshow', event => {
     musicInstance?.syncScene?.();
   }
 });
+window.addEventListener('hashchange', () => {
+  const nextHash = location.hash.slice(1).split('?')[0];
+  if (nextHash === 'map' && !inWorld && !viewHost.getState().active) {
+    if (settingsDialog?.open) settingsDialog.close();
+    const clean = new URL(location.href);
+    if (clean.searchParams.get('screen') === 'title') {
+      clean.searchParams.delete('screen');
+      clean.hash = 'map';
+      history.replaceState(null, '', clean.href);
+    }
+    enterLiveWorld({ updateHash: false });
+  }
+});
 
 // Relabel existing controls without restarting the world, audio, or a story.
 function refreshAppLanguage() {
@@ -618,16 +650,22 @@ function refreshAppLanguage() {
 onLocaleChange(refreshAppLanguage);
 
 // Initial screen boot:
-// - Returning from reader/city/shelf (#map or ?completed=) enters map directly.
+// - Returning from reader/city/shelf or direct #map / ?completed= enters map directly.
 // - Explicit ?screen=sutra-reader restores the embedded full-screen reader directly.
-// - Explicit ?screen=title shows Title Screen directly.
+// - Explicit ?screen=title (without #map) shows Title Screen directly.
 // - Ordinary launches offer the cover first; Start retains the original intro.
 translateStatic(document);
 refreshAppLanguage();
 if (screenParam === 'sutra-reader') {
   showTitleScreen({ playPrologueOnStart: false });
   openHostedSutraReader();
-} else if (screenParam !== 'title' && (initialHash === 'map' || Boolean(completedParam))) {
+} else if (initialHash === 'map' || Boolean(completedParam)) {
+  if (screenParam === 'title') {
+    const clean = new URL(location.href);
+    clean.searchParams.delete('screen');
+    clean.hash = 'map';
+    history.replaceState(null, '', clean.href);
+  }
   enterLiveWorld({ updateHash: false });
 } else {
   showTitleScreen({ playPrologueOnStart: screenParam !== 'title' });

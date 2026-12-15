@@ -23,7 +23,7 @@ import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
 import { createStorybookTraveller } from './traveller.js?v=webgl-fallback-20261214-1';
 import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=title-north-books-1';
-import { createScrollOverview } from './scroll-overview.js?v=north-coast-20261213-1';
+import { createScrollOverview } from './scroll-overview.js?v=polish-ux-20261215-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
 import { NORTHSEA_CHART } from '../game25D/northsea/layout.js?v=northern-sea-row-2';
@@ -34,7 +34,7 @@ import { getCoveredRegionView } from '../game25D/region-camera.js?v=faith-fjord-
 import { getRegionExitLabelPlacement } from '../game25D/region-wayfinding.js?v=edge-wayfinding-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { t, onLocaleChange, translateStatic } from './i18n.js?v=north-coast-20261213-1';
+import { t, onLocaleChange, translateStatic } from './i18n.js?v=polish-ux-20261215-1';
 
 const POSITION_KEY = 'sutrazen.play.continuous-position.v1';
 const BOOKS_BY_ID = new Map(CATALOG.map(b => [b.id, b]));
@@ -1749,12 +1749,13 @@ export function createWorldController({
       placeEl.textContent = bookMeta && (a.revealed || m.alwaysNamed === true) ? t('{titleText} · 《{title}》', { titleText, title: t(bookMeta.title) }) : titleText;
     }
     if (copyEl) {
+      const bookTitle = t(bookMeta?.title || '');
       copyEl.textContent = a.canEnter
         ? m.kind === 'service'
           ? t(m.copy)
           : a.canReview
-            ? t('此本繪本已點亮！可直接點擊「重溫繪本」翻閱，或讓小貓沿路重遊。')
-            : t('已解鎖目前主線！可直接點擊「開始閱讀」或讓小貓沿路走往此站。')
+            ? t('此本繪本已點亮！可直接點擊「重溫《{title}》」翻閱，或讓小貓沿路重遊。', { title: bookTitle })
+            : t('已解鎖目前主線！可直接點擊「閱讀《{title}》」或讓小貓沿路走往此站。', { title: bookTitle })
         : lockedMessage(mapSelected);
     }
     if (goBtn) {
@@ -1840,10 +1841,22 @@ export function createWorldController({
     if (hint) hint.textContent = t('已保持開啟・可點選書點閱讀或沿路前往');
   }
 
+  let overviewPointerDownOutside = false;
+  const isOutsideOverview = event => {
+    if (!overview) return false;
+    const rect = overview.getBoundingClientRect();
+    return event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom;
+  };
   overview?.addEventListener('pointerdown', e => {
+    overviewPointerDownOutside = e.target === overview && isOutsideOverview(e);
     if (!ceremonyAutoCloseTimer) return;
-    if (e.target.closest('#map-close')) return;
+    if (overviewPointerDownOutside || e.target.closest('#map-close')) return;
     cancelCeremonyAutoClose();
+  });
+  overview?.addEventListener('click', e => {
+    const shouldClose = overviewPointerDownOutside && e.detail > 0 && e.target === overview && isOutsideOverview(e);
+    overviewPointerDownOutside = false;
+    if (shouldClose && overview.open) overview.close();
   });
 
   function openOverview() {

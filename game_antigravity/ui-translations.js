@@ -2465,10 +2465,25 @@ export const UI_TRANSLATIONS = {
     "en": "This picture book is lit! Select “Reread Picture Book” to open it, or let the kitten follow the route here again.",
     "ja": "この絵本には灯りがともっています。「絵本を読み返す」を選んですぐに開くか、子猫にもう一度道をたどってもらえます。"
   },
+  "此本繪本已點亮！可直接點擊「重溫《{title}》」翻閱，或讓小貓沿路重遊。": {
+    "zh-Hans": "此本绘本已点亮！可直接点击“重温《{title}》”翻阅，或让小猫沿路重游。",
+    "en": "This picture book is lit! Select “Reread ‘{title}’” to open it, or let the kitten follow the route here again.",
+    "ja": "この絵本には灯りがともっています。「『{title}』を読み返す」を選んですぐに開くか、子猫にもう一度道をたどってもらえます。"
+  },
   "已解鎖目前主線！可直接點擊「開始閱讀」或讓小貓沿路走往此站。": {
     "zh-Hans": "已解锁目前主线！可直接点击“开始阅读”或让小猫沿路走往此站。",
     "en": "The current story quest is unlocked! Select “Start Reading” or let the kitten follow the route here.",
     "ja": "現在の物語が開放されました。「読み始める」を選ぶか、子猫に道をたどってここへ向かってもらえます。"
+  },
+  "已解鎖目前主線！可直接點擊「閱讀《{title}》」或讓小貓沿路走往此站。": {
+    "zh-Hans": "已解锁目前主线！可直接点击“阅读《{title}》”或让小猫沿路走往此站。",
+    "en": "The current story quest is unlocked! Select “Read ‘{title}’” or let the kitten follow the route here.",
+    "ja": "現在の物語が開放されました。「『{title}』を読む」を選ぶか、子猫に道をたどってここへ向かってもらえます。"
+  },
+  "🏰 去城池看看「{title}」→": {
+    "zh-Hans": "🏰 去城池看看“{title}” →",
+    "en": "🏰 Visit “{title}” in the City →",
+    "ja": "🏰 心の城で「{title}」を見る →"
   },
   "🏰 前往心靈城池": {
     "zh-Hans": "🏰 前往心灵城池",

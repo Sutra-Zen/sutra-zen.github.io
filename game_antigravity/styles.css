@@ -460,6 +460,16 @@ html.ag-standalone #wisdom-stage {
 .ag-cutscene__copy p {
   margin: 0 0 1.75em;
   white-space: pre-line;
+  text-wrap: balance;
+}
+
+.ag-cutscene__copy p:has(.ag-cutscene__line) {
+  white-space: normal;
+}
+
+.ag-cutscene__line {
+  display: block;
+  text-wrap: balance;
 }
 
 .ag-cutscene__copy p:last-child {
@@ -1043,16 +1053,78 @@ body[data-ag-world-state="error"] .continuous-boarding-hint {
   -webkit-backdrop-filter: blur(8px);
 }
 
-.ag-story-host .story-dialogue__next {
+.ag-story-host .story-dialogue__next,
+.ag-story-host .story-dialogue__city {
   background: linear-gradient(180deg, var(--ag-gold-1), var(--ag-gold-2));
   color: var(--ag-gold-ink);
   border-color: #fce39f;
   box-shadow: inset 0 1px 0 rgba(255, 252, 235, 0.72), 0 2px 0 var(--ag-gold-edge);
 }
 
-.ag-story-host .story-dialogue__next:not(:disabled):hover {
+.ag-story-host .story-dialogue__next:not(:disabled):hover,
+.ag-story-host .story-dialogue__city:not(:disabled):hover {
   background: linear-gradient(180deg, #fae094, #ebb248);
   color: var(--ag-gold-ink);
+}
+
+.ag-story-host .story-dialogue--has-city-cta .story-dialogue__next {
+  background: rgba(30, 46, 59, 0.84);
+  color: #f4ecde;
+  border-color: rgba(242, 206, 134, 0.48);
+  box-shadow: none;
+}
+
+.ag-story-host .story-dialogue--has-city-cta .story-dialogue__next:not(:disabled):hover {
+  background: rgba(42, 62, 78, 0.94);
+  color: #fffaf0;
+  border-color: rgba(247, 219, 152, 0.78);
+}
+
+.ag-story-host .story-dialogue--reward .story-dialogue__completion h3 {
+  margin: 0 0 12px;
+  color: #ffe9aa;
+}
+
+.ag-story-host .story-dialogue--reward .wm-compact-reward {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  border: 1px solid rgba(242, 206, 134, 0.4);
+  border-radius: 14px;
+  background: rgba(28, 42, 54, 0.74);
+}
+
+.ag-story-host .story-dialogue--reward .wm-reward-feature {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ag-story-host .story-dialogue--reward .wm-reward-feature-art {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+}
+
+.ag-story-host .story-dialogue--reward .wm-compact-reward p {
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+  font-size: 16.5px;
+  line-height: 1.65;
+  color: #f6efdf;
+  text-wrap: pretty;
+}
+
+.ag-story-host .story-dialogue--reward .wm-compact-reward strong {
+  color: #ffe7a6;
+}
+
+.ag-story-host .story-dialogue--loading-portrait .story-dialogue__actions button:disabled {
+  opacity: 0.72;
+  cursor: wait;
 }
 
 body.ag-story-open #ag-hud {
@@ -1232,7 +1304,21 @@ body.ag-story-open #ag-hud {
 .ag-overview__header-actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 8px;
+}
+
+.ag-overview__close {
+  flex: none;
+  margin-left: 2px;
+  border-color: rgba(247, 219, 152, 0.52);
+  background: rgba(26, 40, 50, 0.94);
+  color: #fffaf0;
+}
+
+.ag-overview__close:hover {
+  background: rgba(42, 60, 74, 0.98);
+  border-color: rgba(247, 219, 152, 0.85);
 }
 
 /* Single-screen panorama: ZERO horizontal scroll, fits whole 11920x5100 world */
@@ -1506,13 +1592,14 @@ body.ag-story-open #ag-hud {
 /* ---------- Settings Dialog ---------- */
 .ag-settings {
   width: min(480px, calc(100vw - 28px));
-  max-height: 90dvh;
-  padding: 20px;
+  max-height: min(92dvh, 760px);
+  padding: 0 20px 18px;
   border: 1.5px solid rgba(242, 206, 134, 0.5);
   border-radius: 20px;
   background: #121d24f7;
   color: var(--ag-ink);
   overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 .ag-settings::backdrop {
@@ -1521,11 +1608,17 @@ body.ag-story-open #ag-hud {
 }
 
 .ag-settings__header {
+  position: sticky;
+  top: 0;
+  z-index: 3;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 8px;
+  margin: 0 -20px 4px;
+  padding: 14px 20px 10px;
+  background: #121d24fa;
+  border-bottom: 1px solid rgba(255, 240, 202, 0.14);
 }
 
 .ag-settings__header h2 {
@@ -1534,14 +1627,14 @@ body.ag-story-open #ag-hud {
 }
 
 .ag-settings__note {
-  margin: 0 0 14px;
+  margin: 0 0 12px;
   font-size: 13.5px;
   line-height: 1.6;
   color: var(--ag-muted);
 }
 
 .ag-settings__status {
-  margin: 0 0 12px;
+  margin: 8px 0 8px;
   padding: 8px 12px;
   border-radius: 10px;
   background: rgba(139, 224, 197, 0.16);
@@ -1550,14 +1643,23 @@ body.ag-story-open #ag-hud {
   font-size: 13px;
 }
 
-.ag-settings__group {
-  margin-top: 14px;
-  padding-top: 14px;
+.ag-settings__group,
+.ag-settings [data-game-music-settings] {
+  margin-top: 10px;
+  padding-top: 10px;
   border-top: 1px solid rgba(255, 240, 202, 0.14);
 }
 
-.ag-settings__group h3 {
-  margin: 0 0 10px;
+.ag-settings__header + .ag-settings__group,
+.ag-settings__status[hidden] + .ag-settings__group {
+  margin-top: 6px;
+  padding-top: 8px;
+  border-top: 0;
+}
+
+.ag-settings__group h3,
+.ag-settings [data-game-music-settings] h3 {
+  margin: 0 0 7px;
   font-size: 14px;
   color: #f4d68c;
 }
@@ -1566,15 +1668,19 @@ body.ag-story-open #ag-hud {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
+}
+
+.ag-settings__row:last-child {
+  margin-bottom: 0;
 }
 
 .ag-toggle {
   display: flex;
   align-items: center;
   gap: 10px;
-  min-height: 44px;
-  font-size: 15px;
+  min-height: 40px;
+  font-size: 14.5px;
   cursor: pointer;
 }
 
@@ -1709,25 +1815,32 @@ body.ag-story-open #ag-hud {
   align-items: center;
   padding: 3px;
   border-radius: 13px;
-  background: rgba(8, 14, 19, 0.72);
-  border: 1px solid rgba(247, 219, 152, 0.32);
-  gap: 3px;
+  background: rgba(10, 18, 24, 0.86);
+  border: 1px solid rgba(247, 219, 152, 0.42);
+  gap: 4px;
 }
 
 .ag-map-tab {
   min-height: 36px;
   padding: 6px 13px;
-  border: 0;
+  border: 1px solid rgba(247, 219, 152, 0.18);
   border-radius: 10px;
-  background: transparent;
-  color: var(--ag-muted);
+  background: rgba(255, 246, 224, 0.08);
+  color: #f4ecd9;
   font: 700 13.5px/1.25 inherit;
   cursor: pointer;
   touch-action: manipulation;
-  transition: background 0.14s ease, color 0.14s ease;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.ag-map-tab:hover:not(.is-active) {
+  background: rgba(255, 246, 224, 0.16);
+  border-color: rgba(247, 219, 152, 0.46);
+  color: #fffaf0;
 }
 
 .ag-map-tab.is-active {
+  border-color: rgba(255, 240, 194, 0.85);
   background: linear-gradient(180deg, var(--ag-gold-1), var(--ag-gold-2));
   color: var(--ag-gold-ink);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);

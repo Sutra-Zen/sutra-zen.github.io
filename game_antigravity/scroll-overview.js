@@ -3,12 +3,12 @@
 // owned by world.js. This module never reads/writes saves or plans a route.
 import { CONTINUOUS_SCENE, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { NORTHSEA_ISLAND_LAYOUT } from '../game25D/northsea/layout.js?v=northern-sea-row-2';
-import { t, onLocaleChange } from './i18n.js?v=north-coast-20261213-1';
+import { t, onLocaleChange } from './i18n.js?v=polish-ux-20261215-1';
 
-export const SCROLL_OVERVIEW_VERSION = 'parchment-overview-20261212-1';
+export const SCROLL_OVERVIEW_VERSION = 'parchment-overview-20261215-1';
 export const SCROLL_OVERVIEW_SIZE = Object.freeze({ width: CONTINUOUS_SCENE.width, height: CONTINUOUS_SCENE.height });
 const PAPER_URL = new URL('./assets/scroll-overview-paper-transparent-v2.png', import.meta.url);
-const STYLE_URL = new URL('./scroll-overview.css?v=game-four-languages-20261212-1', import.meta.url);
+const STYLE_URL = new URL('./scroll-overview.css?v=polish-ux-20261215-1', import.meta.url);
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const mounted = new WeakMap();
 let sequence = 0;
@@ -24,7 +24,7 @@ const REGIONS = Object.freeze([
   { id: 'sandsea', name: '正念沙海', x: 3650, y: 2140, icon: 'oasis', ix: 3370, iy: 2260 },
   { id: 'effort', name: '精進平原', x: 5900, y: 2370, icon: 'field', ix: 5330, iy: 2460 },
   { id: 'bamboo', name: '禪定竹林', x: 8180, y: 2370, icon: 'bamboo', ix: 8130, iy: 2520 },
-  { id: 'wisdom', name: '智慧王都', x: 10600, y: 2180, icon: 'castle', ix: 10840, iy: 2400 },
+  { id: 'wisdom', name: '智慧王都', x: 10620, y: 1930, icon: 'castle', ix: 10840, iy: 2400 },
 ]);
 
 function svgElement(doc, name, attributes = {}) {
