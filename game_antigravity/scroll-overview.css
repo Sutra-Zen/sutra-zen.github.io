@@ -107,6 +107,7 @@
 .ag-scroll-overview #map-you {
   position: absolute;
   z-index: 12;
+  transform: translate(-50%, 55%);
   border-color: #fff1cc;
   background: #9b5935;
   color: #fff4d8;

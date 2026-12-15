@@ -1,3 +1,36 @@
+# 2026-12-15｜強制頭像解碼閘門、序章與十四本孤字斷行修正、完讀城池按鈕與視窗互動優化
+
+接續 `main`（`21f66fc`，PR #207），依作者與 Gemini 試玩檢視結論並經作者授權合併發布，於分支 `fix/polish-portraits-wrap-reward-and-dialogs` 完成下列修正：
+
+- **A. 強制頭像載入解碼閘門與輕量 WebP 頭像（`scripts/build-story-portraits.py`、`game_antigravity/assets/portraits/*.webp`、`play/story/dialogue.js`、`game_antigravity/story-overlay.js`）**：
+  - 查明先前「《四聖諦》完讀波旬對話仍顯示小貓」與「首句對話頭像空白」的共同根因：原 `ensurePortraitDecoded()` 在 1800ms 逾時後仍會將未載完的 2MB PNG 寫入 `portraitLoadedSet`，導致切角時提前放行 `image.src = mara` 而瀏覽器持續繪製上一位角色（小貓）位圖，或首句提前顯示空白頭像框。
+  - 新增決定性建置腳本 `scripts/build-story-portraits.py`（含 `--check`），由既有 4 張 `1254×1254` PNG 產出 `512×512` RGBA WebP 副本至 `game_antigravity/assets/portraits/`（總量由 `7,585.6 KB` 降至 `240.5 KB`，縮減 `96.8%`；原 `play/story/assets/*.png` 逐位元組保留並作為自動回退）。
+  - `play/story/dialogue.js` 新增可選 `preparePortrait` 非同步閘門（不影響舊呼叫端）：只有在目標頭像真正 `onload + decode()` 完成並保有快取參照後，才將對話推進並原子切換說話者名稱、台詞與頭像；等待期間鎖定按鈕避免連點跳行；若 WebP 與 PNG 皆載入失敗，則清空 `src` 並隱藏 `<img>`，從結構上杜絕殘留上一位角色頭像或首句空白框。
+- **B. `#map` 路由與「旅程設定與存檔」捲動裁切修正（`game_antigravity/app.js`、`styles.css`）**：
+  - `game_antigravity/app.js` 補上 `hashchange` 監聽並調整初始開頁判斷：無論直接開啟 `#map`、帶著殘留 `?screen=title#map`，或於標題頁改 hash 至 `#map`，皆可靠進入繪本世界並清掉衝突的 `?screen=title`（且不自動彈出設定窗）。
+  - `.ag-settings__header` 改為 `position: sticky; top: 0` 並收緊 `.ag-settings__group` 與動態掛載之 `[data-game-music-settings]` 區塊間距，確保捲動查看底部「背景音樂」時頂部標題與 `×` 關閉鍵常駐可見；同時補齊點擊設定視窗外暗幕即可關閉（防拖曳誤關）。
+- **C. 序章與全 14 本繪本孤字斷行修復（`game_antigravity/cutscenes.js`、`styles.css`、`reader.css`、`reader-controls.css`、`five-aggregates/book/index.html`、`*/book/index.html`）**：
+  - 序章／電車 `.ag-cutscene__copy` 補上 `text-wrap: balance`，並於 `cutscenes.js` 將含手動換行（`\n`）段落的每一子行包成獨立 `.ag-cutscene__line`（保留原 `textContent` 與 `\n` 逐字不變），消除「一同誦出他的教／法。」與各螢幕寬度孤字（桌機／iPad／手機直橫式全數降為 `0`）。
+  - 根共用 `reader-controls.css`（並同步更新全 14 本 `*/book/index.html` 快取 query 至 `?v=polish-ux-20261215-1`）與 `game_antigravity/reader.css` 對插畫頁字幕統一套用 `text-wrap: balance`（不動心經直排、純文字總結與結尾頁）；另於 `five-aggregates/book/index.html` 將單頁內含 `\n` 的多行口白包成獨立 `.reader-balanced-line`，讓遊戲內全 14 本閱讀器與獨立版插畫頁孤字皆降為 `0`。
+- **D. 書架地圖／山海古圖介面細節與直覺關閉體驗（`game_antigravity/index.html`、`world.js`、`scroll-overview.js`、`scroll-overview.css`、`styles.css`、`ui-translations.js`）**：
+  - 提亮未選中分頁（`.ag-map-tab`）字色與柔底邊框對比；將「山海古圖」的「智慧王都」區名北移至 `(10620, 1930)`、並將 `#map-you` 小貓徽章改置於地標正下方（`translate(-50%, 55%)`），同時避開「智慧王都」與「法輪遺跡」氣泡。
+  - 統一書架地圖資訊卡說明文案與按鈕名稱（四語皆對齊「閱讀《…》／重溫《…》」）。
+  - 依作者指示將「回到小貓」改為右上角標準 `×` 關閉按鈕（保留 `#map-close` ID 與 44px 觸控區），並支援點擊視窗外暗幕區域自動關閉視窗（防窗內拖曳誤關）。
+- **E. 完讀結算卡片橫排修復與「去城池看看」主按鈕（`play/story/dialogue.js`、`dialogue.css`、`game_antigravity/story-overlay.js`、`app.js`、`styles.css`、`ui-translations.js`、`AGENTS.md`）**：
+  - 補回 `.wm-compact-reward` 的橫排 `display: flex; align-items: center` 卡片排版，修復原先因未載入 `worldmap.css` 導致城池建築預覽圖與「城池有新變化」上下堆疊產生大片留白的問題。
+  - 依作者核可（同步更新 `AGENTS.md` 規則），於該冊實際新增城池模組（`module.placed === true`）時在完讀通知卡顯示四語主按鈕**「🏰 去城池看看「〈模組名〉」→」**，旁邊保留**「回到地圖」**；點選後清除 `pendingStory` 並直接站內開啟心靈城池，從城池返回地圖後不再重複彈出通知。
+  - 統一本次異動之 `game_antigravity/` 模組快取版本為 `polish-ux-20261215-1`（並核對 `i18n.js`、`reader-host.js`、`story-i18n.js` 全站單一版本無分叉）。
+- **驗證紀錄與限制**：
+  - 靜態稽核全數通過：全異動 13 支 JS 與舊呼叫端 `play/journey/journey.js`、`play/worldmap-v4/worldmap.js` `node --check` 通過；`scripts/build-story-portraits.py --check`、`scripts/build-seo.py --check`、`googlee0c995331ec518ae.html` SHA-256（`05359eab...`）、`node scripts/check-harbor-approach.mjs`（7/7 改善、`landPlanExactlyUnchanged: true`）均通過；既有圖片檔相對 `origin/main` `M`/`D` 數為 `0`。
+  - 本地 Chromium headless 實測並逐張目視檢驗截圖：
+    - 伺服器端實際鎖住頭像回應模擬慢網路：`kitten-traveler.webp` 未回前對話框保持隱藏（`0` 空白框），`mara-masked.webp` 未回前鎖定於小貓台詞與停用按鈕（`0` 誤顯小貓給波旬），回傳解碼後立即顯示 `512×512` 波旬；模擬 WebP＋PNG 皆 404 時正確隱藏 `<img>` 並清除 `src`（不殘留舊角亦不卡死）。
+    - 完讀結算卡於桌機 `1280×800`、手機 `390×844` 與英文語系皆橫排對齊（`titleToCardGapPx: 12`、`artAndTextSideBySide: true`、`missingMessages: 0`），點「🏰 去城池看看「法輪碼頭」→」直接開城池且 `pendingStory` 清除、返回地圖不重彈。
+    - `#map` 直接載入、`?screen=title#map` 與標題頁 `hashchange` 均直達地圖且不開設定窗；設定視窗 `1280×620` 捲到底標題與 `×` 維持 `sticky` 且點窗外暗幕關閉；書架地圖右上 `×` 與點窗外關閉正常、山海古圖 `#map-you` 與「智慧王都」及「法輪遺跡」氣泡皆 `overlap: false`；全程 `0` console／page／request error。
+    - 孤字斷行掃描：序章四尺寸由 4 處降至 `0`；全 14 本遊戲內閱讀器全步數降至 `0`；獨立版 14 本插畫頁由 234 處降至插畫頁 `0`（僅純文字開場／結尾 `.text-scene`／`.afterword-scene` 保留 `text-wrap: pretty`）。
+  - 未驗證項目：本次為 Linux 環境 Chromium headless 驗證，尚未於實體 iPhone / iPad Safari、已安裝系統 PWA 或 Gemini 雲端沙盒環境實測。
+
+---
+
 # 2026-12-14｜地圖 WebGL 自動降級 Canvas 2D 小貓、平行預熱加速與載入錯誤逃生口
 
 接續 `main`（`cd03e57`，PR #206），依作者回報 Gemini 瀏覽器試玩於 `#map` 載入至 `80%` 後因無 WebGL 內容而跳出「繪本世界暫時無法載入」（`0` 個 `<canvas>`）並伴隨背景 HUD／地標透出與長時間停滯 80% 之問題，於分支 `fix/world-webgl-fallback-and-fast-load` 完成修正並經作者授權合併發布：

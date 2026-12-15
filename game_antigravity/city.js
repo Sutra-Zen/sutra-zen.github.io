@@ -13,8 +13,8 @@ import { initializeModularCity } from '../play/city/modules/scene.js?v=city-labe
 import { initializeCityThoughts } from '../play/city/thoughts.js?v=city-labels-top-20261213-1';
 import { T } from '../play/city/text.js?v=city-labels-top-20261213-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=sutra-reader-20261213-2';
-import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=north-coast-20261213-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=polish-ux-20261215-1';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=polish-ux-20261215-1';
 import { getCityCanonicalEdition } from './city-source-i18n.js?v=game-four-languages-20261212-1';
 
 const hostedSession = connectReaderHost();

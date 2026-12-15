@@ -215,8 +215,20 @@ html.ag-standalone .ag-reader-frame {
   pointer-events: auto;
 }
 
-.ag-caption-content p {
+.ag-caption-content p,
+.ag-caption-content .ag-caption-summary,
+.ag-caption-content .ag-caption-note {
   margin: 0 0 0.4em;
+  text-wrap: balance;
+}
+
+.ag-caption-content p:has(.reader-balanced-line) {
+  white-space: normal;
+}
+
+.ag-caption-content .reader-balanced-line {
+  display: block;
+  text-wrap: balance;
 }
 
 .ag-caption-content p:last-child {

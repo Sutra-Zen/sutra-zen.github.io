@@ -6,7 +6,7 @@ import { canReadGameBook, canReviewGameBook } from '../play/route/eligibility.js
 import { entryComplete, getRequiredStoryEvent } from '../play/story/flow.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
 import { readerEntryLabel } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
-import { t, getLanguage, onLocaleChange } from './i18n.js?v=north-coast-20261213-1';
+import { t, getLanguage, onLocaleChange } from './i18n.js?v=polish-ux-20261215-1';
 
 const BOOK_IDS = new Set(CATALOG.map(book => book.id));
 const BASE = new URL('./', import.meta.url);
