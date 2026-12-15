@@ -1,4 +1,4 @@
-import {EVENT_BY_ID, ENDING_EVENTS} from '../story/handoff.js?v=joy-walk-game-1';
+import {EVENT_BY_ID, ENDING_EVENTS} from '../story/handoff.js?v=ux-polish-20261215-2';
 
 // Presentation only: the caller owns all durable checkpoints and achievements.
 export const ENDING_CRAWL_IDS = Object.freeze([
@@ -13,20 +13,23 @@ const ART = Object.freeze([
  {file:'ending-train.png',alt:'小貓回到電車，收起手機，微笑望著河面上的夕陽。'},
 ]);
 const PARAGRAPH_RATE = 35;
+const SPEEDS = Object.freeze([1, 1.5, 2]);
 const clamp = (n,min,max) => Math.max(min,Math.min(max,n));
 const getEvent = id => EVENT_BY_ID instanceof Map ? EVENT_BY_ID.get(id) : EVENT_BY_ID[id];
 export function initializeJourneyEnding({host=document.body,onCheckpoint,onComplete,onShelf,t,eventText,eventSource,onLocaleChange}={}) {
- const styleURL=new URL('./ending.css?v=joy-walk-game-1',import.meta.url).href;
+ const styleURL=new URL('./ending.css?v=ux-polish-20261215-2',import.meta.url).href;
  if(![...document.querySelectorAll('link[rel=stylesheet]')].some(n=>n.href===styleURL)) {
   const link=document.createElement('link');link.rel='stylesheet';link.href=styleURL;document.head.append(link);
  }
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
- let overlay=null,art=null,viewport=null,copy=null,footer=null,controls=null,pauseButton=null,pageButton=null,versePanel=null,notice=null,retryButton=null,homeSign=null;
+ let overlay=null,art=null,viewport=null,copy=null,footer=null,controls=null,pauseButton=null,speedButton=null,nextStepButton=null,jumpVerseButton=null,pageButton=null,versePanel=null,notice=null,retryButton=null,homeSign=null;
  let sceneIndex=0,paragraphIndex=0,paragraphs=[],phase='crawl',animation=null,duration=0,paused=false,layoutFrame=0,imageReady=false,imageToken=0,previousFocus=null;
  let elapsed=0,clockStartedAt=0,clockTimer=0,clockRevision=0,playbackToken=0,paintFrame=0,decodedImageToken=0,suspended=false;
  let staticNeedsEndExposure=false,bottomElapsed=0,bottomStartedAt=0;
+ let speedIndex=0,holdBoost=false,rewatchUnlocked=false,holdTimer=0;
  let listeners=[],underlay=[],observer=null;
  const staticMode=()=>reduced.matches||typeof Element.prototype.animate!=='function';
+ const effectiveSpeed=()=>holdBoost?Math.max(2,SPEEDS[speedIndex]):SPEEDS[speedIndex];
  const text=(source,vars={})=>typeof t==='function'?t(source,vars):source;
  const storyText=id=>{
   const original=String(getEvent(id)?.text||'');
@@ -41,6 +44,11 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
  const listen=(target,type,handler,options)=>{target.addEventListener(type,handler,options);listeners.push(()=>target.removeEventListener(type,handler,options));};
  const checkpoint=()=>onCheckpoint?.({eventId:phase==='verse'?ENDING_VERSE_ID:ENDING_CRAWL_IDS[sceneIndex],paragraphIndex});
  const eat=event=>{event.preventDefault();event.stopImmediatePropagation();};
+ function setHomeSignVisible(show){
+  if(!homeSign)return;
+  homeSign.classList.toggle('is-visible',Boolean(show));
+  homeSign.setAttribute('aria-hidden',String(!show));
+ }
  function lockUnderlay(){
   underlay=[...host.children].filter(n=>n!==overlay&&!['SCRIPT','STYLE','LINK'].includes(n.tagName)).map(node=>({node,inert:node.getAttribute('inert'),aria:node.getAttribute('aria-hidden')}));
   for(const {node} of underlay){node.setAttribute('inert','');node.setAttribute('aria-hidden','true');}
@@ -49,8 +57,8 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   for(const {node,inert,aria} of underlay){if(inert===null)node.removeAttribute('inert');else node.setAttribute('inert',inert);if(aria===null)node.removeAttribute('aria-hidden');else node.setAttribute('aria-hidden',aria);}
   underlay=[];
  }
- function currentElapsed(){return animation?Number(animation.currentTime||0):elapsed+(clockStartedAt?performance.now()-clockStartedAt:0);}
- function currentBottomElapsed(){return bottomElapsed+(bottomStartedAt?performance.now()-bottomStartedAt:0);}
+ function currentElapsed(){return animation?Number(animation.currentTime||0):elapsed+(clockStartedAt?(performance.now()-clockStartedAt)*effectiveSpeed():0);}
+ function currentBottomElapsed(){return bottomElapsed+(bottomStartedAt?(performance.now()-bottomStartedAt)*effectiveSpeed():0);}
  function fraction(){return duration?clamp(currentElapsed()/duration,0,1):0;}
  function captureClock(){
   elapsed=clamp(currentElapsed(),0,duration||0);bottomElapsed=currentBottomElapsed();
@@ -59,6 +67,15 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
  function stopAnimation(){
   captureClock();++playbackToken;
   if(animation){animation.onfinish=null;animation.cancel();animation=null;}
+ }
+ function applyPlaybackSpeed(){
+  const rate=effectiveSpeed();
+  if(animation){
+   animation.playbackRate=rate;
+  }else if(staticMode()&&canPlay()){
+   runStaticClock();
+  }
+  setSpeedLabel();
  }
  function atStaticEnd(){return viewport.scrollTop+viewport.clientHeight>=viewport.scrollHeight-1;}
  function canPlay(){return Boolean(overlay&&imageReady&&duration>0&&phase==='crawl'&&!paused&&!document.hidden&&!suspended);}
@@ -77,8 +94,9 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   if(staticNeedsEndExposure&&!atStaticEnd())bottomElapsed=0;
   const now=performance.now();clockStartedAt=now;
   if(staticNeedsEndExposure&&atStaticEnd())bottomStartedAt=now;
-  const readingLeft=Math.max(0,duration-elapsed);
-  const endLeft=staticNeedsEndExposure?(atStaticEnd()?Math.max(0,endExposureDuration()-bottomElapsed):Infinity):0;
+  const speed=effectiveSpeed();
+  const readingLeft=Math.max(0,duration-elapsed)/speed;
+  const endLeft=staticNeedsEndExposure?(atStaticEnd()?Math.max(0,endExposureDuration()-bottomElapsed)/speed:Infinity):0;
   const remaining=Number.isFinite(endLeft)?Math.max(readingLeft,endLeft):readingLeft;
   if(!remaining&&!Number.isFinite(endLeft)){clockStartedAt=0;return;}
   const ticket=playbackToken,clockTicket=++clockRevision;
@@ -92,7 +110,10 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
  function pausePlayback(){captureClock();animation?.pause();}
  function resumePlayback(){
   if(!canPlay())return;
-  if(animation){if(currentElapsed()>=duration-1)completeParagraph();else animation.play();}
+  if(animation){
+   animation.playbackRate=effectiveSpeed();
+   if(currentElapsed()>=duration-1)completeParagraph();else animation.play();
+  }
   else if(staticMode())runStaticClock();
  }
  function setArtGeometry(){
@@ -104,6 +125,18 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   overlay.style.setProperty('--ending-art-width',width+'px');overlay.style.setProperty('--ending-art-height',height+'px');
  }
  function setPauseLabel(){pauseButton.textContent=text(paused?'繼續字幕':'暫停字幕');pauseButton.setAttribute('aria-pressed',String(paused));}
+ function setSpeedLabel(){
+  if(!speedButton)return;
+  const rate=effectiveSpeed();
+  speedButton.textContent=`${rate}x`;
+  speedButton.setAttribute('aria-label',text('字幕速度 {rate}x',{rate}));
+  speedButton.classList.toggle('is-boosted',rate>1);
+ }
+ function syncRewatchControls(){
+  const showRewatch=Boolean(rewatchUnlocked&&phase==='crawl');
+  if(nextStepButton)nextStepButton.hidden=!showRewatch;
+  if(jumpVerseButton)jumpVerseButton.hidden=!showRewatch;
+ }
  function layoutCrawl(){
   layoutFrame=0;if(!overlay)return;setArtGeometry();
   if(phase!=='crawl'||!imageReady)return;
@@ -115,7 +148,7 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   if(staticMode()){copy.style.transform='none';viewport.tabIndex=0;}
   else{viewport.removeAttribute('tabindex');viewport.scrollTop=0;copy.style.transform='';}
   const from=viewport.clientHeight+20,to=-copy.offsetHeight-20;
-  duration=clamp((from-to)/PARAGRAPH_RATE*1000,14000,60000);
+  duration=clamp((from-to)/PARAGRAPH_RATE*1000,8000,60000);
   elapsed=progress*duration;
   if(staticMode()){
    staticNeedsEndExposure=staticNeedsEndExposure||viewport.scrollHeight>viewport.clientHeight+1;
@@ -123,6 +156,7 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   }
   const ticket=playbackToken;
   animation=copy.animate([{transform:`translateY(${from}px)`},{transform:`translateY(${to}px)`}],{duration,easing:'linear',fill:'both'});
+  animation.playbackRate=effectiveSpeed();
   animation.currentTime=elapsed;
   animation.onfinish=()=>{if(ticket===playbackToken)completeParagraph();};
   if(!canPlay())animation.pause();
@@ -133,20 +167,20 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   stopAnimation();phase='page-complete';paragraphIndex=paragraphs.length;overlay.dataset.phase=phase;overlay.dataset.paragraph=String(paragraphIndex);
   copy.textContent='';viewport.hidden=true;controls.hidden=true;pageButton.hidden=false;
   pageButton.textContent=text(sceneIndex===2?'點一下看片尾經文':'點一下看下一頁');
-  homeSign.hidden=sceneIndex!==1;checkpoint();if(moveFocus)pageButton.focus({preventScroll:true});
+  setHomeSignVisible(sceneIndex===1);syncRewatchControls();checkpoint();if(moveFocus)pageButton.focus({preventScroll:true});
  }
  function showParagraph(index,{focus=false}={}){
   if(index>=paragraphs.length){finishPage({focus});return;}
   stopAnimation();phase='crawl';paragraphIndex=index;overlay.dataset.phase=phase;overlay.dataset.paragraph=String(index);
   viewport.hidden=false;controls.hidden=false;pageButton.hidden=true;versePanel.hidden=true;
   elapsed=0;duration=0;staticNeedsEndExposure=false;bottomElapsed=0;
-  copy.textContent=paragraphs[index];copy.hidden=false;viewport.scrollTop=0;paused=false;setPauseLabel();
-  homeSign.hidden=sceneIndex!==1||index!==paragraphs.length-1;
+  copy.textContent=paragraphs[index];copy.hidden=false;viewport.scrollTop=0;paused=false;setPauseLabel();setSpeedLabel();syncRewatchControls();
+  setHomeSignVisible(sceneIndex===1&&index===paragraphs.length-1);
   checkpoint();scheduleLayout();
   if(focus)pauseButton.focus({preventScroll:true});
  }
  function advanceParagraph(focus=true){if(phase!=='crawl')return;showParagraph(paragraphIndex+1,{focus});}
- function showNotice(text){notice.textContent=text;notice.hidden=!text;}
+ function showNotice(msg){notice.textContent=msg;notice.hidden=!msg;}
  function currentImage(token,source){return Boolean(overlay&&token===imageToken&&art.getAttribute('src')===source);}
  function paintDecodedArt(token,source){
   if(!currentImage(token,source)||decodedImageToken!==token||document.hidden||suspended||imageReady)return;
@@ -164,7 +198,7 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   const token=++imageToken,source=new URL('./assets/'+ART[sceneIndex].file,import.meta.url).href;
   stopAnimation();cancelAnimationFrame(layoutFrame);layoutFrame=0;cancelAnimationFrame(paintFrame);paintFrame=0;
   imageReady=false;decodedImageToken=0;overlay.dataset.phase='loading';overlay.dataset.artState='loading';
-  art.style.visibility='hidden';copy.hidden=true;copy.textContent='';viewport.hidden=true;controls.hidden=true;pageButton.hidden=true;versePanel.hidden=true;homeSign.hidden=true;
+  art.style.visibility='hidden';copy.hidden=true;copy.textContent='';viewport.hidden=true;controls.hidden=true;pageButton.hidden=true;versePanel.hidden=true;setHomeSignVisible(false);
   showNotice(text('正在載入插畫……'));retryButton.hidden=true;
   const failed=()=>{
    if(!currentImage(token,source))return;
@@ -188,7 +222,7 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   // Keep each clause in its original order and punctuation, as four horizontal lines.
   const source=storyText(ENDING_VERSE_ID);
   const clauses=source.match(/[^，；。]+[，；。]?/g)||[source];
-  const verseCopy=versePanel.querySelector('.journey-ending__verse-copy');verseCopy.replaceChildren(...clauses.map(text=>{const p=document.createElement('p');p.textContent=text;return p;}));
+  const verseCopy=versePanel.querySelector('.journey-ending__verse-copy');verseCopy.replaceChildren(...clauses.map(line=>{const p=document.createElement('p');p.textContent=line;return p;}));
   const sourceCopy=versePanel.querySelector('.journey-ending__source');
   const details=typeof eventSource==='function'?eventSource(ENDING_VERSE_ID):null;
   const link=document.createElement('a');
@@ -201,7 +235,7 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
  function revealVerse(){
   if(!imageReady||phase!=='verse')return;
   overlay.dataset.phase=phase;
-  viewport.hidden=true;controls.hidden=true;pageButton.hidden=true;homeSign.hidden=true;versePanel.hidden=false;
+  viewport.hidden=true;controls.hidden=true;pageButton.hidden=true;setHomeSignVisible(false);versePanel.hidden=false;
   renderVerse();
   checkpoint();versePanel.querySelector('[data-ending-map]').focus({preventScroll:true});
  }
@@ -209,7 +243,10 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   if(!overlay)return;
   overlay.setAttribute('aria-label',text('旅程結尾'));viewport.setAttribute('aria-label',text('旅程結尾字幕'));
   art.alt=text(ART[sceneIndex].alt);homeSign.textContent=text('回家 →');retryButton.textContent=text('重新載入插畫');
-  setPauseLabel();pageButton.textContent=text(sceneIndex===2?'點一下看片尾經文':'點一下看下一頁');
+  setPauseLabel();setSpeedLabel();
+  if(nextStepButton)nextStepButton.textContent=text('下一段');
+  if(jumpVerseButton)jumpVerseButton.textContent=text('直接看片尾經文');
+  pageButton.textContent=text(sceneIndex===2?'點一下看片尾經文':'點一下看下一頁');
   versePanel.setAttribute('aria-label',text('片尾經文'));
   versePanel.querySelector('[data-ending-map]').textContent=text('回到地圖');versePanel.querySelector('[data-ending-shelf]').textContent=text('到書架複習');
   if(overlay.dataset.artState==='unavailable')notice.textContent=text('插畫暫時無法載入，請重試。');
@@ -230,29 +267,46 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   else loadArt();
  }
  function remove({focus=false}={}){
-  ++imageToken;stopAnimation();cancelAnimationFrame(layoutFrame);layoutFrame=0;cancelAnimationFrame(paintFrame);paintFrame=0;observer?.disconnect();observer=null;
+  ++imageToken;clearTimeout(holdTimer);holdTimer=0;holdBoost=false;stopAnimation();cancelAnimationFrame(layoutFrame);layoutFrame=0;cancelAnimationFrame(paintFrame);paintFrame=0;observer?.disconnect();observer=null;
   for(const off of listeners)off();listeners=[];restoreUnderlay();overlay?.remove();overlay=null;
   if(focus&&previousFocus?.isConnected)previousFocus.focus({preventScroll:true});
  }
  function finish(destination){if(phase!=='verse'||!imageReady)return;remove();(destination==='shelf'?onShelf:onComplete)?.();}
- function start({eventId=ENDING_CRAWL_IDS[0],paragraphIndex:startParagraph=0}={}){
+ function start({eventId=ENDING_CRAWL_IDS[0],paragraphIndex:startParagraph=0,rewatch=false}={}){
   if(overlay)return false;
   const known=[...ENDING_CRAWL_IDS,ENDING_VERSE_ID];
   // Never accept a map dialogue as a shortcut into the final verse.
   if(!known.includes(eventId)||known.some(id=>!getEvent(id)?.text))return false;
   const declared=(ENDING_EVENTS||[]).map(x=>typeof x==='string'?x:x.id);
   if(declared.length&&known.some(id=>!declared.includes(id)))return false;
-  suspended=false;elapsed=0;duration=0;
+  suspended=false;elapsed=0;duration=0;speedIndex=0;holdBoost=false;rewatchUnlocked=Boolean(rewatch);
   previousFocus=document.activeElement;
-  overlay=document.createElement('section');overlay.className='journey-ending';overlay.dataset.journeyEnding='';overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-label','旅程結尾');
-  overlay.innerHTML='<img class="journey-ending__art" alt="" draggable="false"><div class="journey-ending__shade" aria-hidden="true"></div><div class="journey-ending__viewport" aria-label="旅程結尾字幕"><p class="journey-ending__copy" id="journey-ending-copy"></p></div><span class="journey-ending__home" hidden>回家 →</span><div class="journey-ending__footer"><p class="journey-ending__notice" role="status" hidden></p><button type="button" class="journey-ending__retry" hidden>重新載入插畫</button><div class="journey-ending__controls"><button type="button" data-ending-pause>暫停字幕</button></div><button type="button" class="journey-ending__page" hidden>點一下看下一頁</button></div><section class="journey-ending__verse" aria-label="片尾經文" hidden><div class="journey-ending__verse-card"><div class="journey-ending__verse-copy"></div><p class="journey-ending__source"><a href="https://agama.buddhason.org/SA/SA0262.htm" target="_blank" rel="noopener">《雜阿含經》卷十・第262經</a></p></div><div class="journey-ending__return"><button type="button" data-ending-map>回到地圖</button><button type="button" data-ending-shelf>到書架複習</button></div></section>';
-  art=overlay.querySelector('.journey-ending__art');viewport=overlay.querySelector('.journey-ending__viewport');copy=overlay.querySelector('.journey-ending__copy');footer=overlay.querySelector('.journey-ending__footer');controls=overlay.querySelector('.journey-ending__controls');pauseButton=overlay.querySelector('[data-ending-pause]');pageButton=overlay.querySelector('.journey-ending__page');versePanel=overlay.querySelector('.journey-ending__verse');notice=overlay.querySelector('.journey-ending__notice');retryButton=overlay.querySelector('.journey-ending__retry');homeSign=overlay.querySelector('.journey-ending__home');
+  overlay=document.createElement('section');overlay.className='journey-ending';overlay.dataset.journeyEnding='';overlay.dataset.rewatch=String(rewatchUnlocked);overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-label','旅程結尾');
+  overlay.innerHTML='<img class="journey-ending__art" alt="" draggable="false"><div class="journey-ending__shade" aria-hidden="true"></div><div class="journey-ending__viewport" aria-label="旅程結尾字幕"><p class="journey-ending__copy" id="journey-ending-copy"></p></div><span class="journey-ending__home" aria-hidden="true">回家 →</span><div class="journey-ending__footer"><p class="journey-ending__notice" role="status" hidden></p><button type="button" class="journey-ending__retry" hidden>重新載入插畫</button><div class="journey-ending__controls"><button type="button" data-ending-pause>暫停字幕</button><button type="button" class="journey-ending__speed" data-ending-speed>1x</button><button type="button" class="journey-ending__rewatch-btn" data-ending-next hidden>下一段</button><button type="button" class="journey-ending__rewatch-btn" data-ending-verse hidden>直接看片尾經文</button></div><button type="button" class="journey-ending__page" hidden>點一下看下一頁</button></div><section class="journey-ending__verse" aria-label="片尾經文" hidden><div class="journey-ending__verse-card"><div class="journey-ending__verse-copy"></div><p class="journey-ending__source"><a href="https://agama.buddhason.org/SA/SA0262.htm" target="_blank" rel="noopener">《雜阿含經》卷十・第262經</a></p></div><div class="journey-ending__return"><button type="button" data-ending-map>回到地圖</button><button type="button" data-ending-shelf>到書架複習</button></div></section>';
+  art=overlay.querySelector('.journey-ending__art');viewport=overlay.querySelector('.journey-ending__viewport');copy=overlay.querySelector('.journey-ending__copy');footer=overlay.querySelector('.journey-ending__footer');controls=overlay.querySelector('.journey-ending__controls');pauseButton=overlay.querySelector('[data-ending-pause]');speedButton=overlay.querySelector('[data-ending-speed]');nextStepButton=overlay.querySelector('[data-ending-next]');jumpVerseButton=overlay.querySelector('[data-ending-verse]');pageButton=overlay.querySelector('.journey-ending__page');versePanel=overlay.querySelector('.journey-ending__verse');notice=overlay.querySelector('.journey-ending__notice');retryButton=overlay.querySelector('.journey-ending__retry');homeSign=overlay.querySelector('.journey-ending__home');
   host.append(overlay);lockUnderlay();
   // Localization is opt-in for the 2.5D host. Other callers keep the original
   // Traditional Chinese controls, sources, narration and playback lifecycle.
   refreshLanguage();
   if(typeof onLocaleChange==='function'){const off=onLocaleChange(refreshLanguage);if(typeof off==='function')listeners.push(off);}
   listen(pauseButton,'click',event=>{eat(event);if(phase!=='crawl'||!imageReady)return;paused=!paused;setPauseLabel();if(paused)pausePlayback();else resumePlayback();});
+  listen(speedButton,'click',event=>{eat(event);if(phase!=='crawl'||!imageReady)return;speedIndex=(speedIndex+1)%SPEEDS.length;applyPlaybackSpeed();});
+  listen(nextStepButton,'click',event=>{
+   eat(event);if(!rewatchUnlocked||phase!=='crawl'||!imageReady)return;
+   if(paragraphIndex+1<paragraphs.length)showParagraph(paragraphIndex+1,{focus:false});
+   else if(sceneIndex<2)showScene(sceneIndex+1);
+   else showVerse();
+  });
+  listen(jumpVerseButton,'click',event=>{eat(event);if(!rewatchUnlocked||!imageReady)return;showVerse();});
+  const endHold=()=>{clearTimeout(holdTimer);holdTimer=0;if(holdBoost){holdBoost=false;applyPlaybackSpeed();}};
+  listen(viewport,'pointerdown',event=>{
+   if(phase!=='crawl'||!imageReady||paused||event.button>0)return;
+   clearTimeout(holdTimer);
+   holdTimer=setTimeout(()=>{holdBoost=true;applyPlaybackSpeed();},220);
+  });
+  listen(viewport,'pointerup',endHold);
+  listen(viewport,'pointercancel',endHold);
+  listen(viewport,'pointerleave',endHold);
   listen(pageButton,'click',event=>{eat(event);if(phase!=='page-complete'||!imageReady)return;if(sceneIndex<2)showScene(sceneIndex+1);else showVerse();});
   listen(retryButton,'click',event=>{eat(event);loadArt();});
   listen(overlay.querySelector('[data-ending-map]'),'click',event=>{eat(event);finish('map');});
@@ -273,8 +327,8 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
    if(!imageReady&&decodedImageToken===imageToken)paintDecodedArt(imageToken,art.getAttribute('src'));
    else resumePlayback();
   };
-  listen(document,'visibilitychange',()=>{if(document.hidden){pausePlayback();cancelAnimationFrame(paintFrame);paintFrame=0;}else recover();});
-  listen(window,'pagehide',()=>{suspended=true;pausePlayback();cancelAnimationFrame(paintFrame);paintFrame=0;});
+  listen(document,'visibilitychange',()=>{if(document.hidden){endHold();pausePlayback();cancelAnimationFrame(paintFrame);paintFrame=0;}else recover();});
+  listen(window,'pagehide',()=>{suspended=true;endHold();pausePlayback();cancelAnimationFrame(paintFrame);paintFrame=0;});
   listen(window,'pageshow',()=>{suspended=false;recover();});
   listen(viewport,'scroll',()=>{if(phase==='crawl'&&imageReady&&staticMode())runStaticClock();},{passive:true});
   listen(reduced,'change',scheduleLayout);

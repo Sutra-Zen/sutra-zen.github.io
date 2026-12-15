@@ -3,10 +3,10 @@
 // still decide eligibility, completion and required chapter dialogue.
 import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
 import { canReadGameBook, canReviewGameBook } from '../play/route/eligibility.js?v=joy-walk-game-1';
-import { entryComplete, getRequiredStoryEvent } from '../play/story/flow.js?v=joy-walk-game-1';
+import { entryComplete, getRequiredStoryEvent } from '../play/story/flow.js?v=ux-polish-20261215-2';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
 import { readerEntryLabel } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
-import { t, getLanguage, onLocaleChange } from './i18n.js?v=polish-ux-20261215-1';
+import { t, getLanguage, onLocaleChange } from './i18n.js?v=ux-polish-20261215-2';
 
 const BOOK_IDS = new Set(CATALOG.map(book => book.id));
 const BASE = new URL('./', import.meta.url);

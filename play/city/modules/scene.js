@@ -45,10 +45,11 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
   const $ = selector => root.querySelector(selector), viewport = $('.mod-city__viewport');
   const world = $('.mod-city__world'), ground = $('.mod-city__ground');
   const artLayer = $('.mod-city__art-layer'), npcLayer = $('.mod-city__npc-layer'), labelLayer = $('.mod-city__label-layer');
-  let destroyed = false, worldSignature = '', geometrySignature = '', state = null, artFailed = false;
+  let destroyed = false, worldSignature = '', geometrySignature = '', state = null, artFailed = false, clampFrame = 0;
   const listeners = [];
   const textSources = new WeakMap();
   const labelAnchors = new WeakMap();
+  const labelTargets = new WeakMap();
   const groundArt = CITY_MODULE_ART.ground; ground.src = groundArt.src || groundArt.url;
   ground.width = WORLD.width; ground.height = WORLD.height;
   $('[data-city-art-retry]').textContent = format('retryArt');
@@ -58,10 +59,44 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
     const view = viewport.getBoundingClientRect(), dock = document.querySelector('.game-dock')?.getBoundingClientRect();
     return { bottom: dock ? Math.max(0, view.bottom - Math.max(view.top, dock.top)) : 0 };
   }
+  function clampVisibleLabels() {
+    clampFrame = 0;
+    if (destroyed) return;
+    const vp = viewport.getBoundingClientRect();
+    if (!(vp.width > 0 && vp.height > 0)) return;
+    const cam = camera.getState?.();
+    const scale = cam?.scale > 0 ? cam.scale : 1;
+    const margin = 10;
+    for (const anchor of labelLayer.children) {
+      const caption = anchor.querySelector('.mod-city__world-label');
+      if (!caption || caption.hidden) continue;
+      caption.style.setProperty('--city-label-clamp-x', '0px');
+      caption.style.setProperty('--city-label-clamp-y', '0px');
+      const aRect = anchor.getBoundingClientRect();
+      if (aRect.right < vp.left - 40 || aRect.left > vp.right + 40 || aRect.bottom < vp.top - 40 || aRect.top > vp.bottom + 40) continue;
+      const rect = caption.getBoundingClientRect();
+      if (!(rect.width > 0 && rect.width < vp.width - margin * 2)) continue;
+      let shiftX = 0;
+      if (rect.left < vp.left + margin) shiftX = vp.left + margin - rect.left;
+      else if (rect.right > vp.right - margin) shiftX = vp.right - margin - rect.right;
+      if (Math.abs(shiftX) > 0.5) {
+        caption.style.setProperty('--city-label-clamp-x', `${(shiftX / scale).toFixed(1)}px`);
+      }
+      if (rect.height > 0 && rect.top < vp.bottom - margin && rect.bottom > vp.bottom - margin) {
+        const shiftY = Math.max(-48, vp.bottom - margin - rect.bottom);
+        if (Math.abs(shiftY) > 0.5) {
+          caption.style.setProperty('--city-label-clamp-y', `${(shiftY / scale).toFixed(1)}px`);
+        }
+      }
+    }
+  }
+  function scheduleLabelClamp() {
+    if (!clampFrame && !destroyed) clampFrame = requestAnimationFrame(clampVisibleLabels);
+  }
   const camera = createMapCamera(viewport, world, {
     ...WORLD, initialCenter: { x: 800, y: 440 }, initialScale: .95,
     storageKey: 'sutrazen.play.city.camera.v1', getInsets: visibleInsets,
-    onChange: snapshot => onChange?.({ type: 'camera', camera: snapshot }),
+    onChange: snapshot => { scheduleLabelClamp(); onChange?.({ type: 'camera', camera: snapshot }); },
   });
   function listen(target, name, handler, options) {
     target.addEventListener(name, handler, options); listeners.push(() => target.removeEventListener(name, handler, options));
@@ -116,6 +151,10 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
       anchor.className = 'mod-city__label-anchor';
       anchor.dataset.citySlot = node.dataset.citySlot;
       if (module) anchor.dataset.cityModule = module.id;
+      if (node.tagName === 'BUTTON') {
+        anchor.dataset.cityInteractive = 'true';
+        labelTargets.set(anchor, node);
+      }
       Object.assign(anchor.style, { left: slot.x + 'px', top: slot.y + 'px', width: width + 'px', height: height + 'px', zIndex });
       const caption = document.createElement('span'); caption.className = 'mod-city__world-label';
       anchor.append(caption);
@@ -138,6 +177,7 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
       // A language change keeps artwork, animation and dialog opener buttons
       // alive. Only their presentation strings need refreshing.
       for (const node of root.querySelectorAll('.mod-city__placed-art[data-city-slot]')) refreshArtText(node);
+      scheduleLabelClamp();
       return;
     }
     geometrySignature = geometry;
@@ -187,6 +227,7 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
     }
     attachArtErrors(artLayer); attachArtErrors(npcLayer);
     if (focusedSlot) artLayer.querySelector('[data-city-slot="' + focusedSlot + '"]')?.focus({ preventScroll: true });
+    scheduleLabelClamp();
   }
   function render() {
     if (destroyed) return;
@@ -194,10 +235,15 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
     viewport.setAttribute('aria-label', format('exploreHint'));
     $('[data-city-art-retry]').textContent = format('retryArt');
     $('.mod-city__art-notice span').textContent = format('artFailed');
-    state = readState(); renderWorld(); camera.refresh();
+    state = readState(); renderWorld(); camera.refresh(); scheduleLabelClamp();
   }
   listen(root, 'click', event => {
-    const button = event.target.closest('button'); if (!button) return;
+    let button = event.target.closest('button');
+    if (!button) {
+      const anchor = event.target.closest('.mod-city__label-anchor[data-city-interactive="true"]');
+      if (anchor) button = labelTargets.get(anchor) || null;
+    }
+    if (!button) return;
     if (button.hasAttribute('data-city-art-retry')) {
       artFailed = false; $('.mod-city__art-notice').hidden = true;
       root.querySelectorAll('image').forEach(image => { const href = image.getAttribute('href'); image.removeAttribute('href'); image.setAttribute('href', href); });
@@ -211,13 +257,13 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
   resize?.observe(dock);
   render();
   return { render, update: render, fit: () => camera.fit(), returnFromOverview: () => camera.returnFromOverview(),
-    refresh: () => camera.refresh(), zoomBy: factor => camera.zoomBy(factor),
+    refresh: () => { camera.refresh(); scheduleLabelClamp(); }, zoomBy: factor => camera.zoomBy(factor),
     focus(id) {
       if (id === BASE_PLINTH.id) return camera.focus({ x: 800, y: 440 }, .95);
       const module = state.modules.find(candidate => candidate.id === id);
       if (module?.placed) return camera.focus(focusPoint(module), .95);
     },
     getState: () => ({ artFailed, camera: camera.getState() }), renderSprite,
-    destroy() { if (destroyed) return; destroyed = true; resize?.disconnect(); camera.destroy(); listeners.forEach(remove => remove()); root.remove(); },
+    destroy() { if (destroyed) return; destroyed = true; cancelAnimationFrame(clampFrame); clampFrame = 0; resize?.disconnect(); camera.destroy(); listeners.forEach(remove => remove()); root.remove(); },
   };
 }

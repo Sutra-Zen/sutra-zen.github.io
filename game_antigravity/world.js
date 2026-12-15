@@ -9,8 +9,8 @@ import { getGameBookAccess, isFinalGameBookRevealed } from '../play/route/eligib
 import { PRIMARY_BOOK_LANDMARK } from '../play/worldmap-v4/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
-import { ENDING_FINISHED_ID } from '../play/story/flow.js?v=joy-walk-game-1';
-import { renderSprite } from '../play/city/modules/scene.js?v=city-labels-top-20261213-1';
+import { ENDING_FINISHED_ID } from '../play/story/flow.js?v=ux-polish-20261215-2';
+import { renderSprite } from '../play/city/modules/scene.js?v=ux-polish-20261215-2';
 import { createJoystick } from '../game3D/joystick.js?v=joy-walk-world-1';
 import { createPaintedProjection } from '../game25D/painted-traveller.js?v=title-north-books-1';
 import { getLiveWorldProgress } from '../game25D/world/progression.js?v=title-north-books-1';
@@ -34,7 +34,8 @@ import { getCoveredRegionView } from '../game25D/region-camera.js?v=faith-fjord-
 import { getRegionExitLabelPlacement } from '../game25D/region-wayfinding.js?v=edge-wayfinding-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { t, onLocaleChange, translateStatic } from './i18n.js?v=polish-ux-20261215-1';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=ux-polish-20261215-2';
+import { formatBookEstimate } from './book-reading-meta.js?v=ux-polish-20261215-2';
 
 const POSITION_KEY = 'sutrazen.play.continuous-position.v1';
 const BOOKS_BY_ID = new Map(CATALOG.map(b => [b.id, b]));
@@ -1649,6 +1650,17 @@ export function createWorldController({
       for (const [id, lbl] of grp.items) {
         const btn = buildScrollNodeButton(id, lbl, { compact: true });
         btn.classList.add('ag-mm-btn');
+        const mItem = entity(id);
+        const aItem = mItem ? logicalAccess(id) : null;
+        if (mItem?.bookId && (aItem?.revealed || mItem.alwaysNamed === true)) {
+          const est = formatBookEstimate(mItem.bookId, getLanguage());
+          if (est) {
+            const estEl = document.createElement('span');
+            estEl.className = 'ag-mm-est';
+            estEl.textContent = est;
+            btn.append(estEl);
+          }
+        }
         list.append(btn);
       }
       sec.append(head, list);
@@ -1744,9 +1756,16 @@ export function createWorldController({
     if (!m) return;
 
     const bookMeta = m.bookId ? BOOKS_BY_ID.get(m.bookId) : null;
+    const isRevealed = a.revealed || m.alwaysNamed === true;
+    const readingMetaEl = $('#map-reading-meta');
     if (placeEl) {
-      const titleText = a.revealed || m.alwaysNamed === true ? displayLabel(m) : t('尚未揭曉的旅程');
-      placeEl.textContent = bookMeta && (a.revealed || m.alwaysNamed === true) ? t('{titleText} · 《{title}》', { titleText, title: t(bookMeta.title) }) : titleText;
+      const titleText = isRevealed ? displayLabel(m) : t('尚未揭曉的旅程');
+      placeEl.textContent = bookMeta && isRevealed ? t('{titleText} · 《{title}》', { titleText, title: t(bookMeta.title) }) : titleText;
+    }
+    if (readingMetaEl) {
+      const estimate = bookMeta && isRevealed ? formatBookEstimate(m.bookId, getLanguage()) : '';
+      readingMetaEl.textContent = estimate;
+      readingMetaEl.hidden = !estimate;
     }
     if (copyEl) {
       const bookTitle = t(bookMeta?.title || '');
@@ -1859,13 +1878,13 @@ export function createWorldController({
     if (shouldClose && overview.open) overview.close();
   });
 
-  function openOverview() {
+  function openOverview(initialTab = 'dharma') {
     if (!ready || disposed || navigating || isOverlayActive()) return;
     clearCeremonyArtifacts();
     afterOverviewClose = null;
     stop();
     mapSelected = selected;
-    setOverviewTab('dharma');
+    setOverviewTab(initialTab === 'panorama' ? 'panorama' : 'dharma');
     renderOverview();
     if (!overview.open) overview.showModal();
   }

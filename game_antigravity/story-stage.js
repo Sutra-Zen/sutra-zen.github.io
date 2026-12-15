@@ -49,6 +49,7 @@ export const STORY_STAGE_MAP = Object.freeze({
   // Act 6: Mara distant shadow-watch & shock moments
   'four-truths.exit.02': { act: 'mara', state: 'watch', label: '波旬隔霧遠望小貓' },
   'mindfulness.mara-brake.01': { act: 'mara', state: 'shock', label: '波旬震驚小貓看破貪欲與瞋恚' },
+  'anapana.mara-rush.01': { act: 'mara', state: 'watch', label: '波旬隔霧遠望小貓' },
   'four-jhanas.mara-brake.01': { act: 'mara', state: 'shock', label: '波旬見小貓心入平靜、連煞車都用不著' },
   'four-fruits-ten-fetters.ending-mara.01': { act: 'mara', state: 'approach', label: '波旬現身於滅諦山花海' },
 });
