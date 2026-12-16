@@ -1429,7 +1429,7 @@ window.SIX_SENSES_I18N = (() => {
       "highlight": "no eye, ear, nose, tongue, body, or mind; no form, sound, smell, taste, touch, or mental object; no realm of the eye, up to no realm of mind-consciousness;",
       "pages": [
         {
-          "caption": "The Heart Sūtra speaks of “eye, ear, nose, tongue, body, and mind” and “form, sound, smell, taste, touch, and mental object.”",
+          "caption": "In a poetic echo of these early Āgama and Pāli teachings—rather than overturning them—the later Mahāyāna Heart Sūtra speaks of “eye, ear, nose, tongue, body, and mind” and “form, sound, smell, taste, touch, and mental object.”",
           "verse": "",
           "source": "https://21dzk.l.u-tokyo.ac.jp/SAT/"
         },
@@ -3447,9 +3447,10 @@ window.SIX_SENSES_I18N = (() => {
   function getWideSrc(name) {
     const key = artKey(name);
     const revisions = {
-      nose: 'nose-eye-style-brain-v4.png',
-      tongue: 'tongue-eye-style-berry-v3.png',
-      mind: 'mind-eye-style-header-v5.png',
+      nose: 'nose-eye-style-brain-v4.webp',
+      tongue: 'tongue-eye-style-berry-v3.webp',
+      mind: 'mind-eye-style-header-v5.webp',
+      tree: 'tree-wide.webp',
     };
     if (revisions[key]) return 'images/wide/' + revisions[key] + '?v=reader-corrections-20261212-1';
     return WIDE_IMAGES.has(key) ? 'images/wide/' + key + '-wide.jpg?v=six-wide-1' : '';

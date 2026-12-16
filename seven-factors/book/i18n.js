@@ -22,7 +22,7 @@ window.SEVEN_FACTORS_I18N=(()=>{
  function artKey(name){const key=String(name||'').split(/[?#]/)[0].split('/').pop().replace(/\.(?:webp|jpe?g|png)$/i,'').replace(/-wide$/,'');return /^\d{2}$/.test(key)?'S'+key:key;}
  function getArtRatio(name){const d=DIMENSIONS[artKey(name)];return d?d[0]/d[1]:16/9;}
  function getWideScale(name){return(2612/1080)/getArtRatio(name);}
- function getWideSrc(name){const key=artKey(name);return WIDE_IMAGES.has(key)?'images/wide/'+key+'-wide.jpg?v=seven-factors-wide-1':'';}
+ const WIDE_WEBP=new Set(['S01', 'S02', 'S03', 'S04', 'S06', 'S07', 'S09', 'S10', 'S11', 'S12']);function getWideSrc(name){const key=artKey(name);return WIDE_IMAGES.has(key)?'images/wide/'+key+(WIDE_WEBP.has(key)?'-wide.webp?v=seven-factors-wide-2':'-wide.jpg?v=seven-factors-wide-1'):'';}
  function getUI(lang){const value=UI[normalizeLang(lang)],format=(pattern,i,n)=>pattern.replace('{i}',String(i)).replace('{n}',String(n));return{...value,pagePos:(i,n)=>format(value.pagePos,i,n),pageContext:(i,n)=>format(value.pageContext,i,n)};}
  function getLocalizedPages(base,lang){
   const l=normalizeLang(lang);if(l==='zh-Hant')return base;

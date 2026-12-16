@@ -142,9 +142,10 @@ function syncWideArtGeometry() {
 function syncWideArtForCurrentImage() {
   if (!wideArt || !i18n) return;
   const imgName = getEffectiveImageName();
+  const wideName = imgName.replace(/\.webp$/i, '.jpg');
   const hasArt = !artFrame.hidden && Boolean(imgName);
-  const hasWide = hasArt && i18n.WIDE_IMAGES.has(imgName);
-  window.SutraZenWideArtwork.expect(wideArt,hasWide?'images/wide/'+imgName:'',{scene:scenePanel,lang:activeLang,retry:syncWideArtForCurrentImage});
+  const hasWide = hasArt && i18n.WIDE_IMAGES.has(wideName);
+  window.SutraZenWideArtwork.expect(wideArt,hasWide?'images/wide/'+wideName:'',{scene:scenePanel,lang:activeLang,retry:syncWideArtForCurrentImage});
   const sceneKey = imgName.split('.')[0] || '';
   if (artFrame.dataset.scene !== sceneKey && sceneKey) {
     artFrame.dataset.scene = sceneKey;
@@ -159,7 +160,7 @@ function syncWideArtForCurrentImage() {
     return;
   }
 
-  const wideSrc = 'images/wide/' + imgName;
+  const wideSrc = 'images/wide/' + wideName;
   currentWideKey = wideSrc;
   wideArt.hidden = false;
   syncWideArtGeometry();
@@ -333,10 +334,10 @@ function showPage(index) {
     // letting the parent replace an already-loaded original resource preview.
     let inGameReader = false;
     try { inGameReader = parent !== window && parent.location.origin === location.origin && parent.location.pathname.endsWith('/game_antigravity/reader.html'); } catch {}
-    const key = scene.image === 'related.jpg' && inGameReader ? 'path.jpg' : scene.image;
+    const key = scene.image === 'related.jpg' && inGameReader ? 'path.webp' : scene.image;
     const image = 'images/' + key;
-    const dimensions = { 'burden.jpg':[1376,768], 'chains.jpg':[1376,768], 'chase.jpg':[2752,1536], 'footprints.jpg':[2752,1536], 'insight.jpg':[1376,768], 'path.jpg':[2752,1536], 'peace.jpg':[1536,857], 'rain.jpg':[1536,857], 'related.jpg':[1536,458] }[key];
-    art.alt = key === 'path.jpg' && scene.image === 'related.jpg' ? '大象醫生拿著卷軸，小貓站在一旁，右側有通往山頂的蓮花階梯。' : scene.alt;
+    const dimensions = { 'burden.jpg':[1376,768], 'chains.jpg':[1376,768], 'chase.webp':[2752,1536], 'footprints.webp':[2752,1536], 'insight.jpg':[1376,768], 'path.webp':[2752,1536], 'peace.jpg':[1536,857], 'rain.jpg':[1536,857], 'related.jpg':[1536,458] }[key];
+    art.alt = key === 'path.webp' && scene.image === 'related.jpg' ? '大象醫生拿著卷軸，小貓站在一旁，右側有通往山頂的蓮花階梯。' : scene.alt;
     if (key === 'related.jpg') window.SutraZenWideArtwork.useResourceIllustration(art, image, dimensions);
     else window.SutraZenWideArtwork.useGeometry(art, image, dimensions);
   }
@@ -393,10 +394,11 @@ function showPage(index) {
   if (window.scrollY) window.scrollTo(0, 0);
 
   const upcoming = localizedScenes[entry.sceneIndex + 1]?.image;
-  if (upcoming && !warmed.has(upcoming)) {
-    warmed.add(upcoming);
-    if (i18n?.WIDE_IMAGES?.has(upcoming)) {
-      new Image().src = 'images/wide/' + upcoming;
+  const upcomingWide = upcoming ? upcoming.replace(/\.webp$/i, '.jpg') : '';
+  if (upcomingWide && !warmed.has(upcomingWide)) {
+    warmed.add(upcomingWide);
+    if (i18n?.WIDE_IMAGES?.has(upcomingWide)) {
+      new Image().src = 'images/wide/' + upcomingWide;
     }
   }
   requestAnimationFrame(syncWideArtGeometry);

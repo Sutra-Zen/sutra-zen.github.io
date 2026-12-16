@@ -9979,7 +9979,8 @@ window.EIGHTFOLD_PATH_I18N = (() => {
   }
   function artKey(name) { return String(name || '').split(/[?#]/)[0].split('/').pop().replace(/\.(?:webp|jpe?g|png)$/i, '').replace(/-wide$/, ''); }
   function getArtRatio(name) { return ART_RATIOS[artKey(name)] || 2752 / 1536; }
-  function getWideSrc(name) { const key = artKey(name); return WIDE_IMAGES.has(key) ? 'images/wide/' + key + '-wide.jpg?v=eightfold-wide-1' : ''; }
+  const WIDE_WEBP = new Set(['02-right-view', '03-right-intention', '04-unwholesome-actions', '05-wholesome-actions', '07-right-action-swans', '08-right-livelihood', '09-right-effort']);
+  function getWideSrc(name) { const key = artKey(name); return WIDE_IMAGES.has(key) ? 'images/wide/' + key + (WIDE_WEBP.has(key) ? '-wide.webp?v=eightfold-wide-2' : '-wide.jpg?v=eightfold-wide-1') : ''; }
   function getWideScale(name) { return 2612 / (1080 * getArtRatio(name)); }
   function getUI(lang) {
     const value = UI[normalizeLang(lang)];

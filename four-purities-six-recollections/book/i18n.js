@@ -11832,49 +11832,49 @@ window.FOUR_PURITIES_I18N = (() => {
     "image": "../../docs/four-purities-six-recollections/assets/S01-corrected.png",
     "key": "S01",
     "ratio": 1.791889007470651,
-    "wide": "images/wide/S01-tone-v3.png?v=purities-tone-20261212-1"
+    "wide": "images/wide/S01-tone-v3.webp?v=purities-tone-20261212-1"
   },
   {
     "image": "../../docs/four-purities-six-recollections/assets/IMG_0395.jpeg",
     "key": "S02",
     "ratio": 1.7916666666666667,
-    "wide": "images/wide/S02-tone-v3.png?v=purities-tone-20261212-1"
+    "wide": "images/wide/S02-tone-v3.webp?v=purities-tone-20261212-1"
   },
   {
     "image": "../../docs/four-purities-six-recollections/assets/IMG_0396.jpeg",
     "key": "S03",
     "ratio": 1.7916666666666667,
-    "wide": "images/wide/S03-tone-v2.png?v=purities-tone-20261212-1"
+    "wide": "images/wide/S03-tone-v2.webp?v=purities-tone-20261212-1"
   },
   {
     "image": "../../docs/four-purities-six-recollections/assets/IMG_0397.jpeg",
     "key": "S04",
     "ratio": 1.7916666666666667,
-    "wide": "images/wide/S04-tone-v2.png?v=purities-tone-20261212-1"
+    "wide": "images/wide/S04-tone-v2.webp?v=purities-tone-20261212-1"
   },
   {
     "image": "../../docs/four-purities-six-recollections/assets/IMG_0399.jpeg",
     "key": "S05",
     "ratio": 1.7916666666666667,
-    "wide": "images/wide/S05-tone-v2.png?v=purities-tone-20261212-1"
+    "wide": "images/wide/S05-tone-v2.webp?v=purities-tone-20261212-1"
   },
   {
     "image": "../../docs/four-purities-six-recollections/assets/approved-replacements/2026-11-28-monk-limbs/274BF7CF-9EEF-438B-BA22-767002BDA676.PNG",
     "key": "S06",
     "ratio": 1.791889007470651,
-    "wide": "images/wide/S06-tone-v2.png?v=purities-tone-20261212-1"
+    "wide": "images/wide/S06-tone-v2.webp?v=purities-tone-20261212-1"
   },
   {
     "image": "../../docs/four-purities-six-recollections/assets/IMG_0401.jpeg",
     "key": "S07",
     "ratio": 1.7916666666666667,
-    "wide": "images/wide/S07-tone-v2.png?v=purities-tone-20261212-1"
+    "wide": "images/wide/S07-tone-v2.webp?v=purities-tone-20261212-1"
   },
   {
     "image": "../../docs/four-purities-six-recollections/assets/approved-replacements/2026-11-28-monk-limbs/315A7E03-BF5A-4E7F-959B-E5EC0A6DD298.PNG",
     "key": "S08",
     "ratio": 1.7908217716115262,
-    "wide": "images/wide/S08-tone-v3.png?v=purities-tone-20261212-1"
+    "wide": "images/wide/S08-tone-v3.webp?v=purities-tone-20261212-1"
   }
 ];
   const ARTWORK_DESCRIPTIONS = {

@@ -770,7 +770,7 @@
         "ja": "五蘊"
       },
       "number": 2,
-      "image": "/five-aggregates/book/images/wide/a10-tone-v2.png?v=aggregates-labels-tone-1",
+      "image": "/five-aggregates/book/images/wide/a10-tone-v2.webp?v=aggregates-labels-tone-1",
       "imageWidth": 2612,
       "imageHeight": 1080,
       "guideUrl": "/five-aggregates/",
@@ -5552,6 +5552,98 @@
               }
             }
           ]
+        },
+        {
+          "id": "sn12.15",
+          "sourceUid": "sa301",
+          "title": {
+            "zh-Hant": "《雜阿含經》第301經／《相應部》12.15〈迦旃延氏經〉",
+            "zh-Hans": "《杂阿含经》第301经／《相应部》12.15〈迦旃延氏经〉",
+            "en": "SN 12.15 · Advice to Kaccānagotta (SA 301 Parallel)",
+            "ja": "相応部12.15「カッチャーナゴッタの経」（雑阿含経 第301経）"
+          },
+          "number": "SA 301 / SN 12.15",
+          "cardIds": [
+            "sn12-15"
+          ],
+          "sourceRefs": [],
+          "relationMappings": [],
+          "variants": [
+            {
+              "id": "sa301-original",
+              "kind": "agama",
+              "title": {
+                "zh-Hant": "《雜阿含經》第301經（化迦旃延經）",
+                "zh-Hans": "《杂阿含经》第301经（化迦旃延经）",
+                "en": "SA 301 (Kaccānagotta Parallel)",
+                "ja": "雑阿含経 第301経"
+              },
+              "number": "SA 301",
+              "availability": "full",
+              "languages": [
+                "zh-Hant",
+                "zh-Hans"
+              ],
+              "textId": "sa301-original",
+              "uid": "sa301",
+              "relation": "same",
+              "path": "/sutra-reader/data/texts/sa301-original.json",
+              "japanese": null,
+              "alignment": null,
+              "japaneseAvailability": "available"
+            },
+            {
+              "id": "sn12.15-bilingual",
+              "kind": "bilingual",
+              "title": {
+                "zh-Hant": "《相應部》12.15〈迦旃延氏經〉",
+                "zh-Hans": "《相应部》12.15〈迦旃延氏经〉",
+                "en": "SN 12.15 · Advice to Kaccānagotta",
+                "ja": "相応部12.15「カッチャーナゴッタの経」"
+              },
+              "number": "SN 12.15",
+              "availability": "full",
+              "languages": [
+                "zh-Hant",
+                "zh-Hans",
+                "en"
+              ],
+              "textId": "sn12.15-bilingual",
+              "uid": "sn12.15",
+              "relation": "parallel",
+              "path": "/sutra-reader/data/texts/sn12.15-bilingual.json",
+              "japanese": null,
+              "alignment": null,
+              "japaneseAvailability": "available"
+            },
+            {
+              "id": "sn12.15-ja-kansai",
+              "kind": "japanese",
+              "title": {
+                "zh-Hant": "相応部12.15「カッチャーナゴッタの経」",
+                "zh-Hans": "相応部12.15「カッチャーナゴッタの経」",
+                "en": "SN 12.15",
+                "ja": "相応部12.15「カッチャーナゴッタの経」"
+              },
+              "number": "SN 12.15",
+              "availability": "full",
+              "languages": [
+                "ja"
+              ],
+              "textId": "sn12.15-ja-kansai",
+              "uid": "sn12.15",
+              "relation": "parallel",
+              "path": "/sutra-reader/data/texts/sn12.15-ja-kansai.json",
+              "japanese": {
+                "verified": true,
+                "attribution": "© 関西パーリ語実習会 (Kansai Pāli Language Practice Group), 2023.",
+                "license": "CC BY-NC-ND 3.0",
+                "sourceUrl": "https://suttacentral.net/sn12.15/jpn/kansai"
+              },
+              "alignment": null,
+              "japaneseAvailability": "available"
+            }
+          ]
         }
       ]
     },
@@ -9648,7 +9740,7 @@
         "ja": "四不壊浄と六念"
       },
       "number": 7,
-      "image": "/four-purities-six-recollections/book/images/wide/S01-tone-v3.png?v=purities-tone-20261212-1",
+      "image": "/four-purities-six-recollections/book/images/wide/S01-tone-v3.webp?v=purities-tone-20261212-1",
       "imageWidth": 2612,
       "imageHeight": 1080,
       "guideUrl": "/four-purities-six-recollections/",
@@ -11643,7 +11735,7 @@
         "ja": "四正勤"
       },
       "number": 9,
-      "image": "/right-effort/book/images/wide/S01-wide.jpg?v=right-effort-wide-20261208-1-4c1af02aad98",
+      "image": "/right-effort/book/images/wide/S01-wide.webp?v=right-effort-wide-20261208-1-4c1af02aad98",
       "imageWidth": 2612,
       "imageHeight": 1080,
       "guideUrl": "/right-effort/",
@@ -12622,7 +12714,7 @@
         "ja": "安那般那と止観"
       },
       "number": 10,
-      "image": "/anapana/book/images/wide/S01-wide.jpg?v=anapana-wide-20261208-1-4413a2c5cf07",
+      "image": "/anapana/book/images/wide/S01-wide.webp?v=anapana-wide-20261208-1-4413a2c5cf07",
       "imageWidth": 2612,
       "imageHeight": 1080,
       "guideUrl": "/anapana/",
@@ -13809,7 +13901,7 @@
         "ja": "四如意足"
       },
       "number": 11,
-      "image": "/iddhipada/book/images/wide/S01-wide-v3.jpg?v=iddhipada-20261209-38a0fe5386e9",
+      "image": "/iddhipada/book/images/wide/S01-wide-v3.webp?v=iddhipada-20261209-38a0fe5386e9",
       "imageWidth": 2612,
       "imageHeight": 1080,
       "guideUrl": "/iddhipada/",
@@ -14508,7 +14600,7 @@
         "ja": "四禅"
       },
       "number": 12,
-      "image": "/four-jhanas/book/images/wide/S01-wide.jpg?v=d93db3be7ef7",
+      "image": "/four-jhanas/book/images/wide/S01-wide.webp?v=d93db3be7ef7",
       "imageWidth": 2612,
       "imageHeight": 1080,
       "guideUrl": "/four-jhanas/",
@@ -14820,7 +14912,7 @@
         "ja": "五根五力"
       },
       "number": 13,
-      "image": "/five-roots-powers/book/images/wide/S01-river-v2.png?v=roots-river-20261212-1",
+      "image": "/five-roots-powers/book/images/wide/S01-river-v2.webp?v=roots-river-20261212-1",
       "imageWidth": 2612,
       "imageHeight": 1080,
       "guideUrl": "/five-roots-powers/",
@@ -15723,7 +15815,7 @@
         "ja": "七覚支"
       },
       "number": 14,
-      "image": "/seven-factors/book/images/wide/S01-wide.jpg?v=seven-factors-wide-1",
+      "image": "/seven-factors/book/images/wide/S01-wide.webp?v=seven-factors-wide-1",
       "imageWidth": 2612,
       "imageHeight": 1080,
       "guideUrl": "/seven-factors/",
@@ -16620,6 +16712,114 @@
           "excerpt": false,
           "japaneseAvailability": "full",
           "originalJapanesePending": []
+        }
+      ]
+    },
+    {
+      "id": "city-simile",
+      "title": {
+        "zh-Hant": "心靈城池 城喻經",
+        "zh-Hans": "心灵城池 城喻经",
+        "en": "The Mind City · Simile of the Border City",
+        "ja": "心の城・城喩経（キンスカの経）"
+      },
+      "number": 15,
+      "image": "/sutra-reader/covers/city-simile.webp",
+      "imageWidth": 320,
+      "imageHeight": 432,
+      "guideUrl": "/game_antigravity/city.html",
+      "entries": [
+        {
+          "id": "sn35.245",
+          "sourceUid": "sa1175",
+          "title": {
+            "zh-Hant": "《雜阿含經》第1175經／《相應部》35.245〈如緊叔迦經〉（城喻經）",
+            "zh-Hans": "《杂阿含经》第1175经／《相应部》35.245〈如紧叔迦经〉（城喻经）",
+            "en": "SN 35.245 · The Simile of the Parrot Tree (SA 1175 Parallel)",
+            "ja": "相応部35.245「キンスカの経」（雑阿含経 第1175経 並行）"
+          },
+          "number": "SA 1175 / SN 35.245",
+          "cardIds": [
+            "sn35-245"
+          ],
+          "sourceRefs": [],
+          "relationMappings": [],
+          "variants": [
+            {
+              "id": "sa1175-original",
+              "kind": "agama",
+              "title": {
+                "zh-Hant": "《雜阿含經》第1175經（城喻經／緊獸樹譬經）",
+                "zh-Hans": "《杂阿含经》第1175经（城喻经／紧兽树譬经）",
+                "en": "SA 1175 (Simile of the Border City)",
+                "ja": "雑阿含経 第1175経（城喩経）"
+              },
+              "number": "SA 1175",
+              "availability": "full",
+              "languages": [
+                "zh-Hant",
+                "zh-Hans"
+              ],
+              "textId": "sa1175-original",
+              "uid": "sa1175",
+              "relation": "same",
+              "path": "/sutra-reader/data/texts/sa1175-original.json",
+              "japanese": null,
+              "alignment": null,
+              "japaneseAvailability": "available"
+            },
+            {
+              "id": "sn35.245-bilingual",
+              "kind": "bilingual",
+              "title": {
+                "zh-Hant": "《相應部》35.245〈如緊叔迦經〉（城喻經）",
+                "zh-Hans": "《相应部》35.245〈如紧叔迦经〉（城喻经）",
+                "en": "SN 35.245 · The Simile of the Parrot Tree (Kiṃsukopama Sutta)",
+                "ja": "相応部35.245「キンスカの経」"
+              },
+              "number": "SN 35.245",
+              "availability": "full",
+              "languages": [
+                "zh-Hant",
+                "zh-Hans",
+                "en"
+              ],
+              "textId": "sn35.245-bilingual",
+              "uid": "sn35.245",
+              "relation": "parallel",
+              "path": "/sutra-reader/data/texts/sn35.245-bilingual.json",
+              "japanese": null,
+              "alignment": null,
+              "japaneseAvailability": "available"
+            },
+            {
+              "id": "sn35.245-ja-kansai",
+              "kind": "japanese",
+              "title": {
+                "zh-Hant": "相応部35.245「キンスカの経」",
+                "zh-Hans": "相応部35.245「キンスカの経」",
+                "en": "SN 35.245",
+                "ja": "相応部35.245「キンスカの経」"
+              },
+              "number": "SN 35.245",
+              "availability": "full",
+              "languages": [
+                "ja"
+              ],
+              "textId": "sn35.245-ja-kansai",
+              "uid": "sn35.245",
+              "relation": "parallel",
+              "path": "/sutra-reader/data/texts/sn35.245-ja-kansai.json",
+              "japanese": {
+                "verified": true,
+                "attribution": "© 関西パーリ語実習会 (Kansai Pāli Language Practice Group), 2023. Prepared for SuttaCentral by volunteers.",
+                "license": "CC BY-NC-ND 3.0",
+                "sourceUrl": "https://suttacentral.net/sn35.245/jpn/kansai"
+              },
+              "alignment": null,
+              "japaneseAvailability": "available"
+            }
+          ]
         }
       ]
     }
@@ -17684,6 +17884,66 @@
       "path": "/sutra-reader/data/texts/ud1.10-ja-kansai.json",
       "sha256": "7febd9deb79fe236bd63f758f5f5d5c9ea1127aeb791beea96816c38237813a0",
       "bytes": 33899
+    },
+    "sa1175-original": {
+      "id": "sa1175-original",
+      "uid": "sa1175",
+      "kind": "agama",
+      "path": "/sutra-reader/data/texts/sa1175-original.json",
+      "bytes": 12683,
+      "sha256": "00029da9662dea63e9f779ddea0308038e16aa9e53a4a5260268f6442879b29a",
+      "version": "reader-cec0bcbc647d7f77",
+      "contentVersion": "reader-cec0bcbc647d7f77"
+    },
+    "sn35.245-bilingual": {
+      "id": "sn35.245-bilingual",
+      "uid": "sn35.245",
+      "kind": "bilingual",
+      "path": "/sutra-reader/data/texts/sn35.245-bilingual.json",
+      "bytes": 22193,
+      "sha256": "2cac76785933c8000d4d349d5d31a8940665bdbecd960d46fc014b0a3d26d075",
+      "version": "reader-cec0bcbc647d7f77",
+      "contentVersion": "reader-cec0bcbc647d7f77"
+    },
+    "sn35.245-ja-kansai": {
+      "id": "sn35.245-ja-kansai",
+      "uid": "sn35.245",
+      "kind": "japanese",
+      "path": "/sutra-reader/data/texts/sn35.245-ja-kansai.json",
+      "bytes": 29899,
+      "sha256": "498ca5eacb28b0b6168fa341057b0dba07e58893cde4b89727b27524298eea76",
+      "version": "reader-cec0bcbc647d7f77",
+      "contentVersion": "reader-cec0bcbc647d7f77"
+    },
+    "sa301-original": {
+      "id": "sa301-original",
+      "uid": "sa301",
+      "kind": "agama",
+      "path": "/sutra-reader/data/texts/sa301-original.json",
+      "bytes": 4224,
+      "sha256": "acf27830889875868cb93e4d0952e11b57bb4a7955d9bb3a617567feb00b73e8",
+      "version": "reader-cec0bcbc647d7f77",
+      "contentVersion": "reader-cec0bcbc647d7f77"
+    },
+    "sn12.15-bilingual": {
+      "id": "sn12.15-bilingual",
+      "uid": "sn12.15",
+      "kind": "bilingual",
+      "path": "/sutra-reader/data/texts/sn12.15-bilingual.json",
+      "bytes": 7421,
+      "sha256": "1efa2bd4e0bb549a32a33e341bd7c6bb1761ea2fc9eba257a81045260f89e899",
+      "version": "reader-cec0bcbc647d7f77",
+      "contentVersion": "reader-cec0bcbc647d7f77"
+    },
+    "sn12.15-ja-kansai": {
+      "id": "sn12.15-ja-kansai",
+      "uid": "sn12.15",
+      "kind": "japanese",
+      "path": "/sutra-reader/data/texts/sn12.15-ja-kansai.json",
+      "bytes": 8815,
+      "sha256": "5214a055860e2b629aee329b19526d67313f65ae8072f41d846860e03b1697a1",
+      "version": "reader-cec0bcbc647d7f77",
+      "contentVersion": "reader-cec0bcbc647d7f77"
     }
   },
   "conversion": {

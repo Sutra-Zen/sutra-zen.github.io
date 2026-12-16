@@ -12288,55 +12288,55 @@ window.RIGHT_EFFORT_I18N = (() => {
     "image": "../../docs/right-effort/assets/6FEE22D5-C7AA-476E-810C-DDE063530A82.png",
     "key": "S01",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S01-wide.jpg?v=right-effort-wide-20261208-1-4c1af02aad98"
+    "wide": "images/wide/S01-wide.webp?v=right-effort-wide-20261208-1-4c1af02aad98"
   },
   {
     "image": "../../docs/right-effort/assets/AA4E59DD-52E0-47FC-9AEF-5A0CBB85A8FE.png",
     "key": "S02",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S02-wide.jpg?v=right-effort-wide-20261208-1-d984e28cf9eb"
+    "wide": "images/wide/S02-wide.webp?v=right-effort-wide-20261208-1-d984e28cf9eb"
   },
   {
     "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
     "key": "S03",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S03-upper-left-pose-v2.png?v=reader-corrections-20261212-1"
+    "wide": "images/wide/S03-upper-left-pose-v2.webp?v=reader-corrections-20261212-1"
   },
   {
     "image": "../../docs/right-effort/assets/513C06B8-9B79-42CD-B9AB-AA14483E665E.png",
     "key": "S04",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S04-wide.jpg?v=right-effort-wide-20261208-1-84c93d93d850"
+    "wide": "images/wide/S04-wide.webp?v=right-effort-wide-20261208-1-84c93d93d850"
   },
   {
     "image": "../../docs/right-effort/assets/A747D953-3295-4245-87FE-6FDB70136E39.png",
     "key": "S05",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S05-wide.jpg?v=right-effort-wide-20261208-1-51919cee9c1f"
+    "wide": "images/wide/S05-wide.webp?v=right-effort-wide-20261208-1-51919cee9c1f"
   },
   {
     "image": "../../docs/right-effort/assets/ABB524ED-47E1-4E5F-9F67-C308209E0B8B.png",
     "key": "S06",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S06-wide.jpg?v=right-effort-wide-20261208-1-74779dbec948"
+    "wide": "images/wide/S06-wide.webp?v=right-effort-wide-20261208-1-74779dbec948"
   },
   {
     "image": "../../docs/right-effort/assets/ChatGPT Image 2026年7月12日 下午06_07_37.png",
     "key": "S07",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S07-wide.jpg?v=right-effort-wide-20261208-1-6e79d56ee523"
+    "wide": "images/wide/S07-wide.webp?v=right-effort-wide-20261208-1-6e79d56ee523"
   },
   {
     "image": "../../docs/right-effort/assets/E7010D9C-D875-4097-AC79-826166BD098A.png",
     "key": "S08",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S08-wide.jpg?v=right-effort-wide-20261208-1-6b43c60c6c2b"
+    "wide": "images/wide/S08-wide.webp?v=right-effort-wide-20261208-1-6b43c60c6c2b"
   },
   {
     "image": "../../docs/right-effort/assets/7BE74676-33B3-4D55-9E80-FABA537C37E9.png",
     "key": "S09",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S09-wide.jpg?v=right-effort-wide-20261208-1-c93377571e6b"
+    "wide": "images/wide/S09-wide.webp?v=right-effort-wide-20261208-1-c93377571e6b"
   }
 ];
   const ARTWORK_DESCRIPTIONS = {

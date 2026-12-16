@@ -3064,5 +3064,35 @@ export const UI_TRANSLATIONS = {
     "zh-Hans": "重看旅程结局",
     "en": "Replay Ending",
     "ja": "エンディングをもう一度見る"
+  },
+  "跨裝置進度跳轉（1–14 關）：": {
+    "zh-Hans": "跨设备进度跳转（1–14 关）：",
+    "en": "Cross-Device Progress Jump (Stops 1–14):",
+    "ja": "別端末からの進行ジャンプ（1〜14 巻）："
+  },
+  "跨裝置進度跳轉": {
+    "zh-Hans": "跨设备进度跳转",
+    "en": "Cross-Device Progress Jump",
+    "ja": "別端末からの進行ジャンプ"
+  },
+  "跳轉到此進度": {
+    "zh-Hans": "跳转到此进度",
+    "en": "Jump to This Stop",
+    "ja": "この地点へジャンプ"
+  },
+  "更換裝置時可直接切到剛讀完第 N 本書的位置，從該站完讀對話接續旅程。": {
+    "zh-Hans": "更换设备时可直接切到刚读完第 N 本书的位置，从该站完读对话接续旅程。",
+    "en": "Switching devices? Jump directly to just after finishing Book N and continue from its post-reading dialogue.",
+    "ja": "端末を変えたとき、第 N 巻を読み終えた直後の地点へ直接移動し、読了後の会話から続けられます。"
+  },
+  "剛讀完第 {n} 站《{title}》": {
+    "zh-Hans": "刚读完第 {n} 站《{title}》",
+    "en": "Just finished #{n}: {title}",
+    "ja": "第 {n} 巻『{title}』読了直後"
+  },
+  "跳轉進度時發生錯誤，請再試一次。": {
+    "zh-Hans": "跳转进度时发生错误，请再试一次。",
+    "en": "Could not switch to that stop. Please try again.",
+    "ja": "進行地点の切り替えに失敗しました。もう一度お試しください。"
   }
 };

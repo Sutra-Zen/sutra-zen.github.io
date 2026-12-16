@@ -19045,7 +19045,7 @@ window.MINDFULNESS_I18N = (() => {
           ]
         }
       ],
-      "wideImage": "images/wide/S10-wide-v2.jpg",
+      "wideImage": "images/wide/S10-wide-v2.webp",
       "userAuthorizedLabelOverlay": "Only the existing four mirror teaching labels may overlay the plump reflected torso. Keep face/eyes, outer kitten, controls and all other content clear."
     },
     "S11": {
@@ -23116,25 +23116,25 @@ window.MINDFULNESS_I18N = (() => {
     "image": "../../docs/mindfulness/assets/E91F2803-66D8-4CEE-A752-EB17F52DDBA9.png",
     "key": "S02",
     "ratio": 1.7619047619047619,
-    "wide": "images/wide/S02-wide-remote-v2.png?v=mindfulness-props-20261212-f1acc249f50a"
+    "wide": "images/wide/S02-wide-remote-v2.webp?v=mindfulness-props-20261212-f1acc249f50a"
   },
   {
     "image": "../../docs/mindfulness/assets/BD74B990-D46B-4DB8-9D64-049D9A0B2118.png",
     "key": "S03",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S03-wide-remote-v2.png?v=mindfulness-props-20261212-ba40d72fea1e"
+    "wide": "images/wide/S03-wide-remote-v2.webp?v=mindfulness-props-20261212-ba40d72fea1e"
   },
   {
     "image": "../../docs/mindfulness/assets/00250A9F-F6B8-41BB-AE01-FB2A85DCE5AD.jpeg",
     "key": "S04",
     "ratio": 1.7878464818763327,
-    "wide": "images/wide/S04-wide.jpg?v=mindfulness-wide-20261208-1-0a4279caa667"
+    "wide": "images/wide/S04-wide.webp?v=mindfulness-wide-20261208-1-0a4279caa667"
   },
   {
     "image": "../../docs/mindfulness/assets/8ACD7BAD-64C1-476B-A4AD-7A63F5A2048E.png",
     "key": "S05",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S05-wide.jpg?v=mindfulness-wide-20261208-1-b862f1e0b27b"
+    "wide": "images/wide/S05-wide.webp?v=mindfulness-wide-20261208-1-b862f1e0b27b"
   },
   {
     "image": "../../docs/mindfulness/assets/IMG_0527.jpeg",
@@ -23152,19 +23152,19 @@ window.MINDFULNESS_I18N = (() => {
     "image": "../../docs/mindfulness/assets/C2350C0A-3A01-42DD-95F1-346029469087.png",
     "key": "S08",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S08-wide.jpg?v=mindfulness-wide-20261208-1-3f6987a1bf0a"
+    "wide": "images/wide/S08-wide.webp?v=mindfulness-wide-20261208-1-3f6987a1bf0a"
   },
   {
     "image": "../../docs/mindfulness/assets/IMG_0532.jpeg",
     "key": "S09",
     "ratio": 1.7916666666666667,
-    "wide": "images/wide/S09-wide.jpg?v=mindfulness-wide-20261208-1-96982d50d744"
+    "wide": "images/wide/S09-wide.webp?v=mindfulness-wide-20261208-1-96982d50d744"
   },
   {
     "image": "../../docs/mindfulness/assets/A6D74077-1A27-421A-AACD-F417404038BE.png",
     "key": "S10",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S10-wide-v2.jpg?v=mirror-plump-20261209-e689e467825e"
+    "wide": "images/wide/S10-wide-v2.webp?v=mirror-plump-20261209-e689e467825e"
   },
   {
     "image": "../../docs/mindfulness/assets/IMG_0541.jpeg",
@@ -23176,61 +23176,61 @@ window.MINDFULNESS_I18N = (() => {
     "image": "../../docs/mindfulness/assets/IMG_0589.jpeg",
     "key": "S12",
     "ratio": 1.7890625,
-    "wide": "images/wide/S12-wide.jpg?v=mindfulness-wide-20261208-1-d25f1028f647"
+    "wide": "images/wide/S12-wide.webp?v=mindfulness-wide-20261208-1-d25f1028f647"
   },
   {
     "image": "../../docs/mindfulness/assets/B403B03F-8A20-4FBA-AB70-792401ED5DFA.jpeg",
     "key": "S13",
     "ratio": 1.797860962566845,
-    "wide": "images/wide/S13-wide-sign-v2.png?v=mindfulness-props-20261212-4fd0e137d655"
+    "wide": "images/wide/S13-wide-sign-v2.webp?v=mindfulness-props-20261212-4fd0e137d655"
   },
   {
     "image": "../../docs/mindfulness/assets/662A414E-1B2E-4B67-B848-DD8528F029CB.jpeg",
     "key": "S14",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S14-wide-sign-v2.png?v=mindfulness-props-20261212-debbf19433eb"
+    "wide": "images/wide/S14-wide-sign-v2.webp?v=mindfulness-props-20261212-debbf19433eb"
   },
   {
     "image": "../../docs/mindfulness/assets/D86791B4-6640-4FD4-BA5D-EF3E04B87F97.png",
     "key": "S15",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S15-wide.jpg?v=mindfulness-wide-20261208-1-cdffa392b5b3"
+    "wide": "images/wide/S15-wide.webp?v=mindfulness-wide-20261208-1-cdffa392b5b3"
   },
   {
     "image": "../../docs/mindfulness/assets/236DF7C4-998F-425E-8C89-C3AE82F54330.png",
     "key": "S16",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S16-wide.jpg?v=mindfulness-wide-20261208-1-959af9538a71"
+    "wide": "images/wide/S16-wide.webp?v=mindfulness-wide-20261208-1-959af9538a71"
   },
   {
     "image": "../../docs/mindfulness/assets/7DB731F6-CA65-4F5F-A665-5221D2194981.png",
     "key": "S17",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S17-wide.jpg?v=mindfulness-wide-20261208-1-15f5751f12d2"
+    "wide": "images/wide/S17-wide.webp?v=mindfulness-wide-20261208-1-15f5751f12d2"
   },
   {
     "image": "../../docs/mindfulness/assets/B8B53DDC-3F80-45AF-A76C-09EBC836A630.jpeg",
     "key": "S18",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S18-wide.jpg?v=mindfulness-wide-20261208-1-870c9da7e8e3"
+    "wide": "images/wide/S18-wide.webp?v=mindfulness-wide-20261208-1-870c9da7e8e3"
   },
   {
     "image": "../../docs/mindfulness/assets/95D90BB7-2405-4DCC-BAA1-20C484761D9E.png",
     "key": "S19",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S19-wide.jpg?v=mindfulness-wide-20261208-1-eaf64769e71e"
+    "wide": "images/wide/S19-wide.webp?v=mindfulness-wide-20261208-1-eaf64769e71e"
   },
   {
     "image": "../../docs/mindfulness/assets/9BFFC0D8-7F5B-4FDB-AA41-0022B5F476DB.jpeg",
     "key": "S20",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S20-wide.jpg?v=mindfulness-wide-20261208-1-902c4d14a327"
+    "wide": "images/wide/S20-wide.webp?v=mindfulness-wide-20261208-1-902c4d14a327"
   },
   {
     "image": "../../docs/mindfulness/assets/3DF2D5E4-25B8-47F8-B159-56DD4189763D.jpeg",
     "key": "S21",
     "ratio": 1.7777777777777777,
-    "wide": "images/wide/S21-wide.jpg?v=mindfulness-wide-20261208-1-dd1ab85c909d"
+    "wide": "images/wide/S21-wide.webp?v=mindfulness-wide-20261208-1-dd1ab85c909d"
   },
   {
     "image": "../../docs/mindfulness/assets/45459DE4-E662-49FB-81B6-B914997A03C9.png",
@@ -23242,13 +23242,13 @@ window.MINDFULNESS_I18N = (() => {
     "image": "../../docs/mindfulness/assets/CED3CE88-8343-4D7A-870F-4B2FAD34E1CA.png",
     "key": "S23",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S23-wide.jpg?v=mindfulness-wide-20261208-1-ad7ae018fc65"
+    "wide": "images/wide/S23-wide.webp?v=mindfulness-wide-20261208-1-ad7ae018fc65"
   },
   {
     "image": "../../docs/mindfulness/assets/D36D3E3A-5B66-4701-B27C-42DF12C06155.png",
     "key": "S24",
     "ratio": 1.778723404255319,
-    "wide": "images/wide/S24-wide.jpg?v=mindfulness-wide-20261208-1-11c8325e385c"
+    "wide": "images/wide/S24-wide.webp?v=mindfulness-wide-20261208-1-11c8325e385c"
   }
 ];
   const ARTWORK_DESCRIPTIONS = {

@@ -7870,7 +7870,7 @@ window.FOUR_FRUITS_I18N = (() => {
       "coordinateBasis": "native-percent",
       "nativeCenterPreserved": true,
       "labelFieldMeasurement": {
-        "image": "images/wide/S02-top-fields-v4.png",
+        "image": "images/wide/S02-top-fields-v4.webp",
         "nativeDimensions": [
           2612,
           1080
@@ -8402,25 +8402,25 @@ window.FOUR_FRUITS_I18N = (() => {
     "image": "../../docs/four-fruits-ten-fetters/assets/s02.webp",
     "key": "S02",
     "ratio": 1.7903645833333333,
-    "wide": "images/wide/S02-top-fields-v4.png?v=reader-music-labels-20261212-1"
+    "wide": "images/wide/S02-top-fields-v4.webp?v=reader-music-labels-20261212-1"
   },
   {
     "image": "../../docs/four-fruits-ten-fetters/assets/s03.webp",
     "key": "S03",
     "ratio": 1.7916666666666667,
-    "wide": "images/wide/S03-wide.jpg?v=four-fruits-ten-fetters-wide-1"
+    "wide": "images/wide/S03-wide.webp?v=four-fruits-ten-fetters-wide-1"
   },
   {
     "image": "../../docs/four-fruits-ten-fetters/assets/s04.webp",
     "key": "S04",
     "ratio": 1.7916666666666667,
-    "wide": "images/wide/S04-wide.jpg?v=four-fruits-ten-fetters-wide-1"
+    "wide": "images/wide/S04-wide.webp?v=four-fruits-ten-fetters-wide-1"
   },
   {
     "image": "../../docs/four-fruits-ten-fetters/assets/s05.webp",
     "key": "S05",
     "ratio": 1.7903645833333333,
-    "wide": "images/wide/S05-wide.jpg?v=four-fruits-ten-fetters-wide-1"
+    "wide": "images/wide/S05-wide.webp?v=four-fruits-ten-fetters-wide-1"
   },
   {
     "image": "../../docs/four-fruits-ten-fetters/assets/s06.webp",
@@ -8432,7 +8432,7 @@ window.FOUR_FRUITS_I18N = (() => {
     "image": "../../docs/four-fruits-ten-fetters/assets/s07.webp",
     "key": "S07",
     "ratio": 1.7916666666666667,
-    "wide": "images/wide/S07-wide-v2.jpg?v=targeted-corrections-2"
+    "wide": "images/wide/S07-wide-v2.webp?v=targeted-corrections-2"
   },
   {
     "image": "../../docs/four-fruits-ten-fetters/assets/s08.webp",

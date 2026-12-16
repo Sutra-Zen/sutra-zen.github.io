@@ -5,9 +5,9 @@ import { routeStatus } from '../play/route/selectors.js?v=joy-walk-game-1';
 import { canReviewGameBook } from '../play/route/eligibility.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=ux-polish-20261215-2';
-import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=ux-polish-20261215-2';
-import { formatBookEstimate } from './book-reading-meta.js?v=ux-polish-20261215-2';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=webp-sutra-20261216-1';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=webp-sutra-20261216-1';
+import { formatBookEstimate } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;

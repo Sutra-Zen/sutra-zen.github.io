@@ -18787,7 +18787,7 @@ window.IDDHIPADA_I18N=(()=>{
       "coordinateBasis": "native-percent",
       "nativeSourceUnchanged": true,
       "wholeSceneRedraw": true,
-      "wideImage": "images/wide/S02-wide.jpg",
+      "wideImage": "images/wide/S02-wide.webp",
       "deliverySha256": "ced3c678e42ec19655d794746d9a7ecce94ee2994446807f0a5944e16d4e315b",
       "guardInput": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S02-S04-run1/layout.json",
       "guardInputSha256": "2b1c8c34fb315a0343cec2ef14b850a25c0323d03503c6754df99ae02b552963",
@@ -19309,7 +19309,7 @@ window.IDDHIPADA_I18N=(()=>{
       "coordinateBasis": "native-percent",
       "nativeSourceUnchanged": true,
       "wholeSceneRedraw": true,
-      "wideImage": "images/wide/S03-wide-v2.jpg",
+      "wideImage": "images/wide/S03-wide-v2.webp",
       "deliverySha256": "63ccd24e09fda2bdf36fe8da4fb3b4ba22304dcf4c6534580ae1bccd3d7c393d",
       "guardInput": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S03-footer-candidate/layout-r1.json",
       "guardInputSha256": "542da2672bd608c56da63bcc82748043b21405328fedc09313eb921222518137",
@@ -20611,7 +20611,7 @@ window.IDDHIPADA_I18N=(()=>{
       "coordinateBasis": "native-percent",
       "nativeSourceUnchanged": true,
       "wholeSceneRedraw": true,
-      "wideImage": "images/wide/S04-wide.jpg",
+      "wideImage": "images/wide/S04-wide.webp",
       "deliverySha256": "98ca61f777d38d92d96120912b5bee2803add798ec7c6f3d5e97466ca6589215",
       "guardInput": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S02-S04-run1/layout.json",
       "guardInputSha256": "2b1c8c34fb315a0343cec2ef14b850a25c0323d03503c6754df99ae02b552963",
@@ -21217,7 +21217,7 @@ window.IDDHIPADA_I18N=(()=>{
       "coordinateBasis": "native-percent",
       "nativeSourceUnchanged": true,
       "wholeSceneRedraw": true,
-      "wideImage": "images/wide/S01-wide-v3.jpg",
+      "wideImage": "images/wide/S01-wide-v3.webp",
       "deliverySha256": "38a0fe5386e9ebaf1c78d29cfd8256771e0014137b841d29ce3ba60ae339ebe8",
       "guardInput": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/layout-final-v5.json",
       "guardInputSha256": "7ccd0e39540cc7911192bb8334d41f4f5b4d376df3d6db712188bf548fcc8bac",
@@ -22906,7 +22906,7 @@ window.IDDHIPADA_I18N=(()=>{
       "coordinateBasis": "native-percent",
       "nativeSourceUnchanged": true,
       "wholeSceneRedraw": true,
-      "wideImage": "images/wide/S05-wide.jpg",
+      "wideImage": "images/wide/S05-wide.webp",
       "deliverySha256": "4f7f3103500d71a1c98e3ec1a0dfbef2d35d3d94c7a51b99144397c6b521def7",
       "guardInput": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/layout-final-v5.json",
       "guardInputSha256": "7ccd0e39540cc7911192bb8334d41f4f5b4d376df3d6db712188bf548fcc8bac",
@@ -23742,7 +23742,7 @@ window.IDDHIPADA_I18N=(()=>{
       "coordinateBasis": "native-percent",
       "nativeSourceUnchanged": true,
       "wholeSceneRedraw": true,
-      "wideImage": "images/wide/S06-wide-v2.jpg",
+      "wideImage": "images/wide/S06-wide-v2.webp",
       "deliverySha256": "ca89e842798a7d3d304ddb7f7016479f148dd5fb739286fe4096b42ee45eb93e",
       "guardInput": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S06-footer-candidate/layout-r6.json",
       "guardInputSha256": "2b80b39809fa5d91b0fd2ca2b59e56ea8ec3fb7361d81ad0a532d8b55569a2e7",
@@ -26882,7 +26882,7 @@ window.IDDHIPADA_I18N=(()=>{
       "coordinateBasis": "native-percent",
       "nativeSourceUnchanged": true,
       "wholeSceneRedraw": true,
-      "wideImage": "images/wide/S07-wide.jpg",
+      "wideImage": "images/wide/S07-wide.webp",
       "deliverySha256": "1509ab95c9d2e7724ccc4986fe6d6fbaf865614fc929d41332c56173b502e28e",
       "guardInput": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/layout-final-v5.json",
       "guardInputSha256": "7ccd0e39540cc7911192bb8334d41f4f5b4d376df3d6db712188bf548fcc8bac",
@@ -27818,7 +27818,7 @@ window.IDDHIPADA_I18N=(()=>{
       "coordinateBasis": "native-percent",
       "nativeSourceUnchanged": true,
       "wholeSceneRedraw": true,
-      "wideImage": "images/wide/S08-wide-v2.jpg",
+      "wideImage": "images/wide/S08-wide-v2.webp",
       "deliverySha256": "d261b3936e41536dafc95b250ecd45447fbd24327d2c627da614da00d30cbb50",
       "guardInput": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/layout-final-v5.json",
       "guardInputSha256": "7ccd0e39540cc7911192bb8334d41f4f5b4d376df3d6db712188bf548fcc8bac",
@@ -29886,7 +29886,7 @@ window.IDDHIPADA_I18N=(()=>{
       "coordinateBasis": "native-percent",
       "nativeSourceUnchanged": true,
       "wholeSceneRedraw": true,
-      "wideImage": "images/wide/S09-wide.jpg",
+      "wideImage": "images/wide/S09-wide.webp",
       "deliverySha256": "365545c03fdbaee2d37325786d8af5602723a98a4513b5eae914ca71faa85888",
       "guardInput": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/layout-final-v5.json",
       "guardInputSha256": "7ccd0e39540cc7911192bb8334d41f4f5b4d376df3d6db712188bf548fcc8bac",
@@ -35443,7 +35443,7 @@ window.IDDHIPADA_I18N=(()=>{
     "coordinateBasis": "wide-percent",
     "scenes": {
       "S01": {
-        "image": "iddhipada/book/images/wide/S01-wide-v3.jpg",
+        "image": "iddhipada/book/images/wide/S01-wide-v3.webp",
         "imageSHA256": "38a0fe5386e9ebaf1c78d29cfd8256771e0014137b841d29ce3ba60ae339ebe8",
         "polygons": {
           "panel1-complete-head-ears": [
@@ -36073,7 +36073,7 @@ window.IDDHIPADA_I18N=(()=>{
         }
       },
       "S05": {
-        "image": "iddhipada/book/images/wide/S05-wide.jpg",
+        "image": "iddhipada/book/images/wide/S05-wide.webp",
         "imageSHA256": "4f7f3103500d71a1c98e3ec1a0dfbef2d35d3d94c7a51b99144397c6b521def7",
         "polygons": {
           "complete-head-ears": [
@@ -36797,7 +36797,7 @@ window.IDDHIPADA_I18N=(()=>{
         }
       },
       "S06": {
-        "image": "iddhipada/book/images/wide/S06-wide-v2.jpg",
+        "image": "iddhipada/book/images/wide/S06-wide-v2.webp",
         "imageSHA256": "ca89e842798a7d3d304ddb7f7016479f148dd5fb739286fe4096b42ee45eb93e",
         "polygons": {
           "p1-head-ears": [
@@ -37921,7 +37921,7 @@ window.IDDHIPADA_I18N=(()=>{
         }
       },
       "S07": {
-        "image": "iddhipada/book/images/wide/S07-wide.jpg",
+        "image": "iddhipada/book/images/wide/S07-wide.webp",
         "imageSHA256": "1509ab95c9d2e7724ccc4986fe6d6fbaf865614fc929d41332c56173b502e28e",
         "polygons": {
           "complete-head-ears": [
@@ -38233,7 +38233,7 @@ window.IDDHIPADA_I18N=(()=>{
         }
       },
       "S08": {
-        "image": "iddhipada/book/images/wide/S08-wide-v2.jpg",
+        "image": "iddhipada/book/images/wide/S08-wide-v2.webp",
         "imageSHA256": "d261b3936e41536dafc95b250ecd45447fbd24327d2c627da614da00d30cbb50",
         "polygons": {
           "p1-head-ears": [
@@ -38837,7 +38837,7 @@ window.IDDHIPADA_I18N=(()=>{
         }
       },
       "S09": {
-        "image": "iddhipada/book/images/wide/S09-wide.jpg",
+        "image": "iddhipada/book/images/wide/S09-wide.webp",
         "imageSHA256": "365545c03fdbaee2d37325786d8af5602723a98a4513b5eae914ca71faa85888",
         "polygons": {
           "cat-complete-head-ears": [
@@ -39219,7 +39219,7 @@ window.IDDHIPADA_I18N=(()=>{
         }
       },
       "S02": {
-        "image": "iddhipada/book/images/wide/S02-wide.jpg",
+        "image": "iddhipada/book/images/wide/S02-wide.webp",
         "imageSHA256": "ced3c678e42ec19655d794746d9a7ecce94ee2994446807f0a5944e16d4e315b",
         "polygons": {
           "head-and-both-complete-ears": [
@@ -39681,7 +39681,7 @@ window.IDDHIPADA_I18N=(()=>{
         }
       },
       "S03": {
-        "image": "iddhipada/book/images/wide/S03-wide-v2.jpg",
+        "image": "iddhipada/book/images/wide/S03-wide-v2.webp",
         "imageSHA256": "63ccd24e09fda2bdf36fe8da4fb3b4ba22304dcf4c6534580ae1bccd3d7c393d",
         "polygons": {
           "head-and-both-complete-ears": [
@@ -40113,7 +40113,7 @@ window.IDDHIPADA_I18N=(()=>{
         }
       },
       "S04": {
-        "image": "iddhipada/book/images/wide/S04-wide.jpg",
+        "image": "iddhipada/book/images/wide/S04-wide.webp",
         "imageSHA256": "98ca61f777d38d92d96120912b5bee2803add798ec7c6f3d5e97466ca6589215",
         "polygons": {
           "head-and-both-complete-ears": [
@@ -40592,55 +40592,55 @@ window.IDDHIPADA_I18N=(()=>{
     "image": "../assets/S01.webp",
     "key": "S01",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S01-wide-v3.jpg?v=iddhipada-20261209-38a0fe5386e9"
+    "wide": "images/wide/S01-wide-v3.webp?v=iddhipada-20261209-38a0fe5386e9"
   },
   {
     "image": "../assets/S02.webp",
     "key": "S02",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S02-wide.jpg?v=iddhipada-20261209-ced3c678e42e"
+    "wide": "images/wide/S02-wide.webp?v=iddhipada-20261209-ced3c678e42e"
   },
   {
     "image": "../assets/S03.webp",
     "key": "S03",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S03-wide-v2.jpg?v=repair-63ccd24e09fd"
+    "wide": "images/wide/S03-wide-v2.webp?v=repair-63ccd24e09fd"
   },
   {
     "image": "../assets/S04.webp",
     "key": "S04",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S04-wide.jpg?v=iddhipada-20261209-98ca61f777d3"
+    "wide": "images/wide/S04-wide.webp?v=iddhipada-20261209-98ca61f777d3"
   },
   {
     "image": "../assets/S05.webp",
     "key": "S05",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S05-wide.jpg?v=iddhipada-20261209-4f7f3103500d"
+    "wide": "images/wide/S05-wide.webp?v=iddhipada-20261209-4f7f3103500d"
   },
   {
     "image": "../assets/S06.webp",
     "key": "S06",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S06-wide-v2.jpg?v=repair-ca89e842798a"
+    "wide": "images/wide/S06-wide-v2.webp?v=repair-ca89e842798a"
   },
   {
     "image": "../assets/S07.webp",
     "key": "S07",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S07-wide.jpg?v=iddhipada-20261209-1509ab95c9d2"
+    "wide": "images/wide/S07-wide.webp?v=iddhipada-20261209-1509ab95c9d2"
   },
   {
     "image": "../assets/S08.webp",
     "key": "S08",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S08-wide-v2.jpg?v=iddhipada-20261209-d261b3936e41"
+    "wide": "images/wide/S08-wide-v2.webp?v=iddhipada-20261209-d261b3936e41"
   },
   {
     "image": "../assets/S09.webp",
     "key": "S09",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S09-wide.jpg?v=iddhipada-20261209-365545c03fdb"
+    "wide": "images/wide/S09-wide.webp?v=iddhipada-20261209-365545c03fdb"
   }
 ];
  const ARTWORK_DESCRIPTIONS={

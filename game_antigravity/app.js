@@ -1,20 +1,22 @@
 // Main orchestrator for game_antigravity:
 // Warm storybook title screen + optional standalone scripture reader + cutscenes +
 // live 2.5D continuous world + live overlay 78-event mainline story & ending.
-import { prewarmPreparedWebpCache } from './webp-accel.js?v=webgl-fallback-20261214-1';
+import { prewarmPreparedWebpCache } from './webp-accel.js?v=webp-sutra-20261216-1';
 import { store } from '../play/collection/store.js?v=joy-walk-game-1';
+import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
 import { routeOrder } from '../play/route/data.js?v=joy-walk-game-1';
 import { TRAIN_SCENE_IDS } from '../play/opening/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { ENDING_FINISHED_ID } from '../play/story/flow.js?v=ux-polish-20261215-2';
+import { BOOK_FLOWS } from '../play/story/handoff.js?v=webp-sutra-20261216-1';
+import { ENDING_FINISHED_ID } from '../play/story/flow.js?v=webp-sutra-20261216-1';
 import { exportJourneyBackup, restoreJourneyBackup, resetJourney } from '../play/journey-save.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
-import { createStoryOverlay } from './story-overlay.js?v=ux-polish-20261215-2';
-import { createCutsceneController } from './cutscenes.js?v=ux-polish-20261215-2';
+import { createStoryOverlay } from './story-overlay.js?v=webp-sutra-20261216-1';
+import { createCutsceneController } from './cutscenes.js?v=webp-sutra-20261216-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { createReaderHost } from './reader-host.js?v=ux-polish-20261215-2';
-import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=ux-polish-20261215-2';
+import { createReaderHost } from './reader-host.js?v=webp-sutra-20261216-1';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=webp-sutra-20261216-1';
 import { readerEntryLabel, openSutraReader } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 
 const $ = sel => document.querySelector(sel);
@@ -267,7 +269,7 @@ function ensureWorld() {
       updateLoadProgressUI(pct, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total });
     }
   });
-  worldPromise = import('./world.js?v=ux-polish-20261215-2').then(({ createWorldController }) => {
+  worldPromise = import('./world.js?v=webp-sutra-20261216-1').then(({ createWorldController }) => {
     world = createWorldController({
       onLoadProgress: (loaded, total, label, vars = {}) => {
         const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;
@@ -311,8 +313,15 @@ const cutscenes = createCutsceneController({
   },
 });
 
+let pendingJumpSnapBookId = null;
+
 function revealWorldAfterReady() {
   hudRoot.hidden = false;
+  if (pendingJumpSnapBookId) {
+    const snapId = pendingJumpSnapBookId;
+    pendingJumpSnapBookId = null;
+    world.snapToBook?.(snapId);
+  }
   world.refreshProgress();
   const completionId = pendingCompletionId;
   pendingCompletionId = null;
@@ -500,6 +509,29 @@ const LANG_LABELS = {
   ja: '日本語',
 };
 
+const BOOKS_BY_ID = new Map(CATALOG.map(b => [b.id, b]));
+const jumpSelect = $('#ag-settings-jump-select');
+
+function populateJumpSelect() {
+  if (!jumpSelect) return;
+  const saved = store.get();
+  const prevVal = jumpSelect.value;
+  const defaultCount = Math.min(routeOrder.length, Math.max(1, saved.completed.length || 1));
+  jumpSelect.replaceChildren();
+  routeOrder.forEach((bookId, idx) => {
+    const n = idx + 1;
+    const book = BOOKS_BY_ID.get(bookId);
+    const title = t(book?.title || bookId);
+    const opt = document.createElement('option');
+    opt.value = String(n);
+    opt.textContent = t('剛讀完第 {n} 站《{title}》', { n, title });
+    jumpSelect.append(opt);
+  });
+  jumpSelect.value = prevVal && Number(prevVal) >= 1 && Number(prevVal) <= routeOrder.length
+    ? prevVal
+    : String(defaultCount);
+}
+
 function syncSettingsUI() {
   const prefs = loadPrefs();
   const sfxInput = $('#ag-pref-sfx');
@@ -517,6 +549,7 @@ function syncSettingsUI() {
       storyStore.hasSeen(ENDING_FINISHED_ID);
     replayEndingBtn.hidden = !canReplayEnding;
   }
+  populateJumpSelect();
 }
 
 let settingsClosingByEsc = false;
@@ -688,6 +721,60 @@ $('#ag-settings-paste-apply')?.addEventListener('click', () => {
     }
   } catch {
     setSettingsStatus('備份檔案格式不正確，未能還原。');
+  }
+});
+
+$('#ag-settings-jump-apply')?.addEventListener('click', () => {
+  const count = Number.parseInt(jumpSelect?.value || '', 10);
+  if (!Number.isInteger(count) || count < 1 || count > routeOrder.length) return;
+  audioFx.playSoftUi();
+  const completed = routeOrder.slice(0, count);
+  const targetBookId = completed[count - 1];
+  const seen = new Set([
+    'prologue.crawl.01',
+    'prologue.crawl.02',
+    'prologue.crawl.03',
+    ...TRAIN_SCENE_IDS,
+  ]);
+  for (let i = 0; i < count; i += 1) {
+    const id = routeOrder[i];
+    const flow = BOOK_FLOWS[id];
+    if (!flow) continue;
+    for (const s of flow.entry || []) seen.add(s);
+    // Keep the Nth book's outro completely unseen so its very first post-reading line plays immediately
+    if (i < count - 1) {
+      for (const s of flow.outro || []) seen.add(s);
+    }
+  }
+  const payload = {
+    format: 'sutrazen.journey',
+    version: 3,
+    collection: {
+      version: 1,
+      positionsRevision: 2,
+      positions: {},
+      completed,
+      activeBook: targetBookId,
+    },
+    city: { version: 1, placedIds: [], thoughtSeenIds: [] },
+    story: { version: 1, seenSceneIds: [...seen] },
+    pending: null,
+  };
+  const result = restoreJourneyBackup(JSON.stringify(payload));
+  if (!result.ok) {
+    setSettingsStatus('跳轉進度時發生錯誤，請再試一次。');
+    return;
+  }
+  refreshTitleCopy();
+  syncSettingsUI();
+  storyOverlay.closeAll();
+  if (settingsDialog?.open) settingsDialog.close();
+  pendingCompletionId = targetBookId;
+  pendingJumpSnapBookId = targetBookId;
+  if (inWorld && world?.isReady) {
+    revealWorldAfterReady();
+  } else {
+    enterLiveWorld();
   }
 });
 

@@ -2,7 +2,7 @@
 // language-independent. A hosted view reads the living parent's preference,
 // including its memory fallback when localStorage is unavailable.
 import { loadPrefs, normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { UI_TRANSLATIONS } from './ui-translations.js?v=ux-polish-20261215-2';
+import { UI_TRANSLATIONS } from './ui-translations.js?v=webp-sutra-20261216-1';
 import { STORY_UI_TRANSLATIONS } from './story-ui-data.js?v=game-four-languages-20261212-1';
 
 const dictionaries = [UI_TRANSLATIONS, STORY_UI_TRANSLATIONS];
