@@ -81,20 +81,6 @@ const WEBP_MAP = Object.freeze({
   "/game25D/northsea/assets/northern-peaks-cutout.png": "northsea/northern-peaks-cutout.webp",
   "/game25D/northsea/assets/northsea-region.png": "northsea/northsea-region.webp",
   "/game25D/northsea/assets/ocean-water-tile.png": "northsea/ocean-water-tile.webp",
-  "/game_antigravity/assets/bamboo-lower-wood-bridge-patch.png": "local/bamboo-lower-wood-bridge-patch.webp",
-  "/game_antigravity/assets/bamboo-railless-bridge-patch.png": "local/bamboo-railless-bridge-patch.webp",
-  "/game_antigravity/assets/effort-bridge-seam-patch.png": "local/effort-bridge-seam-patch.webp",
-  "/game_antigravity/assets/fjord-nw-quay-clean-patch.png": "local/fjord-nw-quay-clean-patch.webp",
-  "/game_antigravity/assets/fjord-west-round-corner-patch.png": "local/fjord-west-round-corner-patch.webp",
-  "/game_antigravity/assets/occ-bamboo-dock-posts.png": "local/occ-bamboo-dock-posts.webp",
-  "/game_antigravity/assets/occ-fjord-quay-parapet.png": "local/occ-fjord-quay-parapet.webp",
-  "/game_antigravity/assets/occ-wisdom-junction-bollard.png": "local/occ-wisdom-junction-bollard.webp",
-  "/game_antigravity/assets/occ-wisdom-junction-tree.png": "local/occ-wisdom-junction-tree.webp",
-  "/game_antigravity/assets/occ-wisdom-wheel-bollard.png": "local/occ-wisdom-wheel-bollard.webp",
-  "/game_antigravity/assets/sandsea-seam-patch.png": "local/sandsea-seam-patch.webp",
-  "/game_antigravity/assets/uniform-ocean-tile.png": "local/uniform-ocean-tile.webp",
-  "/game_antigravity/assets/wisdom-narrow-bridge-patch.png": "local/wisdom-narrow-bridge-patch.webp",
-  "/game_antigravity/assets/wisdom-stairs-seam-patch.png": "local/wisdom-stairs-seam-patch.webp",
   "/game25D/sandsea/assets/sand-sea-region.png": "sandsea/sand-sea-region.webp"
 });
 

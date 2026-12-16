@@ -3,12 +3,12 @@
 // owned by world.js. This module never reads/writes saves or plans a route.
 import { CONTINUOUS_SCENE, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { NORTHSEA_ISLAND_LAYOUT } from '../game25D/northsea/layout.js?v=northern-sea-row-2';
-import { t, onLocaleChange } from './i18n.js?v=polish-ux-20261215-1';
+import { t, onLocaleChange } from './i18n.js?v=webp-sutra-20261216-1';
 
 export const SCROLL_OVERVIEW_VERSION = 'parchment-overview-20261215-1';
 export const SCROLL_OVERVIEW_SIZE = Object.freeze({ width: CONTINUOUS_SCENE.width, height: CONTINUOUS_SCENE.height });
-const PAPER_URL = new URL('./assets/scroll-overview-paper-transparent-v2.png', import.meta.url);
-const STYLE_URL = new URL('./scroll-overview.css?v=polish-ux-20261215-1', import.meta.url);
+const PAPER_URL = new URL('./assets/scroll-overview-paper-transparent-v2.webp', import.meta.url);
+const STYLE_URL = new URL('./scroll-overview.css?v=webp-sutra-20261216-1', import.meta.url);
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const mounted = new WeakMap();
 let sequence = 0;
@@ -20,10 +20,10 @@ const PENINSULA = 'M480 2620 C310 2960 410 3340 280 3660 C170 3980 150 4370 400 
 const SNOWLAND = 'M2940 380 L3160 210 L3410 245 L3625 65 L3880 210 L4110 140 L4380 340 L4760 355 L5130 200 L5460 260 L5680 100 L5900 30 L6180 245 L6440 170 L6760 370 L7140 355 L7450 220 L7740 280 L8000 55 L8170 20 L8410 205 L8650 100 L8940 320 L9320 340 L9670 210 L9920 260 L10250 80 L10625 30 L10860 240 L11100 130 L11490 380 L11370 520 L10830 470 L10250 520 L9690 465 L9130 520 L8570 475 L8000 520 L7440 470 L6860 530 L6260 470 L5680 520 L5120 460 L4520 520 L3940 470 L3390 520 L2990 470 Z';
 
 const REGIONS = Object.freeze([
-  { id: 'fjord', name: '淨信峽灣', x: 1800, y: 2050, icon: 'harbor', ix: 1100, iy: 2130 },
-  { id: 'sandsea', name: '正念沙海', x: 3650, y: 2140, icon: 'oasis', ix: 3370, iy: 2260 },
-  { id: 'effort', name: '精進平原', x: 5900, y: 2370, icon: 'field', ix: 5330, iy: 2460 },
-  { id: 'bamboo', name: '禪定竹林', x: 8180, y: 2370, icon: 'bamboo', ix: 8130, iy: 2520 },
+  { id: 'fjord', name: '淨信峽灣', x: 1800, y: 1860, icon: 'harbor', ix: 1100, iy: 2130 },
+  { id: 'sandsea', name: '正念沙海', x: 3650, y: 1960, icon: 'oasis', ix: 3370, iy: 2260 },
+  { id: 'effort', name: '精進平原', x: 5900, y: 2120, icon: 'field', ix: 5330, iy: 2460 },
+  { id: 'bamboo', name: '禪定竹林', x: 8180, y: 2140, icon: 'bamboo', ix: 8130, iy: 2520 },
   { id: 'wisdom', name: '智慧王都', x: 10620, y: 1930, icon: 'castle', ix: 10840, iy: 2400 },
 ]);
 
@@ -177,14 +177,24 @@ export function createScrollOverview({ host = globalThis.document?.querySelector
     if (!disposed) for (const node of art.querySelectorAll('[data-source-label]')) node.textContent = t(node.dataset.sourceLabel);
   });
   const pinPresentation = new WeakMap();
+  const PIN_CAPTION_OVERRIDES = {
+    inversion_grove: { side: 'below', align: 'center' },
+    aggregates_lake: { side: 'below', align: 'center' },
+    dependent_origination_court: { side: 'below', align: 'center' },
+    fruition_valley: { side: 'above', align: 'center' },
+    senses_lake: { side: 'above', align: 'center' },
+    truth_wheel_ruin: { side: 'above', align: 'center' },
+    path_station: { side: 'below', align: 'right' },
+  };
   const refresh = () => {
     if (disposed) return;
     if (art.parentElement !== host) host.prepend(art);
     for (const pin of host.querySelectorAll('#map-marks .ag-map-pin')) {
       if (!pinPresentation.has(pin)) pinPresentation.set(pin, { side: pin.getAttribute('data-scroll-caption-side'), align: pin.getAttribute('data-scroll-caption-align') });
       const x = Number.parseFloat(pin.style.left), y = Number.parseFloat(pin.style.top);
-      pin.dataset.scrollCaptionSide = y < 12 ? 'below' : 'above';
-      pin.dataset.scrollCaptionAlign = x > 88 ? 'right' : x < 12 ? 'left' : 'center';
+      const override = PIN_CAPTION_OVERRIDES[pin.dataset.destination];
+      pin.dataset.scrollCaptionSide = override?.side || (y < 12 ? 'below' : 'above');
+      pin.dataset.scrollCaptionAlign = override?.align || (x > 88 ? 'right' : x < 12 ? 'left' : 'center');
     }
   };
   refresh();

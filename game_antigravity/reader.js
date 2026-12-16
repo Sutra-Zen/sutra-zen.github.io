@@ -7,15 +7,16 @@ import { store as localStore } from '../play/collection/store.js?v=joy-walk-game
 import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
 import { canReadGameBook, canReviewGameBook, canCompleteGameBook, getGameBookAccess } from '../play/route/eligibility.js?v=joy-walk-game-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { entryComplete } from '../play/story/flow.js?v=ux-polish-20261215-2';
+import { entryComplete } from '../play/story/flow.js?v=webp-sutra-20261216-1';
 import { issueFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
 import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/migrations.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ux-polish-20261215-2';
-import { t, getLanguage } from './i18n.js?v=ux-polish-20261215-2';
-import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=ux-polish-20261215-2';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=webp-sutra-20261216-1';
+import { t, getLanguage } from './i18n.js?v=webp-sutra-20261216-1';
+import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
+import { openInAppSutraReader, resolveInAppSutraUrlSync } from './sutra-modal.js?v=webp-sutra-20261216-1';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;
@@ -1378,19 +1379,97 @@ function extractScriptureData() {
   return { previewText: rawPreview, fullHtml, sourceHref };
 }
 
-function syncFromIframe() {
-  if (!frameDoc) return;
-  // In game_antigravity, replace Four Noble Truths p.22-23 YouTube cards (related.jpg)
-  // with p.21's Elephant Doctor illustration (path.jpg) cleanly without modifying original book files.
+// Runtime-only game immersion filter (standalone web books stay untouched).
+// Skips four-truths Scene 9 (related.jpg series promo) and trailing editorial/afterword
+// pages so players flow directly from the Dharma closing into game outro dialogue.
+// Keeps six-senses & five-aggregates "Who Am I?" opening intact.
+const GAME_SKIP_SCENE_VALUES = Object.freeze({
+  'four-truths': new Set(['8', '10']),
+  'five-aggregates': new Set(['15']),
+  'six-senses': new Set(['15']),
+  'twelve-links': new Set(['19']),
+  'eightfold-path': new Set(['14']),
+  'four-purities-six-recollections': new Set(['afterword']),
+  'mindfulness': new Set(['afterword']),
+  'right-effort': new Set(['S11']),
+  'four-fruits-ten-fetters': new Set(['afterword']),
+});
+
+const GAME_TRAILING_SKIP_STEPS = Object.freeze({
+  'four-truths': 1,
+  'five-aggregates': 1,
+  'six-senses': 1,
+  'twelve-links': 1,
+  'eightfold-path': 1,
+  'four-purities-six-recollections': 1,
+  'mindfulness': 1,
+  'right-effort': 1,
+  'iddhipada': 1,
+  'four-jhanas': 1,
+  'five-roots-powers': 1,
+  'four-fruits-ten-fetters': 1,
+});
+
+function isSkippedSceneOption(opt) {
+  if (!opt) return false;
+  return Boolean(GAME_SKIP_SCENE_VALUES[book.id]?.has(String(opt.value)));
+}
+
+function getEffectiveLastIndex(pos) {
+  if (!pos) return 0;
+  const trailing = GAME_TRAILING_SKIP_STEPS[book.id] || 0;
+  return Math.max(0, pos.total - 1 - trailing);
+}
+
+function isSkippedCurrentPage(pos = readInnerPosition()) {
+  if (!frameDoc) return false;
+  if (pos && pos.index > getEffectiveLastIndex(pos)) return true;
+  const select = frameDoc.getElementById('page-select');
+  const selectedOpt = select && select.selectedIndex >= 0 ? select.options[select.selectedIndex] : null;
+  if (selectedOpt && isSkippedSceneOption(selectedOpt)) return true;
   if (book.id === 'four-truths') {
     const art = frameDoc.getElementById('art');
     const src = art?.getAttribute('src') || '';
-    if (src.endsWith('related.jpg')) {
-      art.setAttribute('src', 'images/path.jpg');
-      art.alt = readerT('大象醫生拿著卷軸，小貓站在一旁，右側有通往山頂的蓮花階梯。');
+    if (src.endsWith('related.jpg')) return true;
+  }
+  return false;
+}
+
+function stepAcrossSkippedPages(direction = 1) {
+  if (!frameDoc) return false;
+  const btnId = direction < 0 ? 'previous' : 'next';
+  let moved = false;
+  for (let guard = 0; guard < 16; guard += 1) {
+    const pos = readInnerPosition();
+    if (!isSkippedCurrentPage(pos)) break;
+    if (direction > 0 && pos && pos.index >= getEffectiveLastIndex(pos)) {
+      const prevBtnInner = frameDoc.getElementById('previous');
+      if (!prevBtnInner || prevBtnInner.disabled) break;
+      prevBtnInner.click();
+      moved = true;
+      continue;
     }
+    const btn = frameDoc.getElementById(btnId);
+    if (!btn || btn.disabled) break;
+    const before = pos?.index;
+    btn.click();
+    moved = true;
+    const after = readInnerPosition()?.index;
+    if (after === before) break;
+  }
+  return moved;
+}
+
+function syncFromIframe() {
+  if (!frameDoc) return;
+  if (isSkippedCurrentPage()) {
+    const posBefore = readInnerPosition();
+    const dir = posBefore && posBefore.index > getEffectiveLastIndex(posBefore) ? -1 : 1;
+    stepAcrossSkippedPages(dir);
   }
   const pos = readInnerPosition();
+  const effectiveLast = getEffectiveLastIndex(pos);
+  const effectiveTotal = effectiveLast + 1;
   const illustrated = isIllustratedPage();
   const isHeartScene = Boolean(frameDoc.querySelector('.page.heart-scene'));
   currentState = {
@@ -1412,24 +1491,28 @@ function syncFromIframe() {
 
   if (pos) {
     const select = frameDoc.getElementById('page-select');
-    const sceneTotal = select && select.options.length > 0
-      ? select.options.length
-      : (BOOK_READING_META[book.id]?.scenes || pos.total);
-    const sceneIndex = select && select.options.length > 0 && select.selectedIndex >= 0
-      ? select.selectedIndex + 1
-      : Math.min(sceneTotal, Math.max(1, Math.ceil(((pos.index + 1) / Math.max(1, pos.total)) * sceneTotal)));
+    const visibleOptions = select ? [...select.options].filter(opt => !isSkippedSceneOption(opt)) : [];
+    const sceneTotal = visibleOptions.length > 0
+      ? visibleOptions.length
+      : (BOOK_READING_META[book.id]?.scenes || effectiveTotal);
+    const selectedOpt = select && select.selectedIndex >= 0 ? select.options[select.selectedIndex] : null;
+    const visibleIdx = selectedOpt ? visibleOptions.indexOf(selectedOpt) : -1;
+    const sceneIndex = visibleIdx >= 0
+      ? visibleIdx + 1
+      : Math.min(sceneTotal, Math.max(1, Math.ceil(((Math.min(pos.index, effectiveLast) + 1) / Math.max(1, effectiveTotal)) * sceneTotal)));
     const sceneText = activeLang === 'en'
       ? `Scene ${sceneIndex} / ${sceneTotal}`
       : `第 ${sceneIndex} / ${sceneTotal} 幕`;
     if (posEl.textContent !== sceneText) posEl.textContent = sceneText;
 
-    const readingInfo = computeRemainingReading(book.id, pos.index, pos.total, activeLang);
-    const ratio = Math.max(0, Math.min(1, (pos.index + 1) / Math.max(1, pos.total)));
+    const clampedIndex = Math.min(pos.index, effectiveLast);
+    const readingInfo = computeRemainingReading(book.id, clampedIndex, effectiveTotal, activeLang);
+    const ratio = Math.max(0, Math.min(1, (clampedIndex + 1) / Math.max(1, effectiveTotal)));
     if (progressFillEl) progressFillEl.style.transform = `scaleX(${ratio.toFixed(4)})`;
     if (progressEl) progressEl.setAttribute('aria-valuenow', String(readingInfo.percent));
     if (etaEl) {
       const compact = window.innerWidth <= 560;
-      const etaText = formatRemainingReading(book.id, pos.index, pos.total, activeLang, { compact });
+      const etaText = formatRemainingReading(book.id, clampedIndex, effectiveTotal, activeLang, { compact });
       if (etaEl.textContent !== etaText) etaEl.textContent = etaText;
       if (etaEl.hidden) etaEl.hidden = false;
     }
@@ -1440,7 +1523,7 @@ function syncFromIframe() {
       lastSavedIndex = pos.index;
     }
     const isFirst = pos.index <= 0;
-    const isLast = pos.index >= pos.total - 1;
+    const isLast = pos.index >= effectiveLast;
     if (prevBtn.disabled !== isFirst) prevBtn.disabled = isFirst;
     if (nextBtn.disabled) nextBtn.disabled = false;
     nextBtn.classList.toggle('is-finish', isLast);
@@ -1470,8 +1553,14 @@ function syncFromIframe() {
     // Keep the open sheet's actual link/text nodes and focus until its source changes.
     const fullHtml = scripture.fullHtml || `<p>${scripture.previewText}</p>`;
     if (sheetVerse.innerHTML !== fullHtml) sheetVerse.innerHTML = fullHtml;
-    if (sheetSource.href !== scripture.sourceHref) sheetSource.href = scripture.sourceHref;
-    const sourceLabel = scriptureSourceLabel(scripture.sourceHref);
+    sheetSource.dataset.rawSourceHref = scripture.sourceHref || '';
+    const inAppHref = resolveInAppSutraUrlSync({
+      rawHref: scripture.sourceHref,
+      bookId: book.id,
+      lang: activeLang,
+    });
+    if (sheetSource.href !== inAppHref) sheetSource.href = inAppHref;
+    const sourceLabel = scriptureSourceLabel(scripture.sourceHref).replace(/\s*↗\s*$/, '');
     if (sheetSource.textContent !== sourceLabel) sheetSource.textContent = sourceLabel;
   } else {
     if (!scriptureBand.hidden) scriptureBand.hidden = true;
@@ -1488,6 +1577,7 @@ function goPrev() {
   if (innerPrev && !innerPrev.disabled) {
     audioFx.playSoftUi();
     innerPrev.click();
+    stepAcrossSkippedPages(-1);
     queueFrameSync();
   }
 }
@@ -1495,7 +1585,7 @@ function goPrev() {
 function finishBook() {
   if (finishing) return;
   const pos = readInnerPosition();
-  if (!pos || pos.index < pos.total - 1) return;
+  if (!pos || pos.index < getEffectiveLastIndex(pos)) return;
   stopAutoPlay();
   finishing = true;
   store.savePosition(book.id, pos.index);
@@ -1519,7 +1609,7 @@ function finishBook() {
 function goNext({ fromAutoPlay = false } = {}) {
   if (!frameDoc) return;
   const pos = readInnerPosition();
-  if (pos && pos.index >= pos.total - 1) {
+  if (pos && pos.index >= getEffectiveLastIndex(pos)) {
     if (fromAutoPlay) {
       stopAutoPlay();
       return;
@@ -1532,6 +1622,7 @@ function goNext({ fromAutoPlay = false } = {}) {
   if (innerNext && !innerNext.disabled) {
     if (!fromAutoPlay) audioFx.playSoftUi();
     innerNext.click();
+    stepAcrossSkippedPages(1);
     queueFrameSync();
   }
 }
@@ -1548,6 +1639,14 @@ scriptureBand.addEventListener('click', () => {
 });
 $('#ag-sheet-close')?.addEventListener('click', () => sheetDialog.close());
 $('#ag-sheet-done')?.addEventListener('click', () => sheetDialog.close());
+sheetSource?.addEventListener('click', event => {
+  event.preventDefault();
+  audioFx.playSoftUi();
+  clearAutoTimer();
+  const rawHref = sheetSource.dataset.rawSourceHref || '';
+  if (sheetDialog.open) sheetDialog.close();
+  void openInAppSutraReader({ rawHref, bookId: book.id, lang: activeLang });
+});
 sheetDialog.addEventListener('close', () => {
   if (autoPlay) scheduleAutoPlay({ force: true });
 });
@@ -1561,27 +1660,34 @@ function openToc() {
   clearAutoTimer();
   const pos = readInnerPosition();
   if (tocStepMetaEl && pos) {
-    const info = computeRemainingReading(book.id, pos.index, pos.total, activeLang);
+    const effectiveTotal = getEffectiveLastIndex(pos) + 1;
+    const clampedIndex = Math.min(pos.index, effectiveTotal - 1);
+    const info = computeRemainingReading(book.id, clampedIndex, effectiveTotal, activeLang);
     tocStepMetaEl.textContent =
       activeLang === 'en'
-        ? `Step ${pos.index + 1} / ${pos.total} · ${info.percent}%`
+        ? `Step ${clampedIndex + 1} / ${effectiveTotal} · ${info.percent}%`
         : activeLang === 'ja'
-          ? `現在：${pos.index + 1} / ${pos.total} ステップ（${info.percent}%）`
+          ? `現在：${clampedIndex + 1} / ${effectiveTotal} ステップ（${info.percent}%）`
           : activeLang === 'zh-Hans'
-            ? `当前进度：第 ${pos.index + 1} / ${pos.total} 步（${info.percent}%）`
-            : `目前進度：第 ${pos.index + 1} / ${pos.total} 步（${info.percent}%）`;
+            ? `当前进度：第 ${clampedIndex + 1} / ${effectiveTotal} 步（${info.percent}%）`
+            : `目前進度：第 ${clampedIndex + 1} / ${effectiveTotal} 步（${info.percent}%）`;
     tocStepMetaEl.hidden = false;
   }
   tocList.replaceChildren();
-  const options = [...select.options];
-  options.forEach(opt => {
+  const options = [...select.options].filter(opt => !isSkippedSceneOption(opt));
+  options.forEach((opt, idx) => {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'ag-toc-item' + (opt.selected ? ' is-current' : '');
-    btn.textContent = opt.textContent;
+    const rawLabel = opt.textContent.trim();
+    // Keep clean sequential scene numbering when a middle scene (e.g. four-truths #9) is omitted
+    btn.textContent = book.id === 'four-truths'
+      ? rawLabel.replace(/^\d+\s*(幕|Scene)/i, (_, unit) => `${idx + 1} ${unit}`).replace(/^Scene\s+\d+/i, `Scene ${idx + 1}`)
+      : rawLabel;
     btn.addEventListener('click', () => {
       select.value = opt.value;
       select.dispatchEvent(new Event('change', { bubbles: true }));
+      stepAcrossSkippedPages(1);
       tocDialog.close();
       queueFrameSync();
     });
@@ -1661,16 +1767,18 @@ frameEl.addEventListener('load', () => {
     style.textContent = INJECTED_CSS;
     frameDoc.head.append(style);
 
-    // Jump to saved bookmark position
+    // Jump to saved bookmark position (clamped to effective visible steps)
     const saved = store.get();
     const access = getGameBookAccess(book.id, saved.completed, saved.positions);
     const pos = readInnerPosition();
+    const totalSteps = pos?.total ?? book.totalSteps;
+    const effectiveLast = getEffectiveLastIndex({ index: 0, total: totalSteps });
     const savedAt = access.resumePosition;
     const target =
-      reviewing && savedAt === (pos?.total ?? book.totalSteps) - 1
+      reviewing && savedAt >= effectiveLast
         ? 0
-        : Number.isInteger(savedAt) && savedAt >= 0 && savedAt < (pos?.total ?? book.totalSteps)
-          ? savedAt
+        : Number.isInteger(savedAt) && savedAt >= 0
+          ? Math.min(savedAt, effectiveLast)
           : 0;
 
     if (typeof frameWin.showPage === 'function') {
@@ -1680,6 +1788,9 @@ frameEl.addEventListener('load', () => {
       } else {
         frameWin.showPage(target);
       }
+    }
+    if (isSkippedCurrentPage()) {
+      stepAcrossSkippedPages(1);
     }
 
     // Observe all page changes inside the book
@@ -1700,7 +1811,8 @@ frameEl.addEventListener('load', () => {
     window.visualViewport?.addEventListener('resize', () => requestAnimationFrame(layoutInnerArtwork));
     frameDoc.fonts?.ready?.then(() => requestAnimationFrame(layoutInnerArtwork)).catch(() => {});
 
-    // Prevent iframe's own ArrowRight on final page from looping back to page 0 before completion
+    // Route iframe arrow keys through outer goNext/goPrev so skipped scenes and
+    // completion gating behave identically whether focus is inside or outside the iframe.
     frameWin.addEventListener(
       'keydown',
       ev => {
@@ -1711,12 +1823,13 @@ frameEl.addEventListener('load', () => {
           return;
         }
         if (ev.key === 'ArrowRight' || ev.key === 'PageDown') {
-          const p = readInnerPosition();
-          if (p && p.index >= p.total - 1) {
-            ev.preventDefault();
-            ev.stopImmediatePropagation();
-            finishBook();
-          }
+          ev.preventDefault();
+          ev.stopImmediatePropagation();
+          goNext();
+        } else if (ev.key === 'ArrowLeft' || ev.key === 'PageUp') {
+          ev.preventDefault();
+          ev.stopImmediatePropagation();
+          goPrev();
         }
       },
       true,

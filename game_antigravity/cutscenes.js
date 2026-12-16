@@ -2,12 +2,12 @@
 // high-contrast vertical dark gradient scrim. Reuses canonical original text & artwork.
 import { PROLOGUE_PARAGRAPHS, PROLOGUE_TIMING } from '../play/prologue/data.js?v=joy-walk-game-1';
 import { TRAIN_ART, TRAIN_SCENE_IDS, TRAIN_TIMING, TRAIN_UI } from '../play/opening/data.js?v=joy-walk-game-1';
-import { STORY_SCENES } from '../play/story/data.js?v=ux-polish-20261215-2';
+import { STORY_SCENES } from '../play/story/data.js?v=webp-sutra-20261216-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
-import { PROLOGUE_EVENTS } from '../play/story/handoff.js?v=ux-polish-20261215-2';
-import { t, onLocaleChange } from './i18n.js?v=ux-polish-20261215-2';
-import { getStoryText } from './story-i18n.js?v=ux-polish-20261215-2';
+import { PROLOGUE_EVENTS } from '../play/story/handoff.js?v=webp-sutra-20261216-1';
+import { t, onLocaleChange } from './i18n.js?v=webp-sutra-20261216-1';
+import { getStoryText } from './story-i18n.js?v=webp-sutra-20261216-1';
 
 const TITLE_CAT_ART = new URL('../play/assets/CC1A7C32-0620-4DB2-BCD2-A9457A83C259.jpeg', import.meta.url).href;
 const clamp = (n, min, max) => Math.max(min, Math.min(max, n));

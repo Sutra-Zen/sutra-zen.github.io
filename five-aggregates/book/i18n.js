@@ -47,7 +47,7 @@ window.FIVE_AGGREGATES_I18N = (() => {
   function getWideSrc(imageName) {
     if (!WIDE_IMAGES.has(imageName)) return '';
     if (imageName === 'a05.webp') return 'images/wide/a05-v2.jpg?v=aggregates-seam-2';
-    if (imageName === 'a10.webp') return 'images/wide/a10-tone-v2.png?v=aggregates-labels-tone-1';
+    if (imageName === 'a10.webp') return 'images/wide/a10-tone-v2.webp?v=aggregates-labels-tone-1';
     return 'images/wide/' + imageName.replace(/\.webp$/i, '.jpg');
   }
 
@@ -891,7 +891,7 @@ window.FIVE_AGGREGATES_I18N = (() => {
       {
         title: 'Heart Sutra (Prajñāpāramitā Hṛdaya)',
         pages: [
-          { caption: 'The “five aggregates” (pañca-skandha) in the Heart Sutra are the very same five aggregates taught in this sutta.', verse: '', source: '' },
+          { caption: 'In a poetic echo of the early Āgama and Pāli teachings—rather than rejecting them—the later Mahāyāna Heart Sutra speaks of these very same five aggregates (pañca-skandha) taught in this sutta.', verse: '', source: '' },
           { caption: 'Now that you have read the Buddha’s teaching, try reading the Heart Sutra again—does it feel deeper and clearer?', verse: '', source: '' },
         ],
         heart: HEART_EN,

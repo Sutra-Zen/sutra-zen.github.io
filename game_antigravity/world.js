@@ -9,21 +9,21 @@ import { getGameBookAccess, isFinalGameBookRevealed } from '../play/route/eligib
 import { PRIMARY_BOOK_LANDMARK } from '../play/worldmap-v4/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
-import { ENDING_FINISHED_ID } from '../play/story/flow.js?v=ux-polish-20261215-2';
-import { renderSprite } from '../play/city/modules/scene.js?v=ux-polish-20261215-2';
+import { ENDING_FINISHED_ID } from '../play/story/flow.js?v=webp-sutra-20261216-1';
+import { renderSprite } from '../play/city/modules/scene.js?v=webp-sutra-20261216-1';
 import { createJoystick } from '../game3D/joystick.js?v=joy-walk-world-1';
 import { createPaintedProjection } from '../game25D/painted-traveller.js?v=title-north-books-1';
 import { getLiveWorldProgress } from '../game25D/world/progression.js?v=title-north-books-1';
 import { REGIONAL_LANDMARKS } from '../game25D/regions.js?v=title-north-books-1';
 import { CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
-import { createAntigravityTerrain } from './terrain-patch.js?v=webgl-fallback-20261214-1';
-import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js?v=webgl-fallback-20261214-1';
+import { createAntigravityTerrain } from './terrain-patch.js?v=webp-sutra-20261216-1';
+import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js?v=webp-sutra-20261216-1';
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
-import { createStorybookTraveller } from './traveller.js?v=webgl-fallback-20261214-1';
+import { createStorybookTraveller } from './traveller.js?v=webp-sutra-20261216-1';
 import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=title-north-books-1';
-import { createScrollOverview } from './scroll-overview.js?v=polish-ux-20261215-1';
+import { createScrollOverview } from './scroll-overview.js?v=webp-sutra-20261216-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
 import { NORTHSEA_CHART } from '../game25D/northsea/layout.js?v=northern-sea-row-2';
@@ -34,8 +34,8 @@ import { getCoveredRegionView } from '../game25D/region-camera.js?v=faith-fjord-
 import { getRegionExitLabelPlacement } from '../game25D/region-wayfinding.js?v=edge-wayfinding-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=ux-polish-20261215-2';
-import { formatBookEstimate } from './book-reading-meta.js?v=ux-polish-20261215-2';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=webp-sutra-20261216-1';
+import { formatBookEstimate } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 
 const POSITION_KEY = 'sutrazen.play.continuous-position.v1';
 const BOOKS_BY_ID = new Map(CATALOG.map(b => [b.id, b]));
@@ -1694,13 +1694,25 @@ export function createWorldController({
       if (alias) mapSelected = alias.id;
     }
 
+    // Overview-only display offsets to prevent pin overlap on mobile/desktop Scroll Map
+    // (walkable 2.5D terrain coordinates remain untouched).
+    const SCROLL_PIN_OFFSETS = {
+      fruition_valley: { x: -256, y: -115 },
+      aggregates_lake: { x: 260, y: -35 },
+      dependent_origination_court: { x: -215, y: 245 },
+      truth_wheel_ruin: { x: 260, y: 190 },
+      senses_lake: { x: 510, y: -60 },
+      path_station: { x: 267, y: 15 },
+    };
+
     const marks = $('#map-marks');
     marks.replaceChildren();
     for (const m of entities().filter(item => !item.overviewHidden && item.kind !== 'service')) {
       const anchor = m.displayPixel || projection.project(pointFor(m.id));
+      const extra = SCROLL_PIN_OFFSETS[m.id];
       const p = {
-        x: anchor.x + (m.overviewDisplayOffset?.x || 0),
-        y: anchor.y + (m.overviewDisplayOffset?.y || 0),
+        x: anchor.x + (m.overviewDisplayOffset?.x || 0) + (extra?.x || 0),
+        y: anchor.y + (m.overviewDisplayOffset?.y || 0) + (extra?.y || 0),
       };
       const a = logicalAccess(m.id);
       const isCurrent = accessIdFor(m.id) === progress.currentLandmarkId;
@@ -2194,14 +2206,14 @@ export function createWorldController({
     reportProgress(92, '正在套用海面色階與手繪地景…');
 
     // Apply blotch-free uniform cobalt ocean tile to both world & overview copies (cache-busted for PWA)
-    const uniformOceanRaw = new URL('./assets/uniform-ocean-tile.png?v=v15-ocean-2', import.meta.url).href;
+    const uniformOceanRaw = new URL('./assets/uniform-ocean-tile.webp?v=v15-ocean-2', import.meta.url).href;
     const uniformOceanUrl = resolveAcceleratedUrl(uniformOceanRaw);
 
     // Mount local hand-painted & seam-blended artwork patches on both live world and overview copies (never touching game25D/):
     const visualPatches = [
       {
         cls: 'ag-narrow-waterfall-bridge',
-        url: new URL('./assets/wisdom-narrow-bridge-patch.png', import.meta.url).href,
+        url: new URL('./assets/wisdom-narrow-bridge-patch.webp', import.meta.url).href,
         left: '9635px',
         top: '2445px',
         width: '1025px',
@@ -2209,7 +2221,7 @@ export function createWorldController({
       },
       {
         cls: 'ag-railless-bamboo-bridge',
-        url: new URL('./assets/bamboo-railless-bridge-patch.png', import.meta.url).href,
+        url: new URL('./assets/bamboo-railless-bridge-patch.webp', import.meta.url).href,
         left: '7792.5px',
         top: '2832.5px',
         width: '300px',
@@ -2217,7 +2229,7 @@ export function createWorldController({
       },
       {
         cls: 'ag-bamboo-lower-wood-bridge',
-        url: new URL('./assets/bamboo-lower-wood-bridge-patch.png', import.meta.url).href,
+        url: new URL('./assets/bamboo-lower-wood-bridge-patch.webp', import.meta.url).href,
         left: '7925px',
         top: '3041px',
         width: '631px',
@@ -2225,7 +2237,7 @@ export function createWorldController({
       },
       {
         cls: 'ag-fjord-nw-quay-clean',
-        url: new URL('./assets/fjord-nw-quay-clean-patch.png?v=v15-nolamp', import.meta.url).href,
+        url: new URL('./assets/fjord-nw-quay-clean-patch.webp?v=v15-nolamp', import.meta.url).href,
         left: '505px',
         top: '2013px',
         width: '657px',
@@ -2233,7 +2245,7 @@ export function createWorldController({
       },
       {
         cls: 'ag-fjord-west-round-corner',
-        url: new URL('./assets/fjord-west-round-corner-patch.png', import.meta.url).href,
+        url: new URL('./assets/fjord-west-round-corner-patch.webp', import.meta.url).href,
         left: '6px',
         top: '2111px',
         width: '365px',
@@ -2241,7 +2253,7 @@ export function createWorldController({
       },
       {
         cls: 'ag-effort-bridge-seam',
-        url: new URL('./assets/effort-bridge-seam-patch.png?v=v20-curb', import.meta.url).href,
+        url: new URL('./assets/effort-bridge-seam-patch.webp?v=v20-curb', import.meta.url).href,
         left: '5250px',
         top: '3384px',
         width: '1411px',
@@ -2249,7 +2261,7 @@ export function createWorldController({
       },
       {
         cls: 'ag-sandsea-seam',
-        url: new URL('./assets/sandsea-seam-patch.png', import.meta.url).href,
+        url: new URL('./assets/sandsea-seam-patch.webp', import.meta.url).href,
         left: '3005px',
         top: '2262px',
         width: '331px',
@@ -2257,7 +2269,7 @@ export function createWorldController({
       },
       {
         cls: 'ag-wisdom-stairs-seam',
-        url: new URL('./assets/wisdom-stairs-seam-patch.png', import.meta.url).href,
+        url: new URL('./assets/wisdom-stairs-seam-patch.webp', import.meta.url).href,
         left: '11130px',
         top: '3075px',
         width: '180px',
@@ -2281,7 +2293,7 @@ export function createWorldController({
       },
       {
         cls: 'ag-fjord-near-canopy-boat-removed',
-        url: new URL('./assets/fjord-near-canopy-boat-removal.png', import.meta.url).href,
+        url: new URL('./assets/fjord-near-canopy-boat-removal.webp', import.meta.url).href,
         left: '1332.5px',
         top: '2231.25px',
         width: '337.5px',
@@ -2422,7 +2434,7 @@ export function createWorldController({
     const foregroundOccluders = [
       {
         id: 'ag-occ-bamboo-dock-posts',
-        url: new URL('./assets/occ-bamboo-dock-posts.png', import.meta.url).href,
+        url: new URL('./assets/occ-bamboo-dock-posts.webp', import.meta.url).href,
         left: 7428,
         top: 3070,
         width: 412,
@@ -2431,7 +2443,7 @@ export function createWorldController({
       },
       {
         id: 'ag-occ-wisdom-wheel-bollard',
-        url: new URL('./assets/occ-wisdom-wheel-bollard.png', import.meta.url).href,
+        url: new URL('./assets/occ-wisdom-wheel-bollard.webp', import.meta.url).href,
         left: 9774,
         top: 3094,
         width: 54,
@@ -2440,7 +2452,7 @@ export function createWorldController({
       },
       {
         id: 'ag-occ-wisdom-junction-tree',
-        url: new URL('./assets/occ-wisdom-junction-tree.png', import.meta.url).href,
+        url: new URL('./assets/occ-wisdom-junction-tree.webp', import.meta.url).href,
         left: 10406,
         top: 3060,
         width: 224,
@@ -2449,7 +2461,7 @@ export function createWorldController({
       },
       {
         id: 'ag-occ-wisdom-junction-bollard',
-        url: new URL('./assets/occ-wisdom-junction-bollard.png', import.meta.url).href,
+        url: new URL('./assets/occ-wisdom-junction-bollard.webp', import.meta.url).href,
         left: 10619,
         top: 3075,
         width: 49,
@@ -2458,7 +2470,7 @@ export function createWorldController({
       },
       {
         id: 'ag-occ-fjord-quay-parapet',
-        url: new URL('./assets/occ-fjord-quay-parapet.png', import.meta.url).href,
+        url: new URL('./assets/occ-fjord-quay-parapet.webp', import.meta.url).href,
         left: 524,
         top: 2095,
         width: 516,
@@ -2901,6 +2913,25 @@ export function createWorldController({
     onError?.('繪本世界暫時無法載入，請重新整理再試。');
   });
 
+  function snapToBook(bookId) {
+    const lmId = PRIMARY_BOOK_LANDMARK[bookId];
+    if (!lmId || !ready || disposed) return false;
+    stop();
+    selected = lmId;
+    const target = pointFor(lmId);
+    if (!target) return false;
+    Object.assign(position, { x: target.x, z: target.z, y: terrain.heightAt(target.x, target.z) ?? target.y ?? 0 });
+    const now = performance.now();
+    traveller?.update({ position, distance: 0, moving: false, dt: 0, now, displayScale: view.scale, teleport: true, yaw: 0.22 });
+    traveller?.render(now);
+    updateActorContrastMode();
+    refreshProgress();
+    placeActor();
+    refreshDockActionPill();
+    savePosition();
+    return true;
+  }
+
   return Object.freeze({
     setInteractive(next) {
       interactive = Boolean(next);
@@ -2912,6 +2943,7 @@ export function createWorldController({
       }
     },
     refreshProgress,
+    snapToBook,
     openOverview,
     playLampLightingCeremony,
     walkToLandmark,

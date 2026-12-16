@@ -19679,7 +19679,7 @@ window.ANAPANA_I18N = (() => {
           32
         ]
       },
-      "reuseOf": "mindfulness/book/images/wide/S19-wide.jpg"
+      "reuseOf": "mindfulness/book/images/wide/S19-wide.webp"
     },
     "S01": {
       "ready": true,
@@ -24559,7 +24559,7 @@ window.ANAPANA_I18N = (() => {
         ]
       },
       "measurement": {
-        "image": "images/wide/S08-wide-v3.jpg",
+        "image": "images/wide/S08-wide-v3.webp",
         "nativeDimensions": [
           1950,
           807
@@ -24585,19 +24585,19 @@ window.ANAPANA_I18N = (() => {
     "image": "../assets/S01.webp",
     "key": "S01",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S01-wide.jpg?v=anapana-wide-20261208-1-4413a2c5cf07"
+    "wide": "images/wide/S01-wide.webp?v=anapana-wide-20261208-1-4413a2c5cf07"
   },
   {
     "image": "../assets/S02.webp",
     "key": "S02",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S02-wide.jpg?v=anapana-wide-20261208-1-517a1962c271"
+    "wide": "images/wide/S02-wide.webp?v=anapana-wide-20261208-1-517a1962c271"
   },
   {
     "image": "../assets/S03.webp",
     "key": "S03",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S03-wide.jpg?v=anapana-wide-20261208-1-eaf64769e71e"
+    "wide": "images/wide/S03-wide.webp?v=anapana-wide-20261208-1-eaf64769e71e"
   },
   {
     "image": "../assets/S04.webp",
@@ -24627,7 +24627,7 @@ window.ANAPANA_I18N = (() => {
     "image": "../assets/S08.webp",
     "key": "S08",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S08-wide-v3.jpg?v=targeted-corrections-3"
+    "wide": "images/wide/S08-wide-v3.webp?v=targeted-corrections-3"
   },
   {
     "image": "../assets/S09.webp",

@@ -533,7 +533,7 @@ window.FOUR_TRUTHS_I18N = (() => {
           'When this healing journey reaches its end—when understanding, letting go, realizing, and cultivating are complete—',
           'the Buddha smiles gently and folds away the map called the Four Noble Truths.',
           'For a truly healthy life no longer needs to lean on any prescription.',
-          'Just as the Heart Sutra chants: “No suffering, origin, cessation, or path; no knowledge and no attainment. With nothing to attain…”',
+          'In a poetic echo of these early Āgama and Pāli teachings—not a denial of them—the later Mahāyāna Heart Sutra chants: “No suffering, origin, cessation, or path; no knowledge and no attainment. With nothing to attain…”',
           'No suffering left to carry, no craving left to cut away,',
           'no Nirvāṇa left to chase, and no path left to cling to.',
           'At last we discover the deepest gift of the map: teaching us finally to let go even of the map itself.',

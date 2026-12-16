@@ -1,3 +1,28 @@
+# 2026-12-16｜全站 179 張大圖備份與 WebP 壓縮、遊戲閱讀器沉浸過濾、英文版心經銜接、山海古圖微調、跨裝置 1–14 關跳轉與站內電子書直連
+
+接續 `main`（`644a30a`，PR #209），於分支 `feat/webp-compression-reader-scroll-jump-sutra` 完成下列六大項目並經作者授權合併發布（保留官網獨立繪本內容、四語支援與既有存檔相容性）：
+
+- **1. 原圖備份打包與全面 WebP 壓縮（179 張原圖 `345.31 MB` → `77.97 MB`，節省 `267.34 MB` / `77.4%`）**：
+  - 壓縮前已先將全數 179 張原始未壓縮圖檔（`play/city/` 15 張 `32.72 MB`、`play/ending/assets/` 3 張 `10.22 MB`、`game_antigravity/assets/` 17 張 `11.99 MB`、全 14 本繪本 `>= 1 MB` 原圖 144 張 `290.38 MB`）連同 `MANIFEST.json`（含原尺寸、位元組與 SHA-256）打包驗證為 `sutrazen-original-images-backup-20261216.zip`（`345.38 MB`）供作者留存，並從 `main` 移除原 PNG/JPG 及 14 張重複的 `game_antigravity/assets/webp/local/*.webp`（不重複留存）。
+  - 全部轉為 WebP（長邊上限 `2048px`、`quality=85`、保留 RGBA 透明層），並同步更新全站 52 支程式碼／HTML／JSON 圖片參照（含 `play/city/modules/art.js`、`play/ending/ending.js`、`game_antigravity/world.js`、`scroll-overview.js`、`webp-accel.js`、各冊 `book/i18n.js`／`book.js`／`scenes.js`／`book-data.js`、`guide-book-assets.json`、`sutra-reader/data/index.json`、`scripts/build-sutra-covers.py`）。
+- **2. 僅在遊戲內閱讀器過濾「製作說明」與系列推薦頁（`game_antigravity/reader.js`）**：
+  - 完全不動官網各獨立繪本原本的網頁與資料內容；僅在遊戲內 `reader.js` 執行期自動略過 `four-truths` 第 9 幕（`related.jpg` 系列推薦頁）與各冊片尾「製作說明／後記／閱讀說明」（涵蓋 `four-truths`、`five-aggregates`、`six-senses`、`twelve-links`、`eightfold-path`、`four-purities-six-recollections`、`mindfulness`、`right-effort` 及後續 `iddhipada`、`four-jhanas`、`five-roots-powers`、`four-fruits-ten-fetters`），讓目錄、幕數顯示、前後翻頁與鍵盤方向鍵皆無縫略過並於正篇結束直接接續 outro 對話；`six-senses`（與 `five-aggregates`）的「片頭・我是誰？」完整保留。
+- **3. 英文版片尾《心經》補上簡短脈絡過渡說明（`four-truths`、`five-aggregates`、`six-senses`、`twelve-links` 的 `book/i18n.js`）**：
+  - 僅於四冊 `en` 版本片尾《Heart Sutra》段落補入簡短說明（註明後世大乘經典 *the later Mahāyāna Heart Sutra* 係對早期阿含／巴利教法的詩意呼應，而非否定四聖諦、五蘊、六處或十二因緣），保留原讚歎感與步數結構；繁中／簡中／日文版維持原樣，並重跑 `scripts/build-book-reading-meta.py` 同步字數估算。
+- **4. 山海古圖（Scroll Map）節點間距與氣泡遮擋微調（`game_antigravity/world.js`、`scroll-overview.js`）**：
+  - 僅於總覽層加入 `SCROLL_PIN_OFFSETS`（不動可走地形座標），大幅拉開右下角智慧王都群組（「滅諦山花海」「苦諦五陰湖」「法輪遺跡」「集諦十二因緣輪庭」「苦諦六處瀑布」「道諦八正道驛站」）的點選間距；將「苦諦五陰湖」與「四顛倒古鏡群」氣泡改置於節點下方（`side: 'below'`）並微抬主大陸五區區名（含「正念沙海」），消除氣泡壓住相鄰地標點或「正念沙海」字樣。
+- **5. 跨裝置進度跳轉選單（1–14 關）＋ 自訂清除確認窗（`game_antigravity/index.html`、`app.js`、`world.js`、`styles.css`、`ui-translations.js`）**：
+  - 於「旅程設定與存檔」新增四語跨裝置進度選單（`#ag-settings-jump-select`、`#ag-settings-jump-apply`），可直接選「剛讀完第 N 站《…》（1–14）」；跳轉時將第 `1..N` 本設為 `completed`，`seenSceneIds` 保留前 `1..(N-1)` 站完整劇情與第 `N` 站進場對話但**排除第 `N` 站 outro（及第 14 站結局）**，並透過 `world.snapToBook()` 將小貓瞬移回第 `N` 站地標，立刻彈出該站剛讀完的第一句對話；清除進度維持使用遊戲內自訂 `#ag-confirm-dialog`（無任何原生 `window.confirm()`）。
+- **6. 站內電子書（`sutra-reader`）直連與補齊城喻經（`game_antigravity/sutra-modal.js`、`reader.html`、`reader.js`、`city.js`、`sutra-reader/data/index.json`、`sutra-reader/data/texts/*.json`、`scripts/build-sutra-covers.py`、`sutra-reader/covers/city-simile.webp`）**：
+  - 遊戲內閱讀器（`#ag-sheet-source`）與心靈城池（`.city-source-link`）所有「看來源全文／經文來源」按鈕皆移除 `target="_blank"`，改以共用內嵌覆蓋層 `sutra-modal.js` 直接於遊戲內開啟對應經文全文（點電子書左上返回鍵即無縫回到原繪本頁或城池畫面）。
+  - 於 `sutra-reader/data/index.json` 新增第 15 主題「心靈城池 城喻經」（`city-simile`：`SA 1175`《雜阿含經》第 1175 經 + `SN 35.245`〈如緊叔迦經〉中英對照與日文版，書封 `city-simile.webp` 以城池原畫合成 `320×432`），並於 `twelve-links` 補齊結尾引用之 `SA 301`／`SN 12.15`（中英日全文），更新全部文本 SHA-256 與 `sutra-reader` 快取版號至 `sutra-reader-20261216-1`。
+- **驗證紀錄與限制**：
+  - 靜態稽核全數通過：全異動 JS `node --check`、`build-book-reading-meta.py --check`、`build-game-dialogue.py --check`、`build-story-portraits.py --check`、`build-sutra-covers.py --check`（15 covers）、`build-seo.py --check`、`googlee0c995331ec518ae.html` 與 `play/story/dialogue.json` SHA-256 逐位元組不變。
+  - 本地 Linux Chromium headless 全流程 E2E 實測並逐張目視檢驗截圖：山海古圖桌機 `1280×800` 與手機 `390×844` 節點分離與氣泡避讓、跨裝置跳轉至第 9 站立即定位竹徑並彈出 `anapana.exit.01`、遊戲內《四聖諦》目錄為 9 幕（無縫略過第 9 幕與後記且往返不閃現）、《六處》保留「我是誰？」且官網獨立版《四聖諦》原封保留 11 幕、英文版心經脈絡說明、心靈城池全 WebP 載入並直連站內 `SA 1175 / SN 35.245` 全文、繪本閱讀器直連站內電子書、電子書書架第 15 冊城喻經書封顯示正常；全程 `0` console／page／HTTP 錯誤。
+  - 未驗證項目：本次為 Linux 環境 Chromium headless 驗證，尚未於實體 iPhone / iPad Safari、已安裝系統 PWA 或 Gemini 雲端沙盒環境實測。
+
+---
+
 # 2026-12-15｜P0 語系／英日城池與書架修正、頂部地圖／書架雙視圖切換、閱讀減壓、波旬中段伏筆與破關結局優化
 
 接續 `main`（`be21432`，PR #208），於分支 `feat/ux-polish-p0-reader-mara-ending` 完成下列六大項目並經作者授權合併發布（保留繁中／簡中／英／日四語支援、原經出處完整性與既有存檔相容性）：

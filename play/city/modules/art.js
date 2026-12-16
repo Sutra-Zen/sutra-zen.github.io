@@ -6,7 +6,7 @@ export const ART_VERSION = '2026-11-30-joy-walk-game-1';
 export const WORLD_SIZE = Object.freeze({width:1600,height:900});
 export const ART_MANIFEST = Object.freeze({
   "ground": {
-    "path": "assets/ground-concept.png",
+    "path": "assets/ground-concept.webp",
     "width": 1672,
     "height": 941,
     "mode": "RGB",
@@ -15,7 +15,7 @@ export const ART_MANIFEST = Object.freeze({
     "originalOutput": "/workspace/generated_images/exec-2a6bc4d8-5366-43db-9310-46d378885bfb.png"
   },
   "gates": {
-    "path": "assets/gates-atlas-concept.png",
+    "path": "assets/gates-atlas-concept.webp",
     "width": 1536,
     "height": 1024,
     "mode": "RGBA",
@@ -28,7 +28,7 @@ export const ART_MANIFEST = Object.freeze({
     ]
   },
   "buildings": {
-    "path": "assets/buildings-atlas-concept.png",
+    "path": "assets/buildings-atlas-concept.webp",
     "width": 1536,
     "height": 1024,
     "mode": "RGBA",
@@ -41,7 +41,7 @@ export const ART_MANIFEST = Object.freeze({
     ]
   },
   "cast": {
-    "path": "assets/cast-atlas-concept.png",
+    "path": "assets/cast-atlas-concept.webp",
     "width": 1536,
     "height": 1024,
     "mode": "RGBA",
@@ -54,7 +54,7 @@ export const ART_MANIFEST = Object.freeze({
     ]
   },
   "jhanas": {
-    "path": "assets/jhanas-atlas-concept.png",
+    "path": "assets/jhanas-atlas-concept.webp",
     "width": 1254,
     "height": 1254,
     "mode": "RGBA",
@@ -67,7 +67,7 @@ export const ART_MANIFEST = Object.freeze({
     ]
   },
   "hindrances": {
-    "path": "assets/hindrances-atlas-concept.png",
+    "path": "assets/hindrances-atlas-concept.webp",
     "width": 1254,
     "height": 1254,
     "mode": "RGBA",
@@ -80,7 +80,7 @@ export const ART_MANIFEST = Object.freeze({
     ]
   },
   "companions": {
-    "path": "assets/companions-atlas-concept.png",
+    "path": "assets/companions-atlas-concept.webp",
     "width": 1536,
     "height": 1024,
     "mode": "RGBA",
@@ -105,7 +105,7 @@ export const ART_MANIFEST = Object.freeze({
     ]
   },
   "mara": {
-    "path": "assets/mara-masked-fullbody.png",
+    "path": "assets/mara-masked-fullbody.webp",
     "width": 1024,
     "height": 1536,
     "mode": "RGBA",
@@ -130,7 +130,7 @@ export const ART_MANIFEST = Object.freeze({
     ]
   },
   "guardian_bear": {
-    "path": "assets/mindfulness-bear-gatekeeper-fullbody-concept.png",
+    "path": "assets/mindfulness-bear-gatekeeper-fullbody-concept.webp",
     "width": 1024,
     "height": 1536,
     "mode": "RGBA",
@@ -155,7 +155,7 @@ export const ART_MANIFEST = Object.freeze({
     ]
   },
   "diagonal_gates": {
-    "path": "assets/diagonal-gates-concept.png",
+    "path": "assets/diagonal-gates-concept.webp",
     "width": 2172,
     "height": 724,
     "mode": "RGBA",
@@ -168,7 +168,7 @@ export const ART_MANIFEST = Object.freeze({
     ]
   },
   "still_pool": {
-    "path": "assets/jhana-still-pool-concept.png",
+    "path": "assets/jhana-still-pool-concept.webp",
     "width": 1586,
     "height": 992,
     "mode": "RGBA",
@@ -181,7 +181,7 @@ export const ART_MANIFEST = Object.freeze({
     ]
   },
   "city_wall": {
-    "path": "assets/city-wall-highres-concept.png",
+    "path": "assets/city-wall-highres-concept.webp",
     "width": 1448,
     "height": 1086,
     "mode": "RGBA",
@@ -194,7 +194,7 @@ export const ART_MANIFEST = Object.freeze({
     ]
   },
   "four_elements_garden": {
-    "path": "assets/four-elements-garden-hires-concept.png",
+    "path": "assets/four-elements-garden-hires-concept.webp",
     "width": 1536,
     "height": 1024,
     "mode": "RGBA",

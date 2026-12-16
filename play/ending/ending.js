@@ -8,9 +8,9 @@ export const ENDING_CRAWL_IDS = Object.freeze([
 ]);
 export const ENDING_VERSE_ID = 'four-fruits-ten-fetters.ending-verse.01';
 const ART = Object.freeze([
- {file:'ending-mask.png',alt:'小貓在石階前看見揭下面具的波旬，面具後是與自己相同的臉，紫色身影正在淡去。'},
- {file:'ending-path.png',alt:'小貓走在開滿花的山路上，望向通往家的前方。'},
- {file:'ending-train.png',alt:'小貓回到電車，收起手機，微笑望著河面上的夕陽。'},
+ {file:'ending-mask.webp',alt:'小貓在石階前看見揭下面具的波旬，面具後是與自己相同的臉，紫色身影正在淡去。'},
+ {file:'ending-path.webp',alt:'小貓走在開滿花的山路上，望向通往家的前方。'},
+ {file:'ending-train.webp',alt:'小貓回到電車，收起手機，微笑望著河面上的夕陽。'},
 ]);
 const PARAGRAPH_RATE = 35;
 const SPEEDS = Object.freeze([1, 1.5, 2]);

@@ -1792,7 +1792,7 @@ window.TWELVE_LINKS_I18N = (() => {
         "title": "The Heart Sutra",
         "lines": [
           "‘No ignorance and no ending of ignorance, up to no aging and death and no ending of aging and death.’",
-          "This passage in the Heart Sutra speaks of dependent origination."
+          "Rather than denying dependent origination, this passage in the later Mahāyāna Heart Sutra is a poetic echo of the very same early Āgama and Pāli teaching."
         ],
         "verse": "When the Bodhisattva Avalokiteśvara was practicing the deep Perfection of Wisdom, he illuminated the five aggregates and saw that they are all empty, thus crossing beyond all suffering and distress.\nŚāriputra, form does not differ from emptiness; emptiness does not differ from form. Form is emptiness; emptiness is form. Feeling, perception, choices, and consciousness are also like this.\nŚāriputra, all phenomena have the mark of emptiness: not arising, not ceasing; not stained, not pure; not increasing, not decreasing. Therefore in emptiness there is no form, no feeling, perception, choices, or consciousness; no eye, ear, nose, tongue, body, or mind; no form, sound, smell, taste, touch, or mental object; no realm of the eye, up to no realm of mind-consciousness; no ignorance and no ending of ignorance, up to no aging and death and no ending of aging and death; no suffering, origin, cessation, or path; no knowledge and no attainment. With nothing to attain,\nthe Bodhisattva relies on the Perfection of Wisdom, and the mind has no hindrance. Without hindrance, there is no fear; far beyond upside-down dreams, reaching ultimate Nirvāṇa.\nAll Buddhas of the three times rely on the Perfection of Wisdom and attain unsurpassed, complete awakening.\nTherefore know that the Perfection of Wisdom is the great mantra, the radiant mantra, the unsurpassed mantra, the unequaled mantra, able to relieve all suffering—true and not false. So proclaim the mantra of the Perfection of Wisdom:\nGate, gate, pāragate, pārasaṃgate, bodhi svāhā.",
         "source": "https://21dzk.l.u-tokyo.ac.jp/SAT/",
@@ -5240,7 +5240,8 @@ window.TWELVE_LINKS_I18N = (() => {
     const sourceKey = String(name || '').split(/[?#]/)[0].split('/').pop().replace(/\.(?:webp|jpe?g|png)$/i, '');
     return ART_RATIOS[sourceKey] || ART_RATIOS[artKey(name)] || 1920 / 1072;
   }
-  function getWideSrc(name) { const key = artKey(name); return WIDE_IMAGES.has(key) ? 'images/wide/' + key + '-wide.jpg?v=twelve-wide-1' : ''; }
+  const WIDE_WEBP = new Set(['scene-02', 'scene-05', 'scene-06', 'scene-08', 'scene-10', 'scene-11', 'scene-12', 'scene-13', 'scene-14', 'scene-16', 'scene-17']);
+  function getWideSrc(name) { const key = artKey(name); return WIDE_IMAGES.has(key) ? 'images/wide/' + key + (WIDE_WEBP.has(key) ? '-wide.webp?v=twelve-wide-2' : '-wide.jpg?v=twelve-wide-1') : ''; }
   function getWideScale(name) { return 2612 / (1080 * getArtRatio(name)); }
   function getUI(lang) {
     const value = UI[normalizeLang(lang)];

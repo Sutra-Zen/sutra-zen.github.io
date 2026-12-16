@@ -6,7 +6,7 @@ const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 export const CITY_REWARD_SOURCES=Object.freeze({
  companions:{path:'../../seven-factors/assets/12.webp',width:1672,height:941},
  jhanas:{path:'../../four-jhanas/assets/S10.webp',width:1672,height:941},
- wheel:{path:'../../twelve-links/assets/wheel-of-life.jpg',width:5460,height:7170},
+ wheel:{path:'../../twelve-links/assets/wheel-of-life.webp',width:1560,height:2048},
  wholesome:{path:'../../docs/eightfold-path/assets/05-wholesome-actions.webp',width:2752,height:1536},
  effort:{path:'../../docs/right-effort/assets/ABB524ED-47E1-4E5F-9F67-C308209E0B8B.png',width:1672,height:941},
  fruition:{path:'../../docs/four-fruits-ten-fetters/assets/s06.webp',width:1376,height:768},

@@ -21,12 +21,12 @@
   <link rel="stylesheet" href="../game25D/region.css?v=continuous-world-1">
   <link rel="stylesheet" href="../game25D/northsea/chart-art.css?v=northern-sea-row-2">
   <link rel="stylesheet" href="../game25D/continuous/continuous.css?v=title-north-books-1">
-  <link rel="stylesheet" href="../play/story/dialogue.css?v=polish-ux-20261215-1">
+  <link rel="stylesheet" href="../play/story/dialogue.css?v=webp-sutra-20261216-1">
   <link rel="stylesheet" href="../play/story/doubt-stage.css?v=doubt-stage-1">
-  <link rel="stylesheet" href="./styles.css?v=ux-polish-20261215-2">
+  <link rel="stylesheet" href="./styles.css?v=webp-sutra-20261216-1">
   <link rel="stylesheet" href="./story-stage.css?v=game-four-languages-20261212-1">
   <link rel="stylesheet" href="./ending-presentation.css?v=game-four-languages-20261212-1">
-  <link rel="stylesheet" href="./scroll-overview.css?v=polish-ux-20261215-1">
+  <link rel="stylesheet" href="./scroll-overview.css?v=webp-sutra-20261216-1">
   <script type="importmap">{"imports":{"three":"../game3D/vendor/three.module.min.js"}}</script>
 </head>
 <body class="painted-region continuous-world ag-app" data-ag-screen="title" data-ag-world-state="idle">
@@ -267,6 +267,14 @@
           <button type="button" id="ag-settings-paste-cancel" class="ag-chip-btn">取消</button>
         </div>
       </div>
+      <div class="ag-jump-box">
+        <label class="ag-jump-box__label" for="ag-settings-jump-select">跨裝置進度跳轉（1–14 關）：</label>
+        <div class="ag-jump-box__row">
+          <select id="ag-settings-jump-select" class="ag-jump-select" aria-label="跨裝置進度跳轉"></select>
+          <button type="button" id="ag-settings-jump-apply" class="ag-gold-btn ag-gold-btn--compact">跳轉到此進度</button>
+        </div>
+        <p class="ag-settings__hint">更換裝置時可直接切到剛讀完第 N 本書的位置，從該站完讀對話接續旅程。</p>
+      </div>
       <div class="ag-settings__row">
         <button type="button" id="ag-settings-reset" class="ag-danger-btn">清除進度重新開始</button>
       </div>
@@ -295,6 +303,6 @@
   </dialog>
 
   <noscript>此遊戲需要啟用 JavaScript。<a href="../index.html#books">前往繪本書架</a></noscript>
-  <script type="module" src="./app.js?v=ux-polish-20261215-2"></script>
+  <script type="module" src="./app.js?v=webp-sutra-20261216-1"></script>
 </body>
 </html>

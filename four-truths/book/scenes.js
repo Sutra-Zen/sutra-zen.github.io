@@ -1,7 +1,7 @@
 const scenes = [
   {
     "title": "森林與象足印",
-    "image": "footprints.jpg",
+    "image": "footprints.webp",
     "alt": "小貓站在森林裡的大足印旁。",
     "subtitles": [
       "佛陀的弟子舍利弗曾說：就像所有動物的足跡，都能被容納在大象寬廣的腳印裡；",
@@ -45,7 +45,7 @@ const scenes = [
   },
   {
     "title": "集諦 · 滾輪與蝴蝶",
-    "image": "chase.jpg",
+    "image": "chase.webp",
     "artLabel": "集諦",
     "alt": "小貓在齒輪中的木滾輪裡伸手追蝴蝶。",
     "subtitles": [
@@ -104,7 +104,7 @@ const scenes = [
   },
   {
     "title": "道諦 · 大象醫生與八個階梯",
-    "image": "path.jpg",
+    "image": "path.webp",
     "artLabel": "道諦",
     "alt": "大象醫生拿著卷軸，小貓站在一旁，右側有通往山頂的蓮花階梯。",
     "subtitles": [

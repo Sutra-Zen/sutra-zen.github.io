@@ -23,22 +23,22 @@ RATIO = TARGET_W / TARGET_H  # 0.74074 (matches CSS aspect-ratio: .74)
 # every cover preserves exact undistorted 0.74 proportions.
 SPECS: list[tuple[str, str, tuple[float, float, float]]] = [
     ('four-truths', 'four-truths/book/images/wide/footprints.jpg', (0.61, 0.0, 1.0)),
-    ('five-aggregates', 'five-aggregates/book/images/wide/a10-tone-v2.png', (0.525, 0.0, 1.0)),
+    ('five-aggregates', 'five-aggregates/book/images/wide/a10-tone-v2.webp', (0.525, 0.0, 1.0)),
     ('six-senses', 'six-senses/book/images/wide/six-wide.jpg', (0.50, 0.0, 1.0)),
     ('twelve-links', 'twelve-links/book/images/wide/scene-01-wide.jpg', (0.52, 0.0, 1.0)),
-    ('eightfold-path', 'eightfold-path/book/images/wide/02-right-view-wide.jpg', (0.635, 0.0, 1.0)),
+    ('eightfold-path', 'eightfold-path/book/images/wide/02-right-view-wide.webp', (0.635, 0.0, 1.0)),
     ('four-fruits-ten-fetters', 'four-fruits-ten-fetters/book/images/wide/S01-wide.jpg', (0.55, 0.0, 1.0)),
     ('four-purities-six-recollections', 'four-purities-six-recollections/book/images/wide/S04-wide.jpg', (0.50, 0.0, 1.0)),
-    ('mindfulness', 'mindfulness/book/images/wide/S05-wide.jpg', (0.48, 0.0, 1.0)),
-    ('right-effort', 'right-effort/book/images/wide/S01-wide.jpg', (0.45, 0.0, 1.0)),
+    ('mindfulness', 'mindfulness/book/images/wide/S05-wide.webp', (0.48, 0.0, 1.0)),
+    ('right-effort', 'right-effort/book/images/wide/S01-wide.webp', (0.45, 0.0, 1.0)),
     # Single-panel clean crop inside left golden breathing scene (no white divider bar)
-    ('anapana', 'anapana/book/images/wide/S01-wide.jpg', (0.28, 0.04, 0.96)),
+    ('anapana', 'anapana/book/images/wide/S01-wide.webp', (0.28, 0.04, 0.96)),
     # Single-panel clean crop strictly inside 3rd sailboat panel (x=1308..1768, zero white dividers)
-    ('iddhipada', 'iddhipada/book/images/wide/S01-wide-v3.jpg', (0.5888, 0.23, 0.802)),
+    ('iddhipada', 'iddhipada/book/images/wide/S01-wide-v3.webp', (0.5888, 0.23, 0.802)),
     # Single-panel clean crop strictly inside 3rd glowing-jhana meditating kitten (x=1317..1746, zero dividers/plaque)
-    ('four-jhanas', 'four-jhanas/book/images/wide/S06-wide.jpg', (0.5863, 0.22, 0.752)),
-    ('five-roots-powers', 'five-roots-powers/book/images/wide/S03-wide.jpg', (0.47, 0.0, 1.0)),
-    ('seven-factors', 'seven-factors/book/images/wide/S12-wide.jpg', (0.50, 0.0, 1.0)),
+    ('four-jhanas', 'four-jhanas/book/images/wide/S06-wide.webp', (0.5863, 0.22, 0.752)),
+    ('five-roots-powers', 'five-roots-powers/book/images/wide/S03-wide.webp', (0.47, 0.0, 1.0)),
+    ('seven-factors', 'seven-factors/book/images/wide/S12-wide.webp', (0.50, 0.0, 1.0)),
 ]
 
 
@@ -57,15 +57,47 @@ def crop_cover(src: pathlib.Path, cx_norm: float, y0_norm: float, y1_norm: float
     return im.crop((x0, y0, x0 + crop_w, y0 + crop_h)).resize((TARGET_W, TARGET_H), Image.Resampling.LANCZOS)
 
 
+def build_city_simile_cover() -> Image.Image:
+    """Compose a vertical 320x432 cover from the Mind City's own painted artwork."""
+    base_dir = ROOT / 'play' / 'city' / 'modules' / 'assets'
+    ground = Image.open(base_dir / 'ground-concept.webp').convert('RGBA').resize((1600, 900), Image.Resampling.LANCZOS)
+    wall = Image.open(base_dir / 'city-wall-highres-concept.webp').convert('RGBA')
+    plaza = Image.open(base_dir / 'four-elements-garden-hires-concept.webp').convert('RGBA')
+    cast = Image.open(base_dir / 'cast-atlas-concept.webp').convert('RGBA')
+    lord = cast.crop((56, 7, 56 + 384, 7 + 475))
+
+    canvas = ground.copy()
+    # Center the city wall, four-elements plaza, and City Lord identically to the Mind City scene
+    wall_w, wall_h = 1160, int(round(1160 * wall.height / wall.width))
+    wall_rs = wall.resize((wall_w, wall_h), Image.Resampling.LANCZOS)
+    canvas.alpha_composite(wall_rs, ((1600 - wall_w) // 2, (900 - wall_h) // 2))
+
+    plaza_w, plaza_h = 620, int(round(620 * plaza.height / plaza.width))
+    plaza_rs = plaza.resize((plaza_w, plaza_h), Image.Resampling.LANCZOS)
+    canvas.alpha_composite(plaza_rs, ((1600 - plaza_w) // 2, (900 - plaza_h) // 2 + 12))
+
+    lord_w, lord_h = 190, int(round(190 * lord.height / lord.width))
+    lord_rs = lord.resize((lord_w, lord_h), Image.Resampling.LANCZOS)
+    canvas.alpha_composite(lord_rs, ((1600 - lord_w) // 2, (900 - lord_h) // 2 - 42))
+
+    # Portrait crop centered on the City Lord + Four-Elements Plaza + Stone Wall
+    crop_h = 840
+    crop_w = int(round(crop_h * RATIO))
+    x0 = (1600 - crop_w) // 2
+    y0 = (900 - crop_h) // 2
+    return canvas.crop((x0, y0, x0 + crop_w, y0 + crop_h)).convert('RGB').resize((TARGET_W, TARGET_H), Image.Resampling.LANCZOS)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description='Build lightweight WebP covers for /sutra-reader/.')
-    parser.add_argument('--check', action='store_true', help='Verify all 14 WebP covers exist and match target dimensions.')
+    parser.add_argument('--check', action='store_true', help='Verify all 15 WebP covers exist and match target dimensions.')
     args = parser.parse_args()
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    all_ids = [topic_id for topic_id, _, _ in SPECS] + ['city-simile']
     total = 0
     if args.check:
-        for topic_id, rel, _ in SPECS:
+        for topic_id in all_ids:
             out = OUT_DIR / f'{topic_id}.webp'
             if not out.exists():
                 print(f'MISSING: {out}', file=sys.stderr)
@@ -75,7 +107,7 @@ def main() -> int:
                     print(f'BAD SIZE {out}: {im.size}', file=sys.stderr)
                     return 1
             total += out.stat().st_size
-        print(f'sutra-reader covers OK: {len(SPECS)} files, {total/1024:.1f} KB total')
+        print(f'sutra-reader covers OK: {len(all_ids)} files, {total/1024:.1f} KB total')
         return 0
 
     for topic_id, rel, (cx, y0, y1) in SPECS:
@@ -89,7 +121,14 @@ def main() -> int:
         sz = out.stat().st_size
         total += sz
         print(f'  {topic_id:34s} {sz/1024:6.1f} KB  <- {rel}')
-    print(f'Generated {len(SPECS)} covers, total {total/1024:.1f} KB')
+
+    city_img = build_city_simile_cover()
+    city_out = OUT_DIR / 'city-simile.webp'
+    city_img.save(city_out, format='WEBP', quality=82, method=6)
+    sz = city_out.stat().st_size
+    total += sz
+    print(f'  {"city-simile":34s} {sz/1024:6.1f} KB  <- play/city/modules/assets/*')
+    print(f'Generated {len(all_ids)} covers, total {total/1024:.1f} KB')
     return 0
 
 

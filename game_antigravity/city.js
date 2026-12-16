@@ -5,17 +5,18 @@ import { routeMetadata } from '../play/route/metadata.js?v=joy-walk-game-1';
 import { routeStatus, routeBooks } from '../play/route/selectors.js?v=joy-walk-game-1';
 import { canStartGameBook, canReviewGameBook } from '../play/route/eligibility.js?v=joy-walk-game-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { entryComplete } from '../play/story/flow.js?v=ux-polish-20261215-2';
+import { entryComplete } from '../play/story/flow.js?v=webp-sutra-20261216-1';
 import { CANONICAL_EXPLANATIONS, MODULE_EXPLANATIONS } from '../play/city/explanations.js?v=joy-walk-game-1';
 import { cityStore, CITY_LAYOUT_EVENT } from '../play/city/modules/store.js?v=joy-walk-game-1';
 import { MODULE_UI as U } from '../play/city/modules/text.js?v=joy-walk-game-1';
-import { initializeModularCity } from '../play/city/modules/scene.js?v=ux-polish-20261215-2';
+import { initializeModularCity } from '../play/city/modules/scene.js?v=webp-sutra-20261216-1';
 import { initializeCityThoughts } from '../play/city/thoughts.js?v=city-labels-top-20261213-1';
 import { T } from '../play/city/text.js?v=city-labels-top-20261213-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=ux-polish-20261215-2';
-import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=ux-polish-20261215-2';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=webp-sutra-20261216-1';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=webp-sutra-20261216-1';
 import { getCityCanonicalEdition } from './city-source-i18n.js?v=game-four-languages-20261212-1';
+import { buildSutraReaderUrl, openInAppSutraReader } from './sutra-modal.js?v=webp-sutra-20261216-1';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;
@@ -115,11 +116,15 @@ function openDialog(html) {
 }
 
 function renderExplanation(explanation) {
-  const canonical = getCityCanonicalEdition(explanation, getLanguage());
+  const lang = getLanguage();
+  const canonical = getCityCanonicalEdition(explanation, lang);
   const title = canonical?.title || t(explanation.title);
   const text = canonical?.text ?? t(explanation.text);
   const tag = explanation.kind === 'canonical' ? 'blockquote' : 'p';
-  const source = canonical?.sourceUrl ? `<div class="city-canonical-source" data-i18n-skip><p>${escape(canonical.attribution)}</p>${canonical.licenseUrl ? `<p><a class="city-source-license" href="${escape(canonical.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escape(canonical.licenseName)}</a></p>` : ''}<a class="city-source-link" href="${escape(canonical.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escape(t(T.sources))} ↗</a></div>` : '';
+  const sutraHref = canonical ? buildSutraReaderUrl({ topic: 'city-simile', entry: 'sn35.245', lang }) : '';
+  const source = canonical
+    ? `<div class="city-canonical-source" data-i18n-skip><p>${escape(canonical.attribution)}</p>${canonical.licenseUrl ? `<p><a class="city-source-license" href="${escape(canonical.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escape(canonical.licenseName)}</a></p>` : ''}<a class="city-source-link" href="${escape(sutraHref)}" data-sutra-topic="city-simile" data-sutra-entry="sn35.245">${escape(t(T.sources))}</a></div>`
+    : '';
   return `<h2 id="city-dialog-title">${escape(title)}</h2><${tag} class="city-explanation" data-city-explanation="${explanation.kind}"${canonical ? ' data-i18n-skip' : ''}>${escape(text)}</${tag}>${source}`;
 }
 
@@ -182,7 +187,18 @@ if (oldCam.canReturn) scene.returnFromOverview();
 else if (oldCam.overview) scene.focus('four-elements-base');
 
 dialog.addEventListener('click', e => {
-  if (e.target.closest('[data-city-close]')) dialog.close();
+  if (e.target.closest('[data-city-close]')) {
+    dialog.close();
+    return;
+  }
+  const sourceLink = e.target.closest('.city-source-link[data-sutra-topic]');
+  if (sourceLink) {
+    e.preventDefault();
+    const topic = sourceLink.dataset.sutraTopic || 'city-simile';
+    const entry = sourceLink.dataset.sutraEntry || 'sn35.245';
+    if (dialog.open) dialog.close();
+    void openInAppSutraReader({ topic, entry, lang: getLanguage() });
+  }
 });
 dialog.addEventListener('close', () => {
   currentExplanation = null;

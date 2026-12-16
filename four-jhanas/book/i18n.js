@@ -23702,7 +23702,7 @@ window.FOUR_JHANAS_I18N=(()=>{
       "artRevision": "reuse-published",
       "coordinateBasis": "wide-percent",
       "deliverySHA256": "d93db3be7ef74a3bb5f8dd6d1015b7e3cb932e44359abbe54845e8bd015144b5",
-      "reuseOf": "eightfold-path/book/images/wide/05-wholesome-actions-wide.jpg",
+      "reuseOf": "eightfold-path/book/images/wide/05-wholesome-actions-wide.webp",
       "sourceNativeCriticalRegions": [
         {
           "id": "tl-bear-face",
@@ -33858,7 +33858,7 @@ window.FOUR_JHANAS_I18N=(()=>{
       "artRevision": "reuse-published",
       "coordinateBasis": "wide-percent",
       "deliverySHA256": "2df68add0fe73a8560ca9c52439e03e804101b4a4fb0f40500136ba3734c2c0f",
-      "reuseOf": "mindfulness/book/images/wide/S06-wide.jpg",
+      "reuseOf": "mindfulness/book/images/wide/S06-wide.webp",
       "fullWideGuards": {
         "walking-complete-cat": [
           15.505359877488514,
@@ -36071,7 +36071,7 @@ window.FOUR_JHANAS_I18N=(()=>{
       "artRevision": "reuse-published",
       "coordinateBasis": "wide-percent",
       "deliverySHA256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
-      "reuseOf": "anapana/book/images/wide/S03-wide.jpg",
+      "reuseOf": "anapana/book/images/wide/S03-wide.webp",
       "fullWideGuards": {
         "mainKittenAndStaff": [
           40.0,
@@ -81215,7 +81215,7 @@ window.FOUR_JHANAS_I18N=(()=>{
     "key": "S01",
     "image": "../assets/S01.webp",
     "ratio": 1.7922987164527422,
-    "wide": "images/wide/S01-wide.jpg?v=d93db3be7ef7"
+    "wide": "images/wide/S01-wide.webp?v=d93db3be7ef7"
   },
   {
     "key": "S02",
@@ -81233,43 +81233,43 @@ window.FOUR_JHANAS_I18N=(()=>{
     "key": "S04",
     "image": "../assets/S04.webp",
     "ratio": 1.7908217716115262,
-    "wide": "images/wide/S04-wide.jpg?v=96791c1fd4ac"
+    "wide": "images/wide/S04-wide.webp?v=96791c1fd4ac"
   },
   {
     "key": "S05",
     "image": "../assets/S05.webp",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S05-wide.jpg?v=eaf64769e71e"
+    "wide": "images/wide/S05-wide.webp?v=eaf64769e71e"
   },
   {
     "key": "S06",
     "image": "../assets/S06.webp",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S06-lap-boards-v2.png?v=lap-boards-20261212-1"
+    "wide": "images/wide/S06-lap-boards-v2.webp?v=lap-boards-20261212-1"
   },
   {
     "key": "S07",
     "image": "../assets/S07.webp",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S07-lap-boards-v2.png?v=lap-boards-20261212-1"
+    "wide": "images/wide/S07-lap-boards-v2.webp?v=lap-boards-20261212-1"
   },
   {
     "key": "S08",
     "image": "../assets/S08.webp",
     "ratio": 1.7777777777777777,
-    "wide": "images/wide/S08-lap-boards-v2.png?v=lap-boards-20261212-1"
+    "wide": "images/wide/S08-lap-boards-v2.webp?v=lap-boards-20261212-1"
   },
   {
     "key": "S09",
     "image": "../assets/S09.webp",
     "ratio": 1.7777777777777777,
-    "wide": "images/wide/S09-lap-boards-v2.png?v=lap-boards-20261212-1"
+    "wide": "images/wide/S09-lap-boards-v2.webp?v=lap-boards-20261212-1"
   },
   {
     "key": "S10",
     "image": "../assets/S10.webp",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S10-wide.jpg?v=e066a4173928"
+    "wide": "images/wide/S10-wide.webp?v=e066a4173928"
   }
 ];
  const ARTWORK_DESCRIPTIONS={

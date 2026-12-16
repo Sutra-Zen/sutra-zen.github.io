@@ -1772,6 +1772,46 @@ body.ag-story-open #ag-hud {
   outline-offset: 1px;
 }
 
+.ag-jump-box {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 224, 162, 0.22);
+  background: rgba(10, 22, 30, 0.45);
+}
+
+.ag-jump-box__label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #f6e4bc;
+}
+
+.ag-jump-box__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.ag-jump-select {
+  flex: 1 1 220px;
+  min-width: 0;
+  min-height: 40px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 224, 162, 0.32);
+  background: rgba(12, 26, 36, 0.9);
+  color: #fff6e2;
+  font: 500 13.5px/1.35 var(--ag-font);
+}
+
+.ag-jump-select:focus-visible {
+  outline: 2px solid #f7cf73;
+  outline-offset: 2px;
+}
+
 .ag-confirm-dialog {
   width: min(420px, calc(100vw - 28px));
   padding-bottom: 20px;
