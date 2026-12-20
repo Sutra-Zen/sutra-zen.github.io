@@ -121,6 +121,32 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     img.decoding = 'async'; // A/B: sync decode + src-before-append left iOS portrait art unpainted (black) through PR #218
     if ('fetchPriority' in img) img.fetchPriority = 'high';
     img.draggable = false;
+    // iOS portrait: decoded <img> layer stays unpainted (debug complete/natural OK,
+    // screen black). Present the art via a viewport-sized canvas instead; the img
+    // remains the loader/debug source and is visually hidden once canvas paints.
+    const artCanvas = document.createElement('canvas');
+    artCanvas.className = 'ag-cutscene__art ag-cutscene__art-canvas';
+    artCanvas.setAttribute('aria-hidden', 'true');
+    let canvasPainted = false;
+    const paintArtCanvas = () => {
+      if (!img.naturalWidth || !overlay) return;
+      const w = overlay.clientWidth || window.innerWidth;
+      const h = overlay.clientHeight || window.innerHeight;
+      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      artCanvas.width = Math.round(w * dpr);
+      artCanvas.height = Math.round(h * dpr);
+      const ctx = artCanvas.getContext('2d');
+      if (!ctx) return;
+      const scale = Math.max(artCanvas.width / img.naturalWidth, artCanvas.height / img.naturalHeight);
+      const dw = img.naturalWidth * scale;
+      const dh = img.naturalHeight * scale;
+      const portrait = h > w;
+      const dx = (artCanvas.width - dw) * (portrait ? 0.5 : 0.46);
+      const dy = (artCanvas.height - dh) * (portrait ? 0.42 : 0.5);
+      ctx.drawImage(img, dx, dy, dw, dh);
+      canvasPainted = true;
+      img.style.visibility = 'hidden';
+    };
 
     const fallbackQueue = [];
     const primarySrc = desiredArtSrc();
@@ -157,7 +183,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       }
     };
 
-    listen(img, 'load', verifyAndRelease);
+    listen(img, 'load', () => { paintArtCanvas(); verifyAndRelease(); });
     listen(img, 'error', () => {
       if (myToken !== decodeToken || !overlay) return;
       if (fallbackIndex < fallbackQueue.length) {
@@ -223,12 +249,12 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       footer.append(secondaryBtn);
     }
 
-    overlay.append(img, scrim, viewport, footer);
+    overlay.append(img, artCanvas, scrim, viewport, footer);
     (host || document.body).append(overlay);
     img.src = primarySrc;
     if (new URLSearchParams(location.search).has('debug')) {
       const dbg=document.createElement('div');dbg.className='ag-debug-panel';dbg.textContent='cutscene loading '+primarySrc.split('/').pop();overlay.append(dbg);
-      const upd=()=>{dbg.textContent=`cutscene complete=${img.complete} natural=${img.naturalWidth}x${img.naturalHeight} current=${(img.currentSrc||'').split('/').pop()} gate=${artGateReleased}`;};
+      const upd=()=>{const cs=getComputedStyle(img),cc=getComputedStyle(artCanvas),r=img.getBoundingClientRect();const el=document.elementFromPoint(innerWidth/2,innerHeight/3);dbg.textContent=`cutscene complete=${img.complete} natural=${img.naturalWidth}x${img.naturalHeight} current=${(img.currentSrc||'').split('/').pop()} gate=${artGateReleased} canvas=${canvasPainted} ${artCanvas.width}x${artCanvas.height} img op=${cs.opacity} vis=${cs.visibility} disp=${cs.display} z=${cs.zIndex} rect=${Math.round(r.width)}x${Math.round(r.height)}@${Math.round(r.left)},${Math.round(r.top)} tf=${cs.transform} clip=${cs.clipPath} filter=${cs.filter} canvasVis=${cc.visibility} canvasZ=${cc.zIndex} atPoint=${el?el.className||el.tagName:'null'}`;};
       img.addEventListener('load',upd);img.addEventListener('error',upd);setInterval(upd,1000);
     }
 
@@ -333,6 +359,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       if (nextSrc && img.getAttribute('src') !== nextSrc && fallbackIndex === 0) {
         img.src = nextSrc;
       }
+      if (canvasPainted) paintArtCanvas();
       scheduleLayout();
     });
     listen(document, 'visibilitychange', () => {
