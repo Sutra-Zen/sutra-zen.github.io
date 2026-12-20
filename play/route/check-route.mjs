@@ -44,7 +44,7 @@ check('bookmarks / known metadata do not reveal final; legal historical completi
   assert.equal(thirteen.nextBookId, final); assert.equal(thirteen.endingAvailable, false);
   const all = routeStatus([final, ...expected.slice(0,13)]);
   assert.equal(all.endingAvailable, true); assert.equal(all.nextBookId, null);
-  assert.equal(all.ending.countsAsBook, false); assert.equal(all.ending.implemented, false);
+  assert.equal(all.ending.countsAsBook, false); assert.equal(all.ending.implemented, true);
 });
 check('arbitrary order / repeated completions produce identical rewards without mutating inputs', () => {
   const complete = ['anapana','mindfulness','six-senses','five-aggregates','eightfold-path'];
@@ -124,4 +124,60 @@ check('all 16384 completion subsets match normative combination conditions witho
     subsets++;
   }
 });
-console.log(JSON.stringify({version:'2026-11-22-r3 + map-v4', checks, subsets, result:'passed', scope:'Pure route/reward/metadata risks; original readers and 1192-step content are unchanged and not rerun here.'}, null, 2));
+
+// Verify all 14 books complete cleanly at effectiveLastIndex (including the 12 books
+// that skip trailing colophon/editorial steps in game_antigravity/reader.js), and that
+// flipping back a page preserves maxPosition without wiping 100% completion eligibility.
+const { getEffectiveLastIndex, GAME_TRAILING_SKIP_STEPS } = await import('./eligibility.js');
+const memStorage = new Map();
+globalThis.localStorage = {
+  getItem: k => memStorage.get(k) ?? null,
+  setItem: (k, v) => memStorage.set(k, String(v)),
+  removeItem: k => memStorage.delete(k),
+};
+globalThis.sessionStorage = {
+  getItem: () => null,
+  setItem: () => {},
+  removeItem: () => {},
+};
+globalThis.window = new EventTarget();
+const { store } = await import('../collection/store.js');
+
+check('all 14 books complete sequentially with trailing skips and backward flip protection straight to ending', () => {
+  store.reset();
+  assert.equal(Object.keys(GAME_TRAILING_SKIP_STEPS).length, 12);
+  for (let i = 0; i < expected.length; i += 1) {
+    const id = expected[i];
+    const book = routeBooks.find(b => b.id === id);
+    assert(book, `Missing catalog entry for ${id}`);
+    const effLast = getEffectiveLastIndex(id, book.totalSteps);
+    assert(effLast >= 0 && effLast < book.totalSteps, `Invalid effectiveLastIndex for ${id}: ${effLast}`);
+
+    // One step before effectiveLast must NOT allow completion
+    if (effLast > 0) {
+      assert.equal(store.savePosition(id, effLast - 1), true, `savePosition(${id}, ${effLast - 1})`);
+      assert.equal(store.complete(id), false, `${id} should not complete before effectiveLastIndex`);
+    }
+
+    // Reaching effectiveLast enables completion, and flipping back 1 page must preserve maxPosition
+    assert.equal(store.savePosition(id, effLast), true, `savePosition(${id}, ${effLast})`);
+    if (effLast > 0) {
+      assert.equal(store.savePosition(id, effLast - 1), true, `backward flip on ${id}`);
+      assert.equal(store.get().positions[id], effLast, `maxPosition preserved on ${id}`);
+    }
+    assert.equal(store.complete(id), true, `complete(${id}) must succeed at effectiveLastIndex=${effLast}`);
+
+    const status = routeStatus(store.get().completed, store.get().positions);
+    assert.equal(status.count, i + 1, `completed count after ${id}`);
+    if (i < expected.length - 1) {
+      assert.equal(status.nextBookId, expected[i + 1], `next unlock after ${id}`);
+      assert.equal(status.endingAvailable, false, `ending not yet available after ${id}`);
+      if (i === 12) assert.equal(status.finalChapterRevealed, true, 'final chapter revealed after 13th book');
+    } else {
+      assert.equal(status.nextBookId, null, 'no next book after 14th');
+      assert.equal(status.endingAvailable, true, 'ending unlocked after all 14 books');
+    }
+  }
+});
+
+console.log(JSON.stringify({version:'2026-11-22-r3 + map-v4 + effective-last-v1', checks, subsets, result:'passed', scope:'Pure route/reward/metadata risks plus real-store 14-book sequential completion verification.'}, null, 2));

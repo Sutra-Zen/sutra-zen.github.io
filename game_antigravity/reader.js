@@ -3,9 +3,9 @@
 // strict 1->14 eligibility, saves bookmarks to the canonical store, renders
 // full-bleed cover/contain artwork + gradient subtitles, removes duplicate
 // controls, and expands full scripture & source on tapping the bottom band.
-import { store as localStore } from '../play/collection/store.js?v=joy-walk-game-1';
+import { store as localStore } from '../play/collection/store.js?v=muse-fix-20261220-1';
 import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
-import { canReadGameBook, canReviewGameBook, canCompleteGameBook, getGameBookAccess } from '../play/route/eligibility.js?v=joy-walk-game-1';
+import { canReadGameBook, canReviewGameBook, canCompleteGameBook, getGameBookAccess, getEffectiveLastIndex as getSharedEffectiveLastIndex } from '../play/route/eligibility.js?v=muse-fix-20261220-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { entryComplete } from '../play/story/flow.js?v=webp-sutra-20261216-1';
 import { issueFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=sutra-ref-20261219-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=muse-fix-20261220-1';
 import { t, getLanguage } from './i18n.js?v=webp-sutra-20261216-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -341,7 +341,7 @@ function scheduleAutoPlay({ force = false } = {}) {
     return;
   }
   const pos = readInnerPosition();
-  if (pos && pos.index >= pos.total - 1) {
+  if (pos && pos.index >= getEffectiveLastIndex(pos)) {
     stopAutoPlay();
     return;
   }
@@ -367,7 +367,7 @@ function toggleAutoPlay() {
     return;
   }
   const pos = readInnerPosition();
-  if (pos && pos.index >= pos.total - 1) {
+  if (pos && pos.index >= getEffectiveLastIndex(pos)) {
     // Already on final page — do not auto-exit the book
     stopAutoPlay();
     return;
@@ -385,7 +385,7 @@ function applyPureUI() {
   pureToggle.setAttribute('aria-pressed', String(effectivePure));
   pureExit.hidden = !effectivePure;
   requestAnimationFrame(() => {
-    syncOuterBandClearance();
+    layoutInnerArtwork();
     avoidOverlayLabelCollisions();
   });
 }
@@ -459,9 +459,9 @@ const INJECTED_CSS = `
   html body.ag-inner-illustrated .page .scene #art-frame,
   html body.ag-inner-illustrated.reader-unified-controls .page.reader-stable-artwork .scene #art-frame {
     position: fixed !important;
-    z-index: 1 !important;
+    z-index: 2 !important;
     left: 50% !important;
-    top: 50% !important;
+    top: var(--ag-art-top, 50%) !important;
     right: auto !important;
     bottom: auto !important;
     transform: translate(-50%, -50%) !important;
@@ -493,11 +493,21 @@ const INJECTED_CSS = `
   body.ag-has-wide-art #ag-ambient-bg {
     display: none !important;
   }
+  @media (orientation: portrait) {
+    body.ag-inner-illustrated.ag-has-wide-art #ag-ambient-bg,
+    body.ag-inner-illustrated #ag-ambient-bg {
+      display: block !important;
+      filter: blur(34px) brightness(0.46) saturate(1.18) !important;
+    }
+    html body.ag-inner-illustrated.ag-has-wide-art .page .scene #wide-art {
+      box-shadow: 0 12px 42px rgba(0, 0, 0, 0.56) !important;
+    }
+  }
   html body.ag-inner-illustrated .page .scene #wide-art {
     position: fixed !important;
-    z-index: 0 !important;
+    z-index: 1 !important;
     left: 50% !important;
-    top: 50% !important;
+    top: var(--ag-art-top, 50%) !important;
     right: auto !important;
     bottom: auto !important;
     transform: translate(-50%, -50%) !important;
@@ -598,7 +608,7 @@ const INJECTED_CSS = `
   body.ag-inner-text-page .page.heart-scene .scene {
     max-width: 960px !important;
     margin-top: 8px !important;
-    padding: clamp(14px, 2.2vw, 26px) clamp(16px, 2.6vw, 30px) !important;
+    padding: clamp(14px, 2.2vw, 26px) clamp(14px, 2.4vw, 28px) !important;
     overflow: hidden !important;
   }
   body.ag-inner-text-page .page:not(.summary-scene) .scripture,
@@ -623,49 +633,49 @@ const INJECTED_CSS = `
     -webkit-line-clamp: unset !important;
     overflow: visible !important;
   }
+  /* Use native RTL horizontal scroll container so vertical-rl starts cleanly at the right edge
+     (scrollLeft = 0) with zero right-edge clipping and natural left-scrolling on narrow screens. */
   body.ag-inner-text-page .heart-scene .verse-body {
-    display: flex !important;
-    flex-direction: row-reverse !important;
-    justify-content: safe center !important;
-    align-items: flex-start !important;
-    gap: 1.05em !important;
+    display: block !important;
     width: 100% !important;
     max-width: 100% !important;
     height: auto !important;
+    box-sizing: border-box !important;
     overflow-x: auto !important;
     overflow-y: hidden !important;
     -webkit-overflow-scrolling: touch !important;
-    direction: ltr !important;
-    white-space: normal !important;
-    text-align: start !important;
-    padding: 4px 4px 6px !important;
+    direction: rtl !important;
+    white-space: nowrap !important;
+    text-align: center !important;
+    padding: 8px 16px 12px !important;
+    touch-action: pan-x pan-y pinch-zoom !important;
   }
   body.ag-inner-text-page .heart-scene #page-title {
     position: static !important;
     clip-path: none !important;
     overflow: visible !important;
-    display: block !important;
-    flex: none !important;
+    display: inline-block !important;
+    vertical-align: top !important;
     writing-mode: vertical-rl !important;
-    text-orientation: upright !important;
+    text-orientation: mixed !important;
     direction: ltr !important;
     width: auto !important;
     height: auto !important;
     inline-size: max-content !important;
     block-size: auto !important;
     white-space: nowrap !important;
-    margin: 0 !important;
-    padding: 0.1em 0 !important;
-    font-family: "Songti TC", "Noto Serif TC", "PingFang TC", "Noto Sans TC", serif !important;
+    margin: 0 0 0 0.85em !important;
+    padding: 0.1em 0.15em !important;
+    font-family: "Songti TC", "Noto Serif TC", "Noto Serif CJK TC", "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC", "Hiragino Mincho ProN", "Yu Mincho", serif !important;
     font-size: clamp(1rem, 2.8dvh, 1.38rem) !important;
     line-height: 1.45 !important;
     letter-spacing: 0.08em !important;
   }
   body.ag-inner-text-page .page.heart-scene #verse {
-    display: block !important;
-    flex: none !important;
+    display: inline-block !important;
+    vertical-align: top !important;
     writing-mode: vertical-rl !important;
-    text-orientation: upright !important;
+    text-orientation: mixed !important;
     direction: ltr !important;
     width: auto !important;
     height: clamp(15rem, 64dvh, 26rem) !important;
@@ -673,7 +683,8 @@ const INJECTED_CSS = `
     block-size: max-content !important;
     white-space: pre-line !important;
     text-align: start !important;
-    font-family: "Songti TC", "Noto Serif TC", "PingFang TC", "Noto Sans TC", serif !important;
+    padding: 0.15em 0.25em !important;
+    font-family: "Songti TC", "Noto Serif TC", "Noto Serif CJK TC", "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC", "Hiragino Mincho ProN", "Yu Mincho", serif !important;
     font-size: clamp(0.9rem, 2.4dvh, 1.12rem) !important;
     line-height: 1.78 !important;
     letter-spacing: 0.05em !important;
@@ -699,8 +710,7 @@ const INJECTED_CSS = `
       padding: 10px 14px !important;
     }
     body.ag-inner-text-page .heart-scene .verse-body {
-      gap: 0.75em !important;
-      padding: 2px 2px 4px !important;
+      padding: 4px 12px 8px !important;
     }
     body.ag-inner-text-page .heart-scene #page-title {
       font-size: clamp(0.88rem, 3.6dvh, 1.05rem) !important;
@@ -719,17 +729,20 @@ const INJECTED_CSS = `
     body.ag-inner-text-page main.reader {
       padding:
         calc(max(22px, env(safe-area-inset-top, 0px)) + 102px)
-        max(56px, calc(14px + env(safe-area-inset-right, 0px)))
-        calc(64px + env(safe-area-inset-bottom, 0px))
-        max(56px, calc(14px + env(safe-area-inset-left, 0px))) !important;
+        max(52px, calc(12px + env(safe-area-inset-right, 0px)))
+        calc(72px + env(safe-area-inset-bottom, 0px))
+        max(52px, calc(12px + env(safe-area-inset-left, 0px))) !important;
     }
     body.ag-inner-text-page .page.heart-scene .scene {
       margin-top: 0 !important;
-      padding: 12px 12px !important;
+      padding: 12px 10px !important;
+    }
+    body.ag-inner-text-page .heart-scene .verse-body {
+      padding: 6px 14px 10px !important;
     }
     body.ag-inner-text-page .page.heart-scene #verse {
-      height: clamp(18rem, 58dvh, 26rem) !important;
-      inline-size: clamp(18rem, 58dvh, 26rem) !important;
+      height: clamp(18rem, 56dvh, 25rem) !important;
+      inline-size: clamp(18rem, 56dvh, 25rem) !important;
       font-size: 0.95rem !important;
       line-height: 1.72 !important;
     }
@@ -1256,12 +1269,42 @@ function avoidOverlayLabelCollisions() {
   }
 }
 
+let lastHeartPageKey = null;
+
+function alignHeartSutraRightEdge(force = false) {
+  if (!frameDoc || activeLang === 'en') return;
+  const vb = frameDoc.querySelector('.heart-scene .verse-body');
+  if (!vb) return;
+  const pos = readInnerPosition();
+  const key = pos ? `${pos.index}/${pos.total}` : 'heart';
+  if (!force && lastHeartPageKey === key) return;
+  lastHeartPageKey = key;
+  // In direction: rtl, scrollLeft = 0 is the rightmost column (#page-title + opening line).
+  vb.scrollLeft = 0;
+  requestAnimationFrame(() => {
+    if (vb.isConnected) vb.scrollLeft = 0;
+  });
+}
+
+function clearPortraitCohesiveLayout(artFrame, wideArt) {
+  delete document.body.dataset.portraitCohesive;
+  document.documentElement.style.removeProperty('--ag-art-center-y');
+  captionBand?.style.removeProperty('--ag-portrait-cap-top');
+  scriptureBand?.style.removeProperty('--ag-portrait-scr-top');
+  artFrame?.style.removeProperty('--ag-art-top');
+  wideArt?.style.removeProperty('--ag-art-top');
+}
+
 function layoutInnerArtwork() {
   if (!frameDoc) return;
   syncOuterBandClearance();
   const art = frameDoc.querySelector('#art');
   const artFrame = frameDoc.querySelector('#art-frame');
-  if (!art || !artFrame || !currentState.illustrated) return;
+  const wideArt = frameDoc.getElementById('wide-art');
+  if (!art || !artFrame || !currentState.illustrated) {
+    clearPortraitCohesiveLayout(artFrame, wideArt);
+    return;
+  }
   const vw = frameWin.innerWidth || window.innerWidth;
   const vh = frameWin.innerHeight || window.innerHeight;
   const ratio =
@@ -1276,7 +1319,6 @@ function layoutInnerArtwork() {
   artFrame.style.setProperty('--ag-frame-h', `${h.toFixed(2)}px`);
 
   // Synchronize optional 2.42:1 clean wide plate locked to the exact center #art-frame
-  const wideArt = frameDoc.getElementById('wide-art');
   if (wideArt) {
     const wideScale =
       Number(wideArt.dataset.wideScale) ||
@@ -1287,8 +1329,61 @@ function layoutInnerArtwork() {
     wideArt.style.setProperty('--ag-wide-h', `${h.toFixed(2)}px`);
   }
 
-  // Soft-blurred ambient edge fill behind the sharp uncropped picture (eliminates stark black side pillars on 19.5:9 phones)
-  const src = art.currentSrc || art.getAttribute('src') || '';
+  // On portrait phones/tablets, group narration + uncropped artwork + scripture cohesively
+  // over the warm ambient backdrop instead of leaving huge empty black slabs above & below.
+  const isPortraitCohesive = vw < vh && vw <= 900 && document.body.dataset.pure !== 'true';
+  if (isPortraitCohesive) {
+    document.body.dataset.portraitCohesive = 'true';
+    const topbarBottom = Math.ceil(
+      Math.max(
+        backLink && !backLink.hidden ? backLink.getBoundingClientRect().bottom : 0,
+        tocBtn && !tocBtn.hidden ? tocBtn.getBoundingClientRect().bottom : 0,
+        68,
+      ) + 10,
+    );
+    const bottomButtons = [etaEl, autoToggle, pureToggle, nextBtn?.classList.contains('is-finish') ? nextBtn : null];
+    let controlsTop = vh - 76;
+    for (const btn of bottomButtons) {
+      if (!btn || btn.hidden) continue;
+      const r = btn.getBoundingClientRect();
+      if (r.height > 2) controlsTop = Math.min(controlsTop, Math.floor(r.top - 10));
+    }
+    const hasCap = Boolean(captionBand && !captionBand.hidden && captionContent.textContent.trim());
+    const hasScr = Boolean(scriptureBand && !scriptureBand.hidden && scripturePreview.textContent.trim());
+    const capH = hasCap ? Math.min(Math.ceil(captionContent.scrollHeight + 24), Math.round(vh * 0.24)) : 0;
+    const scrRectH = hasScr ? Math.ceil(scriptureBand.getBoundingClientRect().height || 110) : 0;
+    const scrH = hasScr ? Math.min(Math.max(scrRectH, 76), Math.round(vh * 0.25)) : 0;
+    const gap = 12;
+    const stackH = (capH ? capH + gap : 0) + h + (scrH ? gap + scrH : 0);
+    const availH = Math.max(h + 40, controlsTop - topbarBottom);
+    const stackTop = Math.max(topbarBottom, Math.round(topbarBottom + (availH - stackH) * 0.45));
+    const capTop = stackTop;
+    let artTop = capTop + (capH ? capH + gap : 0);
+    let scrTop = Math.round(artTop + h + gap);
+    if (hasScr && scrTop + scrH > controlsTop) {
+      const overflow = scrTop + scrH - controlsTop;
+      const shiftUp = Math.min(overflow, Math.max(0, artTop - (topbarBottom + (capH ? capH + 6 : 0))));
+      artTop -= shiftUp;
+      scrTop = Math.min(controlsTop - scrH, Math.round(artTop + h + 8));
+    }
+    const artCenterY = Math.round(artTop + h / 2);
+    artFrame.style.setProperty('--ag-art-top', `${artCenterY}px`);
+    wideArt?.style.setProperty('--ag-art-top', `${artCenterY}px`);
+    document.documentElement.style.setProperty('--ag-art-center-y', `${artCenterY}px`);
+    captionBand?.style.setProperty('--ag-portrait-cap-top', `${Math.max(topbarBottom, Math.round(artTop - gap - capH))}px`);
+    scriptureBand?.style.setProperty('--ag-portrait-scr-top', `${Math.max(Math.round(artTop + h + 6), scrTop)}px`);
+  } else {
+    clearPortraitCohesiveLayout(artFrame, wideArt);
+  }
+
+  // Soft-blurred ambient edge fill behind the sharp uncropped picture (eliminates stark black pillars/bars).
+  // When SutraZenWideArtwork replaces #art with a transparent SVG placeholder, use #wide-art's real image.
+  const wideSrc = wideArt && !wideArt.hidden && wideArt.getAttribute('src')
+    ? (wideArt.currentSrc || wideArt.getAttribute('src') || '')
+    : '';
+  const origArtSrc = frameWin?.SutraZenWideArtwork?.originalSource?.(art) || '';
+  const rawArtSrc = art.currentSrc || art.getAttribute('src') || '';
+  const src = wideSrc || (rawArtSrc.startsWith('data:image/svg+xml') ? origArtSrc : rawArtSrc);
   if (src) {
     let amb = frameDoc.getElementById('ag-ambient-bg');
     if (!amb) {
@@ -1296,7 +1391,7 @@ function layoutInnerArtwork() {
       amb.id = 'ag-ambient-bg';
       amb.alt = '';
       amb.setAttribute('aria-hidden', 'true');
-      artFrame.parentNode?.insertBefore(amb, artFrame);
+      artFrame.parentNode?.insertBefore(amb, wideArt || artFrame);
     }
     if (amb.getAttribute('src') !== src) {
       amb.setAttribute('src', src);
@@ -1395,21 +1490,6 @@ const GAME_SKIP_SCENE_VALUES = Object.freeze({
   'four-fruits-ten-fetters': new Set(['afterword']),
 });
 
-const GAME_TRAILING_SKIP_STEPS = Object.freeze({
-  'four-truths': 1,
-  'five-aggregates': 1,
-  'six-senses': 1,
-  'twelve-links': 1,
-  'eightfold-path': 1,
-  'four-purities-six-recollections': 1,
-  'mindfulness': 1,
-  'right-effort': 1,
-  'iddhipada': 1,
-  'four-jhanas': 1,
-  'five-roots-powers': 1,
-  'four-fruits-ten-fetters': 1,
-});
-
 function isSkippedSceneOption(opt) {
   if (!opt) return false;
   return Boolean(GAME_SKIP_SCENE_VALUES[book.id]?.has(String(opt.value)));
@@ -1417,8 +1497,7 @@ function isSkippedSceneOption(opt) {
 
 function getEffectiveLastIndex(pos) {
   if (!pos) return 0;
-  const trailing = GAME_TRAILING_SKIP_STEPS[book.id] || 0;
-  return Math.max(0, pos.total - 1 - trailing);
+  return Math.max(0, getSharedEffectiveLastIndex(book.id, pos.total));
 }
 
 function isSkippedCurrentPage(pos = readInnerPosition()) {
@@ -1567,18 +1646,27 @@ function syncFromIframe() {
     if (!scriptureBand.hidden) scriptureBand.hidden = true;
   }
 
+  if (isHeartScene) alignHeartSutraRightEdge(false);
+  else lastHeartPageKey = null;
+
   layoutInnerArtwork();
   avoidOverlayLabelCollisions();
   if (autoPlay) scheduleAutoPlay();
 }
 
 function goPrev() {
-  if (!frameDoc) return;
+  if (!frameDoc || finishing) return;
   const innerPrev = frameDoc.getElementById('previous');
   if (innerPrev && !innerPrev.disabled) {
+    clearAutoTimer();
     audioFx.playSoftUi();
     innerPrev.click();
     stepAcrossSkippedPages(-1);
+    const pos = readInnerPosition();
+    if (pos) {
+      prevBtn.disabled = pos.index <= 0;
+      nextBtn.classList.toggle('is-finish', pos.index >= getEffectiveLastIndex(pos));
+    }
     queueFrameSync();
   }
 }
@@ -1608,7 +1696,7 @@ function finishBook() {
 }
 
 function goNext({ fromAutoPlay = false } = {}) {
-  if (!frameDoc) return;
+  if (!frameDoc || finishing) return;
   const pos = readInnerPosition();
   if (pos && pos.index >= getEffectiveLastIndex(pos)) {
     if (fromAutoPlay) {
@@ -1621,15 +1709,105 @@ function goNext({ fromAutoPlay = false } = {}) {
   }
   const innerNext = frameDoc.getElementById('next');
   if (innerNext && !innerNext.disabled) {
-    if (!fromAutoPlay) audioFx.playSoftUi();
+    if (!fromAutoPlay) {
+      clearAutoTimer();
+      audioFx.playSoftUi();
+    }
     innerNext.click();
     stepAcrossSkippedPages(1);
+    const nextPos = readInnerPosition();
+    if (nextPos) {
+      const isLastNow = nextPos.index >= getEffectiveLastIndex(nextPos);
+      prevBtn.disabled = nextPos.index <= 0;
+      nextBtn.classList.toggle('is-finish', isLastNow);
+    }
     queueFrameSync();
   }
 }
 
 prevBtn.addEventListener('click', goPrev);
 nextBtn.addEventListener('click', () => goNext());
+
+// Touch swipe navigation (left = next page, right = previous page) bound to both
+// outer reader chrome and inner book document, preserving pinch-zoom and Heart Sutra scroll.
+let lastSwipeTurnAt = 0;
+function bindTouchSwipe(targetDoc) {
+  if (!targetDoc) return;
+  let startX = 0;
+  let startY = 0;
+  let startTime = 0;
+  let tracking = false;
+
+  const isIgnoredTarget = el => {
+    if (!el || !el.closest) return false;
+    return Boolean(
+      el.closest('button, a, input, select, textarea, dialog, [role="button"], .heart-scene .verse-body'),
+    );
+  };
+
+  targetDoc.addEventListener(
+    'touchstart',
+    ev => {
+      if (finishing || sheetDialog.open || tocDialog.open || isInAppSutraReaderOpen()) return;
+      if (!ev.touches || ev.touches.length !== 1) {
+        tracking = false;
+        return;
+      }
+      if (isIgnoredTarget(ev.target)) {
+        tracking = false;
+        return;
+      }
+      const touch = ev.touches[0];
+      startX = touch.clientX;
+      startY = touch.clientY;
+      startTime = Date.now();
+      tracking = true;
+    },
+    { passive: true },
+  );
+
+  targetDoc.addEventListener(
+    'touchmove',
+    ev => {
+      if (!tracking) return;
+      if (!ev.touches || ev.touches.length > 1) {
+        tracking = false;
+      }
+    },
+    { passive: true },
+  );
+
+  targetDoc.addEventListener(
+    'touchcancel',
+    () => {
+      tracking = false;
+    },
+    { passive: true },
+  );
+
+  targetDoc.addEventListener(
+    'touchend',
+    ev => {
+      if (!tracking) return;
+      tracking = false;
+      if (!ev.changedTouches || ev.changedTouches.length !== 1) return;
+      if (sheetDialog.open || tocDialog.open || isInAppSutraReaderOpen()) return;
+      const elapsed = Date.now() - startTime;
+      if (elapsed > 900) return;
+      const touch = ev.changedTouches[0];
+      const dx = touch.clientX - startX;
+      const dy = touch.clientY - startY;
+      if (Math.abs(dx) < 48 || Math.abs(dx) < Math.abs(dy) * 1.35) return;
+      const now = Date.now();
+      if (now - lastSwipeTurnAt < 180) return;
+      lastSwipeTurnAt = now;
+      if (dx < 0) goNext();
+      else goPrev();
+    },
+    { passive: true },
+  );
+}
+bindTouchSwipe(document);
 
 // Clicking the bottom scripture bar expands the complete scripture & canonical source sheet
 scriptureBand.addEventListener('click', () => {
@@ -1737,8 +1915,10 @@ function handleKeydown(e) {
 window.addEventListener('keydown', handleKeydown);
 window.addEventListener('resize', () => {
   layoutInnerArtwork();
+  alignHeartSutraRightEdge(true);
   if (etaEl && !etaEl.hidden && currentState.total > 0) {
-    etaEl.textContent = formatRemainingReading(book.id, currentState.index, currentState.total, activeLang, {
+    const effectiveTotal = getEffectiveLastIndex(currentState) + 1;
+    etaEl.textContent = formatRemainingReading(book.id, Math.min(currentState.index, effectiveTotal - 1), effectiveTotal, activeLang, {
       compact: window.innerWidth <= 560,
     });
   }
@@ -1775,6 +1955,7 @@ frameEl.addEventListener('load', () => {
     style.id = 'ag-reader-injected';
     style.textContent = INJECTED_CSS;
     frameDoc.head.append(style);
+    bindTouchSwipe(frameDoc);
 
     // Jump to saved bookmark position (clamped to effective visible steps)
     const saved = store.get();
@@ -1816,9 +1997,15 @@ frameEl.addEventListener('load', () => {
 
     const art = frameDoc.querySelector('#art');
     art?.addEventListener('load', () => requestAnimationFrame(layoutInnerArtwork));
-    frameWin.addEventListener('resize', () => requestAnimationFrame(layoutInnerArtwork));
+    frameWin.addEventListener('resize', () => requestAnimationFrame(() => {
+      layoutInnerArtwork();
+      alignHeartSutraRightEdge(true);
+    }));
     window.visualViewport?.addEventListener('resize', () => requestAnimationFrame(layoutInnerArtwork));
-    frameDoc.fonts?.ready?.then(() => requestAnimationFrame(layoutInnerArtwork)).catch(() => {});
+    frameDoc.fonts?.ready?.then(() => requestAnimationFrame(() => {
+      layoutInnerArtwork();
+      alignHeartSutraRightEdge(true);
+    })).catch(() => {});
 
     // Route iframe arrow keys through outer goNext/goPrev so skipped scenes and
     // completion gating behave identically whether focus is inside or outside the iframe.
@@ -1858,6 +2045,7 @@ frameEl.addEventListener('load', () => {
         autoPlay,
         lastAutoDelayMs,
         ...currentState,
+        effectiveLast: getEffectiveLastIndex(currentState),
         sheetOpen: sheetDialog.open,
         scripturePreview: scripturePreview.textContent,
         sourceHref: sheetSource.href,

@@ -2,10 +2,10 @@
 // Reuses the canonical continuous terrain, artwork, navigation, boat/kitten
 // renderer, and local saves without modifying game25D/ or play/.
 import * as THREE from 'three';
-import { store } from '../play/collection/store.js?v=joy-walk-game-1';
+import { store } from '../play/collection/store.js?v=muse-fix-20261220-1';
 import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
 import { routeOrder, FINAL_BOOK_ID } from '../play/route/data.js?v=joy-walk-game-1';
-import { getGameBookAccess, isFinalGameBookRevealed } from '../play/route/eligibility.js?v=joy-walk-game-1';
+import { getGameBookAccess, isFinalGameBookRevealed } from '../play/route/eligibility.js?v=muse-fix-20261220-1';
 import { PRIMARY_BOOK_LANDMARK } from '../play/worldmap-v4/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
@@ -1571,6 +1571,7 @@ export function createWorldController({
     // Spacious, elder-friendly vertical regional bookshelf map for mobile portrait (<= 760px)
     const mobileMap = document.createElement('div');
     mobileMap.className = 'ag-mobile-map';
+    const finalRevealed = isFinalGameBookRevealed(store.get().completed);
     const mobileGroups = [
       {
         virt: '慧',
@@ -1582,7 +1583,6 @@ export function createWorldController({
           ['aggregates_lake', '苦諦・五陰'],
           ['senses_lake', '苦諦・六處'],
           ['dependent_origination_court', '集諦・十二因緣'],
-          ['fruition_valley', '滅諦・涅槃（四果）'],
         ],
       },
       {
@@ -1633,6 +1633,13 @@ export function createWorldController({
           ['faith-root-power', '五根五力（北境五島）'],
           ['mindfulness-awakening', '七覺支（北境雪峰）'],
         ],
+      },
+      {
+        virt: finalRevealed ? '滅' : '終',
+        title: finalRevealed ? '滅諦・涅槃（四果）' : '尚未揭曉的旅程',
+        regionId: 'wisdom-final',
+        tone: 'sky',
+        items: [['fruition_valley', '滅諦・涅槃（四果）']],
       },
     ];
 
@@ -2153,17 +2160,39 @@ export function createWorldController({
     };
     reportProgress(8, '正在載入海面與地形資料…');
 
-    // Warm the browser HTTP cache in parallel without duplicating CPU image decoding.
-    prewarmPreparedWebpCache((loaded, total) => {
-      if (disposed || highWaterPct >= 38) return;
-      const pct = Math.round(10 + (loaded / Math.max(1, total)) * 28);
-      reportProgress(pct, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total });
-    });
-
-    // Track real DOM artwork mounting (world + overview copies: pieces + scenery + northern plates)
-    // so progress advances smoothly from 38% -> 90% instead of freezing at 80%.
+    // Track both WebP cache prewarm and DOM artwork mounting against a single
+    // unified denominator so the loading label never jumps backward (e.g. 61/69 -> 1/112).
     const expectedMountNodes = 112;
+    let prewarmTotal = 69;
+    let prewarmLoaded = 0;
     let mountedNodes = 0;
+    let maxUnifiedLoaded = 0;
+    const emitUnifiedAssetProgress = () => {
+      if (disposed) return;
+      const unifiedTotal = prewarmTotal + expectedMountNodes;
+      const rawLoaded = Math.min(unifiedTotal, Math.min(prewarmLoaded, prewarmTotal) + Math.min(mountedNodes, expectedMountNodes));
+      const unifiedLoaded = Math.max(maxUnifiedLoaded, rawLoaded);
+      maxUnifiedLoaded = unifiedLoaded;
+      const pct = Math.round(8 + (unifiedLoaded / Math.max(1, unifiedTotal)) * 82);
+      reportProgress(pct, '正在載入繪本世界地景（{loaded} / {total}）…', {
+        loaded: unifiedLoaded,
+        total: unifiedTotal,
+      });
+    };
+
+    // Warm the browser HTTP cache in parallel without duplicating CPU image decoding.
+    const prewarmState = prewarmPreparedWebpCache((loaded, total) => {
+      if (disposed) return;
+      if (total > 0) prewarmTotal = total;
+      prewarmLoaded = Math.max(prewarmLoaded, loaded);
+      emitUnifiedAssetProgress();
+    });
+    if (prewarmState?.total > 0) {
+      prewarmTotal = prewarmState.total;
+      prewarmLoaded = Math.max(prewarmLoaded, prewarmState.loaded || 0);
+      if (prewarmLoaded > 0) emitUnifiedAssetProgress();
+    }
+
     const countMounted = node => {
       if (!node || node.nodeType !== 1) return 0;
       let n = 0;
@@ -2181,12 +2210,7 @@ export function createWorldController({
       }
       if (!added) return;
       mountedNodes += added;
-      const clampedMounted = Math.min(mountedNodes, expectedMountNodes);
-      const pct = Math.round(38 + (clampedMounted / expectedMountNodes) * 52);
-      reportProgress(pct, '正在載入繪本世界地景（{loaded} / {total}）…', {
-        loaded: clampedMounted,
-        total: expectedMountNodes,
-      });
+      emitUnifiedAssetProgress();
     });
     for (const host of [world, overviewArtHost]) {
       if (host) mountObserver.observe(host, { childList: true, subtree: true });

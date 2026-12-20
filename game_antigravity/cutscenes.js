@@ -14,10 +14,11 @@ const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
 
 export function createCutsceneController({ host, onEnterWorld } = {}) {
   const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)');
-  if (TRAIN_ART?.ready && TRAIN_ART.url) {
-    const warmTrain = new Image();
-    warmTrain.decoding = 'async';
-    warmTrain.src = TRAIN_ART.url;
+  for (const warmUrl of [TITLE_CAT_ART, TRAIN_ART?.ready ? TRAIN_ART.url : null]) {
+    if (!warmUrl) continue;
+    const warmImg = new Image();
+    warmImg.decoding = 'async';
+    warmImg.src = warmUrl;
   }
   let overlay = null;
   let animation = null;
@@ -97,7 +98,8 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     img.className = 'ag-cutscene__art';
     img.src = artUrl;
     img.alt = t(artAlt);
-    img.decoding = 'async';
+    img.decoding = 'auto';
+    if ('fetchPriority' in img) img.fetchPriority = 'high';
     img.draggable = false;
 
     const scrim = document.createElement('div');
@@ -174,13 +176,23 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     function layoutCrawl() {
       resizeFrame = 0;
       if (!overlay || staticMode) return;
+      const vh = viewport.clientHeight;
+      const ch = copy.offsetHeight;
+      if (vh < 40 || ch < 10) {
+        scheduleLayout();
+        return;
+      }
       const frac = progress();
       stopAnimation();
-      const from = Math.round(viewport.clientHeight * 0.62);
-      const to = -copy.offsetHeight - (timing.edgeGapPx ?? 24);
+      const isPortrait = window.innerHeight > window.innerWidth;
+      // Start opening lines immediately inside the visible frame on mobile portrait
+      // instead of waiting in the lower dark fold.
+      const from = Math.round(vh * (isPortrait ? 0.30 : 0.48));
+      const to = -ch - (timing.edgeGapPx ?? 24);
       duration = clamp(((from - to) / (timing.pixelsPerSecond || 44)) * 1000, timing.minDurationMs || 18000, timing.maxDurationMs || 45000);
+      copy.style.transform = `translate3d(0, ${from}px, 0)`;
       animation = copy.animate(
-        [{ transform: `translateY(${from}px)` }, { transform: `translateY(${to}px)` }],
+        [{ transform: `translate3d(0, ${from}px, 0)` }, { transform: `translate3d(0, ${to}px, 0)` }],
         { duration, easing: 'linear', fill: 'both' },
       );
       animation.currentTime = frac * duration;
@@ -195,6 +207,9 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
         resizeFrame = requestAnimationFrame(layoutCrawl);
       }
     }
+
+    listen(img, 'load', scheduleLayout, { once: true });
+    document.fonts?.ready?.then(() => { if (overlay && !staticMode) scheduleLayout(); }).catch(() => {});
 
     listeners.push(onLocaleChange(() => {
       if (!overlay) return;
