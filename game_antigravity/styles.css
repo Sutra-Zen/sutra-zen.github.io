@@ -3229,3 +3229,20 @@ html[lang="en"] .ag-sm-truths__row .ag-sm-pill > span:last-child {
   min-width: 0;
   overflow-wrap: normal;
 }
+
+/* Portrait phones: mainland pieces are 2455 atlas px wide; at scale 0.95 x DPR3 the
+   raster is ~7000px, and mask-image/contain:paint/overflow:hidden on the piece and the
+   11600x5100 .continuous-art force single offscreen surfaces iOS leaves unpainted (white).
+   Drop those traps on portrait phones so tiles can rasterize independently. */
+@media (orientation: portrait) and (max-width: 760px) {
+  #wisdom-world .continuous-art { overflow: visible !important; }
+  #wisdom-world .continuous-piece,
+  #wisdom-world .continuous-seam {
+    mask-image: none !important;
+    -webkit-mask-image: none !important;
+    contain: none !important;
+    overflow: visible !important;
+  }
+}
+.ag-debug-panel{position:fixed;left:8px;top:8px;z-index:9999;background:rgba(255,0,0,.85);color:#fff;font:12px monospace;padding:6px 8px;max-width:90vw;word-break:break-all;pointer-events:none}
+body.ag-debug #wisdom-stage{outline:6px solid red;outline-offset:-6px}

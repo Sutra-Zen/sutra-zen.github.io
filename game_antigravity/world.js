@@ -642,6 +642,13 @@ export function createWorldController({
       stage.style.backgroundSize = `${(1567.5 * view.scale).toFixed(2)}px auto`;
     }
     cullWorldElements(view);
+    if (new URLSearchParams(location.search).has('debug')) {
+      document.body.classList.add('ag-debug');
+      let dbg=document.querySelector('.ag-debug-panel');
+      if(!dbg){dbg=document.createElement('div');dbg.className='ag-debug-panel';document.body.append(dbg);}
+      const hidden=cullItems.filter(i=>i.hidden).length;
+      dbg.textContent=`debug vp=${width}x${height} scale=${view.scale.toFixed(3)} x=${Math.round(view.x)} y=${Math.round(view.y)} cull hidden=${hidden}/${cullItems.length} stageBg=${getComputedStyle(stage).backgroundColor}`;
+    }
     traveller?.setDisplayScale(view.scale);
     placeLabels();
   }
