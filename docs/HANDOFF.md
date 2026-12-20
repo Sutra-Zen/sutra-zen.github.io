@@ -1,3 +1,27 @@
+# 2026-12-20｜依 Muse 直式實測根治 iOS Safari 圖層丟棄（直式裁切 WebP、單層圖、降直式縮放＋X/Y Clamp、解除 isolation/contain）與結算城池 CTA 分位防誤觸
+
+接續 `main`（`20100f0`，PR #215），針對 Muse 直式實機回報仍存的 3 項問題（序章／電車／站點對話直式黑屏、地圖邊緣白條、連點「接著看」誤入城池），於分支 `fix/ios-portrait-layer-budget-and-cta-guard` 完成以下根因修復：
+
+- **1. 【問題 1：序章與電車過場全黑 ＋ 站點對話背景全黑】**：
+  - **直式專用裁切 WebP ＋ 單層 `<picture>`（`game_antigravity/cutscenes.js`、`styles.css`、新增 `cutscene-prologue-portrait.webp` `780×1688` 131 KB 與 `cutscene-train-portrait.webp` `780×1688` 76 KB）**：先前的 16:9 過場圖在 `390×844` 3× DPR 下以 `object-fit: cover` 放大時寬度仍達 `4536px`（超過 iOS Safari 4096px 單邊限制），且同時疊了 `.ag-cutscene__bg` 與 `<img>` 兩層全屏圖。改為單一 `<picture>`（直式透過 `<source media="(orientation: portrait)">` 載入 `780×1688` 專用直式圖，合成尺寸僅 `1170×2532` 遠低於 4096px，錯誤自動回退原 JPEG），移除重複 `.ag-cutscene__bg`、移除 `.ag-cutscene__copy` 的 `will-change: transform` 改採 `translateY`，並於全屏過場期間（`data-ag-screen="prologue|cutscene"`）將背後預載的 `#wisdom-world` 設為 `visibility: hidden` 釋放 iOS GPU 紋理預算。
+  - **站點對話後方 2.5D 地圖黑屏（`game_antigravity/styles.css`、`story-stage.css`）**：移除 `.ag-story-host` 全屏漸層遮罩（改 `background: transparent`）、將對話期間的 `#ag-hud` 由 `opacity: 0.25` 改為 `visibility: hidden`（消除全屏額外合成層）、於直式模式下關閉頂部 HUD 膠囊的 `backdrop-filter` 及 `.ag-stage-aura` 的 `filter: blur(24px)`／`.ag-stage-img` 的 `drop-shadow`。
+- **2. 【問題 2：地圖邊緣白色空條（法輪遺跡左側、五陰湖上下、城池上方）】**：
+  - **降低直式縮放倍率至安全 GPU 預算（`game_antigravity/world.js`）**：將直式 `defaultScale()` 由 `1.42–1.9`（`390×844` 下為 `1.507`，`wisdom` 區塊 3× 高度達 `4527px > 4096px` 導致 Safari 丟棄邊緣 tile 現白條）調降為 `Math.max(0.95, Math.min(1.12, (h + 40) / 1001.25))`（`390×844` 下為 `0.95`，3× 高度降至 `2853px < 4096px`，raster 面積減少約 2.5 倍，同時 `1001.25×0.95 = 951px` 仍完整涵蓋 `844px` 直式畫面）。
+  - **補齊 X＋Y 雙軸邊界 Clamp 與移除合成陷阱（`game_antigravity/world.js`、`styles.css`）**：`updateView()` 於直式主大陸五區非航海狀態同時 clamp X 軸與 Y 軸於彩繪 `atlasRect` 內；於 `styles.css` 覆寫 `#wisdom-stage` 與 `.continuous-art` 為 `isolation: auto !important`、`.continuous-piece` 為 `contain: none !important`，並以 `#0d5a8a` 深海藍純色保底。
+- **3. 【問題 3：連點「接著看」overshoot 誤入心靈城池】**：
+  - **結構分位（`game_antigravity/styles.css`）**：在完讀結算卡片（`.story-dialogue--has-city-cta`）中，將金色「🏰 去城池看看…」按鈕移離右下角原「接著看」熱區——直式手機改為垂直堆疊、城池 CTA 置於「回到地圖」上方（緊接城池變化卡片）；桌機／橫式改為城池 CTA 在左、「回到地圖」維持在右。
+  - **雙層冷卻守門（`play/story/dialogue.js`）**：城池 CTA 冷卻延長至 `800ms`，並為結算卡片的「回到地圖」補上 `400ms` 短冷卻，避免連點最後一句對話時誤進城池或秒關結算卡。
+  - 同步更新 `game_antigravity/{index.html,app.js,story-overlay.js}` 快取參數至 `?v=ios-portrait-layer-20261220-3`。
+- **驗證紀錄與限制**：
+  - 通過全數異動 JS `node --check`、`node play/route/check-route.mjs`、`python3 -B scripts/build-seo.py --check`，`googlee0c995331ec518ae.html` 與 `play/story/dialogue.json` SHA-256 逐位元組不變。
+  - 通過本地 Linux Chromium 與 WebKit headless Playwright 驗證（`0` console／page／HTTP 錯誤）並目視檢查全部截圖：
+    - 直式 `390×844`（3× DPR）Chromium 與 WebKit 序章／電車均原生載入 `780×1688` 直式 WebP、`bgCount === 0`、`willChange === 'auto'`、背景 `#wisdom-world` 為 `hidden`。
+    - 直式地圖確認套用 `scale(0.95)`、`isolation: auto`、`contain: none`、`chipBackdrop: none`，智慧王都彩繪完整覆蓋 `left: -577..1755`、`top: -107..844`；站點對話後方地圖清晰可見、`#ag-hud` 隱藏。
+    - 完讀結算卡片驗證 `0ms` 兩鈕皆 disabled、`480ms`「回到地圖」可用但城池 CTA 仍鎖定、`880ms` 城池 CTA 解鎖；直式城池 CTA 位於「回到地圖」上方（`bottom: 745 <= nextTop: 755`），桌機位於左側（`cityRight: 571 <= nextLeft: 861`）。
+  - 未驗證項目：本次為 Linux 環境 Chromium／WebKit headless 驗證；實體 iPhone Safari 實機圖層丟棄是否完全消除須於合併部署後由 Muse／作者於實機複驗。
+
+---
+
 # 2026-12-20｜消除 store/eligibility 雙重模組實例、修復 iOS 直式過場與對話黑屏／地圖露白與城池 CTA 防誤觸
 
 接續 `main`（`a102d41`，PR #214），於分支 `fix/singleton-store-portrait-ios-camera` 完成以下四項修復（保留四語支援、原經出處與既有存檔相容性）：

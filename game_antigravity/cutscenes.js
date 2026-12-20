@@ -11,12 +11,17 @@ import { getStoryText } from './story-i18n.js?v=webp-sutra-20261216-1';
 
 const TITLE_CAT_ART_FALLBACK = new URL('../play/assets/CC1A7C32-0620-4DB2-BCD2-A9457A83C259.jpeg', import.meta.url).href;
 const TITLE_CAT_ART = new URL('./assets/cutscene-prologue.webp', import.meta.url).href;
+const TITLE_CAT_ART_PORTRAIT = new URL('./assets/cutscene-prologue-portrait.webp', import.meta.url).href;
 const TRAIN_CUTSCENE_ART = new URL('./assets/cutscene-train.webp', import.meta.url).href;
+const TRAIN_CUTSCENE_ART_PORTRAIT = new URL('./assets/cutscene-train-portrait.webp', import.meta.url).href;
 const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
 
 export function createCutsceneController({ host, onEnterWorld } = {}) {
   const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)');
-  for (const warmUrl of [TITLE_CAT_ART, TRAIN_CUTSCENE_ART]) {
+  const preferPortrait = window.innerHeight > window.innerWidth;
+  for (const warmUrl of (preferPortrait
+    ? [TITLE_CAT_ART_PORTRAIT, TRAIN_CUTSCENE_ART_PORTRAIT]
+    : [TITLE_CAT_ART, TRAIN_CUTSCENE_ART])) {
     if (!warmUrl) continue;
     const warmImg = new Image();
     warmImg.decoding = 'async';
@@ -70,6 +75,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     kind,
     label,
     artUrl,
+    portraitArtUrl = null,
     fallbackArtUrl = null,
     artAlt,
     paragraphs,
@@ -97,19 +103,25 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     overlay.setAttribute('aria-modal', 'true');
     overlay.setAttribute('aria-label', t(label));
 
-    // Dedicated CSS background layer (no CSS filter / no GPU layer promotion) so
-    // iOS Safari portrait 3x DPR never drops full-bleed cutscene art to solid black.
-    const bg = document.createElement('div');
-    bg.className = 'ag-cutscene__bg';
-    bg.setAttribute('aria-hidden', 'true');
-    bg.style.backgroundImage = `url("${artUrl}")`;
+    // Single <picture> layer (portrait-cropped 780x1688 WebP on portrait viewports)
+    // so iOS Safari 3x DPR stays well below the 4096px GPU backing-store cap and
+    // never drops the full-bleed cutscene art to solid black.
+    const picture = document.createElement('picture');
+    picture.className = 'ag-cutscene__picture';
+    let portraitSource = null;
+    if (portraitArtUrl) {
+      portraitSource = document.createElement('source');
+      portraitSource.media = '(orientation: portrait)';
+      portraitSource.srcset = portraitArtUrl;
+      picture.append(portraitSource);
+    }
 
     const img = document.createElement('img');
     img.className = 'ag-cutscene__art';
     img.src = artUrl;
     img.alt = t(artAlt);
     img.loading = 'eager';
-    img.decoding = 'sync';
+    img.decoding = 'async';
     if ('fetchPriority' in img) img.fetchPriority = 'high';
     img.draggable = false;
     if (fallbackArtUrl && fallbackArtUrl !== artUrl) {
@@ -117,10 +129,11 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       img.addEventListener('error', () => {
         if (triedFallback) return;
         triedFallback = true;
+        portraitSource?.remove();
         img.src = fallbackArtUrl;
-        bg.style.backgroundImage = `url("${fallbackArtUrl}")`;
       });
     }
+    picture.append(img);
 
     const scrim = document.createElement('div');
     scrim.className = 'ag-cutscene__scrim';
@@ -177,7 +190,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       footer.append(secondaryBtn);
     }
 
-    overlay.append(bg, img, scrim, viewport, footer);
+    overlay.append(picture, scrim, viewport, footer);
     (host || document.body).append(overlay);
 
     try {
@@ -210,9 +223,9 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       const from = Math.round(vh * (isPortrait ? 0.30 : 0.48));
       const to = -ch - (timing.edgeGapPx ?? 24);
       duration = clamp(((from - to) / (timing.pixelsPerSecond || 44)) * 1000, timing.minDurationMs || 18000, timing.maxDurationMs || 45000);
-      copy.style.transform = `translate3d(0, ${from}px, 0)`;
+      copy.style.transform = `translateY(${from}px)`;
       animation = copy.animate(
-        [{ transform: `translate3d(0, ${from}px, 0)` }, { transform: `translate3d(0, ${to}px, 0)` }],
+        [{ transform: `translateY(${from}px)` }, { transform: `translateY(${to}px)` }],
         { duration, easing: 'linear', fill: 'both' },
       );
       animation.currentTime = frac * duration;
@@ -299,6 +312,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       kind: 'train',
       label: TRAIN_UI.label,
       artUrl: TRAIN_CUTSCENE_ART,
+      portraitArtUrl: TRAIN_CUTSCENE_ART_PORTRAIT,
       fallbackArtUrl: TRAIN_ART.url,
       artAlt: TRAIN_UI.imageAlt,
       paragraphs,
@@ -332,6 +346,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       kind: 'prologue',
       label: '阿含歷史序章',
       artUrl: TITLE_CAT_ART,
+      portraitArtUrl: TITLE_CAT_ART_PORTRAIT,
       fallbackArtUrl: TITLE_CAT_ART_FALLBACK,
       artAlt: '小貓仰望群星與古老經卷的溫潤繪本插畫',
       paragraphs: PROLOGUE_PARAGRAPHS,
