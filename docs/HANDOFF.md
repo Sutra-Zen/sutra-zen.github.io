@@ -1,3 +1,33 @@
+# 2026-12-21｜PR #219 實機仍黑／白：過場改 canvas 呈現、直式停用雙重 cull、抵達強制重繪
+
+接續 `main`（PR #218、#219 已合併部署，版號 `ios-portrait-fix3-20261221-6`）。2026-12-21 07:08–07:28 iPhone 直式（vp 393×793，`?debug=1`）實機：序章／電車仍近全黑，但 debug 證明圖已載入（complete=true、natural 780×1688、current 為直式 WebP、gate false→true）——非載入/decode 問題，是呈現層未繪製。地圖白條仍在（法輪左 x0–30% y21–92% 銳利垂直接縫、完成第 1 本回地圖仍在、點路面才補齊；五陰湖上/中/底大面積白等 8 秒未補；六處頂白帶；輪庭大面積白；城池與八正道驛站正常）；debug scale=0.950、stageBg=rgb(13,90,138) 藍底存在但白區未被覆蓋、cull hidden 91–100/118、x/y 各站幾乎不變。已通過勿回歸：第 1 本假失敗覆蓋層已修、第 1–5 本進度與第 5 本載入正常、首次地圖載入無逾時；接縫銳利可接受。
+
+## 根因與證據（新發現）
+
+- **雙重 cull 衝突（地圖白，關鍵）**：`world.js` `cullWorldElements` 與 `game25D/continuous/artwork.js` `update()`（經 `placeActor` 呼叫）同時對同一批 `.continuous-piece` 設定 `visibility`，margin 分別 600／300、觸發時機不同。且 `tick` 僅在移動中呼叫 `updateView/placeActor`，抵達停止後最終鏡頭位置從未重算 cull/artwork bounds——與「點路面（重新移動）才補齊」、debug x/y 不變吻合。白區為被隱藏或未重繪的 piece 蓋住藍底（stage 藍底存在）。
+- **過場黑**：圖已 decode、CSS 未藏（opacity 1、z 0、scrim ≤0.8）、圖本身明亮（平均 RGB 約 156,117,56／234,186,138），屬 iOS 未繪製 img 圖層；前三輪改 decode 時機、單層、直式裁切皆未解。
+
+## 本次修改
+
+- `cutscenes.js`：過場圖改以 viewport 尺寸 canvas（DPR 上限 2）cover 繪製呈現，img 僅作載入/debug 來源、canvas 繪成後隱藏；resize 重繪。`?debug=1` 擴充 img/canvas computed style（opacity/visibility/display/z/rect/transform/clip/filter）與 `elementFromPoint` 結果。
+- `styles.css`：過場期間一併 `display:none` 標題頁與 `#wisdom-stage`（釋放圖層預算）；直式手機 `.continuous-piece{visibility:visible !important}` 停用 artwork.js 的 cull，`.continuous-art` 底色改深海藍。
+- `world.js`：直式手機（portrait 且寬 <650）停用自身 cull（全 118 塊顯示，A/B 定案；代價：圖層樹保留全部圖塊，記憶體/效能待實機觀察，若卡頓下一步改為只停用 artwork cull 或切小 piece）；新增 `forceMapRepaint()`（雙 rAF 重算 updateView+placeActor＋transform 0.01px nudge 強制 iOS 重光柵），於移動停止（抵達）、`refreshProgress`（回地圖）、`setInteractive` 時呼叫。
+- 快取版號 `ios-portrait-fix4-20261221-7`：index、shelf、reader.html、app（cutscenes/world）、reader-host、story-overlay。
+
+## 驗證（本地，不等於實機通過）
+
+- 異動 JS `node --check` 通過；cull 座標模擬（393×793、scale 0.95）確認 bounds 計算本身無誤、停用後全塊可見。headless 無法重現 iOS 渲染，實機未驗證：過場 canvas 是否顯示、白條是否消失、停用 cull 效能、接縫。
+- 若仍黑：debug 面板看 canvas=true 與 atPoint/computed 定案，下一步把 canvas 降 DPR 1 或拆上下兩半 canvas。若仍白：cull 已全停用，白即圖層未繪製，下一步切小 piece（2455px 寬分段）或改 piece 內容為分段 img。若變卡：恢復 world cull、只保留 CSS 停用 artwork cull 再測。
+
+## 實機複測清單（合併部署後，iPhone 直式，建議 `?debug=1`）
+
+1. 清除進度：序章／電車是否有插圖（記錄 debug canvas/atPoint）。
+2. 法輪左側、五陰湖上下、六處頂、輪庭、城池：無純白；抵達後不點路面等 8 秒確認不需觸發才補齊；記錄流暢度。
+3. 第 1 本首次進入無假失敗；第 1–5 本進度與主線即時更新。
+4. 回歸：閱讀器滿版、《心經》、設定／自動播放、完成判定、首次地圖載入時間。
+
+---
+
 # 2026-12-21｜Muse 直式實機複測 PR #218 後仍黑／白：移除地圖 mask 大圖層陷阱、過場 async 解碼、閱讀器假失敗守門、?debug=1 診斷
 
 接續 `main`（PR #218 已合併部署，版號 `ios-portrait-fix2-20261220-5`）。2026-12-21 06:39–06:56 iPhone 直式（786×1586 截圖像素）實機複測：序章與電車等 8+10 秒仍全黑（DOM 有直式圖元素）；地圖白條仍嚴重（法輪遺跡左側純白寬 0–31%、五陰湖僅中間高 23–44% 有圖、六處上方白帶 0–17%、十二因緣幾乎整屏白；城池與八正道驛站正常）；第 1 本首次進入出現「繪本載入失敗」覆蓋層但底層已載入、重載恢復，第 2–5 本正常；進度與首次地圖載入（約 5–15 秒未逾時）正常勿回歸。橫式先前已破關 14/14、第 5 本載入已修好。

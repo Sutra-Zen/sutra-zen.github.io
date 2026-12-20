@@ -509,6 +509,17 @@ export function createWorldController({
 
   function cullWorldElements(v, { force = false } = {}) {
     if (!cullItems.length || !v || !(v.scale > 0)) return;
+    // Portrait phones: cull disabled (A/B decisive). Two cull systems (here +
+    // artwork.js update) set visibility on the same pieces; arrival frames left
+    // visible pieces hidden/unpainted (white) until a tap restarted movement.
+    // CSS also forces .continuous-piece visible !important in this condition.
+    if (v.height > v.width && v.width < 650) {
+      for (const item of cullItems) {
+        if (item.hidden) { item.hidden = false; item.el.style.visibility = ''; }
+      }
+      lastCullBounds = null;
+      return;
+    }
     const margin = v.height > v.width && v.width < 650 ? 600 : 420;
     const left = -v.x / v.scale - margin;
     const top = -v.y / v.scale - margin;
@@ -563,6 +574,23 @@ export function createWorldController({
     const custom = m?.kind === 'service' && finitePoint(a?.labelPoint);
     const p = display || projection.project(custom ? a.labelPoint : pointFor(id));
     return { ...p, y: p.y - 16 };
+  }
+
+  let repaintFrame = 0;
+  function forceMapRepaint() {
+    cancelAnimationFrame(repaintFrame);
+    repaintFrame = requestAnimationFrame(() => {
+      repaintFrame = requestAnimationFrame(() => {
+        if (disposed || !ready) return;
+        updateView();
+        placeActor();
+        // Nudge transform by a sub-pixel to force iOS tile re-rasterization.
+        world.style.transform = `translate(${view.x}px,${view.y + 0.01}px) scale(${view.scale})`;
+        requestAnimationFrame(() => {
+          if (!disposed && ready) world.style.transform = `translate(${view.x}px,${view.y}px) scale(${view.scale})`;
+        });
+      });
+    });
   }
 
   function updateView() {
@@ -2282,6 +2310,7 @@ export function createWorldController({
       updateDecorations();
       updatePrimaryCta();
       updateView();
+      forceMapRepaint();
       if (overview?.open) renderOverview();
     }
   }
@@ -3060,7 +3089,14 @@ export function createWorldController({
         updatePrimaryCta();
         placeActor();
         updateDockActionPill();
+      } else if (wasMoving) {
+        // Arrival frame: final camera/artwork bounds were never recomputed after
+        // movement stopped, leaving white unpainted areas until the next tap.
+        updateView();
+        placeActor();
+        forceMapRepaint();
       }
+      wasMoving = moving;
       traveller.render(ts);
 
       if (toastUntil && ts > toastUntil) {
@@ -3076,6 +3112,7 @@ export function createWorldController({
 
     frame = requestAnimationFrame(tick);
   }
+  let wasMoving = false;
 
   const stopLocale = onLocaleChange(() => {
     if (disposed) return;
@@ -3130,6 +3167,7 @@ export function createWorldController({
       if (ready) {
         updatePrimaryCta();
         updateView();
+        forceMapRepaint();
         refreshDockActionPill();
       }
     },
