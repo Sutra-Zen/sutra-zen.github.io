@@ -1,6 +1,6 @@
 import { CITY_SPOTS } from './data.js?v=joy-walk-game-1';
 import { CATALOG } from '../collection/catalog.js?v=joy-walk-game-1';
-import { store } from '../collection/store.js?v=joy-walk-game-1';
+import { store } from '../collection/store.js?v=singleton-store-20261220-2';
 import { deriveCityState, routeOrder } from '../route/selectors.js?v=joy-walk-game-1';
 import {renderCityRewards,renderRewardSourcePreview} from './city-rewards.js?v=joy-walk-game-1';
 

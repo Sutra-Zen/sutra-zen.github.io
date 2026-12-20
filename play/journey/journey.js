@@ -1,17 +1,17 @@
 // Presentation-only handoff for the single painted game. No old map renderer,
 // background atlas or alternative-mode selector is loaded by this document.
-import {store} from '../collection/store.js?v=joy-walk-game-1';
+import {store} from '../collection/store.js?v=singleton-store-20261220-2';
 import {CATALOG} from '../collection/catalog.js?v=joy-walk-game-1';
 import {routeStatus} from '../route/selectors.js?v=joy-walk-game-1';
 import {routeMetadata} from '../route/metadata.js?v=joy-walk-game-1';
-import {getGameBookAccess} from '../route/eligibility.js?v=joy-walk-game-1';
+import {getGameBookAccess} from '../route/eligibility.js?v=singleton-store-20261220-2';
 import {storyStore} from '../story/store.js?v=joy-walk-game-1';
 import {pendingStory} from '../story/pending.js?v=joy-walk-game-1';
-import {getRequiredStoryEvent,ENDING_FINISHED_ID} from '../story/flow.js?v=joy-walk-game-1';
+import {getRequiredStoryEvent,ENDING_FINISHED_ID} from '../story/flow.js?v=singleton-store-20261220-2';
 import {BOOK_FLOWS,ENDING_EVENTS} from '../story/handoff.js?v=joy-walk-game-1';
 import {STORY_SCENES} from '../story/data.js?v=joy-walk-game-1';
 import {TRAIN_SCENE_IDS} from '../opening/data.js?v=joy-walk-game-1';
-import {initializeStoryDialogue} from '../story/dialogue.js?v=game-four-languages-20261212-1';
+import {initializeStoryDialogue} from '../story/dialogue.js?v=singleton-store-20261220-2';
 import {initializeTrainOpening} from '../opening/opening.js?v=game-four-languages-20261212-1';
 import {initializePrologue} from '../prologue/prologue.js?v=game-four-languages-20261212-1';
 import {initializeJourneyEnding} from '../ending/ending.js?v=game-four-languages-20261212-1';

@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import {initializeGameShell} from '../../play/game-shell.js?v=game-four-languages-20261212-1';
 import {setMapMode} from '../../play/map-mode.js?v=title-north-books-1';
-import {journeyFor,MAINLINE_URL,store} from '../../game3D/journey.js?v=title-north-books-1';
+import {journeyFor,MAINLINE_URL,store} from '../../game3D/journey.js?v=singleton-store-20261220-2';
 import {createJoystick} from '../../game3D/joystick.js?v=joy-walk-world-1';
 import {createPaintedProjection,createPaintedTraveller} from '../painted-traveller.js?v=title-north-books-1';
 import {createWorldTerrain,WORLD_PROJECTION} from './terrain.js?v=painted-world-1';

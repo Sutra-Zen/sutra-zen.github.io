@@ -2,8 +2,8 @@
 // This owns presentation/history only; the canonical stores and story callbacks
 // still decide eligibility, completion and required chapter dialogue.
 import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
-import { canReadGameBook, canReviewGameBook } from '../play/route/eligibility.js?v=muse-fix-20261220-1';
-import { entryComplete, getRequiredStoryEvent } from '../play/story/flow.js?v=webp-sutra-20261216-1';
+import { canReadGameBook, canReviewGameBook } from '../play/route/eligibility.js?v=singleton-store-20261220-2';
+import { entryComplete, getRequiredStoryEvent } from '../play/story/flow.js?v=singleton-store-20261220-2';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
 import { readerEntryLabel } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 import { t, getLanguage, onLocaleChange } from './i18n.js?v=webp-sutra-20261216-1';
@@ -15,7 +15,7 @@ const SUTRA_READER_BASE = new URL('../sutra-reader/', import.meta.url);
 const SUTRA_READER_PATHS = new Set([SUTRA_READER_BASE.pathname, new URL('index.html', SUTRA_READER_BASE).pathname]);
 const MAP_PATH = new URL('index.html', BASE).pathname;
 const OWNER_KEY = 'sutrazenAGView';
-const READER_CACHE_VERSION = 'muse-fix-20261220-1';
+const READER_CACHE_VERSION = 'singleton-store-20261220-2';
 
 export function connectReaderHost() {
   try {

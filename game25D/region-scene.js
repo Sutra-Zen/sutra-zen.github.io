@@ -3,12 +3,12 @@ import {EARTH_ROAD_ASSETS,retainRoadForeground} from './earth-roads/material.js?
 import * as THREE from 'three';
 import {initializeGameShell} from '../play/game-shell.js?v=game-four-languages-20261212-1';
 import {setMapMode} from '../play/map-mode.js?v=title-north-books-1';
-import {journeyFor,MAINLINE_URL,store} from '../game3D/journey.js?v=title-north-books-1';
+import {journeyFor,MAINLINE_URL,store} from '../game3D/journey.js?v=singleton-store-20261220-2';
 import {createJoystick} from '../game3D/joystick.js?v=joy-walk-world-1';
 import {createPaintedProjection,createPaintedTraveller} from './painted-traveller.js?v=title-north-books-1';
 import {TRAIN_SCENE_IDS} from '../play/opening/data.js?v=joy-walk-game-1';
 import {storyStore} from '../play/story/store.js?v=joy-walk-game-1';
-import {getLiveWorldProgress} from './world/progression.js?v=title-north-books-1';
+import {getLiveWorldProgress} from './world/progression.js?v=singleton-store-20261220-2';
 import {createWisdomNavigation} from './wisdom/navigation.js?v=wisdom-traversal-2';
 import {createWaterShimmer} from './water-shimmer.js?v=continuous-world-1';
 import {createAmbientDrift} from './ambient-drift.js?v=peninsula-journey-1';

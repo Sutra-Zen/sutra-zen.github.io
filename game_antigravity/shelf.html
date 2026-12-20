@@ -150,15 +150,55 @@
     <header class="ag-shelf-head">
       <div>
         <h1>繪本書架</h1>
-        <p id="ag-shelf-count" class="ag-shelf-sub">已完成 0 / 14 本・讀完的繪本都能隨時翻開複習</p>
+        <p id="ag-shelf-count" class="ag-shelf-sub"></p>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
         <a class="ag-chip-btn" href="./index.html#map">← 回到地圖</a>
         <a class="ag-chip-btn" href="./city.html">🏰 心靈城池</a>
       </div>
     </header>
+    <script>
+      (function () {
+        var el = document.getElementById('ag-shelf-count');
+        if (!el) return;
+        var count = 0;
+        try {
+          var parentStore = window.parent !== window && window.parent.location.origin === location.origin
+            ? window.parent.__sutrazenCollectionStoreV1__
+            : null;
+          var live = parentStore && typeof parentStore.get === 'function' ? parentStore.get() : null;
+          if (live && Array.isArray(live.completed)) {
+            count = live.completed.length;
+          } else {
+            var raw = localStorage.getItem('sutrazen.play.collection.v1');
+            var parsed = raw ? JSON.parse(raw) : null;
+            if (parsed && Array.isArray(parsed.completed)) {
+              count = parsed.completed.length;
+            } else {
+              var rec = sessionStorage.getItem('sutrazen.play.collection.session.v1');
+              var recParsed = rec ? JSON.parse(rec) : null;
+              if (recParsed && recParsed.state && Array.isArray(recParsed.state.completed)) {
+                count = recParsed.state.completed.length;
+              }
+            }
+          }
+        } catch (e) {}
+        var lang = 'zh-Hant';
+        try {
+          var prefs = JSON.parse(localStorage.getItem('sutrazen.antigravity.prefs.v1') || '{}');
+          if (prefs && typeof prefs.lang === 'string') lang = prefs.lang;
+        } catch (e) {}
+        el.textContent = lang === 'en'
+          ? ('Completed ' + count + ' / 14 · Revisit finished picture books anytime')
+          : lang === 'ja'
+            ? (count + ' / 14 冊完了・読み終えた絵本はいつでも読み返せます')
+            : lang === 'zh-Hans'
+              ? ('已完成 ' + count + ' / 14 本・读完的绘本都能随时翻开复习')
+              : ('已完成 ' + count + ' / 14 本・讀完的繪本都能隨時翻開複習');
+      })();
+    </script>
     <section id="ag-shelf-grid" class="ag-shelf-grid" aria-label="十四本佛法繪本"></section>
   </main>
-  <script type="module" src="./shelf.js?v=muse-fix-20261220-1"></script>
+  <script type="module" src="./shelf.js?v=singleton-store-20261220-2"></script>
 </body>
 </html>

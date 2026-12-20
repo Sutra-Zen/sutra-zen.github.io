@@ -1,18 +1,18 @@
 // Live 2.5D overlay story, module completion notice, and ending controller.
 // Reuses the canonical 78-event script, strict 1->14 eligibility, and local saves
 // without redirecting away from the live 2.5D scene.
-import { store } from '../play/collection/store.js?v=muse-fix-20261220-1';
+import { store } from '../play/collection/store.js?v=singleton-store-20261220-2';
 import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
 import { routeOrder } from '../play/route/data.js?v=joy-walk-game-1';
 import { routeStatus } from '../play/route/selectors.js?v=joy-walk-game-1';
 import { routeMetadata } from '../play/route/metadata.js?v=joy-walk-game-1';
-import { getGameBookAccess } from '../play/route/eligibility.js?v=muse-fix-20261220-1';
+import { getGameBookAccess } from '../play/route/eligibility.js?v=singleton-store-20261220-2';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
-import { ENDING_FINISHED_ID, entryComplete } from '../play/story/flow.js?v=webp-sutra-20261216-1';
+import { ENDING_FINISHED_ID, entryComplete } from '../play/story/flow.js?v=singleton-store-20261220-2';
 import { BOOK_FLOWS, ENDING_EVENTS, ENDING_TRIGGER_ID } from '../play/story/handoff.js?v=webp-sutra-20261216-1';
 import { STORY_ACTORS, STORY_SCENES, canonicalStoryId } from '../play/story/data.js?v=webp-sutra-20261216-1';
-import { initializeStoryDialogue } from '../play/story/dialogue.js?v=webp-sutra-20261216-1';
+import { initializeStoryDialogue } from '../play/story/dialogue.js?v=singleton-store-20261220-2';
 import { initializeDoubtStage } from '../play/story/doubt-stage.js?v=game-four-languages-20261212-1';
 import { initializeJourneyEnding } from '../play/ending/ending.js?v=webp-sutra-20261216-1';
 import { consumeFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';

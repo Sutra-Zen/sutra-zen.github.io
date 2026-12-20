@@ -1,10 +1,10 @@
 // Read the original eligibility/state; the preview never awards or advances a book.
-import {store} from '../play/collection/store.js?v=joy-walk-game-1';
+import {store} from '../play/collection/store.js?v=singleton-store-20261220-2';
 import {CATALOG} from '../play/collection/catalog.js?v=joy-walk-game-1';
-import {getGameBookAccess,currentGameBookId} from '../play/route/eligibility.js?v=joy-walk-game-1';
+import {getGameBookAccess,currentGameBookId} from '../play/route/eligibility.js?v=singleton-store-20261220-2';
 import {storyStore} from '../play/story/store.js?v=joy-walk-game-1';
 import {pendingStory} from '../play/story/pending.js?v=joy-walk-game-1';
-import {getRequiredStoryEvent} from '../play/story/flow.js?v=joy-walk-game-1';
+import {getRequiredStoryEvent} from '../play/story/flow.js?v=singleton-store-20261220-2';
 import {PRIMARY_BOOK_LANDMARK} from '../play/worldmap-v4/data.js?v=joy-walk-game-1';
 export {store};
 export const MAINLINE_URL='/play/journey/?v=title-north-books-1&story=required&focus=current';

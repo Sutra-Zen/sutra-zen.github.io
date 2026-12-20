@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import {createJoystick} from '../../game3D/joystick.js?v=joy-walk-world-1';
-import {journeyFor} from '../../game3D/journey.js?v=title-north-books-1';
+import {journeyFor} from '../../game3D/journey.js?v=singleton-store-20261220-2';
 import {createPaintedProjection,createPaintedTraveller} from '../painted-traveller.js?v=title-north-books-1';
 import {SCENE as C,terrain,entry,interaction,routeWaypoints,sprites} from './scene.js?v=hires-ruin-1';
 

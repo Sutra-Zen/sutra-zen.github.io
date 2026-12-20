@@ -1,4 +1,4 @@
-import {store} from './collection/store.js?v=joy-walk-game-1';
+import {store} from './collection/store.js?v=singleton-store-20261220-2';
 import {GAME_UI as T} from './game-ui-text.js?v=painted-world-game-1';
 import {initializePrologue} from './prologue/prologue.js?v=game-four-languages-20261212-1';
 import {authorReviewEnabled,resetAuthorJourney} from './title-review.js?v=joy-walk-game-1';

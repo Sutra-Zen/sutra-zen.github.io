@@ -1,11 +1,11 @@
 // Six-Gate City host for game_antigravity: reuses canonical play/city modules
 // and local saves while routing returns to ./index.html#map and reads to ./reader.html.
-import { store as localStore } from '../play/collection/store.js?v=muse-fix-20261220-1';
+import { store as localStore } from '../play/collection/store.js?v=singleton-store-20261220-2';
 import { routeMetadata } from '../play/route/metadata.js?v=joy-walk-game-1';
 import { routeStatus, routeBooks } from '../play/route/selectors.js?v=joy-walk-game-1';
-import { canStartGameBook, canReviewGameBook } from '../play/route/eligibility.js?v=muse-fix-20261220-1';
+import { canStartGameBook, canReviewGameBook } from '../play/route/eligibility.js?v=singleton-store-20261220-2';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { entryComplete } from '../play/story/flow.js?v=webp-sutra-20261216-1';
+import { entryComplete } from '../play/story/flow.js?v=singleton-store-20261220-2';
 import { CANONICAL_EXPLANATIONS, MODULE_EXPLANATIONS } from '../play/city/explanations.js?v=joy-walk-game-1';
 import { cityStore, CITY_LAYOUT_EVENT } from '../play/city/modules/store.js?v=joy-walk-game-1';
 import { MODULE_UI as U } from '../play/city/modules/text.js?v=joy-walk-game-1';
@@ -13,7 +13,7 @@ import { initializeModularCity } from '../play/city/modules/scene.js?v=webp-sutr
 import { initializeCityThoughts } from '../play/city/thoughts.js?v=city-labels-top-20261213-1';
 import { T } from '../play/city/text.js?v=city-labels-top-20261213-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=muse-fix-20261220-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=singleton-store-20261220-2';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=webp-sutra-20261216-1';
 import { getCityCanonicalEdition } from './city-source-i18n.js?v=game-four-languages-20261212-1';
 import { buildSutraReaderUrl, openInAppSutraReader } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -167,6 +167,8 @@ thoughts = initializeCityThoughts({
   onSeen: id => cityStore.markThoughtSeen(id),
   onClose: () => document.querySelector('.mod-city__viewport')?.focus({ preventScroll: true }),
 });
+
+updateChrome();
 
 scene = initializeModularCity({
   host: document.querySelector('#city-scene-host'),

@@ -2,20 +2,20 @@
 // Reuses the canonical continuous terrain, artwork, navigation, boat/kitten
 // renderer, and local saves without modifying game25D/ or play/.
 import * as THREE from 'three';
-import { store } from '../play/collection/store.js?v=muse-fix-20261220-1';
+import { store } from '../play/collection/store.js?v=singleton-store-20261220-2';
 import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
 import { routeOrder, FINAL_BOOK_ID } from '../play/route/data.js?v=joy-walk-game-1';
-import { getGameBookAccess, isFinalGameBookRevealed } from '../play/route/eligibility.js?v=muse-fix-20261220-1';
+import { getGameBookAccess, isFinalGameBookRevealed } from '../play/route/eligibility.js?v=singleton-store-20261220-2';
 import { PRIMARY_BOOK_LANDMARK } from '../play/worldmap-v4/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
-import { ENDING_FINISHED_ID } from '../play/story/flow.js?v=webp-sutra-20261216-1';
+import { ENDING_FINISHED_ID } from '../play/story/flow.js?v=singleton-store-20261220-2';
 import { renderSprite } from '../play/city/modules/scene.js?v=webp-sutra-20261216-1';
 import { createJoystick } from '../game3D/joystick.js?v=joy-walk-world-1';
 import { createPaintedProjection } from '../game25D/painted-traveller.js?v=title-north-books-1';
-import { getLiveWorldProgress } from '../game25D/world/progression.js?v=title-north-books-1';
+import { getLiveWorldProgress } from '../game25D/world/progression.js?v=singleton-store-20261220-2';
 import { REGIONAL_LANDMARKS } from '../game25D/regions.js?v=title-north-books-1';
-import { CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
+import { CONTINUOUS_LAYOUT as L, CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
 import { createAntigravityTerrain } from './terrain-patch.js?v=webp-sutra-20261216-1';
 import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js?v=webp-sutra-20261216-1';
@@ -444,8 +444,17 @@ export function createWorldController({
     return { step, heading: Number.isFinite(curYaw) ? curYaw : targetHeading };
   }
 
+  const MAINLAND_PORTRAIT_REGIONS = new Set(['wisdom', 'bamboo', 'effort', 'sandsea', 'fjord']);
+
   function defaultScale() {
-    return stage.clientWidth < 650 ? 1.32 : Math.max(0.92, Math.min(1.28, (stage.clientHeight / C.height) * 1.25));
+    const w = stage.clientWidth || window.innerWidth || 1024;
+    const h = stage.clientHeight || window.innerHeight || 768;
+    if (h > w) {
+      // Portrait viewports (iPhone & portrait iPad): enforce higher min zoom so
+      // 1001px-tall mainland art bands fill the tall screen cleanly without white/blank edges.
+      return Math.max(1.42, Math.min(1.9, h / 560));
+    }
+    return w < 650 ? 1.32 : Math.max(0.92, Math.min(1.28, (h / C.height) * 1.25));
   }
 
   function actorFootprint() {
@@ -481,6 +490,11 @@ export function createWorldController({
     const width = stage.clientWidth;
     const height = stage.clientHeight;
     if (width <= 0 || height <= 0) return;
+    const isPortrait = height > width;
+    const minScale = defaultScale();
+    if (isPortrait && view.scale < minScale) {
+      view.scale = minScale;
+    }
     view.width = width;
     view.height = height;
     const box = stage.getBoundingClientRect();
@@ -490,17 +504,39 @@ export function createWorldController({
         const r = el.getBoundingClientRect();
         return { left: r.left - box.left, right: r.right - box.left, top: r.top - box.top, bottom: r.bottom - box.top };
       });
+    const foot = projection.project(position);
     const next = getCoveredRegionView({
       width: view.width,
       height: view.height,
       sceneWidth: C.width,
       sceneHeight: C.height,
       scale: view.scale,
-      foot: projection.project(position),
+      foot,
       pixelsPerWorldUnit: C.projection.pixelsPerWorldUnit,
       obstacles,
       footprint: actorFootprint(),
     });
+    if (isPortrait && terrain && !terrain.isSailing(position)) {
+      const regionId = terrain.locate?.(position)?.regionId || terrain.sample(position.x, position.z, { radius: 0 })?.regionId;
+      if (MAINLAND_PORTRAIT_REGIONS.has(regionId)) {
+        const piece = L.pieces.find(p => p.regionId === regionId);
+        if (piece) {
+          const scaledTop = piece.atlasRect.top * next.scale;
+          const scaledBottom = piece.atlasRect.bottom * next.scale;
+          if (scaledBottom - scaledTop >= height) {
+            const minY = Math.max(height - C.height * next.scale, height - scaledBottom);
+            const maxY = Math.min(0, -scaledTop);
+            if (minY <= maxY) {
+              const clampedY = Math.max(minY, Math.min(maxY, next.y));
+              const footScreenY = clampedY + foot.y * next.scale;
+              if (footScreenY >= height * 0.16 && footScreenY <= height * 0.86) {
+                next.y = clampedY;
+              }
+            }
+          }
+        }
+      }
+    }
     Object.assign(view, { x: next.x, y: next.y, scale: next.scale });
     world.style.setProperty('--label-scale', String(1 / view.scale));
     world.style.transform = `translate(${view.x}px,${view.y}px) scale(${view.scale})`;
@@ -2145,6 +2181,7 @@ export function createWorldController({
 
   const syncViewport = () => {
     lastUIAt = -Infinity;
+    view.scale = defaultScale();
     if (ready) updateView();
   };
   new ResizeObserver(syncViewport).observe(stage);

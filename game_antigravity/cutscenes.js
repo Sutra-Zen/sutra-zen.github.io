@@ -9,12 +9,14 @@ import { PROLOGUE_EVENTS } from '../play/story/handoff.js?v=webp-sutra-20261216-
 import { t, onLocaleChange } from './i18n.js?v=webp-sutra-20261216-1';
 import { getStoryText } from './story-i18n.js?v=webp-sutra-20261216-1';
 
-const TITLE_CAT_ART = new URL('../play/assets/CC1A7C32-0620-4DB2-BCD2-A9457A83C259.jpeg', import.meta.url).href;
+const TITLE_CAT_ART_FALLBACK = new URL('../play/assets/CC1A7C32-0620-4DB2-BCD2-A9457A83C259.jpeg', import.meta.url).href;
+const TITLE_CAT_ART = new URL('./assets/cutscene-prologue.webp', import.meta.url).href;
+const TRAIN_CUTSCENE_ART = new URL('./assets/cutscene-train.webp', import.meta.url).href;
 const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
 
 export function createCutsceneController({ host, onEnterWorld } = {}) {
   const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)');
-  for (const warmUrl of [TITLE_CAT_ART, TRAIN_ART?.ready ? TRAIN_ART.url : null]) {
+  for (const warmUrl of [TITLE_CAT_ART, TRAIN_CUTSCENE_ART]) {
     if (!warmUrl) continue;
     const warmImg = new Image();
     warmImg.decoding = 'async';
@@ -68,6 +70,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     kind,
     label,
     artUrl,
+    fallbackArtUrl = null,
     artAlt,
     paragraphs,
     paragraphIds = [],
@@ -94,13 +97,30 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     overlay.setAttribute('aria-modal', 'true');
     overlay.setAttribute('aria-label', t(label));
 
+    // Dedicated CSS background layer (no CSS filter / no GPU layer promotion) so
+    // iOS Safari portrait 3x DPR never drops full-bleed cutscene art to solid black.
+    const bg = document.createElement('div');
+    bg.className = 'ag-cutscene__bg';
+    bg.setAttribute('aria-hidden', 'true');
+    bg.style.backgroundImage = `url("${artUrl}")`;
+
     const img = document.createElement('img');
     img.className = 'ag-cutscene__art';
     img.src = artUrl;
     img.alt = t(artAlt);
-    img.decoding = 'auto';
+    img.loading = 'eager';
+    img.decoding = 'sync';
     if ('fetchPriority' in img) img.fetchPriority = 'high';
     img.draggable = false;
+    if (fallbackArtUrl && fallbackArtUrl !== artUrl) {
+      let triedFallback = false;
+      img.addEventListener('error', () => {
+        if (triedFallback) return;
+        triedFallback = true;
+        img.src = fallbackArtUrl;
+        bg.style.backgroundImage = `url("${fallbackArtUrl}")`;
+      });
+    }
 
     const scrim = document.createElement('div');
     scrim.className = 'ag-cutscene__scrim';
@@ -157,7 +177,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       footer.append(secondaryBtn);
     }
 
-    overlay.append(img, scrim, viewport, footer);
+    overlay.append(bg, img, scrim, viewport, footer);
     (host || document.body).append(overlay);
 
     try {
@@ -278,7 +298,8 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     playCrawl({
       kind: 'train',
       label: TRAIN_UI.label,
-      artUrl: TRAIN_ART.url,
+      artUrl: TRAIN_CUTSCENE_ART,
+      fallbackArtUrl: TRAIN_ART.url,
       artAlt: TRAIN_UI.imageAlt,
       paragraphs,
       paragraphIds: TRAIN_SCENE_IDS,
@@ -311,6 +332,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       kind: 'prologue',
       label: '阿含歷史序章',
       artUrl: TITLE_CAT_ART,
+      fallbackArtUrl: TITLE_CAT_ART_FALLBACK,
       artAlt: '小貓仰望群星與古老經卷的溫潤繪本插畫',
       paragraphs: PROLOGUE_PARAGRAPHS,
       paragraphIds: PROLOGUE_EVENTS.map(event => event.id),
