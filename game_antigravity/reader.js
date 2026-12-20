@@ -1391,7 +1391,8 @@ function layoutInnerArtwork() {
       amb.id = 'ag-ambient-bg';
       amb.alt = '';
       amb.setAttribute('aria-hidden', 'true');
-      artFrame.parentNode?.insertBefore(amb, wideArt || artFrame);
+      // wideArt may live outside #image-stage (books 5-14): insert via the reference node's own parent.
+      (wideArt?.parentNode || artFrame.parentNode)?.insertBefore(amb, wideArt || artFrame);
     }
     if (amb.getAttribute('src') !== src) {
       amb.setAttribute('src', src);

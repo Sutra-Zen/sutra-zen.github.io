@@ -147,7 +147,11 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     const verifyAndRelease = () => {
       if (artGateReleased || myToken !== decodeToken || !overlay) return;
       if (typeof img.decode === 'function') {
-        img.decode().then(releaseArtGate, releaseArtGate);
+        img.decode().then(releaseArtGate, () => {
+          // Decode/paint failure must try the next fallback instead of releasing with a black frame.
+          if (fallbackIndex < fallbackQueue.length) { img.src = fallbackQueue[fallbackIndex++]; return; }
+          releaseArtGate();
+        });
       } else {
         releaseArtGate();
       }
