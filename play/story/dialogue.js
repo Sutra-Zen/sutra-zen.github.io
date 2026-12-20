@@ -3,16 +3,37 @@ import {storyStore} from './store.js?v=joy-walk-game-1';
 import {pendingStory} from './pending.js?v=joy-walk-game-1';
 import {renderSprite} from '../city/modules/scene.js?v=ux-polish-20261215-2';
 
+const CITY_CTA_COOLDOWN_MS=400;
 export function initializeStoryDialogue({host,onAction,onClose,onDismiss,onScene,getCompletionFeedback,preparePortrait=null,t=source=>source,eventText=(id,source)=>source,actorName=(id,source)=>source}={}){
  if(!host)throw Error('Missing story dialogue host.');
- const panel=document.createElement('section');panel.className='story-dialogue';panel.hidden=true;panel.setAttribute('role','dialog');panel.setAttribute('aria-modal','true');panel.setAttribute('aria-label',T.dialogue);
+ const panel=document.createElement('section');panel.className='story-dialogue';panel.hidden=true;panel.tabIndex=-1;panel.setAttribute('role','dialog');panel.setAttribute('aria-modal','true');panel.setAttribute('aria-label',T.dialogue);
  panel.innerHTML='<div class="story-dialogue__portrait"><img alt="" width="1254" height="1254"><span class="story-dialogue__sprite"></span>'+Array.from({length:6},()=>'<span class="story-doubt-mark" data-doubt-portrait-mark aria-hidden="true">？</span>').join('')+'</div><div class="story-dialogue__body"><h2 id="story-speaker"></h2><p id="story-line" class="story-dialogue__line"></p><section class="story-dialogue__completion" hidden><h3 id="story-completion-title"></h3><div id="story-completion-content"></div></section><p class="story-dialogue__notice" role="status" hidden></p></div><div class="story-dialogue__actions"><button class="story-dialogue__skip">回到地圖</button><button class="story-dialogue__next" aria-describedby="story-line"></button><button class="story-dialogue__city" hidden></button></div>';
  host.append(panel);
  const image=panel.querySelector('img'),sprite=panel.querySelector('.story-dialogue__sprite'),portrait=panel.querySelector('.story-dialogue__portrait'),line=panel.querySelector('#story-line'),completion=panel.querySelector('.story-dialogue__completion'),secondary=panel.querySelector('.story-dialogue__skip'),primary=panel.querySelector('.story-dialogue__next'),cityBtn=panel.querySelector('.story-dialogue__city');
- let current=null,currentId=null,replay=false,context=null,previousFocus=null,locked=[],showSeq=0,pendingGate=false;
+ let current=null,currentId=null,replay=false,context=null,previousFocus=null,locked=[],showSeq=0,pendingGate=false,cityCooldownTimer=0,cityCooldownUntil=0;
+ function clearCityCooldown(){
+  if(cityCooldownTimer){clearTimeout(cityCooldownTimer);cityCooldownTimer=0;}
+  cityCooldownUntil=0;
+  cityBtn.classList.remove('story-dialogue__city--cooldown');
+ }
+ function armCityCooldown(seq,moveFocus){
+  clearCityCooldown();
+  cityCooldownUntil=performance.now()+CITY_CTA_COOLDOWN_MS;
+  cityBtn.disabled=true;
+  cityBtn.classList.add('story-dialogue__city--cooldown');
+  cityCooldownTimer=setTimeout(()=>{
+   cityCooldownTimer=0;
+   cityCooldownUntil=0;
+   cityBtn.classList.remove('story-dialogue__city--cooldown');
+   if(seq===showSeq&&!pendingGate&&!panel.hidden&&!cityBtn.hidden){
+    cityBtn.disabled=false;
+    if(moveFocus&&document.activeElement===panel)cityBtn.focus({preventScroll:true});
+   }
+  },CITY_CTA_COOLDOWN_MS);
+ }
  function setPending(next){
   pendingGate=next;
-  primary.disabled=next;secondary.disabled=next;cityBtn.disabled=next;
+  primary.disabled=next;secondary.disabled=next;cityBtn.disabled=next||(!cityBtn.hidden&&performance.now()<cityCooldownUntil);
   panel.classList.toggle('story-dialogue--loading-portrait',next);
  }
  function refresh(){
@@ -35,10 +56,11 @@ export function initializeStoryDialogue({host,onAction,onClose,onDismiss,onScene
  }
  function lock(){if(locked.length)return;locked=[...document.querySelectorAll('.wm-viewport,.game-dock')].map(n=>({n,inert:n.inert}));for(const {n} of locked)n.inert=true;}
  function unlock(){for(const {n,inert} of locked)n.inert=inert;locked=[];}
- function close({restoreFocus=true}={}){showSeq++;setPending(false);panel.hidden=true;panel.classList.remove('story-dialogue--has-city-cta');cityBtn.hidden=true;current=null;currentId=null;context=null;host.classList.remove('has-story-dialogue');unlock();onScene?.(null);if(restoreFocus){if(previousFocus?.isConnected&&!previousFocus.inert)previousFocus.focus({preventScroll:true});else onClose?.();}}
+ function close({restoreFocus=true}={}){showSeq++;clearCityCooldown();setPending(false);panel.hidden=true;panel.classList.remove('story-dialogue--has-city-cta');cityBtn.hidden=true;current=null;currentId=null;context=null;host.classList.remove('has-story-dialogue');unlock();onScene?.(null);if(restoreFocus){if(previousFocus?.isConnected&&!previousFocus.inert)previousFocus.focus({preventScroll:true});else onClose?.();}}
  function acknowledge(){if(!replay&&currentId&&current.phase!=='reward')storyStore.markSeen(currentId);}
  function dismiss(){if(pendingGate||!current||!current.allowMapReturn||current.nextSceneId)return;const scene=current,reviewing=replay,flow=context;acknowledge();if(!replay)pendingStory.clear();close();onDismiss?.(scene,{replay:reviewing,context:flow});}
  function commitShow(id,scene,{replay:reviewing=false,focus=true,context:flow=null}={},resolvedPortraitUrl){
+  clearCityCooldown();
   const reward=scene.phase==='reward',actor=STORY_ACTORS[scene.actorId];
   if(panel.hidden)previousFocus=document.activeElement;
   current=scene;currentId=id;replay=reviewing;context=flow||scene.group;panel.dataset.scene=id;panel.dataset.actor=reward?'':scene.actorId;panel.dataset.context=context;panel.dataset.doubtState=scene.doubtState||'';portrait.dataset.storyActor=reward?'':scene.actorId;
@@ -53,7 +75,12 @@ export function initializeStoryDialogue({host,onAction,onClose,onDismiss,onScene
   image.onerror=()=>{image.hidden=true;image.removeAttribute('src');};
   if(!reviewing)pendingStory.set(id,context);
   panel.hidden=false;refresh();host.classList.add('has-story-dialogue');lock();panel.scrollTop=0;onScene?.(scene,{replay,context});
-  if(focus)(cityBtn.hidden?primary:cityBtn).focus({preventScroll:true});
+  if(reward&&!cityBtn.hidden){
+   armCityCooldown(showSeq,focus);
+   if(focus)panel.focus({preventScroll:true});
+  }else if(focus){
+   primary.focus({preventScroll:true});
+  }
   return true;
  }
  function show(id,opts={}){
@@ -94,7 +121,7 @@ export function initializeStoryDialogue({host,onAction,onClose,onDismiss,onScene
   if(!reviewing)pendingStory.clear();close({restoreFocus:false});onAction?.(scene,{replay:reviewing,context:flow,destination:'map'});
  });
  cityBtn.addEventListener('click',()=>{
-  if(pendingGate||!current||cityBtn.hidden)return;
+  if(pendingGate||!current||cityBtn.hidden||cityBtn.disabled||performance.now()<cityCooldownUntil)return;
   const scene=current,reviewing=replay,flow=context;
   if(!reviewing)pendingStory.clear();
   close({restoreFocus:false});

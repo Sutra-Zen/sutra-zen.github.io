@@ -224,16 +224,54 @@
       <a class="ag-city-btn" href="./shelf.html">📚 繪本書架</a>
     </div>
     <div class="ag-city-bar__group">
-      <span id="ag-city-progress" class="ag-city-btn" aria-live="polite">0 / 14</span>
+      <span id="ag-city-progress" class="ag-city-btn" aria-live="polite"></span>
       <button type="button" id="ag-city-continue" class="ag-city-btn ag-city-btn--gold" hidden></button>
     </div>
   </header>
+  <script>
+    (function () {
+      var el = document.getElementById('ag-city-progress');
+      if (!el) return;
+      var count = 0;
+      try {
+        var parentStore = window.parent !== window && window.parent.location.origin === location.origin
+          ? window.parent.__sutrazenCollectionStoreV1__
+          : null;
+        var live = parentStore && typeof parentStore.get === 'function' ? parentStore.get() : null;
+        if (live && Array.isArray(live.completed)) {
+          count = live.completed.length;
+        } else {
+          var raw = localStorage.getItem('sutrazen.play.collection.v1');
+          var parsed = raw ? JSON.parse(raw) : null;
+          if (parsed && Array.isArray(parsed.completed)) {
+            count = parsed.completed.length;
+          } else {
+            var rec = sessionStorage.getItem('sutrazen.play.collection.session.v1');
+            var recParsed = rec ? JSON.parse(rec) : null;
+            if (recParsed && recParsed.state && Array.isArray(recParsed.state.completed)) {
+              count = recParsed.state.completed.length;
+            }
+          }
+        }
+      } catch (e) {}
+      var lang = 'zh-Hant';
+      try {
+        var prefs = JSON.parse(localStorage.getItem('sutrazen.antigravity.prefs.v1') || '{}');
+        if (prefs && typeof prefs.lang === 'string') lang = prefs.lang;
+      } catch (e) {}
+      el.textContent = lang === 'en'
+        ? ('Completed ' + count + ' / 14')
+        : lang === 'ja'
+          ? ('完了 ' + count + ' / 14')
+          : (lang === 'zh-Hans' ? ('已完成 ' + count + ' / 14') : ('已完成 ' + count + ' / 14'));
+    })();
+  </script>
 
   <main id="city-main"></main>
   <dialog id="city-dialog" aria-labelledby="city-dialog-title">
     <button class="close-dialog" data-city-close aria-label="關閉">×</button>
     <div id="city-dialog-content"></div>
   </dialog>
-  <script type="module" src="./city.js?v=muse-fix-20261220-1"></script>
+  <script type="module" src="./city.js?v=singleton-store-20261220-2"></script>
 </body>
 </html>

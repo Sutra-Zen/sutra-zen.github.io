@@ -1,3 +1,31 @@
+# 2026-12-20｜消除 store/eligibility 雙重模組實例、修復 iOS 直式過場與對話黑屏／地圖露白與城池 CTA 防誤觸
+
+接續 `main`（`a102d41`，PR #214），於分支 `fix/singleton-store-portrait-ios-camera` 完成以下四項修復（保留四語支援、原經出處與既有存檔相容性）：
+
+- **1. 【P0 核心根因】消除 `store.js` / `eligibility.js` 雙重 ES Module 實例 ＋ 修復城池／書架 `0 / 14` 閃爍**：
+  - **根因**：`game_antigravity/` 匯入 `play/collection/store.js?v=muse-fix-20261220-1` 與 `eligibility.js?v=muse-fix-20261220-1`，而 `game3D/journey.js`、`game25D/world/progression.js`、`play/collection/reader-bridge.js` 等檔案仍匯入 `?v=joy-walk-game-1`，導致同頁記憶體存在兩份不同步的 `store` 實例，桌機版完讀繪本後 `getLiveWorldProgress()` 讀到舊實例、主線指針停在上一本、下一站不解鎖直到整頁重整。
+  - **修復**：
+    - `play/collection/store.js` 改以 `globalThis.__sutrazenCollectionStoreV1__` 單例管理（僅保留 `?recovery-test=` 隔離供單元測試模擬重載），即使未來任一模組查詢參數不一致也不再產生雙重實例。
+    - 全面統一全專案 25 支 JS/MJS（含 `game_antigravity/`、`game3D/journey.js`、`game25D/world/progression.js`、`play/` 各入口）對 `store.js`、`eligibility.js`、`journey.js`、`progression.js`、`dialogue.js`、`flow.js` 與 HTML 入口之查詢參數為 `?v=singleton-store-20261220-2`。
+    - `game_antigravity/city.html`、`shelf.html` 移除靜態寫死的 `0 / 14` 文字，改以緊接頁首的同步內嵌腳本於首次繪製前自父頁單例／`localStorage`／`sessionStorage` 與語系偏好寫入即時完成冊數，並於 `city.js` 掛載場景前先行 `updateChrome()`。
+- **2. 【P1 手機直式過場動畫與對話背景全黑】**：
+  - **序章與電車過場（`game_antigravity/cutscenes.js`、`styles.css`、新增輕量 WebP 底圖 `cutscene-prologue.webp` 156 KB / `cutscene-train.webp` 114 KB，保留 `play/` 原圖不動）**：移除 `.ag-cutscene__art` 上在 iPhone 3× 直式（`object-fit: cover` 放大後單邊超過 4096px）易觸發 iOS Safari GPU filter 掉層黑屏的 CSS `filter`，改由 `.ag-cutscene__scrim` 承擔壓暗；同時疊加獨立無濾鏡 CSS `background-image` 底層（`.ag-cutscene__bg`）與 `loading="eager" decoding="sync"` `<img>`（載入失敗自動回退原始 JPEG）。
+  - **站點對話後方 2.5D 地圖黑屏（`game_antigravity/styles.css`）**：將 `#wisdom-stage` 由 `overflow: clip !important` 改為 `overflow: hidden !important`、將 `.ag-story-host` 改為 `position: fixed`，並移除 `.ag-story-host .story-dialogue` 上的 `backdrop-filter: blur(8px)` / `-webkit-backdrop-filter: blur(8px)`（避免 3× 直式 iOS Safari 對 `11920×5100` 地圖層執行模糊回讀導致整片底圖黑掉），同步微調對話框深底不透明度維持清晰對比。
+- **3. 【P1 手機直式地圖邊緣露白（五陰湖上下邊緣）】**：
+  - `game_antigravity/world.js`：`defaultScale()` 針對直式視窗（`height > width`，涵蓋 iPhone 與直式 iPad）提高最小縮放倍率（`Math.max(1.42, Math.min(1.9, h / 560))`，`390×844` 下約 `1.507`）；`syncViewport()` 於視窗縮放或橫直旋轉時即時重算 `view.scale = defaultScale()`；`updateView()` 於直式主大陸五區非航海狀態收緊鏡頭上下邊界至該區彩繪 `atlasRect` 範圍。
+  - `game_antigravity/styles.css`：將 `#wisdom-stage` 與 `#wisdom-world` 底色改為與海面貼圖銜接之深海藍 `#0d5a8a`，徹底避免露白。
+- **4. 【P2 防連點誤觸進入心靈城池】**：
+  - `play/story/dialogue.js`、`game_antigravity/styles.css`：完讀結算卡片顯示「去城池看看…」CTA（`.story-dialogue__city`）時加入 `400ms` 防誤觸冷卻（`disabled` ＋ 時間戳守門 ＋ `.story-dialogue__city--cooldown` 視覺提示），冷卻期間焦點暫停於對話面板 `<section>` 避免連按 `Enter` 誤跳，冷卻結束後自動解鎖按鈕與鍵盤焦點。
+- **驗證紀錄與限制**：
+  - 通過全數異動 27 支 JS 檔 `node --check`、Node 單例與 `?recovery-test=` 隔離驗證、`node play/route/check-route.mjs`（16,384 子集 ＋ 全 14 本連貫完讀測試）、HTML 語法檢查、`python3 -B scripts/build-seo.py --check`，以及 `googlee0c995331ec518ae.html`（`05359eab...`）與 `play/story/dialogue.json`（`4ba48943...`）SHA-256 逐位元組不變。
+  - 通過本地 Linux Chromium 與 WebKit headless Playwright 實測（`0` console／page／HTTP 錯誤）：
+    - 桌機 `1280×800` 不重整端對端：從 `0/14` 進《四聖諦》讀完 → 結算卡片 `0ms` 驗證城池 CTA 進入 `400ms` 冷卻、於 `50ms` 點擊無效、於 `470ms` 恢復可用 → 回地圖不重整即時更新為 `1/14`、主線推進至「苦諦五陰湖」、地標解鎖為 `current` 且於總覽直接開啟第 2 本入場對話 `five-aggregates.enter.01`。
+    - `city.html` 與 `shelf.html` 於 `DOMContentLoaded`（ES module 執行前）即直接呈現 `已完成 1 / 14`，零閃爍。
+    - 手機直式 `390×844`（3× DPR）Chromium 與 WebKit 截圖目視檢查：序章／電車過場 WebP 成圖無黑屏無 CSS `filter`、站點對話後方 2.5D 地圖清晰無黑屏、橫式（`844×390`，`scale(0.92)`）旋轉直式（`390×844`）即時切至 `scale(1.50714)` 且智慧王都彩繪滿版覆蓋 `y = -665..844` 無白邊。
+  - 未驗證項目：本次為 Linux 環境 Chromium 與 WebKit headless 驗證，尚未於實體 iPhone／iPad Safari 實機驗證 GPU 合成與旋轉行為（需待作者審核合併發布後於實體 iOS 裝置確認）。
+
+---
+
 # 2026-12-20｜緊急修復 Muse 實測回報之 P0 完讀阻斷、手機直式版面、手勢操作與載入／書架／繼續旅程細節
 
 接續 `main`（`fdb5d1c`，PR #213），於分支 `fix/p0-completion-portrait-ux` 完成以下四項修復（保留繁中／簡中／英／日四語支援、官網獨立繪本內容與既有存檔相容性）：
