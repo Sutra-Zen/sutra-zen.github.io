@@ -92,10 +92,21 @@ function supportsWebPAlpha() {
     const c = document.createElement('canvas');
     c.width = 2;
     c.height = 2;
-    return c.toDataURL('image/webp').startsWith('data:image/webp');
-  } catch {
-    return false;
-  }
+    if (c.toDataURL('image/webp').startsWith('data:image/webp')) return true;
+  } catch {}
+  // Apple iOS/iPadOS/macOS Safari (14+) and Firefox decode WebP+alpha natively
+  // even though HTMLCanvasElement.toDataURL('image/webp') falls back to PNG.
+  // This app requires ES module importmaps (Safari 16.4+, Chrome 89+, Firefox 108+),
+  // all of which have full native WebP+alpha image decoding.
+  try {
+    if (typeof HTMLScriptElement?.supports === 'function' && HTMLScriptElement.supports('importmap')) {
+      return true;
+    }
+    if (typeof structuredClone === 'function' && typeof createImageBitmap === 'function') {
+      return true;
+    }
+  } catch {}
+  return false;
 }
 
 function rewriteSingleUrl(raw) {
@@ -212,10 +223,10 @@ export function resolveAcceleratedUrl(url) {
 
 let preparedPrewarmState = null;
 
-// Warm the browser HTTP + decoded MemoryCache for all prepared world WebP textures in parallel
-// while terrain modules initialize, so mountContinuousArtwork's serial loops hit decoded cache.
+// Warm the browser HTTP cache for prepared world WebP textures in parallel without
+// holding 69 decoded RGBA bitmaps (~370 MB) simultaneously in iOS Safari memory.
 export function prewarmPreparedWebpCache(onProgress) {
-  if (typeof Image !== 'function') {
+  if (typeof fetch !== 'function' && typeof Image !== 'function') {
     return { done: Promise.resolve(), total: 0, loaded: 0 };
   }
   if (!preparedPrewarmState) {
@@ -232,20 +243,21 @@ export function prewarmPreparedWebpCache(onProgress) {
       }
     }
     const listeners = new Set();
-    const retained = [];
     const state = { total: urls.length, loaded: 0, listeners, done: null };
     let cursor = 0;
-    const concurrency = Math.min(10, urls.length);
+    const concurrency = Math.min(6, urls.length);
     const worker = async () => {
       while (cursor < urls.length) {
         const idx = cursor++;
-        const img = new Image();
-        img.decoding = 'async';
-        img.src = urls[idx];
-        retained.push(img);
+        const url = urls[idx];
         try {
-          if (typeof img.decode === 'function') await img.decode();
-          else {
+          if (typeof fetch === 'function') {
+            const res = await fetch(url, { credentials: 'same-origin' });
+            if (res.ok) await res.arrayBuffer();
+          } else {
+            const img = new Image();
+            img.decoding = 'async';
+            img.src = url;
             await new Promise(resolve => {
               if (img.complete) { resolve(); return; }
               img.onload = img.onerror = resolve;
@@ -263,10 +275,6 @@ export function prewarmPreparedWebpCache(onProgress) {
     state.done = Promise.all(Array.from({ length: concurrency }, worker)).then(() => {
       state.listeners.clear();
     });
-    // Release temporary Image handles once the live world DOM owns the rendered textures.
-    window.addEventListener('sutrazen:world-ready', () => {
-      state.done.then(() => { retained.length = 0; }).catch(() => {});
-    }, { once: true });
     preparedPrewarmState = state;
   }
   if (typeof onProgress === 'function') {

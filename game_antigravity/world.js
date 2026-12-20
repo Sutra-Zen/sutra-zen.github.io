@@ -18,7 +18,7 @@ import { REGIONAL_LANDMARKS } from '../game25D/regions.js?v=title-north-books-1'
 import { CONTINUOUS_LAYOUT as L, CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
 import { createAntigravityTerrain } from './terrain-patch.js?v=webp-sutra-20261216-1';
-import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js?v=webp-sutra-20261216-1';
+import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js?v=ios-safari-webp-cull-20261220-4';
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
 import { createStorybookTraveller } from './traveller.js?v=webp-sutra-20261216-1';
@@ -106,6 +106,11 @@ export function createWorldController({
   let lastTransport = 'walk';
   let ctaAction = null;
   let refreshDockActionPill = () => {};
+  let cullItems = [];
+  let lastCullBounds = null;
+  let lastViewportW = 0;
+  let lastViewportH = 0;
+  let stageOceanActive = false;
 
   const accessIdFor = id => {
     const m = DISPLAY_LANDMARKS.find(item => item.id === id);
@@ -450,12 +455,84 @@ export function createWorldController({
     const w = stage.clientWidth || window.innerWidth || 1024;
     const h = stage.clientHeight || window.innerHeight || 768;
     if (h > w) {
-      // Keep portrait scale close to landscape (0.95–1.12) so iOS Safari 3x DPR stays
-      // well below its 4096px GPU tile backing-store limit (avoiding white dropped tiles
-      // and dialogue black-outs) while still covering the 1001px-tall mainland vertically.
-      return Math.max(0.95, Math.min(1.12, (h + 40) / 1001.25));
+      // Keep narrow 3x-DPR portrait phones near 0.95–1.12 so textures stay well
+      // below iOS Safari's GPU backing-store limits; allow 2x-DPR portrait iPads
+      // (>= 650px wide, height > 1121px) up to 1.42 so tall screens stay filled.
+      const maxPortrait = w >= 650 ? 1.42 : 1.12;
+      return Math.max(0.95, Math.min(maxPortrait, (h + 40) / 1001.25));
     }
     return w < 650 ? 1.32 : Math.max(0.92, Math.min(1.28, (h / C.height) * 1.25));
+  }
+
+  function parseAtlasDim(raw, total) {
+    if (typeof raw !== 'string' || !raw) return NaN;
+    const val = parseFloat(raw);
+    if (!Number.isFinite(val)) return NaN;
+    return raw.trim().endsWith('%') ? (val / 100) * total : val;
+  }
+
+  function buildWorldCullIndex() {
+    cullItems = [];
+    lastCullBounds = null;
+    if (!world) return;
+    const seen = new Set();
+    const candidates = world.querySelectorAll(
+      '.continuous-art > .continuous-piece, .continuous-art > img, .continuous-northern-scenery > *, .continuous-northsea-peaks > *, #wisdom-world > .continuous-piece, #wisdom-world > img.ag-fg-occluder',
+    );
+    for (const el of candidates) {
+      if (seen.has(el)) continue;
+      seen.add(el);
+      const left = parseAtlasDim(el.style.left, C.width);
+      const top = parseAtlasDim(el.style.top, C.height);
+      const width = parseAtlasDim(el.style.width, C.width);
+      let height = parseAtlasDim(el.style.height, C.height);
+      if (!Number.isFinite(height) && Number.isFinite(width) && width > 0) {
+        if (el.naturalWidth > 0 && el.naturalHeight > 0) {
+          height = width * (el.naturalHeight / el.naturalWidth);
+        } else if (el.offsetHeight > 0) {
+          height = el.offsetHeight;
+        } else {
+          height = width;
+        }
+      }
+      if (![left, top, width, height].every(Number.isFinite) || width <= 0 || height <= 0) continue;
+      cullItems.push({
+        el,
+        left,
+        top,
+        right: left + width,
+        bottom: top + height,
+        hidden: false,
+      });
+    }
+  }
+
+  function cullWorldElements(v, { force = false } = {}) {
+    if (!cullItems.length || !v || !(v.scale > 0)) return;
+    const margin = v.height > v.width && v.width < 650 ? 200 : 420;
+    const left = -v.x / v.scale - margin;
+    const top = -v.y / v.scale - margin;
+    const right = (v.width - v.x) / v.scale + margin;
+    const bottom = (v.height - v.y) / v.scale + margin;
+    if (
+      !force &&
+      lastCullBounds &&
+      Math.abs(lastCullBounds.scale - v.scale) < 1e-4 &&
+      Math.abs(lastCullBounds.left - left) < 48 &&
+      Math.abs(lastCullBounds.top - top) < 48 &&
+      Math.abs(lastCullBounds.right - right) < 48 &&
+      Math.abs(lastCullBounds.bottom - bottom) < 48
+    ) {
+      return;
+    }
+    lastCullBounds = { left, top, right, bottom, scale: v.scale };
+    for (const item of cullItems) {
+      const shouldHide = !(item.left < right && item.right > left && item.top < bottom && item.bottom > top);
+      if (shouldHide !== item.hidden) {
+        item.hidden = shouldHide;
+        item.el.style.display = shouldHide ? 'none' : '';
+      }
+    }
   }
 
   function actorFootprint() {
@@ -492,9 +569,12 @@ export function createWorldController({
     const height = stage.clientHeight;
     if (width <= 0 || height <= 0) return;
     const isPortrait = height > width;
-    const targetScale = defaultScale();
-    if (isPortrait) {
-      view.scale = targetScale;
+    if (width !== lastViewportW || height !== lastViewportH) {
+      lastViewportW = width;
+      lastViewportH = height;
+      if (isPortrait) {
+        view.scale = defaultScale();
+      }
     }
     view.width = width;
     view.height = height;
@@ -528,11 +608,11 @@ export function createWorldController({
             const minX = Math.max(width - C.width * next.scale, width - scaledRight);
             const maxX = Math.min(0, -scaledLeft);
             if (minX <= maxX) {
+              const padX = Math.min(44, width * 0.1);
+              const safeMinX = padX - foot.x * next.scale;
+              const safeMaxX = width - padX - foot.x * next.scale;
               const clampedX = Math.max(minX, Math.min(maxX, next.x));
-              const footScreenX = clampedX + foot.x * next.scale;
-              if (footScreenX >= width * 0.16 && footScreenX <= width * 0.84) {
-                next.x = clampedX;
-              }
+              next.x = Math.max(safeMinX, Math.min(safeMaxX, clampedX));
             }
           }
           const scaledTop = piece.atlasRect.top * next.scale;
@@ -541,11 +621,12 @@ export function createWorldController({
             const minY = Math.max(height - C.height * next.scale, height - scaledBottom);
             const maxY = Math.min(0, -scaledTop);
             if (minY <= maxY) {
+              const padTop = 76;
+              const padBottom = 56;
+              const safeMinY = padTop - foot.y * next.scale;
+              const safeMaxY = height - padBottom - foot.y * next.scale;
               const clampedY = Math.max(minY, Math.min(maxY, next.y));
-              const footScreenY = clampedY + foot.y * next.scale;
-              if (footScreenY >= height * 0.16 && footScreenY <= height * 0.86) {
-                next.y = clampedY;
-              }
+              next.y = Math.max(safeMinY, Math.min(safeMaxY, clampedY));
             }
           }
         }
@@ -554,6 +635,11 @@ export function createWorldController({
     Object.assign(view, { x: next.x, y: next.y, scale: next.scale });
     world.style.setProperty('--label-scale', String(1 / view.scale));
     world.style.transform = `translate(${view.x}px,${view.y}px) scale(${view.scale})`;
+    if (stageOceanActive) {
+      stage.style.backgroundPosition = `${view.x.toFixed(2)}px ${view.y.toFixed(2)}px`;
+      stage.style.backgroundSize = `${(1567.5 * view.scale).toFixed(2)}px auto`;
+    }
+    cullWorldElements(view);
     traveller?.setDisplayScale(view.scale);
     placeLabels();
   }
@@ -2278,9 +2364,23 @@ export function createWorldController({
     }
     if (disposed) return;
     scrollOverview = createScrollOverview({ host: overviewArtHost, loadStyles: false });
+    // scroll-overview.css replaces .continuous-art.map-copy with the lightweight SVG parchment chart.
+    // Releasing the hidden duplicate 11920x5100 overview image tree immediately frees ~370 MB of GPU/RGBA memory on iOS Safari.
+    const hiddenMapCopy = overviewArtHost?.querySelector?.('.continuous-art.map-copy');
+    if (hiddenMapCopy) {
+      for (const img of hiddenMapCopy.querySelectorAll('img')) {
+        img.removeAttribute('src');
+        img.remove();
+      }
+      for (const node of hiddenMapCopy.querySelectorAll('.continuous-piece, .northsea-chart, .continuous-northern-scenery, .continuous-northsea-peaks')) {
+        node.remove();
+      }
+      hiddenMapCopy.remove();
+    }
     reportProgress(92, '正在套用海面色階與手繪地景…');
 
-    // Apply blotch-free uniform cobalt ocean tile to both world & overview copies (cache-busted for PWA)
+    // Apply blotch-free uniform cobalt ocean tile on #wisdom-stage (viewport-sized, untransformed)
+    // instead of the 11920x5100 .continuous-art div so iOS Safari never allocates an oversized tiled GPU surface.
     const uniformOceanRaw = new URL('./assets/uniform-ocean-tile.webp?v=v15-ocean-2', import.meta.url).href;
     const uniformOceanUrl = resolveAcceleratedUrl(uniformOceanRaw);
 
@@ -2439,10 +2539,14 @@ export function createWorldController({
         height: '362px',
       },
     ];
-    for (const host of [world, overviewArtHost]) {
-      const artRoot = host?.querySelector?.('.continuous-art');
-      if (!artRoot) continue;
-      artRoot.style.backgroundImage = `url("${uniformOceanUrl}")`;
+    stage.style.backgroundImage = `url("${uniformOceanUrl}")`;
+    stage.style.backgroundRepeat = 'repeat';
+    stage.style.backgroundColor = '#0d5a8a';
+    stageOceanActive = true;
+    const artRoot = world?.querySelector?.('.continuous-art');
+    if (artRoot) {
+      artRoot.style.backgroundImage = 'none';
+      artRoot.style.backgroundColor = 'transparent';
       for (const spec of visualPatches) {
         const patch = document.createElement('img');
         patch.className = spec.cls;
@@ -2471,8 +2575,8 @@ export function createWorldController({
     }
 
     // Expose the common sea only inside reviewed native water contexts. The
-    // prepared land, surf, dock pixels and both copies' registration stay intact.
-    oceanContexts = applyOceanContextMasks({ worldHost: world, overviewHost: overviewArtHost });
+    // prepared land, surf, dock pixels and registration stay intact.
+    oceanContexts = applyOceanContextMasks({ worldHost: world });
 
     // Hide retired/ghost foreground occluders that sat over repainted earth roads, replaced bridges, removed coastal trees, or loose roof polygons
     const ghostOccluderSelectors = [
@@ -2600,6 +2704,7 @@ export function createWorldController({
         visible: () => true,
       });
     }
+    buildWorldCullIndex();
 
     // Sandsea companions (Sloth & Restlessness)
     const companions = [

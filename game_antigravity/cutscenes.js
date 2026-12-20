@@ -32,6 +32,8 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
   let listeners = [];
   let observer = null;
   let resizeFrame = 0;
+  let decodeTimer = 0;
+  let decodeToken = 0;
   let activeKind = null;
   let duration = 0;
   let staticMode = false;
@@ -50,6 +52,9 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
   }
 
   function clearOverlay() {
+    decodeToken += 1;
+    clearTimeout(decodeTimer);
+    decodeTimer = 0;
     stopAnimation();
     cancelAnimationFrame(resizeFrame);
     resizeFrame = 0;
@@ -87,11 +92,13 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     secondaryText = null,
     secondaryAttr = 'data-ag-cutscene-secondary',
     onSecondary = null,
+    onArtReady = null,
     onEnded,
   }) {
     clearOverlay();
     activeKind = kind;
     staticMode = Boolean(reduced?.matches) || typeof Element.prototype.animate !== 'function';
+    const myToken = ++decodeToken;
 
     overlay = document.createElement('section');
     overlay.className = `ag-cutscene ag-cutscene--${kind}${staticMode ? ' is-static' : ''}`;
@@ -103,37 +110,59 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     overlay.setAttribute('aria-modal', 'true');
     overlay.setAttribute('aria-label', t(label));
 
-    // Single <picture> layer (portrait-cropped 780x1688 WebP on portrait viewports)
-    // so iOS Safari 3x DPR stays well below the 4096px GPU backing-store cap and
-    // never drops the full-bleed cutscene art to solid black.
-    const picture = document.createElement('picture');
-    picture.className = 'ag-cutscene__picture';
-    let portraitSource = null;
-    if (portraitArtUrl) {
-      portraitSource = document.createElement('source');
-      portraitSource.media = '(orientation: portrait)';
-      portraitSource.srcset = portraitArtUrl;
-      picture.append(portraitSource);
-    }
-
+    // Plain <img> (no <picture>/<source> race) using portrait-cropped 780x1688 WebP on
+    // portrait viewports with synchronous decode before launching WAAPI crawl animation,
+    // matching play/ending/ending.js so iOS Safari always paints the art on frame 1.
+    const desiredArtSrc = () => (portraitArtUrl && window.innerHeight > window.innerWidth ? portraitArtUrl : artUrl);
     const img = document.createElement('img');
     img.className = 'ag-cutscene__art';
-    img.src = artUrl;
     img.alt = t(artAlt);
     img.loading = 'eager';
-    img.decoding = 'async';
+    img.decoding = 'sync';
     if ('fetchPriority' in img) img.fetchPriority = 'high';
     img.draggable = false;
-    if (fallbackArtUrl && fallbackArtUrl !== artUrl) {
-      let triedFallback = false;
-      img.addEventListener('error', () => {
-        if (triedFallback) return;
-        triedFallback = true;
-        portraitSource?.remove();
-        img.src = fallbackArtUrl;
-      });
-    }
-    picture.append(img);
+
+    const fallbackQueue = [];
+    const primarySrc = desiredArtSrc();
+    if (primarySrc !== artUrl && artUrl) fallbackQueue.push(artUrl);
+    if (fallbackArtUrl && fallbackArtUrl !== primarySrc && fallbackArtUrl !== artUrl) fallbackQueue.push(fallbackArtUrl);
+    let fallbackIndex = 0;
+
+    let artGateReleased = false;
+    const releaseArtGate = () => {
+      if (artGateReleased || myToken !== decodeToken || !overlay) return;
+      artGateReleased = true;
+      clearTimeout(decodeTimer);
+      decodeTimer = 0;
+      try {
+        onArtReady?.();
+      } catch {}
+      if (!staticMode) {
+        requestAnimationFrame(() => {
+          if (myToken === decodeToken && overlay) scheduleLayout();
+        });
+      }
+    };
+
+    const verifyAndRelease = () => {
+      if (artGateReleased || myToken !== decodeToken || !overlay) return;
+      if (typeof img.decode === 'function') {
+        img.decode().then(releaseArtGate, releaseArtGate);
+      } else {
+        releaseArtGate();
+      }
+    };
+
+    listen(img, 'load', verifyAndRelease);
+    listen(img, 'error', () => {
+      if (myToken !== decodeToken || !overlay) return;
+      if (fallbackIndex < fallbackQueue.length) {
+        img.src = fallbackQueue[fallbackIndex++];
+        return;
+      }
+      releaseArtGate();
+    });
+    img.src = primarySrc;
 
     const scrim = document.createElement('div');
     scrim.className = 'ag-cutscene__scrim';
@@ -190,7 +219,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       footer.append(secondaryBtn);
     }
 
-    overlay.append(picture, scrim, viewport, footer);
+    overlay.append(img, scrim, viewport, footer);
     (host || document.body).append(overlay);
 
     try {
@@ -208,7 +237,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
 
     function layoutCrawl() {
       resizeFrame = 0;
-      if (!overlay || staticMode) return;
+      if (!overlay || staticMode || !artGateReleased) return;
       const vh = viewport.clientHeight;
       const ch = copy.offsetHeight;
       if (vh < 40 || ch < 10) {
@@ -236,13 +265,19 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     }
 
     function scheduleLayout() {
-      if (!resizeFrame && overlay && !staticMode) {
+      if (!resizeFrame && overlay && !staticMode && artGateReleased) {
         resizeFrame = requestAnimationFrame(layoutCrawl);
       }
     }
 
-    listen(img, 'load', scheduleLayout, { once: true });
-    document.fonts?.ready?.then(() => { if (overlay && !staticMode) scheduleLayout(); }).catch(() => {});
+    // Position opening lines cleanly even during the brief decode gate
+    if (!staticMode) {
+      const isPortrait = window.innerHeight > window.innerWidth;
+      const initialVh = viewport.clientHeight || window.innerHeight || 720;
+      copy.style.transform = `translateY(${Math.round(initialVh * (isPortrait ? 0.30 : 0.48))}px)`;
+    }
+
+    document.fonts?.ready?.then(() => { if (overlay && !staticMode && artGateReleased) scheduleLayout(); }).catch(() => {});
 
     listeners.push(onLocaleChange(() => {
       if (!overlay) return;
@@ -283,7 +318,13 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       }
     });
 
-    listen(window, 'resize', scheduleLayout);
+    listen(window, 'resize', () => {
+      const nextSrc = desiredArtSrc();
+      if (nextSrc && img.getAttribute('src') !== nextSrc && fallbackIndex === 0) {
+        img.src = nextSrc;
+      }
+      scheduleLayout();
+    });
     listen(document, 'visibilitychange', () => {
       if (!animation) return;
       if (document.hidden) animation.pause();
@@ -296,11 +337,16 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       observer.observe(copy);
     }
 
-    if (!staticMode) scheduleLayout();
+    // Release gate as soon as image decodes (typically <40ms when warmed), or at 1200ms safety timeout
+    if (img.complete && img.naturalWidth > 0) {
+      verifyAndRelease();
+    } else {
+      decodeTimer = window.setTimeout(releaseArtGate, 1200);
+    }
     primaryBtn.focus({ preventScroll: true });
   }
 
-  function startTrain({ replay = false, onComplete } = {}) {
+  function startTrain({ replay = false, onComplete, onArtReady } = {}) {
     const paragraphs = TRAIN_SCENE_IDS.map(id => STORY_SCENES[id]?.text || '').filter(Boolean);
     const finish = skipped => {
       if (!replay) markTrainSeen();
@@ -321,15 +367,16 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       primaryText: '略過並前往地圖',
       primaryAttr: 'data-ag-skip-world',
       onPrimary: () => finish(true),
+      onArtReady,
       onEnded: () => finish(false),
     });
   }
 
-  function startPrologue({ onComplete, chainTrain = false, replay = false, primaryText = chainTrain ? '前往電車過場 →' : '進入標題頁' } = {}) {
+  function startPrologue({ onComplete, onArtReady, chainTrain = false, replay = false, primaryText = chainTrain ? '前往電車過場 →' : '進入標題頁' } = {}) {
     const finishToNext = () => {
       clearOverlay();
       if (chainTrain) {
-        startTrain({ replay, onComplete });
+        startTrain({ replay, onComplete, onArtReady });
       } else {
         onComplete?.({ skipped: false, replay });
       }
@@ -362,6 +409,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
             onSecondary: skipStraightToMap,
           }
         : {}),
+      onArtReady,
       onEnded: finishToNext,
     });
   }

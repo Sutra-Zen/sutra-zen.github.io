@@ -408,16 +408,6 @@ html.ag-standalone #wisdom-stage {
   font-family: "Noto Serif TC", "Songti TC", "PingFang TC", serif;
 }
 
-.ag-cutscene__picture {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  display: block;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-}
-
 .ag-cutscene__art {
   position: absolute;
   top: 0;
@@ -497,10 +487,10 @@ html.ag-standalone #wisdom-stage {
   }
 }
 
-/* Free iOS Safari GPU texture budget during full-screen opening cutscenes */
+/* Free iOS Safari GPU texture budget completely during full-screen opening cutscenes */
 body[data-ag-screen="prologue"] #wisdom-world,
 body[data-ag-screen="cutscene"] #wisdom-world {
-  visibility: hidden;
+  display: none !important;
 }
 
 .ag-cutscene__copy p {
@@ -590,20 +580,21 @@ body[data-ag-screen="cutscene"] #wisdom-world {
   height: 100% !important;
   overflow: hidden !important;
   isolation: auto !important;
-  background: #0d5a8a !important;
+  background-color: #0d5a8a !important;
   touch-action: none;
   cursor: pointer;
 }
 
 #wisdom-world {
-  background: #0d5a8a;
+  background: transparent;
 }
 
-/* Prevent iOS Safari 3x DPR from isolating 11920x5100 artwork or paint-containing
-   2455px chunks into oversized GPU surfaces that get evicted as white/black tiles. */
+/* Prevent iOS Safari 3x DPR from allocating an oversized 11920x5100 GPU tiled surface
+   on .continuous-art or paint-containing 2455px chunks; ocean tile renders on #wisdom-stage. */
 #wisdom-world .continuous-art {
   isolation: auto !important;
-  background-color: #0d5a8a !important;
+  background-image: none !important;
+  background-color: transparent !important;
 }
 
 #wisdom-world .continuous-piece {
@@ -623,6 +614,18 @@ body[data-ag-screen="cutscene"] #wisdom-world {
 
 #ag-actor-scale canvas {
   filter: drop-shadow(0 2px 3px rgba(10, 16, 22, 0.78)) contrast(1.08) saturate(1.12);
+}
+
+/* On narrow 3x-DPR portrait phones, suppress animated shimmer children inside
+   2455x1001 regional chunks and per-frame canvas CSS filters so CoreAnimation
+   does not promote giant chunks into separate GPU surfaces and evict tiles. */
+@media (orientation: portrait) and (max-width: 760px) {
+  #wisdom-world .sz-water-shimmer {
+    display: none !important;
+  }
+  #ag-actor-scale canvas {
+    filter: none;
+  }
 }
 
 #ag-kitten-halo {
