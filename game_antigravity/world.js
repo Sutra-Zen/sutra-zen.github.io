@@ -450,9 +450,10 @@ export function createWorldController({
     const w = stage.clientWidth || window.innerWidth || 1024;
     const h = stage.clientHeight || window.innerHeight || 768;
     if (h > w) {
-      // Portrait viewports (iPhone & portrait iPad): enforce higher min zoom so
-      // 1001px-tall mainland art bands fill the tall screen cleanly without white/blank edges.
-      return Math.max(1.42, Math.min(1.9, h / 560));
+      // Keep portrait scale close to landscape (0.95–1.12) so iOS Safari 3x DPR stays
+      // well below its 4096px GPU tile backing-store limit (avoiding white dropped tiles
+      // and dialogue black-outs) while still covering the 1001px-tall mainland vertically.
+      return Math.max(0.95, Math.min(1.12, (h + 40) / 1001.25));
     }
     return w < 650 ? 1.32 : Math.max(0.92, Math.min(1.28, (h / C.height) * 1.25));
   }
@@ -491,9 +492,9 @@ export function createWorldController({
     const height = stage.clientHeight;
     if (width <= 0 || height <= 0) return;
     const isPortrait = height > width;
-    const minScale = defaultScale();
-    if (isPortrait && view.scale < minScale) {
-      view.scale = minScale;
+    const targetScale = defaultScale();
+    if (isPortrait) {
+      view.scale = targetScale;
     }
     view.width = width;
     view.height = height;
@@ -521,6 +522,19 @@ export function createWorldController({
       if (MAINLAND_PORTRAIT_REGIONS.has(regionId)) {
         const piece = L.pieces.find(p => p.regionId === regionId);
         if (piece) {
+          const scaledLeft = piece.atlasRect.left * next.scale;
+          const scaledRight = piece.atlasRect.right * next.scale;
+          if (scaledRight - scaledLeft >= width) {
+            const minX = Math.max(width - C.width * next.scale, width - scaledRight);
+            const maxX = Math.min(0, -scaledLeft);
+            if (minX <= maxX) {
+              const clampedX = Math.max(minX, Math.min(maxX, next.x));
+              const footScreenX = clampedX + foot.x * next.scale;
+              if (footScreenX >= width * 0.16 && footScreenX <= width * 0.84) {
+                next.x = clampedX;
+              }
+            }
+          }
           const scaledTop = piece.atlasRect.top * next.scale;
           const scaledBottom = piece.atlasRect.bottom * next.scale;
           if (scaledBottom - scaledTop >= height) {

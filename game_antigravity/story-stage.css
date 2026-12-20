@@ -54,6 +54,16 @@
   z-index: 0;
 }
 
+@media (orientation: portrait) {
+  .ag-stage-img {
+    filter: none;
+  }
+  .ag-stage-aura {
+    filter: none;
+    opacity: 0.72;
+  }
+}
+
 .ag-stage-aura--sky {
   background: radial-gradient(ellipse, rgba(255, 241, 224, 0.42) 0%, rgba(128, 174, 214, 0.24) 55%, transparent 78%);
 }
