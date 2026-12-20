@@ -12,7 +12,7 @@ import { ENDING_FINISHED_ID } from '../play/story/flow.js?v=singleton-store-2026
 import { exportJourneyBackup, restoreJourneyBackup, resetJourney } from '../play/journey-save.js?v=singleton-store-20261220-2';
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { createStoryOverlay } from './story-overlay.js?v=ios-portrait-layer-20261220-3';
-import { createCutsceneController } from './cutscenes.js?v=ios-safari-webp-cull-20261220-4';
+import { createCutsceneController } from './cutscenes.js?v=ios-portrait-fix2-20261220-5';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
 import { createReaderHost } from './reader-host.js?v=singleton-store-20261220-2';
@@ -272,7 +272,7 @@ function ensureWorld() {
       updateLoadProgressUI(pct, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total: unifiedTotal });
     }
   });
-  worldPromise = import('./world.js?v=ios-safari-webp-cull-20261220-4').then(({ createWorldController }) => {
+  worldPromise = import('./world.js?v=ios-portrait-fix2-20261220-5').then(({ createWorldController }) => {
     world = createWorldController({
       onLoadProgress: (loaded, total, label, vars = {}) => {
         const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;
@@ -434,14 +434,16 @@ titleStartBtn?.addEventListener('click', () => {
       chainTrain: true,
       replay: false,
       primaryText: '前往電車過場 →',
-      onArtReady: () => { void ensureWorld(); },
+      // Do NOT start the world decode flood during the cutscene: on iPhone portrait it evicts the cutscene art layer (black screen). enterLiveWorld() starts it on completion.
+    onArtReady: () => {},
       onComplete: () => enterLiveWorld(),
     });
   } else if (firstTrain) {
     document.body.dataset.agScreen = 'cutscene';
     cutscenes.startTrain({
       replay: false,
-      onArtReady: () => { void ensureWorld(); },
+      // Do NOT start the world decode flood during the cutscene: on iPhone portrait it evicts the cutscene art layer (black screen). enterLiveWorld() starts it on completion.
+    onArtReady: () => {},
       onComplete: () => enterLiveWorld(),
     });
   } else {
@@ -472,7 +474,8 @@ titleReplayBtn?.addEventListener('click', () => {
   cutscenes.startPrologue({
     chainTrain: true,
     replay: true,
-    onArtReady: () => { void ensureWorld(); },
+    // Do NOT start the world decode flood during the cutscene: on iPhone portrait it evicts the cutscene art layer (black screen). enterLiveWorld() starts it on completion.
+    onArtReady: () => {},
     onComplete: () => enterLiveWorld(),
   });
 });
@@ -651,7 +654,8 @@ $('#ag-settings-replay')?.addEventListener('click', () => {
   cutscenes.startPrologue({
     chainTrain: true,
     replay: true,
-    onArtReady: () => { void ensureWorld(); },
+    // Do NOT start the world decode flood during the cutscene: on iPhone portrait it evicts the cutscene art layer (black screen). enterLiveWorld() starts it on completion.
+    onArtReady: () => {},
     onComplete: () => enterLiveWorld(),
   });
 });

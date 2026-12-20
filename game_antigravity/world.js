@@ -509,7 +509,7 @@ export function createWorldController({
 
   function cullWorldElements(v, { force = false } = {}) {
     if (!cullItems.length || !v || !(v.scale > 0)) return;
-    const margin = v.height > v.width && v.width < 650 ? 200 : 420;
+    const margin = v.height > v.width && v.width < 650 ? 600 : 420;
     const left = -v.x / v.scale - margin;
     const top = -v.y / v.scale - margin;
     const right = (v.width - v.x) / v.scale + margin;
@@ -530,7 +530,8 @@ export function createWorldController({
       const shouldHide = !(item.left < right && item.right > left && item.top < bottom && item.bottom > top);
       if (shouldHide !== item.hidden) {
         item.hidden = shouldHide;
-        item.el.style.display = shouldHide ? 'none' : '';
+        // visibility (not display) keeps the raster cached, avoiding white re-raster tiles when re-entering the viewport on iOS.
+        item.el.style.visibility = shouldHide ? 'hidden' : '';
       }
     }
   }
@@ -612,7 +613,8 @@ export function createWorldController({
               const safeMinX = padX - foot.x * next.scale;
               const safeMaxX = width - padX - foot.x * next.scale;
               const clampedX = Math.max(minX, Math.min(maxX, next.x));
-              next.x = Math.max(safeMinX, Math.min(safeMaxX, clampedX));
+              // Piece bounds win over safe-pad: re-clamp so the safe range cannot push the view outside the painted piece (white bands).
+              next.x = Math.max(minX, Math.min(maxX, Math.max(safeMinX, Math.min(safeMaxX, clampedX))));
             }
           }
           const scaledTop = piece.atlasRect.top * next.scale;
@@ -626,7 +628,7 @@ export function createWorldController({
               const safeMinY = padTop - foot.y * next.scale;
               const safeMaxY = height - padBottom - foot.y * next.scale;
               const clampedY = Math.max(minY, Math.min(maxY, next.y));
-              next.y = Math.max(safeMinY, Math.min(safeMaxY, clampedY));
+              next.y = Math.max(minY, Math.min(maxY, Math.max(safeMinY, Math.min(safeMaxY, clampedY))));
             }
           }
         }
@@ -992,6 +994,8 @@ export function createWorldController({
   }
 
   ctaButton?.addEventListener('click', () => {
+    // Overshoot guard: ignore taps landing on the map CTA right after dialogue closes (same thumb spot as 接著看).
+    if (performance.now() - (window.__agDialogueClosedAt || 0) < 700) return;
     if (!canControl()) return;
     audioFx.unlock();
     ctaAction?.();

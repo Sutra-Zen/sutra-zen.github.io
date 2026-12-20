@@ -72,7 +72,7 @@ export function initializeStoryDialogue({host,onAction,onClose,onDismiss,onScene
  }
  function lock(){if(locked.length)return;locked=[...document.querySelectorAll('.wm-viewport,.game-dock')].map(n=>({n,inert:n.inert}));for(const {n} of locked)n.inert=true;}
  function unlock(){for(const {n,inert} of locked)n.inert=inert;locked=[];}
- function close({restoreFocus=true}={}){showSeq++;clearRewardCooldowns();setPending(false);panel.hidden=true;panel.classList.remove('story-dialogue--has-city-cta');cityBtn.hidden=true;current=null;currentId=null;context=null;host.classList.remove('has-story-dialogue');unlock();onScene?.(null);if(restoreFocus){if(previousFocus?.isConnected&&!previousFocus.inert)previousFocus.focus({preventScroll:true});else onClose?.();}}
+ function close({restoreFocus=true}={}){window.__agDialogueClosedAt=performance.now();showSeq++;clearRewardCooldowns();setPending(false);panel.hidden=true;panel.classList.remove('story-dialogue--has-city-cta');cityBtn.hidden=true;current=null;currentId=null;context=null;host.classList.remove('has-story-dialogue');unlock();onScene?.(null);if(restoreFocus){if(previousFocus?.isConnected&&!previousFocus.inert)previousFocus.focus({preventScroll:true});else onClose?.();}}
  function acknowledge(){if(!replay&&currentId&&current.phase!=='reward')storyStore.markSeen(currentId);}
  function dismiss(){if(pendingGate||!current||!current.allowMapReturn||current.nextSceneId)return;const scene=current,reviewing=replay,flow=context;acknowledge();if(!replay)pendingStory.clear();close();onDismiss?.(scene,{replay:reviewing,context:flow});}
  function commitShow(id,scene,{replay:reviewing=false,focus=true,context:flow=null}={},resolvedPortraitUrl){

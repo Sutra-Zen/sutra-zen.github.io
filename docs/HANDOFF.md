@@ -1,3 +1,42 @@
+# 2026-12-20｜Muse 直式實機複測後修復：第5本起載入失敗、過場全黑觸發源、地圖 clamp 順序、對話 overshoot
+
+接續 `main`（`a1bcfdd`，PR #217）。背景：PR #216/#217 合併部署後，Muse 以實體 iPhone 直式（786×1586）複測仍見：(1) 序章／電車過場全黑（等 16 秒不恢復）；(2) 地圖邊緣純白空條＋圖塊錯位（法輪遺跡左側約三成、五陰湖上下、六處上方、十二因緣周圍，且非深海藍保底）；(3) 新阻斷：第 5 本《八正道與十善業道》顯示「繪本載入失敗，請返回旅程」，停在 4/14；(4) 連點「接著看」overshoot 誤觸「重讀」。已正常勿回歸：完成判定 +1、主線即時更新、閱讀器滿版、《心經》未裁切、設定／自動播放。Tsai 授權 Muse 進 repo 自行修復並測試，合併由 Tsai 決定，合併部署後再以 iPhone 直式實機複測。
+
+## 根因與證據（診斷先行，不假設圖層丟棄是全部）
+
+- **第 5 本起載入失敗（確定，與 iOS/WebP 無關）**：`game_antigravity/reader.js` 的 `layoutInnerArtwork()` 建立 ambient 背景時用 `artFrame.parentNode.insertBefore(amb, wideArt || artFrame)`，假設 `#wide-art` 與 `#art-frame` 同 parent。第 5–14 本的 `book/index.html` 是 `#wide-art` 在 `.scene` 下、`#art-frame` 包在 `#image-stage` 內，`insertBefore` 參照節點不在同一 parent → throw `NotFoundError`，被 iframe load 的 catch 攔成「繪本載入失敗」。前 4 本同層兄弟所以正常；重載必重現。PR #217 未碰 reader.js，webp-accel 不在 reader 路徑，已排除。
+- **過場全黑（高信心推論，未實機坐實）**：程式層面圖未被藏（CSS opacity/visibility/z-index 正常、webp-accel 不碰過場圖、解碼閘門只擋跑馬燈不擋圖、圖檔本身正常）。可疑觸發源：`app.js` 四處 `onArtReady: ensureWorld()` 在過場圖 decode 完成的瞬間同時啟動 69 張世界 WebP prewarm＋地圖掛載解碼洪流，`#wisdom-world{display:none}` 擋不住 detached `Image.decode()` 與 fetch。另缺口：`cutscenes.js` decode 失敗也直接放行、不走 fallback。
+- **地圖白條（幾何層確定＋顏色層推論）**：`world.js` 直式 clamp 先夾 piece 範圍、再用 safe-pad 範圍夾一次，safe 範圍未與 piece 範圍取交集，腳點貼邊時把畫面推出 piece 外（clamp 被自己覆寫）。所有 CSS 底色皆深色（stage `#0d5a8a`），白只能是未繪製 tile 蓋在 stage 之上；cull 用 `display:none` 使圖塊重新進入視口時重新光柵化，邊緣最易現白。cull 邊界計算本身正確、無誤傷；69 張 prepared WebP 齊全。
+
+## 本次修改
+
+- `game_antigravity/reader.js`：ambient 插入改以參照節點自己的 parent 插入 `(wideArt?.parentNode || artFrame.parentNode)?.insertBefore(...)`。ambient 是 `position:fixed`，掛哪層不影響呈現。
+- `game_antigravity/app.js`：四處 `onArtReady` 不再啟動 `ensureWorld()`，改由過場完成後 `enterLiveWorld()` 啟動（代價：進地圖時多等載入畫面）。world import 與 cutscenes import 版號更新。
+- `game_antigravity/cutscenes.js`：`img.decode()` 失敗時走 fallback queue（橫式 WebP→JPEG），不再成功失敗都放行。
+- `game_antigravity/world.js`：直式 X/Y clamp 在 safe-pad 後再夾回 piece 範圍（piece 邊界優先，代價是腳點貼邊時小貓可能進到 HUD 下方）；cull 改 `visibility:hidden` 取代 `display:none` 保留 raster 快取；直式 cull margin 200→600。地圖主 CTA 加 700ms overshoot 守門（對話關閉後 700ms 內忽略點擊，與「接著看」同拇指熱區）。
+- `play/story/dialogue.js`：`close()` 記錄 `window.__agDialogueClosedAt` 供 CTA 守門。
+- 快取版號統一 `ios-portrait-fix2-20261220-5`：`index.html`（app.js）、`app.js`（cutscenes/world）、`reader.html`（reader.js）、`reader-host.js`（READER_CACHE_VERSION）、`story-overlay.js`（dialogue.js）。
+
+## 驗證（headless／本地，不等於實機通過）
+
+- 全部異動 JS `node --check` 通過；`node play/route/check-route.mjs` 通過（16,384 子集＋14 本連貫完讀）。
+- DOM 結構模擬：第 5–14 本結構下舊插入寫法 throw `NotFoundError`、新寫法成功。
+- clamp 數學模擬（390×844、scale 0.95）：腳點貼 piece 左緣時舊邏輯露出白邊、新邏輯左緣夾回 0。
+- `python3 -B scripts/build-seo.py --check` 在 sparse checkout 下因缺圖檔 assert 失敗，屬 checkout 不完整，非本次改動；完整 checkout 應重跑。
+- 未驗證：實體 iPhone Safari 直式（過場是否有圖、地圖邊緣是否無白條、第 5 本是否可載入並推進、overshoot 是否消失）。headless 通過不代表實機通過，前兩輪（PR #216/#217）即是 headless 通過、實機失敗。
+
+## 實機複測清單（合併部署後，iPhone 直式）
+
+1. 清除進度重進：序章與電車過場是否有場景插圖（等 5 秒以上）。
+2. 地圖法輪遺跡左側、五陰湖上下、六處瀑布、十二因緣輪庭、城池一帶：是否無純白空條與圖塊錯位（若露深海藍也記錄範圍）。
+3. 依序完成第 1–5 本以上：第 5 本《八正道與十善業道》是否可載入、進度 4/14→5/14、主線即時更新；盡量推進到第 14 本結局。
+4. 連點「接著看」是否還誤觸「重讀」／城池。
+5. 回歸：閱讀器滿版、《心經》未裁切、設定／自動播放、完成判定 +1。
+6. 若過場仍黑：記錄台詞是否有捲動（閘門是否放行）、圖是第一幀就黑還是閃現後消失；下一步 A/B 為 `decoding:async` 或先 append overlay 再設 src，一次只改一個變因。
+7. 若地圖仍白：暫時把 stage 底色改紅驗證是幾何露出還是 tile 未繪製；再考慮縮小 `.continuous-art` 圖層邊界實驗。
+
+---
+
 # 2026-12-20｜根治實機 iOS Safari WebP 加速器失效（255 MB 原始 PNG）、地圖 GPU 視口裁切與海面移層，及直式過場同步解碼閘門
 
 接續 `main`（`f6e1fc7`，PR #216），針對 Muse 實機 iPhone 直式複測仍出現序章／電車過場全黑與地圖邊緣純白空條（且未顯深海藍）之問題，經實測與程式碼深查找到 4 個在 Linux WebKitGTK 下不會觸發、僅在真實 Apple iOS Safari 觸發的核心根因，並於分支 `fix/ios-safari-webp-cull-cutscene` 完成修復：
