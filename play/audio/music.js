@@ -4,7 +4,7 @@ import {GAME_UI as T} from '../game-ui-text.js?v=painted-world-game-1';
 export const MUSIC_SETTINGS_KEY='sutrazen.play.music.settings.v1';
 export const MUSIC_POSITION_KEY='sutrazen.play.music.position.v1';
 export const MUSIC_TRACKS=Object.freeze({
- story:new URL('./assets/story-65bpm.mp3?v=seamless-65bpm-1',import.meta.url).href,
+ story:new URL('./assets/story-65bpm.mp3?v=seamless-65bpm-phone-1',import.meta.url).href,
  explore:new URL('./assets/explore-80bpm.mp3?v=seamless-80bpm-2',import.meta.url).href,
 });
 const SEAMLESS_MODES=Object.freeze({story:59.08,explore:96.0});

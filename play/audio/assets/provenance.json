@@ -78,9 +78,9 @@
       "web": {
         "path": "play/audio/assets/story-65bpm.mp3",
         "bytes": 1419433,
-        "sha256": "57857054b27d6676a49b4192f591911e77db75ef1d96bc52cc4674303b6317da",
-        "sourceArchive": "story-65bpm-loop.mp3.zip",
-        "sourceUploadFileName": "story-65bpm-loop.mp3",
+        "sha256": "268e4937258f7aea3f2db8fd9fae827702cb9492ef3fd043c86007fe5d19f5ea",
+        "sourceArchive": "story-65bpm-loop-phone.mp3.zip",
+        "sourceUploadFileName": "story-65bpm-loop-phone.mp3",
         "ffprobe": {
           "programs": [],
           "stream_groups": [],
@@ -102,12 +102,12 @@
         "fullDecode": "pass",
         "decodedSampleFrames": 2605428,
         "decodedDurationSeconds": 59.08,
-        "rmsDBFS": -18.37,
-        "peakAmplitude": 0.8177
+        "rmsDBFS": -20.19,
+        "peakAmplitude": 0.787
       },
       "conversion": {
-        "tool": "author-supplied seamless MP3 (Lavc59.37)",
-        "audioProcessing": "Author-fixed seamless loop version (story-65bpm-loop.mp3) removing audible pop/click at loop boundary, copied byte-for-byte (192k stereo 44.1kHz MP3, exact 59.080s / 2,605,428 samples with LAME/Xing delay=576, padding=972).",
+        "tool": "author-supplied phone-tuned seamless MP3 (Lavc59.37)",
+        "audioProcessing": "Author-fixed phone/iPhone-speaker-friendly seamless loop version (story-65bpm-loop-phone.mp3) removing noise and loop pop, copied byte-for-byte (192k stereo 44.1kHz MP3, exact 59.080s / 2,605,428 samples with LAME/Xing delay=576, padding=972, -20.19 dBFS RMS, peak 0.787).",
         "gaplessMetadata": "LAME/Xing delay and padding metadata included; Web Audio API sample-accurate loop used in play/audio/music.js with native <audio> fallback."
       }
     },
