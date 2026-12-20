@@ -1,8 +1,8 @@
-import { getLanguage, setLanguage, onLanguageChange, localized, t } from './i18n.js?v=sutra-reader-20261216-1';
-import { getState, setPrefs, getPosition, getResume, savePosition } from './state.js?v=sutra-reader-20261216-1';
-import { preloadGlossary, lookupWord, extractWordAtPoint, decoratePaliTerms, createGlossaryPopover } from './glossary.js?v=sutra-reader-20261216-1';
+import { getLanguage, setLanguage, onLanguageChange, localized, t } from './i18n.js?v=sutra-reader-20261219-1';
+import { getState, setPrefs, getPosition, getResume, savePosition } from './state.js?v=sutra-reader-20261219-1';
+import { preloadGlossary, lookupWord, extractWordAtPoint, decoratePaliTerms, createGlossaryPopover } from './glossary.js?v=sutra-reader-20261219-1';
 
-const RELEASE = 'sutra-reader-20261216-1';
+const RELEASE = 'sutra-reader-20261219-1';
 const SHELF_TONES = ['sz-gold', 'sz-blue', 'sz-blue', 'sz-ochre', 'sz-blue', 'sz-plum', 'sz-rust', 'sz-ochre', 'sz-rust', 'sz-blue', 'sz-plum', 'sz-sage', 'sz-blue', 'sz-rust'];
 function topicCoverUrl(topic) {
   return new URL(`./covers/${topic.id}.webp?v=${RELEASE}`, location.href).href;
@@ -32,6 +32,15 @@ let lastAnchor = null, scrollTimer = 0, restoring = false, openingControl = null
 const textCache = new Map();
 const routeParams = ['topic', 'entry', 'text', 'body'];
 const isEmbedded = () => window.parent !== window && new URLSearchParams(location.search).get('embedded') === '1';
+const isRefMode = () => isEmbedded() && new URLSearchParams(location.search).get('mode') === 'ref';
+const refSource = () => new URLSearchParams(location.search).get('source') || '';
+const refReturnLabel = () => {
+  const src = refSource();
+  if (src === 'book') return t('backBook');
+  if (src === 'city') return t('backCity');
+  return t('back');
+};
+let initialRefRoute = null;
 function syncEmbeddedInsets() {
   if (!isEmbedded()) return;
   try {
@@ -61,7 +70,10 @@ function routeUrl(route) {
 }
 function navigate(route, options = {}) {
   persistPosition(); closePanels();
-  history[options.replace ? 'replaceState' : 'pushState']({ sutraReader: true }, '', routeUrl(route));
+  // Embedded iframes share the browser's joint session history with the parent game window;
+  // always replaceState when embedded so switching versions/sutras never corrupts parent back navigation.
+  const useReplace = Boolean(options.replace) || isEmbedded();
+  history[useReplace ? 'replaceState' : 'pushState']({ sutraReader: true }, '', routeUrl(route));
   renderRoute(route, options);
 }
 function textTitle(value) { return localized(value) || ''; }
@@ -103,10 +115,30 @@ function applyPrefs() {
   app.classList.toggle('ruby-hidden', !prefs.ruby);
   app.classList.toggle('lookup-disabled', !prefs.wordLookup);
 }
+function syncRefChrome() {
+  const backBtn = $('back-button');
+  const tocBtn = $('toc-button');
+  const route = readRoute();
+  const ref = isRefMode();
+  const directReturn = ref && (Boolean(initialRefRoute?.entry) || !route.entry);
+  if (tocBtn) tocBtn.hidden = ref;
+  if (!backBtn) return;
+  if (directReturn) {
+    const label = refReturnLabel();
+    backBtn.className = 'ref-return-button';
+    backBtn.setAttribute('aria-label', label);
+    backBtn.replaceChildren(icon('back'), el('span', '', label));
+  } else {
+    backBtn.className = 'icon-button';
+    backBtn.setAttribute('aria-label', t('back'));
+    backBtn.replaceChildren(icon('back'));
+  }
+}
 function applyLabels() {
   const language = getLanguage(); document.documentElement.lang = language;
   document.title = `${currentTitle()} · SutraZen`;
-  $('back-button').setAttribute('aria-label', t('back')); $('toc-button').setAttribute('aria-label', t('toc'));
+  syncRefChrome();
+  $('toc-button').setAttribute('aria-label', t('toc'));
   $('appearance-button').setAttribute('aria-label', t('appearance')); scroll.setAttribute('aria-label', t('reader'));
   for (const [id, key] of [['previous-button', 'previous'], ['next-button', 'next']]) $(id).setAttribute('aria-label', t(key));
   $('previous-label').textContent = t('previous'); $('next-label').textContent = t('next');
@@ -115,7 +147,7 @@ function resetView(reading = false) {
   popover.close();
   current = null; lastAnchor = null; content.replaceChildren(); app.classList.remove('chrome-hidden', 'ja-paired', 'is-library');
   $('topbar').inert = false; $('bottombar').inert = false;
-  app.classList.toggle('is-reading', reading); $('bottombar').hidden = !reading; $('toc-button').hidden = false;
+  app.classList.toggle('is-reading', reading); $('bottombar').hidden = !reading;
   $('bar-title').textContent = t('reader'); scroll.scrollTop = 0; applyLabels();
 }
 function returnCover() {
@@ -470,7 +502,18 @@ function renderArticle() {
   }
   addSources(heading, text, entry); content.append(heading);
   content.append(scripture, el('p', 'article-end', t('end')));
-  const endLinks = el('div', 'library-tools'); endLinks.append(button(t('toc'), 'text-link', openToc), button(t('cover'), 'text-link', returnCover)); content.append(endLinks);
+  const endLinks = el('div', 'library-tools');
+  if (isRefMode()) {
+    if (!initialRefRoute?.entry && current?.topic) {
+      endLinks.append(button(textTitle(current.topic.title), 'text-link', () => navigate({ topic: current.topic.id })));
+    }
+    const retBtn = button('', 'text-link', returnCover);
+    retBtn.append(icon('back'), document.createTextNode(refReturnLabel()));
+    endLinks.append(retBtn);
+  } else {
+    endLinks.append(button(t('toc'), 'text-link', openToc), button(t('cover'), 'text-link', returnCover));
+  }
+  content.append(endLinks);
   $('bar-title').textContent = currentTitle(); applyLabels(); updateProgress();
 }
 function renderUnavailable(topic, entry, route) {
@@ -481,7 +524,11 @@ function renderUnavailable(topic, entry, route) {
   panel.append(el('h2', '', t(missing ? 'preparing' : 'sourceOnly')), el('p', '', t(missing ? 'missingLanguage' : 'empty', { language: t(getLanguage() === 'ja' ? 'japanese' : 'english') })));
   const english = (entry.variants || []).find(variant => hasLanguage(variant, 'en'));
   if (english && getLanguage() !== 'en') panel.append(button(t('readEnglish'), 'primary-button', () => navigate({ topic: topic.id, entry: entry.id, text: english.textId, body: 'en' })));
-  panel.append(button(t('back'), 'secondary-button', () => navigate({ topic: topic.id })));
+  if (isRefMode() && initialRefRoute?.entry) {
+    panel.append(button(refReturnLabel(), 'secondary-button', returnCover));
+  } else {
+    panel.append(button(t('back'), 'secondary-button', () => navigate({ topic: topic.id })));
+  }
   content.append(panel); addSources(content, null, entry, true); applyLabels();
 }
 function renderError(retry, catalogError = false, context = null) {
@@ -489,10 +536,15 @@ function renderError(retry, catalogError = false, context = null) {
   const panel = el('section', 'error-panel'); const offline = !navigator.onLine;
   panel.append(el('h2', '', t(offline ? 'offline' : catalogError ? 'catalogError' : 'error')));
   if (offline) panel.append(el('p', '', t('offlineUncached')));
-  panel.append(button(t('retry'), 'primary-button', retry), button(t('allTopics'), 'secondary-button', () => {
-    if (catalog) navigate({});
-    else { history.pushState({ sutraReader: true }, '', routeUrl({})); refreshCatalogAndRender({}); }
-  })); content.append(panel);
+  if (isRefMode()) {
+    panel.append(button(t('retry'), 'primary-button', retry), button(refReturnLabel(), 'secondary-button', returnCover));
+  } else {
+    panel.append(button(t('retry'), 'primary-button', retry), button(t('allTopics'), 'secondary-button', () => {
+      if (catalog) navigate({});
+      else { history[isEmbedded() ? 'replaceState' : 'pushState']({ sutraReader: true }, '', routeUrl({})); refreshCatalogAndRender({}); }
+    }));
+  }
+  content.append(panel);
 }
 function anchorInset() { return Math.min(90, scroll.clientHeight / 4); }
 function captureAnchor() {
@@ -537,6 +589,7 @@ function page(direction) {
   scroll.scrollBy({ top: direction * distance, behavior: 'auto' });
 }
 function showChrome(show) {
+  if (isRefMode() && !show) show = true;
   app.classList.toggle('chrome-hidden', !show);
   // Hidden toolbar controls must also leave keyboard navigation.
   for (const bar of [$('topbar'), $('bottombar')]) bar.inert = !show;
@@ -582,7 +635,7 @@ function renderAppearance() {
     const english = current.entry.variants.find(item => hasLanguage(item, 'en'));
     if (english) appearanceDialog.append(button(t('readEnglish'), 'secondary-button', () => navigate({ topic: current.topic.id, entry: current.entry.id, text: english.textId, body: 'en' })));
   }
-  appearanceDialog.append(el('p', 'setting-note', t('tapHint')));
+  if (!isRefMode()) appearanceDialog.append(el('p', 'setting-note', t('tapHint')));
   if (focusedValue) [...appearanceDialog.querySelectorAll('[data-value]')].find(node => node.dataset.value === focusedValue)?.focus({ preventScroll: true });
 }
 function openAppearance() { renderAppearance(); openDialog(appearanceDialog, $('appearance-button')); }
@@ -623,7 +676,17 @@ function tryLookupTap(event) {
   if (!hit) return false;
   return popover.show({ ...hit, rect: extracted.rect, range: extracted.range });
 }
-$('back-button').addEventListener('click', () => { const route = readRoute(); if (route.entry) navigate({ topic: route.topic }); else if (route.topic) navigate({}); else returnCover(); });
+$('back-button').addEventListener('click', () => {
+  const route = readRoute();
+  if (isRefMode()) {
+    if (initialRefRoute?.entry || !route.entry) { returnCover(); return; }
+    navigate({ topic: initialRefRoute?.topic || route.topic });
+    return;
+  }
+  if (route.entry) navigate({ topic: route.topic });
+  else if (route.topic) navigate({});
+  else returnCover();
+});
 $('appearance-button').addEventListener('click', openAppearance); $('toc-button').addEventListener('click', openToc);
 $('previous-button').addEventListener('click', () => page(-1)); $('next-button').addEventListener('click', () => page(1));
 for (const dialog of [appearanceDialog, tocDialog]) {
@@ -645,14 +708,17 @@ scroll.addEventListener('pointerup', event => {
   const focused = document.activeElement; if (focused?.matches('input,textarea,select,[contenteditable]')) return;
   if (tryLookupTap(event)) return;
   if (start.popoverWasOpen || popover.isOpen()) { popover.close(); return; }
+  // Tapping English/Pāli lookup text that isn't in the glossary must never hide the reading bars.
+  if (prefs.wordLookup && event.target.closest('.text-en,.pali-term')) return;
   const rect = scroll.getBoundingClientRect(); const x = (event.clientX - rect.left) / rect.width;
-  if (x < .18) page(-1); else if (x > .82) page(1); else showChrome(app.classList.contains('chrome-hidden'));
+  if (x < .18) page(-1); else if (x > .82) page(1); else if (!isRefMode()) showChrome(app.classList.contains('chrome-hidden'));
 }, { passive: true });
 document.addEventListener('keydown', event => {
   if (appearanceDialog.open || tocDialog.open || event.target.matches('input,select,textarea,[contenteditable]')) return;
   if (!current?.text) return;
   if (event.key === 'Escape') {
     if (popover.isOpen()) { popover.close(); return; }
+    if (isRefMode()) { returnCover(); return; }
     showChrome(true); return;
   }
   if ((event.key === 'Enter' || event.key === ' ') && prefs.wordLookup && event.target.classList?.contains('pali-term')) {
@@ -674,6 +740,7 @@ window.addEventListener('resize', () => { if (!current?.text || restoring) retur
 onLanguageChange(() => { persistPosition(); closePanels(); renderRoute(readRoute()); });
 document.fonts?.ready.then(() => { if (current?.text && lastAnchor) restoreAnchor(lastAnchor); });
 async function boot() {
+  if (isRefMode()) initialRefRoute = readRoute();
   applyPrefs(); applyLabels();
   await preloadGlossary(RELEASE);
   await refreshCatalogAndRender(readRoute(), {}, false);

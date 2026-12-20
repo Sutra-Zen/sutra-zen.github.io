@@ -13,10 +13,10 @@ import { initializeModularCity } from '../play/city/modules/scene.js?v=webp-sutr
 import { initializeCityThoughts } from '../play/city/thoughts.js?v=city-labels-top-20261213-1';
 import { T } from '../play/city/text.js?v=city-labels-top-20261213-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=webp-sutra-20261216-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=sutra-ref-20261219-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=webp-sutra-20261216-1';
 import { getCityCanonicalEdition } from './city-source-i18n.js?v=game-four-languages-20261212-1';
-import { buildSutraReaderUrl, openInAppSutraReader } from './sutra-modal.js?v=webp-sutra-20261216-1';
+import { buildSutraReaderUrl, openInAppSutraReader } from './sutra-modal.js?v=sutra-ref-20261219-1';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;
@@ -121,7 +121,7 @@ function renderExplanation(explanation) {
   const title = canonical?.title || t(explanation.title);
   const text = canonical?.text ?? t(explanation.text);
   const tag = explanation.kind === 'canonical' ? 'blockquote' : 'p';
-  const sutraHref = canonical ? buildSutraReaderUrl({ topic: 'city-simile', entry: 'sn35.245', lang }) : '';
+  const sutraHref = canonical ? buildSutraReaderUrl({ topic: 'city-simile', entry: 'sn35.245', lang, source: 'city' }) : '';
   const source = canonical
     ? `<div class="city-canonical-source" data-i18n-skip><p>${escape(canonical.attribution)}</p>${canonical.licenseUrl ? `<p><a class="city-source-license" href="${escape(canonical.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escape(canonical.licenseName)}</a></p>` : ''}<a class="city-source-link" href="${escape(sutraHref)}" data-sutra-topic="city-simile" data-sutra-entry="sn35.245">${escape(t(T.sources))}</a></div>`
     : '';
@@ -197,7 +197,7 @@ dialog.addEventListener('click', e => {
     const topic = sourceLink.dataset.sutraTopic || 'city-simile';
     const entry = sourceLink.dataset.sutraEntry || 'sn35.245';
     if (dialog.open) dialog.close();
-    void openInAppSutraReader({ topic, entry, lang: getLanguage() });
+    void openInAppSutraReader({ topic, entry, lang: getLanguage(), source: 'city' });
   }
 });
 dialog.addEventListener('close', () => {

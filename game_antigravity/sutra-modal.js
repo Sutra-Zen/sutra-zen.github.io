@@ -121,31 +121,33 @@ function findEntryInCatalog(catalog, candidates, preferredTopic) {
   return null;
 }
 
-export function buildSutraReaderUrl({ topic = '', entry = '', lang = 'zh-Hant', embedded = true } = {}) {
+export function buildSutraReaderUrl({ topic = '', entry = '', lang = 'zh-Hant', embedded = true, mode = 'ref', source = '' } = {}) {
   const url = new URL(SUTRA_BASE_URL);
   if (topic) url.searchParams.set('topic', topic);
   if (entry) url.searchParams.set('entry', entry);
   if (lang) url.searchParams.set('lang', lang);
   if (embedded) url.searchParams.set('embedded', '1');
+  if (embedded && mode) url.searchParams.set('mode', mode);
+  if (embedded && source) url.searchParams.set('source', source);
   return url.href;
 }
 
-export function resolveInAppSutraUrlSync({ rawHref = '', bookId = '', topic = '', entry = '', lang = 'zh-Hant' } = {}) {
-  if (topic) return buildSutraReaderUrl({ topic, entry, lang });
+export function resolveInAppSutraUrlSync({ rawHref = '', bookId = '', topic = '', entry = '', lang = 'zh-Hant', mode = 'ref', source = '' } = {}) {
+  if (topic) return buildSutraReaderUrl({ topic, entry, lang, mode, source });
   const candidates = extractCandidateUids(rawHref);
   for (const cand of candidates) {
     if (UID_ALIASES[cand]) {
       const a = UID_ALIASES[cand];
-      return buildSutraReaderUrl({ topic: a.topic, entry: a.entry, lang });
+      return buildSutraReaderUrl({ topic: a.topic, entry: a.entry, lang, mode, source });
     }
   }
   const hit = findEntryInCatalog(cachedIndex, candidates, bookId);
-  if (hit) return buildSutraReaderUrl({ topic: hit.topic, entry: hit.entry, lang });
+  if (hit) return buildSutraReaderUrl({ topic: hit.topic, entry: hit.entry, lang, mode, source });
   if (candidates.includes('t251')) {
     const tTopic = ['four-truths', 'five-aggregates', 'six-senses'].includes(bookId) ? bookId : 'four-truths';
-    return buildSutraReaderUrl({ topic: tTopic, entry: 't251', lang });
+    return buildSutraReaderUrl({ topic: tTopic, entry: 't251', lang, mode, source });
   }
-  return buildSutraReaderUrl({ topic: bookId || '', entry: '', lang });
+  return buildSutraReaderUrl({ topic: bookId || '', entry: '', lang, mode, source });
 }
 
 export async function resolveInAppSutraUrl(options = {}) {
@@ -158,7 +160,12 @@ export async function resolveInAppSutraUrl(options = {}) {
 let overlayRoot = null;
 let overlayFrame = null;
 let restoreFocusEl = null;
+let activeOnClose = null;
 let listenersBound = false;
+
+export function isInAppSutraReaderOpen() {
+  return Boolean(overlayRoot && !overlayRoot.hidden);
+}
 
 function ensureOverlayStyle() {
   if (document.getElementById('ag-sutra-overlay-style')) return;
@@ -187,11 +194,19 @@ function ensureOverlayStyle() {
 export function closeInAppSutraReader() {
   if (!overlayRoot || overlayRoot.hidden) return;
   overlayRoot.hidden = true;
-  if (overlayFrame) overlayFrame.src = 'about:blank';
+  // Remove the iframe element instead of mutating .src to 'about:blank' so we never
+  // push an extra entry onto the browser's joint session history stack.
+  if (overlayFrame) {
+    overlayFrame.remove();
+    overlayFrame = null;
+  }
   if (restoreFocusEl && typeof restoreFocusEl.focus === 'function') {
     try { restoreFocusEl.focus({ preventScroll: true }); } catch {}
   }
   restoreFocusEl = null;
+  const cb = activeOnClose;
+  activeOnClose = null;
+  try { cb?.(); } catch {}
 }
 
 function bindOverlayListeners() {
@@ -217,19 +232,26 @@ export async function openInAppSutraReader(options = {}) {
   bindOverlayListeners();
   const url = await resolveInAppSutraUrl(options);
   restoreFocusEl = document.activeElement;
+  activeOnClose = typeof options.onClose === 'function' ? options.onClose : null;
   if (!overlayRoot) {
     overlayRoot = document.createElement('div');
     overlayRoot.className = 'ag-sutra-overlay';
     overlayRoot.setAttribute('role', 'dialog');
     overlayRoot.setAttribute('aria-modal', 'true');
     overlayRoot.setAttribute('aria-label', '經文全文閱讀');
-    overlayFrame = document.createElement('iframe');
-    overlayFrame.className = 'ag-sutra-overlay__frame';
-    overlayFrame.title = 'SutraZen Scripture Reader';
-    overlayRoot.append(overlayFrame);
     document.body.append(overlayRoot);
   }
-  overlayFrame.src = url;
+  if (overlayFrame) {
+    overlayFrame.remove();
+    overlayFrame = null;
+  }
+  // Mount a fresh iframe with src already set so initial load never appends a joint history step.
+  const frame = document.createElement('iframe');
+  frame.className = 'ag-sutra-overlay__frame';
+  frame.title = 'SutraZen Scripture Reader';
+  frame.src = url;
+  overlayFrame = frame;
+  overlayRoot.append(frame);
   overlayRoot.hidden = false;
   return url;
 }

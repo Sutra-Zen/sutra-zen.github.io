@@ -13,10 +13,10 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=webp-sutra-20261216-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=sutra-ref-20261219-1';
 import { t, getLanguage } from './i18n.js?v=webp-sutra-20261216-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
-import { openInAppSutraReader, resolveInAppSutraUrlSync } from './sutra-modal.js?v=webp-sutra-20261216-1';
+import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;
@@ -336,7 +336,7 @@ function scheduleAutoPlay({ force = false } = {}) {
     clearAutoTimer();
     return;
   }
-  if (document.hidden || sheetDialog.open || tocDialog.open) {
+  if (document.hidden || sheetDialog.open || tocDialog.open || isInAppSutraReaderOpen()) {
     clearAutoTimer();
     return;
   }
@@ -354,7 +354,7 @@ function scheduleAutoPlay({ force = false } = {}) {
   animateAutoBar(delayMs);
   autoTimer = setTimeout(() => {
     autoTimer = null;
-    if (!autoPlay || finishing || document.hidden || sheetDialog.open || tocDialog.open) return;
+    if (!autoPlay || finishing || document.hidden || sheetDialog.open || tocDialog.open || isInAppSutraReaderOpen()) return;
     goNext({ fromAutoPlay: true });
   }, delayMs);
 }
@@ -1558,6 +1558,7 @@ function syncFromIframe() {
       rawHref: scripture.sourceHref,
       bookId: book.id,
       lang: activeLang,
+      source: 'book',
     });
     if (sheetSource.href !== inAppHref) sheetSource.href = inAppHref;
     const sourceLabel = scriptureSourceLabel(scripture.sourceHref).replace(/\s*↗\s*$/, '');
@@ -1645,10 +1646,18 @@ sheetSource?.addEventListener('click', event => {
   clearAutoTimer();
   const rawHref = sheetSource.dataset.rawSourceHref || '';
   if (sheetDialog.open) sheetDialog.close();
-  void openInAppSutraReader({ rawHref, bookId: book.id, lang: activeLang });
+  void openInAppSutraReader({
+    rawHref,
+    bookId: book.id,
+    lang: activeLang,
+    source: 'book',
+    onClose: () => {
+      if (autoPlay) scheduleAutoPlay({ force: true });
+    },
+  });
 });
 sheetDialog.addEventListener('close', () => {
-  if (autoPlay) scheduleAutoPlay({ force: true });
+  if (autoPlay && !isInAppSutraReaderOpen()) scheduleAutoPlay({ force: true });
 });
 
 // Chapter / Page jump dialog

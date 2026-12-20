@@ -15,6 +15,8 @@ const rows = {
   topics: ['十四主題', '十四主题', 'Fourteen topics', '十四のテーマ'],
   subtitle: ['選一個主題，安靜地讀一篇經。', '选一个主题，安静地读一篇经。', 'Choose a topic. Read at your own pace.', 'テーマを選び、自分のペースで経典を読む。'],
   back: ['返回', '返回', 'Back', '戻る'],
+  backBook: ['返回繪本', '返回绘本', 'Back to book', '絵本へ戻る'],
+  backCity: ['返回城池', '返回城池', 'Back to city', '城へ戻る'],
   cover: ['回封面', '回封面', 'Back to cover', '表紙へ戻る'],
   toc: ['目錄', '目录', 'Contents', '目次'],
   appearance: ['閱讀設定', '阅读设置', 'Reading settings', '読書設定'],
