@@ -1,3 +1,27 @@
+# 2026-12-19｜內嵌經文電子書對照模式（單鍵返回、修正返回鎖死與進度條消失）＋ 原始圖片備份分支發布
+
+接續 `main`（`474904e`，PR #210），依作者實機測試回報於分支 `fix/sutra-reader-ref-mode-and-history` 修正兩個內嵌電子書 Bug，並將 2026-12-16 壓縮前原始圖片備份以獨立 orphan 分支 `backup/original-images-20261216` 發布供一鍵下載：
+
+- **1. 修正「由繪本點入電子書並切換中英白話後，返回繪本按『複習完畢／回到地圖』卡死」**：
+  - **根因**：`sutra-reader/reader.js` 在內嵌 `<iframe>` 中切換「中英白話／阿含經文」或經文時呼叫 `history.pushState()`，且關閉 `sutra-modal.js` 時寫入 `overlayFrame.src = 'about:blank'`，汙染了與外層 `game_antigravity` 共用的瀏覽器 joint session history；回到繪本點擊「複習完畢 ✓」或「← 回到地圖」時，`reader-host.js` 呼叫 `history.back()` 僅彈出死掉的子 iframe 歷史項目而未觸發頂層 `popstate`，導致 `waiting` 狀態永久鎖死。
+  - **修復**：
+    - `sutra-reader/reader.js`：只要 `isEmbedded()` 為真，一律改用 `history.replaceState()`（絕不呼叫 `history.pushState()`），完全不汙染外層瀏覽器歷史。
+    - `game_antigravity/sutra-modal.js`：關閉覆蓋層時直接移除 `<iframe>` 節點並在下次開啟時重建（不再變更既掛載 iframe 的 `.src`），同時補上開啟期間暫停繪本自動播放、關閉後恢復的 `onClose` 回呼。
+    - `game_antigravity/reader-host.js`：為 `history.back()` 加上 `260ms` 安全超時保護（`waitingTimer`），即使遇到極端瀏覽器歷史異常也不會永久卡死返回鍵。
+- **2. 修正「中英白話查單字後下方閱讀進度條消失」與收斂對照模式自由度（避免迷路）**：
+  - **根因**：`sutra-reader/reader.js` 的 `pointerup` 事件在查單字未命中詞庫（如人名地名或詞間空白）時會落入中央點擊分支呼叫 `showChrome(false)`，同時收合頂部列與底部進度條；切換「阿含經文 → 中英白話」時因 `resetView(true)` 移除 `chrome-hidden` 才讓進度條重現。
+  - **修復**：
+    - `sutra-reader/reader.js`、`i18n.js`、`reader.css`、`sutra-modal.js`、`reader.js`、`city.js`：由繪本或心靈城池點入原經全文時自動啟用**精簡經文對照模式（`mode=ref&source=book|city`）**——保留「阿含經文／中英白話／日文」版本切換、英文／巴利查單字、`Aa` 閱讀設定、來源譯者與進度翻頁；隱藏會跳往他書的目錄按鈕（`#toc-button`），將左上返回鍵改為清楚的四語單鍵膠囊（`← 返回繪本`／`← 返回城池`），一點即回到原本的繪本頁或城池位置，且絕不在對照模式自動隱藏頂部列與底部進度條。
+    - 獨立版 `/sutra-reader/`（與遊戲標題頁開啟的完整電子書）維持完整 15 主題書架與目錄功能，同時也修正點選 `.text-en`／`.pali-term` 查詞未命中時絕不誤觸隱藏底部進度條。
+    - 更新 `sutra-reader` 快取版本至 `sutra-reader-20261219-1`、`game_antigravity` 腳本參數至 `sutra-ref-20261219-1`。
+- **3. 原始未壓縮圖片備份供直接下載**：
+  - 因平台單檔附件上限為 8 MB 且 GitHub OAuth 代理不開放 `uploads.github.com`，改以純淨獨立的 orphan 分支 `backup/original-images-20261216`（僅含 179 張原始未壓縮 PNG／JPG ＋ `MANIFEST.json`，完全不影響 `main` 分支與 GitHub Pages 部署體積）推送至遠端，作者可於 GitHub 直接一鍵下載完整 ZIP（`https://github.com/Sutra-Zen/sutra-zen.github.io/archive/refs/heads/backup/original-images-20261216.zip`）。
+- **驗證紀錄與限制**：
+  - 通過全異動 JS `node --check`、`build-seo.py --check` 及本地 Linux Chromium headless 7 步端對端實測（重現從地圖進《四聖諦》→ 開經文全文 → 切中英白話與查單字／點空白處／切回阿含再回中英白話 → `history.length` 零膨脹、進度條全程顯示 → 單鍵「← 返回繪本」→ 走至第 9 幕《心經》點「複習完畢 ✓」與二次測試點「← 回到地圖」皆立即回地圖；心靈城池顯示「← 返回城池」；獨立版電子書 `.text-en` 誤點不隱藏進度條；桌機 `1280×800` 與手機 `390×844` 截圖目視檢查通過；`0` console／page／HTTP 錯誤）。
+  - 未驗證項目：本次為 Linux 環境 Chromium headless 驗證，尚未於實體 iPhone / iPad Safari 或已安裝系統 PWA 實測。
+
+---
+
 # 2026-12-16｜全站 179 張大圖備份與 WebP 壓縮、遊戲閱讀器沉浸過濾、英文版心經銜接、山海古圖微調、跨裝置 1–14 關跳轉與站內電子書直連
 
 接續 `main`（`644a30a`，PR #209），於分支 `feat/webp-compression-reader-scroll-jump-sutra` 完成下列六大項目並經作者授權合併發布（保留官網獨立繪本內容、四語支援與既有存檔相容性）：
