@@ -4,10 +4,10 @@ import {GAME_UI as T} from '../game-ui-text.js?v=painted-world-game-1';
 export const MUSIC_SETTINGS_KEY='sutrazen.play.music.settings.v1';
 export const MUSIC_POSITION_KEY='sutrazen.play.music.position.v1';
 export const MUSIC_TRACKS=Object.freeze({
- story:new URL('./assets/story-65bpm.mp3',import.meta.url).href,
+ story:new URL('./assets/story-65bpm.mp3?v=seamless-65bpm-1',import.meta.url).href,
  explore:new URL('./assets/explore-80bpm.mp3?v=seamless-80bpm-2',import.meta.url).href,
 });
-const SEAMLESS_MODES=Object.freeze({explore:96.0});
+const SEAMLESS_MODES=Object.freeze({story:59.08,explore:96.0});
 const VOLUME=.35;
 const read=(storage,key)=>{try{return JSON.parse(window[storage].getItem(key)||'null');}catch{return null;}};
 const write=(storage,key,value)=>{try{window[storage].setItem(key,JSON.stringify(value));}catch{/* Music must remain optional when storage is full/unavailable. */}};
@@ -16,14 +16,20 @@ const AudioCtxCtor=typeof window!=='undefined'?(window.AudioContext||window.webk
 
 function detectSeamlessBounds(buffer,expectedSeconds){
  const sr=buffer.sampleRate;
- const ch=buffer.getChannelData(0);
- const scanLimit=Math.min(ch.length,Math.floor(sr*.1));
+ // When decodeAudioData already honored LAME/Xing gapless metadata (e.g. Chromium/Firefox),
+ // use the exact authored [0, buffer.duration] zero-crossing boundaries without clipping head samples.
+ if(Math.abs(buffer.duration-expectedSeconds)<=.002){
+  return {buffer,loopStart:0,loopEnd:buffer.duration,loopDuration:Math.max(.1,buffer.duration)};
+ }
+ // Fallback for decoders that retain leading MP3 encoder delay + trailing padding:
+ const ch0=buffer.getChannelData(0);
+ const ch1=buffer.numberOfChannels>1?buffer.getChannelData(1):ch0;
+ const scanLimit=Math.min(ch0.length,Math.floor(sr*.1));
  let firstIdx=0;
  for(let i=0;i<scanLimit;i++){
-  if(Math.abs(ch[i])>.008){firstIdx=i;break;}
+  if(Math.max(Math.abs(ch0[i]),Math.abs(ch1[i]))>.0005){firstIdx=i;break;}
  }
- // Preserve the ~0.25ms soft ramp before the first transient while skipping any MP3 encoder delay.
- const startIdx=Math.max(0,firstIdx-11);
+ const startIdx=Math.max(0,firstIdx-4);
  const loopStart=startIdx/sr;
  const loopEnd=Math.min(buffer.duration,loopStart+expectedSeconds);
  return {buffer,loopStart,loopEnd,loopDuration:Math.max(.1,loopEnd-loopStart)};
@@ -423,6 +429,5 @@ export function initializeGameMusic({scene='explore',settingsHost=null,translate
  const api={getState:snapshot,setEnabled,toggle:()=>setEnabled(!enabled),attachSettings,refreshLanguage,syncScene:sync,startFromGesture,prepareNavigation(){leaving=true;save();pause();},destroy(){if(destroyed)return;save();pause();destroyed=true;observer.disconnect();for(const off of listeners)off();for(const button of toggles)button.remove();media.remove();style.remove();if(audioCtx){try{audioCtx.close();}catch{}audioCtx=null;gainNode=null;}delete document.body.dataset.gameMusic;delete window.SutraZenGameMusic;}};
  window.SutraZenGameMusic=api;
  if(settingsHost)attachSettings(settingsHost);
- if(enabled&&canUseWebAudio())loadSeamlessBuffer('explore');
  sync();return api;
 }

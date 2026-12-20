@@ -77,8 +77,10 @@
       },
       "web": {
         "path": "play/audio/assets/story-65bpm.mp3",
-        "bytes": 1441375,
-        "sha256": "84a6723e3e3bd3eeea94ddb7bee96f3124df20fb919c6170a666546dab13d896",
+        "bytes": 1419433,
+        "sha256": "57857054b27d6676a49b4192f591911e77db75ef1d96bc52cc4674303b6317da",
+        "sourceArchive": "story-65bpm-loop.mp3.zip",
+        "sourceUploadFileName": "story-65bpm-loop.mp3",
         "ffprobe": {
           "programs": [],
           "stream_groups": [],
@@ -92,48 +94,21 @@
             }
           ],
           "format": {
-            "duration": "60.029388",
-            "size": "1441375",
-            "bit_rate": "192089"
+            "duration": "59.115102",
+            "size": "1419433",
+            "bit_rate": "192000"
           }
         },
         "fullDecode": "pass",
-        "decodedSampleFrames": 2646000,
-        "decodedDurationSeconds": 60.0,
-        "decodedFrameCountMatchesOriginal": true
+        "decodedSampleFrames": 2605428,
+        "decodedDurationSeconds": 59.08,
+        "rmsDBFS": -18.37,
+        "peakAmplitude": 0.8177
       },
       "conversion": {
-        "tool": "ffmpeg",
-        "version": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
-        "argv": [
-          "ffmpeg",
-          "-nostdin",
-          "-hide_banner",
-          "-loglevel",
-          "error",
-          "-i",
-          "/workspace/sutrazen-map/play/audio/assets/source/story-65bpm.wav",
-          "-map",
-          "0:a:0",
-          "-map_metadata",
-          "-1",
-          "-vn",
-          "-codec:a",
-          "libmp3lame",
-          "-b:a",
-          "192k",
-          "-ar",
-          "44100",
-          "-ac",
-          "2",
-          "-id3v2_version",
-          "3",
-          "-write_xing",
-          "1",
-          "/workspace/sutrazen-map/play/audio/assets/story-65bpm.mp3"
-        ],
-        "audioProcessing": "MP3 compression only. No filters, normalization, trim, respeed, pitch change or fade modification.",
-        "gaplessMetadata": "LAME/Xing delay and padding metadata included."
+        "tool": "author-supplied seamless MP3 (Lavc59.37)",
+        "audioProcessing": "Author-fixed seamless loop version (story-65bpm-loop.mp3) removing audible pop/click at loop boundary, copied byte-for-byte (192k stereo 44.1kHz MP3, exact 59.080s / 2,605,428 samples with LAME/Xing delay=576, padding=972).",
+        "gaplessMetadata": "LAME/Xing delay and padding metadata included; Web Audio API sample-accurate loop used in play/audio/music.js with native <audio> fallback."
       }
     },
     {
@@ -209,5 +184,5 @@
   ],
   "preservation": "Source WAV files copied byte-for-byte; uploads remain in workspace. Browser uses the MP3 derivatives only.",
   "analysisMethod": "Read-only PCM16 amplitude statistics and ffprobe metadata; no subjective listening claim.",
-  "loopNote": "story-65bpm retains its 60-second authored ending; explore-80bpm is edited to an exact 32-bar (96.000s at 80 BPM) seamless loop with reverb-tail wrap and sample-accurate Web Audio looping in play/audio/music.js."
+  "loopNote": "Both story-65bpm (59.080s seamless loop, pop-free zero-crossing wrap) and explore-80bpm (96.000s / 32-bar seamless loop) use sample-accurate Web Audio looping in play/audio/music.js with native <audio> fallback."
 }
