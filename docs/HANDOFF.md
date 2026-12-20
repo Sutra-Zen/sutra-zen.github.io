@@ -3,14 +3,14 @@
 接續 `main`（`2984005`，PR #211），於分支 `feat/seamless-story-piano-loop` 依作者提供之修正版音檔 `story-65bpm-loop.mp3`（來源壓縮檔 `story-65bpm-loop.mp3.zip`）完成更新與無縫循環配置：
 
 - **1. 替換 `play/audio/assets/story-65bpm.mp3` 並更新 `play/audio/assets/provenance.json`**：
-  - 逐位元組替換為 `story-65bpm-loop.mp3`（`1,419,433` bytes，SHA-256 `57857054...`，192 kbps 立體聲 44.1 kHz MP3，LAME/Xing `delay=576`、`padding=972`，Chromium 完整解碼 `2,605,428` samples = 精準 `59.080s`，RMS `-18.37 dBFS`、peak `0.8177`，尾端 `-0.00001` → 開頭 `+0.00011` 平滑過零無爆點）；原 `play/audio/assets/source/story-65bpm.wav` 保留不動。
+  - 逐位元組替換為作者針對 iPhone 揚聲器修噪後之新版 `story-65bpm-loop-phone.mp3`（來源 `story-65bpm-loop-phone.mp3.zip`，`1,419,433` bytes，SHA-256 `268e4937...`，192 kbps 立體聲 44.1 kHz MP3，LAME/Xing `delay=576`、`padding=972`，Chromium 完整解碼 `2,605,428` samples = 精準 `59.080s`，RMS `-20.19 dBFS`、peak `0.787`，尾端 `0.0` → 開頭 `-0.00016` 平滑過零無爆點）；原 `play/audio/assets/source/story-65bpm.wav` 保留不動。
 - **2. 啟用 `story` 模式 Web Audio API 樣本級零縫循環（`play/audio/music.js`）**：
-  - 於 `SEAMLESS_MODES` 加入 `story: 59.08`（與 `explore: 96.0` 並存），並為 `story-65bpm.mp3` 加上 `?v=seamless-65bpm-1` 快取版號。
+  - 於 `SEAMLESS_MODES` 加入 `story: 59.08`（與 `explore: 96.0` 並存），並為 `story-65bpm.mp3` 加上 `?v=seamless-65bpm-phone-1` 快取版號。
   - 強化 `detectSeamlessBounds()`：當瀏覽器解碼器已依 LAME/Xing 中繼資料去除編碼延遲（`|duration - expected| <= 2ms`）時直接使用精準 `[0, buffer.duration]`，避免裁掉前段微幅樣本造成接縫微跳；未自動去延遲的解碼器則改採雙聲道 `0.0005` 門檻略過前置靜音。
-  - 同步更新全站 9 支 `music.js` 匯入與 `game_antigravity/{index,reader,city,shelf}.html` 腳本快取參數至 `?v=seamless-65bpm-20261220-1`。
+  - 同步更新全站 9 支 `music.js` 匯入與 `game_antigravity/{index,reader,city,shelf}.html` 腳本快取參數至 `?v=seamless-65bpm-phone-20261220-1`。
 - **驗證紀錄與限制**：
   - 通過全異動 JS `node --check`、`provenance.json` 合法性檢查、`scripts/build-seo.py --check`、`googlee0c995331ec518ae.html` 與 `play/story/dialogue.json` SHA-256 不變，以及本地 Chromium Playwright 實測 `reader.html` 跨 `59.08s` 接縫循環（`engine: 'webaudio'`、`loop: true`、`playing: true`）、靜音開關與地圖 `explore` 曲切換（`0` console／page／HTTP 錯誤）。
-  - 未驗證項目：本次為 Linux 環境 Chromium headless 驗證，實體揚聲器聽感與實體 iPhone／iPad Safari 循環接縫待上線後實機確認。
+  - 未驗證項目：本次為 Linux 環境 Chromium headless 驗證，實體 iPhone／iPad Safari 揚聲器實際聽感待上線後實機確認。
 
 ---
 
