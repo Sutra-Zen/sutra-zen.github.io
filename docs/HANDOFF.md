@@ -1,3 +1,35 @@
+# 2026-12-21｜Muse 直式實機複測 PR #218 後仍黑／白：移除地圖 mask 大圖層陷阱、過場 async 解碼、閱讀器假失敗守門、?debug=1 診斷
+
+接續 `main`（PR #218 已合併部署，版號 `ios-portrait-fix2-20261220-5`）。2026-12-21 06:39–06:56 iPhone 直式（786×1586 截圖像素）實機複測：序章與電車等 8+10 秒仍全黑（DOM 有直式圖元素）；地圖白條仍嚴重（法輪遺跡左側純白寬 0–31%、五陰湖僅中間高 23–44% 有圖、六處上方白帶 0–17%、十二因緣幾乎整屏白；城池與八正道驛站正常）；第 1 本首次進入出現「繪本載入失敗」覆蓋層但底層已載入、重載恢復，第 2–5 本正常；進度與首次地圖載入（約 5–15 秒未逾時）正常勿回歸。橫式先前已破關 14/14、第 5 本載入已修好。
+
+## 根因與證據（重新檢視，不延伸舊理論）
+
+- **圖檔存在**：線上 `game_antigravity/assets/cutscene-prologue-portrait.webp`（133,392 bytes）與 `cutscene-train-portrait.webp`（76,900 bytes）皆 HTTP 200；`assets/images/cutscenes/prologue_council_warm_storybook.png` 為 404（橫式備援慢的來源，非直式主圖）。CSS 無藏圖（opacity 1、z-index 0、scrim 最高 0.8 蓋不黑）。剩餘可疑點即 HANDOFF 上輪 A/B：`decoding:'sync'`＋`img.src` 在 append 前設定。
+- **地圖白是哪一層**：`#wisdom-stage` 底色 `#0d5a8a !important`、`body` 深色，幾何露出應為深海藍；純白只能是蓋在 stage 之上的未繪製圖層。幾何：mainland piece 寬 2455 atlas px，直式 scale 0.95、DPR 3 時 raster 寬約 2455×0.95×3 ≈ 6996px，遠超 4096（先前只算高度 2853px）。`game25D/continuous/continuous.css` 的 `.continuous-piece.mainland-piece` 有 `mask-image`、`.continuous-piece`/`.continuous-seam` 有 `contain:paint`、`.continuous-art`（11600×5100）有 `overflow:hidden`——mask/contain 迫使整塊單一 offscreen surface，iOS 丟棄即整片白，範圍與實機白條（piece 邊界直切）吻合。cull 邊界計算正確、margin 600 不誤隱可見塊；clamp 已夾回 piece。
+- **閱讀器假失敗**：`reader.js` iframe `load` 未排除初始 `about:blank`，且 setup 後段 throw 會把已渲染內容蓋上失敗覆蓋層。
+
+## 本次修改
+
+- `game_antigravity/styles.css`：直式手機（portrait 且 ≤760px）移除 `.continuous-piece`/`.continuous-seam` 的 `mask-image`/`contain`/`overflow:hidden` 與 `.continuous-art` 的 `overflow:hidden`（代價：piece 左右 26px 羽化邊消失，可能見接縫）；新增 `.ag-debug-panel` 與 `body.ag-debug` stage 紅框。
+- `game_antigravity/cutscenes.js`：`decoding:'async'`，`img.src` 改 overlay append 後才設定（上輪 A/B 兩變因同時，實機若仍黑需拆開）；`?debug=1` 顯示 complete/naturalWidth/currentSrc/gate。
+- `game_antigravity/world.js`：`?debug=1` 顯示 viewport/scale/x/y/cull hidden 數/stage 底色並加紅框，正常玩家無影響。
+- `game_antigravity/reader.js`：忽略 about:blank／無繪本 DOM 的 load；catch 時若繪本已渲染只隱藏 loading，不顯示失敗覆蓋層。
+- 快取版號 `ios-portrait-fix3-20261221-6`：index（styles+app）、shelf（styles）、reader.html（reader.js）、app（cutscenes/world）、reader-host、story-overlay（dialogue）。
+
+## 驗證（本地，不等於實機通過）
+
+- 異動 JS `node --check` 通過。headless 無法重現 iOS 渲染，實機未驗證：直式過場是否有圖、地圖白條是否消失、第 1 本假失敗是否消失、接縫是否可見。
+- 若實機仍白：用 `?debug=1` 截圖（紅框內白＝圖層未繪製；cull hidden 數與 scale/x/y 對照 piece 邊界），下一步把 piece 切小塊或改用 `<img>` 分段；若過場仍黑：debug 面板看 complete/natural，拆 A/B 單變因（只 async 或只 append 後 src），再考慮 CSS background-image 底層。
+
+## 實機複測清單（合併部署後，iPhone 直式，建議加 ?debug=1 截圖）
+
+1. 清除進度：序章／電車等 5 秒以上是否有插圖（debug 面板數值一併記錄）。
+2. 法輪遺跡左側、五陰湖上下、六處上方、十二因緣、城池：無純白條；記錄接縫與深海藍範圍。
+3. 第 1 本首次進入無假失敗覆蓋層；第 1–5 本進度與主線即時更新。
+4. 回歸：閱讀器滿版、《心經》、設定／自動播放、完成判定、首次地圖載入時間。
+
+---
+
 # 2026-12-20｜Muse 直式實機複測後修復：第5本起載入失敗、過場全黑觸發源、地圖 clamp 順序、對話 overshoot
 
 接續 `main`（`a1bcfdd`，PR #217）。背景：PR #216/#217 合併部署後，Muse 以實體 iPhone 直式（786×1586）複測仍見：(1) 序章／電車過場全黑（等 16 秒不恢復）；(2) 地圖邊緣純白空條＋圖塊錯位（法輪遺跡左側約三成、五陰湖上下、六處上方、十二因緣周圍，且非深海藍保底）；(3) 新阻斷：第 5 本《八正道與十善業道》顯示「繪本載入失敗，請返回旅程」，停在 4/14；(4) 連點「接著看」overshoot 誤觸「重讀」。已正常勿回歸：完成判定 +1、主線即時更新、閱讀器滿版、《心經》未裁切、設定／自動播放。Tsai 授權 Muse 進 repo 自行修復並測試，合併由 Tsai 決定，合併部署後再以 iPhone 直式實機複測。

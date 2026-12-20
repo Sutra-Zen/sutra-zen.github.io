@@ -118,7 +118,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     img.className = 'ag-cutscene__art';
     img.alt = t(artAlt);
     img.loading = 'eager';
-    img.decoding = 'sync';
+    img.decoding = 'async'; // A/B: sync decode + src-before-append left iOS portrait art unpainted (black) through PR #218
     if ('fetchPriority' in img) img.fetchPriority = 'high';
     img.draggable = false;
 
@@ -166,7 +166,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       }
       releaseArtGate();
     });
-    img.src = primarySrc;
+    // src assigned after overlay is appended (see below) so iOS paints on first frame.
 
     const scrim = document.createElement('div');
     scrim.className = 'ag-cutscene__scrim';
@@ -225,6 +225,12 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
 
     overlay.append(img, scrim, viewport, footer);
     (host || document.body).append(overlay);
+    img.src = primarySrc;
+    if (new URLSearchParams(location.search).has('debug')) {
+      const dbg=document.createElement('div');dbg.className='ag-debug-panel';dbg.textContent='cutscene loading '+primarySrc.split('/').pop();overlay.append(dbg);
+      const upd=()=>{dbg.textContent=`cutscene complete=${img.complete} natural=${img.naturalWidth}x${img.naturalHeight} current=${(img.currentSrc||'').split('/').pop()} gate=${artGateReleased}`;};
+      img.addEventListener('load',upd);img.addEventListener('error',upd);setInterval(upd,1000);
+    }
 
     try {
       const music = initializeGameMusic();

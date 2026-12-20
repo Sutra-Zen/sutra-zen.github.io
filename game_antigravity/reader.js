@@ -1948,8 +1948,9 @@ frameEl.addEventListener('load', () => {
   try {
     frameWin = frameEl.contentWindow;
     frameDoc = frameEl.contentDocument;
+    // Ignore the initial about:blank load; treating it as the book caused a false failure overlay.
+    if (!frameDoc || frameDoc.URL === 'about:blank' || !frameDoc.querySelector('.reader, #art, #wide-art')) return;
     bindHostedGestures(hostedSession, frameDoc);
-    if (!frameDoc) throw new Error('Same-origin iframe access unavailable.');
 
     // Inject our full-bleed styling & chrome cleanup inside the same-origin book
     const style = frameDoc.createElement('style');
@@ -2059,6 +2060,9 @@ frameEl.addEventListener('load', () => {
     });
   } catch (err) {
     console.error(err);
+    // If the book actually rendered, a late setup error must not cover it with a failure overlay.
+    if (frameDoc?.querySelector('.reader, #art, #wide-art')) { loadingEl.hidden = true; return; }
+    loadingEl.hidden = false;
     const link = `<a href="${returnHref()}" style="color:#ffe294">${readerT('返回旅程')}</a>`;
     loadingEl.innerHTML = `<p>${readerT('繪本載入失敗，請{link}。', { link })}</p>`;
   }
