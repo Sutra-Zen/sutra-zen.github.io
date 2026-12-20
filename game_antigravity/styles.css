@@ -236,6 +236,7 @@ html.ag-standalone #wisdom-stage {
   object-fit: cover;
   object-position: center 44%;
   opacity: 1;
+  pointer-events: none;
   transition: opacity 0.9s ease;
 }
 
@@ -256,6 +257,7 @@ html.ag-standalone #wisdom-stage {
   );
   backdrop-filter: blur(2.5px);
   -webkit-backdrop-filter: blur(2.5px);
+  pointer-events: none;
   transition: backdrop-filter 0.8s ease, background 0.8s ease;
 }
 
@@ -270,6 +272,8 @@ html.ag-standalone #wisdom-stage {
 }
 
 .ag-title__card {
+  position: relative;
+  z-index: 2;
   width: min(490px, 100%);
   max-height: 100%;
   overflow-y: auto;
@@ -393,10 +397,13 @@ html.ag-standalone #wisdom-stage {
 .ag-cutscene {
   position: fixed;
   inset: 0;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  min-height: 100%;
   z-index: 120;
   overflow: hidden;
-  isolation: isolate;
-  background: #0d161e;
+  background: radial-gradient(circle at 50% 42%, #2b2419 0%, #151c24 68%, #0d161e 100%);
   color: #fff8e6;
   font-family: "Noto Serif TC", "Songti TC", "PingFang TC", serif;
 }
@@ -404,11 +411,14 @@ html.ag-standalone #wisdom-stage {
 .ag-cutscene__art {
   position: absolute;
   inset: 0;
+  z-index: 0;
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: 46% 50%;
-  filter: brightness(0.92) contrast(1.04);
+  filter: brightness(0.94) contrast(1.03);
+  pointer-events: none;
 }
 
 /* High-contrast vertical dark gradient scrim: keeps illustration warm & clear while ensuring crisp text contrast */
@@ -418,10 +428,10 @@ html.ag-standalone #wisdom-stage {
   z-index: 1;
   background: linear-gradient(
     180deg,
-    rgba(6, 12, 18, 0.82) 0%,
-    rgba(9, 17, 25, 0.42) 28%,
-    rgba(9, 17, 25, 0.56) 62%,
-    rgba(5, 10, 15, 0.9) 100%
+    rgba(6, 12, 18, 0.64) 0%,
+    rgba(9, 17, 25, 0.30) 28%,
+    rgba(9, 17, 25, 0.44) 64%,
+    rgba(5, 10, 15, 0.84) 100%
   );
   pointer-events: none;
 }
@@ -434,8 +444,6 @@ html.ag-standalone #wisdom-stage {
   left: 0;
   right: 0;
   overflow: hidden;
-  mask-image: linear-gradient(transparent, #000 10%, #000 88%, transparent);
-  -webkit-mask-image: linear-gradient(transparent, #000 10%, #000 88%, transparent);
 }
 
 .ag-cutscene__copy {
@@ -445,6 +453,7 @@ html.ag-standalone #wisdom-stage {
   right: 0;
   width: min(820px, calc(100% - 44px));
   margin: 0 auto;
+  will-change: transform;
   font-size: clamp(21px, 2.25vw, 31px);
   font-weight: 600;
   line-height: 1.9;
@@ -455,6 +464,26 @@ html.ag-standalone #wisdom-stage {
     0 2px 4px rgba(0, 0, 0, 0.96),
     0 4px 18px rgba(0, 0, 0, 0.9),
     0 0 28px rgba(6, 12, 18, 0.85);
+}
+
+@media (orientation: portrait) {
+  .ag-cutscene__art {
+    object-position: center 42%;
+  }
+  .ag-cutscene__scrim {
+    background: linear-gradient(
+      180deg,
+      rgba(6, 12, 18, 0.56) 0%,
+      rgba(9, 17, 25, 0.24) 26%,
+      rgba(9, 17, 25, 0.38) 64%,
+      rgba(5, 10, 15, 0.80) 100%
+    );
+  }
+  .ag-cutscene__copy {
+    width: min(560px, calc(100% - 36px));
+    font-size: clamp(19px, 4.8vw, 24px);
+    line-height: 1.82;
+  }
 }
 
 .ag-cutscene__copy p {
@@ -814,7 +843,7 @@ body[data-ag-world-state="error"] .continuous-boarding-hint {
 
 .ag-top-right {
   position: absolute;
-  z-index: 10;
+  z-index: 12;
   right: max(12px, var(--ag-effective-safe-right));
   top: calc(max(24px, var(--ag-effective-safe-top)) + 8px);
   display: flex;

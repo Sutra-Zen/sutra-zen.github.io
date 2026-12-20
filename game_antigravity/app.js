@@ -2,20 +2,20 @@
 // Warm storybook title screen + optional standalone scripture reader + cutscenes +
 // live 2.5D continuous world + live overlay 78-event mainline story & ending.
 import { prewarmPreparedWebpCache } from './webp-accel.js?v=webp-sutra-20261216-1';
-import { store } from '../play/collection/store.js?v=joy-walk-game-1';
+import { store } from '../play/collection/store.js?v=muse-fix-20261220-1';
 import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
 import { routeOrder } from '../play/route/data.js?v=joy-walk-game-1';
 import { TRAIN_SCENE_IDS } from '../play/opening/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { BOOK_FLOWS } from '../play/story/handoff.js?v=webp-sutra-20261216-1';
 import { ENDING_FINISHED_ID } from '../play/story/flow.js?v=webp-sutra-20261216-1';
-import { exportJourneyBackup, restoreJourneyBackup, resetJourney } from '../play/journey-save.js?v=joy-walk-game-1';
+import { exportJourneyBackup, restoreJourneyBackup, resetJourney } from '../play/journey-save.js?v=muse-fix-20261220-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
-import { createStoryOverlay } from './story-overlay.js?v=webp-sutra-20261216-1';
-import { createCutsceneController } from './cutscenes.js?v=seamless-65bpm-phone-20261220-1';
+import { createStoryOverlay } from './story-overlay.js?v=muse-fix-20261220-1';
+import { createCutsceneController } from './cutscenes.js?v=muse-fix-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { createReaderHost } from './reader-host.js?v=sutra-ref-20261219-1';
+import { createReaderHost } from './reader-host.js?v=muse-fix-20261220-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=webp-sutra-20261216-1';
 import { readerEntryLabel, openSutraReader } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 
@@ -257,6 +257,8 @@ function renderLoadError() {
   loadingBox.replaceChildren(card);
 }
 
+const EXPECTED_WORLD_MOUNT_NODES = 112;
+
 function ensureWorld() {
   if (worldPromise) return worldPromise;
   document.body.dataset.agWorldState = 'loading';
@@ -265,11 +267,12 @@ function ensureWorld() {
   // concurrently with terrain module initialization instead of waiting afterward.
   prewarmPreparedWebpCache((loaded, total) => {
     if (!world && !loadErrorMessage) {
-      const pct = Math.round(6 + (loaded / Math.max(1, total)) * 28);
-      updateLoadProgressUI(pct, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total });
+      const unifiedTotal = total + EXPECTED_WORLD_MOUNT_NODES;
+      const pct = Math.round(6 + (loaded / Math.max(1, unifiedTotal)) * 84);
+      updateLoadProgressUI(pct, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total: unifiedTotal });
     }
   });
-  worldPromise = import('./world.js?v=webp-sutra-20261216-1').then(({ createWorldController }) => {
+  worldPromise = import('./world.js?v=muse-fix-20261220-1').then(({ createWorldController }) => {
     world = createWorldController({
       onLoadProgress: (loaded, total, label, vars = {}) => {
         const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;
@@ -411,8 +414,8 @@ function startOpeningPrologue() {
   });
 }
 
-// The cover never starts the story or the world. Choosing the journey preserves
-// the existing normal-launch prologue and first-train eligibility.
+// The cover never starts the story or the world. Fresh players get the opening
+// prologue + train crawl; returning players ("繼續旅程") go straight to the map.
 titleStartBtn?.addEventListener('click', () => {
   if (cutscenes.isPlaying) return;
   audioFx.unlock();
@@ -425,19 +428,22 @@ titleStartBtn?.addEventListener('click', () => {
     musicInstance?.startFromGesture?.();
   } catch {}
   const firstTrain = isFirstTrainNeeded();
-  if (prologueBeforeJourney) {
+  if (prologueBeforeJourney && firstTrain) {
     prologueBeforeJourney = false;
     document.body.dataset.agScreen = 'prologue';
     cutscenes.startPrologue({
-      chainTrain: firstTrain,
+      chainTrain: true,
       replay: false,
-      primaryText: firstTrain ? '前往電車過場 →' : '略過並前往地圖',
+      primaryText: '前往電車過場 →',
       onComplete: () => enterLiveWorld(),
     });
   } else if (firstTrain) {
     document.body.dataset.agScreen = 'cutscene';
     cutscenes.startTrain({ replay: false, onComplete: () => enterLiveWorld() });
-  } else enterLiveWorld();
+  } else {
+    prologueBeforeJourney = false;
+    enterLiveWorld();
+  }
 });
 
 function openHostedSutraReader() {
@@ -886,7 +892,7 @@ if (screenParam === 'sutra-reader') {
   }
   enterLiveWorld({ updateHash: false });
 } else {
-  showTitleScreen({ playPrologueOnStart: screenParam !== 'title' });
+  showTitleScreen({ playPrologueOnStart: screenParam !== 'title' && isFirstTrainNeeded() });
 }
 
 // Pre-register the reader's isolated /sutra-reader/ service worker so the reader shell

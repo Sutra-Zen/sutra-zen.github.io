@@ -1,3 +1,30 @@
+# 2026-12-20｜緊急修復 Muse 實測回報之 P0 完讀阻斷、手機直式版面、手勢操作與載入／書架／繼續旅程細節
+
+接續 `main`（`fdb5d1c`，PR #213），於分支 `fix/p0-completion-portrait-ux` 完成以下四項修復（保留繁中／簡中／英／日四語支援、官網獨立繪本內容與既有存檔相容性）：
+
+- **1. 【P0 主線阻斷】統一有效最後一步（`effectiveLastIndex`）與最遠書籤保護（`maxPosition`）**：
+  - 於 `play/route/eligibility.js` 匯出共用 `GAME_TRAILING_SKIP_STEPS` 與 `getEffectiveLastIndex(id, totalSteps)`，供 `play/collection/store.js` 與 `game_antigravity/reader.js` 共用同一完成基準（移除 `reader.js` 內重複清單）。
+  - `play/collection/store.js`：`store.complete(id)` 改以 `state.positions[id] >= getEffectiveLastIndex(id, totalSteps)` 判斷（同時相容跳過尾頁的遊戲內閱讀器與完整頁數的獨立 `?collection=1` 閱讀器）；`store.savePosition(id, index)` 對未完成主線書籍僅往後保留最遠讀到頁（`Math.max(prev, index)`），避免翻回一頁就洗掉 100% 完成資格（已完讀之複習模式仍可自由調整複習書籤）。
+  - 擴充 `play/route/check-route.mjs`，以真實 `store` 逐本驗證全部 14 本繪本在略過尾頁與往回翻 1 頁的情況下皆能依序完成、解鎖下一站、第 13 站後揭曉終章並於第 14 站後解鎖結局（並同步對齊 `all.ending.implemented === true`）。
+- **2. 【P1 手機直式版面修復】**：
+  - **序章與電車過場（`game_antigravity/cutscenes.js`、`styles.css`）**：預載兩張過場插畫（`fetchPriority = 'high'`）、加入暖色漸層底色與明確 `100dvh` 高度、移除易在行動端 WebKit／WebView 造成整片黑屏的 `isolation: isolate` 與 `mask-image` 疊加、於 `layoutCrawl()` 保護零高度初幀並將直式起始位置上移至視窗 `30%` 處，確保開場即同時看見插畫與字幕。
+  - **閱讀器直式上下黑邊（`game_antigravity/reader.js`、`reader.css`）**：在 `orientation: portrait` 保留 `#ag-ambient-bg` 柔和模糊背景（並修正 `SutraZenWideArtwork` 將 `#art.src` 替換為透明 SVG 佔位時改取 `#wide-art` 真實圖源與正確 `z-index` 層級），同時在手機直式非純賞圖模式啟用聚合排版（`data-portrait-cohesive="true"`），將旁白、完整不裁切插畫與經文收攏於上下工具列之間的視覺重心，消除大片純黑空帶；桌機與純賞圖模式維持原滿版配置。
+  - **《心經》直書右緣裁切（`game_antigravity/reader.js`）**：將 `.heart-scene .verse-body` 改為標準 `direction: rtl; display: block; overflow-x: auto;`（避免 `flex-direction: row-reverse` 在 `direction: ltr` 下產生無法捲動的右緣溢出），搭配 `14px–16px` 內距、`text-orientation: mixed`、補齊 `"Noto Serif CJK TC"`／`"Noto Sans CJK TC"` 字型順序，並於進入心經頁與視窗縮放時重設 `scrollLeft = 0`（最右側開頭列），讓《般若波羅蜜多心經》標題與首行完整顯露且可流暢向左滑動閱讀。
+- **3. 【P1 按鈕無反應、連點節奏與滑動翻頁手勢】**：
+  - 為標題畫面底圖／遮罩補上 `pointer-events: none`、提升 `.ag-title__card`（`z-index: 2`）、`.ag-top-right`（`z-index: 12`）與閱讀器底部「自動播放／純賞圖」按鈕（`z-index: 28`）層級並統一加上 `user-select: none; touch-action: manipulation`；同步修正 `scheduleAutoPlay` 與 `toggleAutoPlay` 使用 `getEffectiveLastIndex(pos)`。
+  - 改善 `goNext()`／`goPrev()` 連點節奏（即時清除自動播放計時器並同步更新上下頁狀態，不被過場節流吞掉），並於外層閱讀器與內層繪本 `iframe` 同步掛載左右觸控滑動翻頁（`bindTouchSwipe`，左滑下一頁、右滑上一頁，避開雙指縮放、對話窗、按鈕連結與心經直書捲動區）。
+- **4. 【P2 體驗細節收尾】**：
+  - **統一載入進度數字（`game_antigravity/app.js`、`world.js`）**：將 WebP 預熱（`69`）與 DOM 地景掛載（`112`）合併為單一遞增分母（`181`），全程單調遞增不再由 `61/69` 倒跳為 `1/112`。
+  - **修正手機書架排序（`game_antigravity/world.js`）**：將 `mobileGroups` 中的第 14 本 `fruition_valley` 自第 4 本之後移回最後一組（未揭曉前群組標題顯示「尚未揭曉的旅程」），嚴格依 `routeOrder` `01 → 14` 排列。
+  - **修正「繼續旅程」誤觸重看序章（`game_antigravity/app.js`）**：僅在 `isFirstTrainNeeded()` 為真時才於開始時串接序章與電車過場，已有進度或已看過電車的回訪玩家點「繼續旅程」直接進入地圖（「重看序章與電車」按鈕仍可隨時主動重看）。
+  - 統一更新跨檔案快取查詢參數為 `?v=muse-fix-20261220-1`（確保單一 `store.js` 實例）。
+- **驗證紀錄與限制**：
+  - 通過全數異動 JS `node --check`、`node play/route/check-route.mjs`（含 16,384 子集與全 14 本略過尾頁＋回翻保底連貫完讀測試）、`python3 -B scripts/build-seo.py --check`、`googlee0c995331ec518ae.html` 與 `play/story/dialogue.json` SHA-256 逐位元組不變。
+  - 通過本地 Linux Chromium headless Playwright 實測（手機直式 `390×844` 觸控模式 ＋ 桌機 `1280×800`，`0` console／page 錯誤）：實測標題頁點觸「設定與存檔」「純粹讀經」、序章與電車 `180ms` 即時成圖截圖、載入進度單一分母 `181` 且 160 次取樣嚴格單調遞增、手機書架嚴格 `01 → 14` 排序、回訪玩家「繼續旅程」直接進地圖不重播序章、閱讀器「自動播放」點觸切換、連點 5 下下一頁精準前進 5 頁、左右觸控滑動翻頁、第 1 本《四聖諦》讀至第 28/29 步（`effectiveLast=27`）→ 往回翻 1 頁保留 `maxPosition=27` → 點「完成這本 ✓」成功完成並推進至 `1/14`（`activeBook: 'five-aggregates'`），以及直式閱讀器暖色背景與《四聖諦》／《五陰》心經直書截圖目視檢查通過。
+  - 未驗證項目：本次為 Linux 環境 Chromium headless 驗證，尚未於實體 iPhone／iPad Safari 或已安裝系統 PWA 實機測試觸控滑動與直書渲染。
+
+---
+
 # 2026-12-20｜更新繪本／過場鋼琴曲（消除爆點並啟用 Web Audio 樣本級無縫循環）
 
 接續 `main`（`2984005`，PR #211），於分支 `feat/seamless-story-piano-loop` 依作者提供之修正版音檔 `story-65bpm-loop.mp3`（來源壓縮檔 `story-65bpm-loop.mp3.zip`）完成更新與無縫循環配置：

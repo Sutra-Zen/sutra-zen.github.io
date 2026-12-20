@@ -1,5 +1,5 @@
 import { CATALOG_IDS, CATALOG } from './catalog.js?v=joy-walk-game-1';
-import { canReadGameBook, canReviewGameBook, canCompleteGameBook, currentGameBookId } from '../route/eligibility.js?v=joy-walk-game-1';
+import { canReadGameBook, canReviewGameBook, canCompleteGameBook, currentGameBookId, getEffectiveLastIndex } from '../route/eligibility.js?v=muse-fix-20261220-1';
 import {CURRENT_POSITIONS_REVISION,validateCollectionState} from './migrations.js?v=joy-walk-game-1';
 
 // Collection achievement never controls access to the public readers.
@@ -64,15 +64,20 @@ export const store = {
   get issue() { return issue; },
   savePosition(id, index) {
     if (!known(id) || !Number.isInteger(index) || index < 0 || index >= stepCounts.get(id) || !canReadGameBook(id, state.completed)) return false;
-    state.positions[id] = index;
+    const isReview = canReviewGameBook(id, state.completed);
+    const prev = Number.isInteger(state.positions[id]) ? state.positions[id] : -1;
+    // Preserve furthest reached page (maxPosition) for uncompleted mainline books
+    // so flipping back a page never erases 100% completion eligibility.
+    state.positions[id] = isReview ? index : Math.max(prev, index);
     // Review bookmarks belong to that book, not to the mainline active target.
-    if (!canReviewGameBook(id, state.completed)) state.activeBook = id;
+    if (!isReview) state.activeBook = id;
     persist(); return true;
   },
   complete(id) {
     if (!known(id)) return false;
     if (state.completed.includes(id)) return true; // Idempotent, with no write/event/reward.
-    if (!canCompleteGameBook(id, state.completed) || state.positions[id] !== stepCounts.get(id) - 1) return false;
+    const effectiveLast = getEffectiveLastIndex(id, stepCounts.get(id));
+    if (!canCompleteGameBook(id, state.completed) || !Number.isInteger(state.positions[id]) || state.positions[id] < effectiveLast) return false;
     state.completed.push(id);
     state.activeBook = currentGameBookId(state.completed) || id;
     persist(); return true;

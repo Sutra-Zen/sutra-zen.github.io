@@ -307,8 +307,8 @@ html.ag-standalone .ag-reader-frame {
 /* ---------- Side Navigation Arrows & Final Complete CTA ---------- */
 .ag-nav-arrow {
   position: fixed;
-  z-index: 16;
-  top: 50%;
+  z-index: 18;
+  top: var(--ag-art-center-y, 50%);
   transform: translateY(-50%);
   min-width: 48px;
   min-height: 64px;
@@ -323,6 +323,8 @@ html.ag-standalone .ag-reader-frame {
   -webkit-backdrop-filter: blur(8px);
   cursor: pointer;
   touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -402,7 +404,7 @@ html.ag-standalone .ag-reader-frame {
 /* ---------- Bottom-left Kindle Progress, Auto-Play & Bottom-right Pure Art Mode ---------- */
 .ag-reader-eta {
   position: fixed;
-  z-index: 24;
+  z-index: 26;
   left: calc(12px + var(--ag-effective-safe-left));
   bottom: var(--ag-eta-bottom, calc(60px + var(--ag-effective-safe-bottom)));
   padding: 3px 9px;
@@ -424,10 +426,12 @@ html.ag-standalone .ag-reader-frame {
 
 .ag-auto-toggle {
   position: fixed;
-  z-index: 25;
+  z-index: 28;
   left: calc(12px + var(--ag-effective-safe-left));
   bottom: var(--ag-auto-bottom, calc(12px + var(--ag-effective-safe-bottom)));
   overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
   transition: opacity 0.2s ease, background 0.14s ease, border-color 0.14s ease;
 }
 
@@ -455,9 +459,11 @@ html.ag-standalone .ag-reader-frame {
 
 .ag-pure-toggle {
   position: fixed;
-  z-index: 20;
+  z-index: 28;
   right: calc(12px + var(--ag-effective-safe-right));
   bottom: var(--ag-pure-bottom, calc(12px + var(--ag-effective-safe-bottom)));
+  user-select: none;
+  -webkit-user-select: none;
   transition: opacity 0.2s ease, background 0.14s ease, border-color 0.14s ease;
 }
 
@@ -475,7 +481,7 @@ body[data-pure="true"] .ag-auto-toggle:not([aria-pressed="true"]) {
 
 .ag-pure-exit {
   position: fixed;
-  z-index: 25;
+  z-index: 28;
   bottom: calc(12px + var(--ag-effective-safe-bottom));
   right: calc(12px + var(--ag-effective-safe-right));
   min-height: 44px;
@@ -489,6 +495,8 @@ body[data-pure="true"] .ag-auto-toggle:not([aria-pressed="true"]) {
   -webkit-backdrop-filter: blur(8px);
   cursor: pointer;
   touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 /* ---------- Loading ---------- */
@@ -657,6 +665,31 @@ body[data-pure="true"] .ag-auto-toggle:not([aria-pressed="true"]) {
     font-size: 11px;
     padding: 2px 8px;
   }
+}
+
+body[data-portrait-cohesive="true"] .ag-caption-band {
+  top: var(--ag-portrait-cap-top, 92px);
+  padding: 14px 18px 16px !important;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 16, 22, 0) 0%,
+    rgba(10, 16, 22, 0.58) 18%,
+    rgba(10, 16, 22, 0.58) 80%,
+    rgba(10, 16, 22, 0) 100%
+  );
+}
+
+body[data-portrait-cohesive="true"] .ag-scripture-band {
+  top: var(--ag-portrait-scr-top, auto);
+  bottom: auto;
+  padding: 16px 18px 18px !important;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 16, 22, 0) 0%,
+    rgba(10, 16, 22, 0.62) 18%,
+    rgba(10, 16, 22, 0.62) 82%,
+    rgba(10, 16, 22, 0) 100%
+  );
 }
 
 /* ---------- Short Landscape Phones (e.g. iPhone 852x393 / 932x430) ---------- */
