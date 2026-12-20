@@ -1,7 +1,7 @@
 // Main orchestrator for game_antigravity:
 // Warm storybook title screen + optional standalone scripture reader + cutscenes +
 // live 2.5D continuous world + live overlay 78-event mainline story & ending.
-import { prewarmPreparedWebpCache } from './webp-accel.js?v=webp-sutra-20261216-1';
+import { prewarmPreparedWebpCache } from './webp-accel.js?v=ios-safari-webp-cull-20261220-4';
 import { store } from '../play/collection/store.js?v=singleton-store-20261220-2';
 import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
 import { routeOrder } from '../play/route/data.js?v=joy-walk-game-1';
@@ -12,7 +12,7 @@ import { ENDING_FINISHED_ID } from '../play/story/flow.js?v=singleton-store-2026
 import { exportJourneyBackup, restoreJourneyBackup, resetJourney } from '../play/journey-save.js?v=singleton-store-20261220-2';
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { createStoryOverlay } from './story-overlay.js?v=ios-portrait-layer-20261220-3';
-import { createCutsceneController } from './cutscenes.js?v=ios-portrait-layer-20261220-3';
+import { createCutsceneController } from './cutscenes.js?v=ios-safari-webp-cull-20261220-4';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
 import { createReaderHost } from './reader-host.js?v=singleton-store-20261220-2';
@@ -272,7 +272,7 @@ function ensureWorld() {
       updateLoadProgressUI(pct, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total: unifiedTotal });
     }
   });
-  worldPromise = import('./world.js?v=ios-portrait-layer-20261220-3').then(({ createWorldController }) => {
+  worldPromise = import('./world.js?v=ios-safari-webp-cull-20261220-4').then(({ createWorldController }) => {
     world = createWorldController({
       onLoadProgress: (loaded, total, label, vars = {}) => {
         const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;
@@ -420,7 +420,6 @@ titleStartBtn?.addEventListener('click', () => {
   if (cutscenes.isPlaying) return;
   audioFx.unlock();
   audioFx.playLandmarkUnlocked();
-  void ensureWorld();
   titleScreen.hidden = true;
   titleScreen.removeAttribute('data-prologue');
   try {
@@ -435,13 +434,19 @@ titleStartBtn?.addEventListener('click', () => {
       chainTrain: true,
       replay: false,
       primaryText: '前往電車過場 →',
+      onArtReady: () => { void ensureWorld(); },
       onComplete: () => enterLiveWorld(),
     });
   } else if (firstTrain) {
     document.body.dataset.agScreen = 'cutscene';
-    cutscenes.startTrain({ replay: false, onComplete: () => enterLiveWorld() });
+    cutscenes.startTrain({
+      replay: false,
+      onArtReady: () => { void ensureWorld(); },
+      onComplete: () => enterLiveWorld(),
+    });
   } else {
     prologueBeforeJourney = false;
+    void ensureWorld();
     enterLiveWorld();
   }
 });
@@ -460,7 +465,6 @@ function openHostedSutraReader() {
 titleReaderBtn?.addEventListener('click', openHostedSutraReader);
 
 titleReplayBtn?.addEventListener('click', () => {
-  void ensureWorld();
   audioFx.unlock();
   audioFx.playSoftUi();
   titleScreen.hidden = true;
@@ -468,6 +472,7 @@ titleReplayBtn?.addEventListener('click', () => {
   cutscenes.startPrologue({
     chainTrain: true,
     replay: true,
+    onArtReady: () => { void ensureWorld(); },
     onComplete: () => enterLiveWorld(),
   });
 });
@@ -642,9 +647,13 @@ $('#ag-settings-replay')?.addEventListener('click', () => {
   titleScreen.hidden = true;
   inWorld = false;
   world?.setInteractive(false);
-  void ensureWorld();
   document.body.dataset.agScreen = 'cutscene';
-  cutscenes.startPrologue({ chainTrain: true, replay: true, onComplete: () => enterLiveWorld() });
+  cutscenes.startPrologue({
+    chainTrain: true,
+    replay: true,
+    onArtReady: () => { void ensureWorld(); },
+    onComplete: () => enterLiveWorld(),
+  });
 });
 
 $('#ag-settings-replay-ending')?.addEventListener('click', () => {
@@ -821,7 +830,7 @@ confirmOkBtn?.addEventListener('click', () => {
   world?.refreshProgress();
   closeConfirmDialog();
   if (settingsDialog?.open) settingsDialog.close();
-  showTitleScreen();
+  showTitleScreen({ playPrologueOnStart: isFirstTrainNeeded() });
 });
 
 $('#ag-settings-reset')?.addEventListener('click', () => {

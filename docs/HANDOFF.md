@@ -1,3 +1,33 @@
+# 2026-12-20｜根治實機 iOS Safari WebP 加速器失效（255 MB 原始 PNG）、地圖 GPU 視口裁切與海面移層，及直式過場同步解碼閘門
+
+接續 `main`（`f6e1fc7`，PR #216），針對 Muse 實機 iPhone 直式複測仍出現序章／電車過場全黑與地圖邊緣純白空條（且未顯深海藍）之問題，經實測與程式碼深查找到 4 個在 Linux WebKitGTK 下不會觸發、僅在真實 Apple iOS Safari 觸發的核心根因，並於分支 `fix/ios-safari-webp-cull-cutscene` 完成修復：
+
+- **1. 【核心根因 A】修復 `game_antigravity/webp-accel.js` 在真實 iOS Safari 靜默失效（導致載入 254.8 MB 原始 PNG 撐爆記憶體與頻寬）**：
+  - **根因**：`supportsWebPAlpha()` 過去以 `canvas.toDataURL('image/webp')` 偵測 WebP 支援；然而 Apple iOS／iPadOS Safari 雖自 iOS 14 起原生支援 WebP 透明圖層**解碼**，但**從未支援** Canvas `toDataURL('image/webp')` 編碼（固定回傳 `data:image/png;base64,...`），而 Linux WebKitGTK 卻回傳 `data:image/webp`，導致問題在 Linux 測試下隱形。真實 iPhone 因此略過 WebP 轉寫，並於預熱階段同時下載解碼 69 張原始 PNG（`~255 MB` 傳輸、`~370 MB` RGBA 常駐記憶體）。
+  - **修復**：補上同步瀏覽器解碼能力偵測（`HTMLScriptElement.supports('importmap')`／`structuredClone && createImageBitmap`，涵蓋所有可執行本頁之 Safari 16.4+、Chrome、Firefox），使實機 iPhone 正確啟用 WebP 加速器；並將 `prewarmPreparedWebpCache()` 改為低併發（6）純 HTTP `fetch` 預熱（不再建立與留存 69 份已解碼 RGBA `Image` 物件於 RAM）。
+- **2. 【核心根因 B】大幅壓低 2.5D 地圖 iOS GPU 紋理與合成層用量，徹底消除純白掉塊與錯位（`game_antigravity/world.js`、`styles.css`）**：
+  - **釋放隱藏重複全覽複本（省 ~370 MB RGBA）**：`mountContinuousArtwork` 原本在 `#wisdom-map-image` 掛載第二份完整 87 張 `11920×5100` 地圖（隨即被 `scroll-overview.css` 設為 `display: none !important`）；現於建立 `scrollOverview` 後立即清除其所有 `<img>` 的 `src` 並移除隱藏複本，且 `visualPatches` 與 `oceanContexts` 僅掛載於即時主世界 `#wisdom-world`。
+  - **將滿版重複海面貼圖由 `11920×5100` `.continuous-art` 移至視口尺寸 `#wisdom-stage`**：`#wisdom-stage` 依 `updateView()` 即時同步 `backgroundPosition` 與 `backgroundSize`，`.continuous-art` 改為透明無背景圖，徹底消除 3× DPR 下 `33,972×14,535` 裝置像素之超大 GPU tile 緩衝區；即使單一區域圖塊短暫未畫出，底層也恆為實景海面與 `#0d5a8a`，物理上不會露出 WKWebView 預設純白底板。
+  - **全圖塊嚴格 `display: none` 視口裁切（`buildWorldCullIndex`／`cullWorldElements`）**：針對 `#wisdom-world` 內 118 個地景圖塊（含 `.continuous-piece`、`.continuous-scenery-plate`、`.continuous-northern-scenery`、`height: auto` 北境雪峰與岸線、`visualPatches`、`.ag-fg-occluder`）建立 atlas 邊界索引，直式手機僅保留視口 ±200px 內約 16 個圖塊顯示、其餘 102 個全面設為 `display: none`。
+  - **直式手機（`orientation: portrait` 且 `<= 760px`）停止 `2455×1001` 區塊合成層升級**：隱藏 `.sz-water-shimmer`（避免 75 個 CSS 動畫節點迫使 CoreAnimation 為 `2455×1001` 區域建立 ~80 MB 獨立 GPU 層）並移除 `#ag-actor-scale canvas` 逐幀 CSS `filter`；桌機／橫式維持原水光與陰影效果不變。
+  - **補齊直式邊界 Clamp 與直式 iPad 縮放**：將原本 `16%–86%` 全有或全無的棄權條件改為漸進安全邊距夾制（確保小貓恆在畫面 `[padX, w-padX]` 與 `[76, h-56]` 內，同時緊貼主大陸彩繪不露空條）；直式寬螢幕平板（`w >= 650`，如 2× DPR iPad 直式）放寬縮放上限至 `1.42` 完整覆蓋高螢幕，且 `updateView()` 僅於視窗尺寸變更時重算直式縮放。
+- **3. 【核心根因 C】修復直式序章與電車過場全黑（`game_antigravity/cutscenes.js`、`app.js`、`styles.css`）**：
+  - 移除 `<picture>/<source>` 動態來源切換競態，改用單一純 `<img class="ag-cutscene__art">` 由 JS 直接依方向選用 `780×1688` 直式 WebP 並支援旋轉即時切換與 JPEG 錯誤回退。
+  - 將 `img.decoding` 由 `'async'` 改為 `'sync'`，並比照 `play/ending/ending.js` 加入 `img.decode()`＋`rAF` 同步解碼閘門（附 `1200ms` 超時保護），確保圖片完成解碼繪製後才啟動 60fps WAAPI 字幕捲動（避免 iOS Safari 在前景合成動畫下無限延遲 async 圖片解碼）。
+  - 開場過場期間 `#wisdom-world` 由 `visibility: hidden` 改為 `display: none !important` 真正釋放 GPU 層；`app.js` 改透過 `onArtReady` 回呼待過場底圖解碼完成後才開始背景 `ensureWorld()`，避免開局 69 張世界貼圖與過場圖搶佔頻寬與解碼器；同時修正「清除進度重新開始」後 `showTitleScreen({ playPrologueOnStart: isFirstTrainNeeded() })` 確保重開仍依序播放序章與電車。
+- **4. 【順手收尾與版號對齊】**：
+  - `play/route/selectors.js` 統一 `eligibility.js?v=singleton-store-20261220-2` 匯入參數。
+  - `game_antigravity/shelf.html` 與 `index.html`、`app.js`、`world.js` 同步更新快取版號至 `?v=ios-safari-webp-cull-20261220-4`。
+  - 補測直式閱讀器於 `390×844` 與 `375×667`（iPhone SE）跨 10 頁均無「自動播放／ETA 壓到經文」重疊；確認 `shelf.html` 與手機書架列表嚴格依 `01 → 14` 排序（僅桌機古卷心智圖依四聖諦「苦集滅道」配置）。
+- **驗證紀錄與限制**：
+  - 通過全數異動 5 支 JS `node --check`、`node play/route/check-route.mjs`（16,384 子集 ＋ 全 14 本連貫完讀）、`python3 -B scripts/build-seo.py --check`，以及 `googlee0c995331ec518ae.html`（`05359eab...`）與 `play/story/dialogue.json`（`4ba48943...`）SHA-256 逐位元組不變。
+  - 通過本地 Linux Chromium 與 WebKit headless Playwright 完整驗證（注入 `HTMLCanvasElement.prototype.toDataURL('image/webp') -> image/png` 模擬真實 iOS Safari）：
+    - 兩引擎皆確認 `window.__agWebpAccelInstalled === true`、全程 `0` 筆 `/game25D/earth-roads/prepared/*.png` 請求、`0` console／page／HTTP 錯誤。
+    - 直式 `390×844`（3× DPR）序章／電車均為純 `<img>`、`decoding: 'sync'`、`780×1688`、背景 `#wisdom-world` 為 `display: none`；地圖於法輪遺跡／五陰湖／六處瀑布皆確認 `102 / 118` 圖塊 `display: none`（僅 `16` 個可見）、`mapCopyPresent === false`、`stageBgImg === true`、`artBgImg === 'none'`、`shimmerDisplay === 'none'`、無露白；古卷山海古圖、重設進度回序章、iPad 直式 `820×1180`（`scale(1.218)` 滿版）與桌機 `1280×800`（水光保留）全數通過並目視檢查截圖；`shelf.html`（`01..14`）與 `city.html` 載入零錯誤。
+  - 未驗證項目：本次為 Linux 環境 Chromium／WebKit（含 iOS `toDataURL` 模擬）驗證，實體 iPhone Safari 真機 GPU 合成與記憶體表現須待合併部署後由 Muse／作者於實機複驗。
+
+---
+
 # 2026-12-20｜依 Muse 直式實測根治 iOS Safari 圖層丟棄（直式裁切 WebP、單層圖、降直式縮放＋X/Y Clamp、解除 isolation/contain）與結算城池 CTA 分位防誤觸
 
 接續 `main`（`20100f0`，PR #215），針對 Muse 直式實機回報仍存的 3 項問題（序章／電車／站點對話直式黑屏、地圖邊緣白條、連點「接著看」誤入城池），於分支 `fix/ios-portrait-layer-budget-and-cta-guard` 完成以下根因修復：
