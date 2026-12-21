@@ -22,7 +22,7 @@ import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
 import { createStorybookTraveller } from './traveller.js?v=webp-sutra-20261216-1';
-import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=title-north-books-1';
+import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ios-portrait-fix5-20261221-8';
 import { createScrollOverview } from './scroll-overview.js?v=webp-sutra-20261216-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
@@ -675,7 +675,7 @@ export function createWorldController({
       let dbg=document.querySelector('.ag-debug-panel');
       if(!dbg){dbg=document.createElement('div');dbg.className='ag-debug-panel';document.body.append(dbg);}
       const hidden=cullItems.filter(i=>i.hidden).length;
-      dbg.textContent=`debug vp=${width}x${height} scale=${view.scale.toFixed(3)} x=${Math.round(view.x)} y=${Math.round(view.y)} cull hidden=${hidden}/${cullItems.length} stageBg=${getComputedStyle(stage).backgroundColor}`;
+      const pd=window.__agPieceDebug;dbg.textContent=`debug vp=${width}x${height} scale=${view.scale.toFixed(3)} x=${Math.round(view.x)} y=${Math.round(view.y)} cull hidden=${hidden}/${cullItems.length} stageBg=${getComputedStyle(stage).backgroundColor} tiles=${pd?pd.tiles:'?'} pieceImgs=${pd?pd.images.join(' '):'?'}`;
     }
     traveller?.setDisplayScale(view.scale);
     placeLabels();

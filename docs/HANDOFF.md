@@ -1,3 +1,32 @@
+# 2026-12-21｜PR #220 實機仍黑／白：過場 decode 競速逾時＋bitmap 重畫、地圖 mainland piece 切 512px tile
+
+接續 `main`（PR #218／#219／#220 已合併部署，版號 `ios-portrait-fix4-20261221-7`）。2026-12-21 07:39–07:46 iPhone 直式（vp 393×793，`?debug=1`；中途瀏覽器換雲端橫式而停，六處／輪庭／城池／八正道與第 2–5 本未驗）：序章／電車仍黑，debug `complete=true natural=780x1688 current=cutscene-prologue-portrait.webp gate=false canvas=true 786x1586 img vis=hidden canvasVis=visible atPoint=ag-cutscene__line`——canvas 存在且 visible 但黑，且 gate 未轉 true（上輪會轉）。地圖白條在 cull 全停用（hidden=0/118）下仍存在：法輪左 0–31% 寬、19–93% 高純白，五陰湖大面積純白等 6 秒未補，stageBg 藍。勿回歸：第 1 本完成 1/14、假失敗覆蓋層未再現、首次地圖載入數秒完成、移動無卡死閃退。
+
+## 根因與證據（新發現）
+
+- **過場黑＋gate=false（時序確定）**：舊碼在 img `load` 事件就 `drawImage` 並把 img 設 `visibility:hidden`，之後才呼叫 `img.decode()`。iOS 上 load 可先於 decode 完成，未解碼 img 的 drawImage 畫出透明 canvas；且 img 已 complete（預熱快取）時不設 1200ms 安全計時器，decode() 若永不 settle，gate 永遠 false、跑馬燈不啟動——與實機 gate=false 完全吻合。圖檔線上 200（133,392 bytes），非載入失敗。
+- **地圖白（排除 cull 後）**：cull hidden=0/118 仍白，排除雙重 cull。piece 內容是整幅 scene 尺寸 background（mainland 2088–2455×1001–1176 atlas px），scale 0.95×DPR3 單層 raster 寬約 7000px，iOS 未繪製。piece 圖在 mount 時已 `await image.decode()`，載入失敗可能性低（debug 新增取樣待實機確認）。
+
+## 本次修改
+
+- `game_antigravity/cutscenes.js`：canvas 改在 decode settle 後才畫，decode 與 900ms 逾時競速（逾時也畫）；優先 `createImageBitmap(img)` 來源，畫後 rAF 與 350ms 各重畫一次；不再隱藏 img（canvas 下方作 fallback，也避免 decode 卡住）；canvas 只在尺寸變更時 resize（避免清空）；gate 的 decode 競速 1000ms 逾時放行，安全計時器一律設定（1500ms）；debug 新增 `draws=`、`sample=`（canvas 中心像素 RGBA）、`decode=` 狀態。
+- `game25D/continuous/artwork.js`：直式手機（portrait 且 ≤760px、非 map copy）mainland 大 piece 改以 512px `background-position` tile 呈現（每塊 raster 約 1459 device px，5 個 piece 共 70 個 tile div，幾何模擬覆蓋面積精確、無縫隙）；桌機／橫式／總覽圖維持單層。取捨：選切 tile 而非降 DPR，因降 DPR 會糊化全地圖且 transform 已含 scale；tile 代價是掛載時方向決定（橫式進地圖後轉直式不重切）與接縫可能微露。debug 經 `window.__agPieceDebug` 暴露 tiles 數與 piece 圖 complete/natural 取樣，`world.js` debug 面板顯示。
+- 快取版號 `ios-portrait-fix5-20261221-8`：index、shelf、reader.html、app（cutscenes/world）、reader-host、story-overlay，及 world 對 artwork.js 的 import 版號。
+
+## 驗證（本地，不等於實機通過）
+
+- 異動 JS `node --check` 通過；tile 幾何模擬（5 piece）覆蓋面積精確、最大 raster 1459px。headless 無法重現 iOS 渲染，實機未驗證：過場 canvas 是否出圖（看 debug sample 是否非透明黑、draws、decode 狀態）、白條是否消失（看 tiles=70）、接縫、效能。
+- 若仍黑：sample 若為不透明彩色但畫面黑＝canvas 圖層被丟，下一步 canvas 降 DPR 1 或拆上下兩半；sample 若透明＝draw 來源仍未解碼，改 fetch blob + createImageBitmap(blob)。若仍白：tiles 確認後下一步把 occluder/scenery 大圖層同法切 tile，或直式 scale 再降。若變卡：tile 改 768px 或只切 wisdom/fjord。
+
+## 實機複測清單（合併部署後，iPhone 直式，建議 `?debug=1`）
+
+1. 清除進度：序章／電車是否有插圖、跑馬燈是否捲動（記錄 debug draws/sample/decode/gate）。
+2. 法輪左側、五陰湖、六處頂、輪庭、城池、八正道：無純白；抵達等 8 秒不點路面；記錄接縫與流暢度、debug tiles。
+3. 第 1–5 本進度與主線即時更新；第 1 本無假失敗。
+4. 回歸：閱讀器滿版、《心經》、設定／自動播放、完成判定、首次地圖載入時間。
+
+---
+
 # 2026-12-21｜PR #219 實機仍黑／白：過場改 canvas 呈現、直式停用雙重 cull、抵達強制重繪
 
 接續 `main`（PR #218、#219 已合併部署，版號 `ios-portrait-fix3-20261221-6`）。2026-12-21 07:08–07:28 iPhone 直式（vp 393×793，`?debug=1`）實機：序章／電車仍近全黑，但 debug 證明圖已載入（complete=true、natural 780×1688、current 為直式 WebP、gate false→true）——非載入/decode 問題，是呈現層未繪製。地圖白條仍在（法輪左 x0–30% y21–92% 銳利垂直接縫、完成第 1 本回地圖仍在、點路面才補齊；五陰湖上/中/底大面積白等 8 秒未補；六處頂白帶；輪庭大面積白；城池與八正道驛站正常）；debug scale=0.950、stageBg=rgb(13,90,138) 藍底存在但白區未被覆蓋、cull hidden 91–100/118、x/y 各站幾乎不變。已通過勿回歸：第 1 本假失敗覆蓋層已修、第 1–5 本進度與第 5 本載入正常、首次地圖載入無逾時；接縫銳利可接受。
