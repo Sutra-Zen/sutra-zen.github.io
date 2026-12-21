@@ -422,6 +422,15 @@ function syncSummaryReadingCard(){
   const previous=shown('ag-prev'),next=shown('ag-next');if(previous)left=Math.max(left,previous.right-frame.left+12);if(next)right=Math.max(right,innerWidth+frame.left-next.left+12);
  }}catch{}
  const host=$('#summary-overlay'),parent=host.parentElement.getBoundingClientRect(),artFrame=$('#art-frame').getBoundingClientRect();
+ // fix25: portrait card text must clear the outer prev button (x10-52).
+ // left here is iframe-viewport coords; --summary-card-left converts to
+ // parent-relative below (parent #closing-shade can start off-screen).
+ if(matchMedia('(max-width:719px) and (orientation:portrait)').matches){
+  left=Math.max(left,76); right=Math.max(right,16);
+  host.style.setProperty('padding-left','20px','important');
+  host.style.setProperty('box-sizing','border-box','important');
+  for(const row of host.querySelectorAll('.summary-row'))row.style.setProperty('padding-left','8px','important');
+ }
  const width=Math.max(80,innerWidth-left-right),height=Math.max(80,innerHeight-top-bottom);
  const wideNative=['zh-Hant','zh-Hans'].includes(activeLang)&&artFrame.width>=900;
  for(const[name,value]of[['--summary-card-top',top-parent.top],['--summary-card-left',left-parent.left],['--summary-card-width',width],['--summary-card-height',height],['--summary-authored-font',wideNative?artFrame.width*.022:18]]){const text=value.toFixed(3)+'px';if(host.style.getPropertyValue(name)!==text)host.style.setProperty(name,text);}

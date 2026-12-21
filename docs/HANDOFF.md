@@ -1,3 +1,23 @@
+# 2026-12-21｜直式 fix25：標籤空白＋總結卡遮字（內頁產生處）
+
+接續 main（PR #240 已合併部署，版號 ios-portrait-fix24-20261221-27）。實機直式 vp=393x793：標籤仍空白、總結卡「觀」仍被圓鈕遮，fix24 inline !important 未生效。
+
+## 診斷
+- 總結卡根因確定：#summary-overlay 父層 #closing-shade 在 wide-art 置中下 left≈-69（寬 530 置中於 393），fix24 inline left:76px 是父層相對座標，卡片實際 viewport x≈7、文字 x≈35，落在上一頁圓鈕 x10-52 下。內頁 book.js 的 --summary-card-left 本有做 parent 換算，外層 inline 反而破壞。
+- 標籤：外層 sync 時機/重建疑慮未排除。改在內頁 book.js renderSceneArtLabels 產生當下、同文件直式強制 paint，不依賴外層 sync。
+
+## 修改（僅直式）
+- reader.js：總結卡 inline left 改 76-parentRect.left（卡片 viewport x=76，文字 x>=104）；debug 讀數加標籤 computed color/fontSize/blend/rect、總結卡 rect、上一頁鈕 rect，插圖頁也顯示。
+- four-purities-six-recollections/book/book.js：renderSceneArtLabels 直式產生時 inline !important 強制標籤容器/標籤/子元素 paint（normal blend、深棕字、淺底、字級下限 13px、z40/41）。
+- mindfulness/book/book.js：syncSummaryReadingCard 直式 left 下限 76（viewport 座標）、卡片/row padding-left inline。
+- 兩書 index.html book.js 版號、入口頁/import 版號 ios-portrait-fix25-20261221-28。
+
+## 驗證
+node --check 全部 JS 通過；幾何：parent.left=-69 時 fix24 文字 x=35（遮），fix25 left=145、卡片 x=76、文字 x=104 清圓鈕。headless≠實機，實機直式未驗證；橫式未驗。
+複測：第6本1幕四標籤文字（debug lab= 讀數）、第7本總結觀心完整（debug card=/prev=）、完成鈕/結局字幕不回歸、橫式快速回歸。
+
+---
+
 # 2026-12-21｜直式 fix24：標籤空白＋總結卡遮字
 
 接續 main（PR #239 已合併部署，版號 ios-portrait-fix23-20261221-26）。實機直式 vp=393x793：完成按鈕、結局字幕已過；未過第6本第1幕四標籤框空白米色牌（DOM有字）、第7本總結卡左圓鈕遮「觀」字。
