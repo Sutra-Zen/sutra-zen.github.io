@@ -1,3 +1,20 @@
+# 2026-12-21｜直式 fix23：剩餘四項
+
+接續 main（PR #238 已合併部署，版號 ios-portrait-fix22-20261221-25）。實機直式 vp=393x793：片尾站內連結與結局按鈕已過；未過標籤空白、總結卡遮觀心、第11本完成鈕擠出、結局長字幕裁切。
+
+## 修改（僅直式）
+1. 標籤：html body 高 specificity、含子元素與 ::before/::after、[data-label]，強制深棕字＋淺底、normal blend、z30。
+2. 總結卡 left88/寬 calc(100vw-104px)/padding18，summary-row left0/width100% 高 specificity 壓後段 max(86px) 規則。
+3. 完成鈕 fixed right16/bottom168/z80 高 specificity，浮於經文面板上。
+4. 結局 viewport bottom184、字級18/行高1.6 高 specificity，清兩排 footer。
+- 版號 ios-portrait-fix23-20261221-26。
+
+## 驗證
+node --check 通過；幾何：總結卡文字 x>=110 清圓鈕 x10-52；完成鈕底距168；結局 viewport 底距184>footer。headless≠實機，實機直式未驗證；橫式未驗。
+複測：第6本1幕標籤、第7本總結觀心、第11本末幕完成鈕、結局長字幕三行、不回歸、橫式快速回歸。
+
+---
+
 # 2026-12-21｜直式 fix22：剩餘清單＋Gemini 三項
 
 接續 main（PR #237 已合併部署，版號 ios-portrait-fix21-20261221-24）。實機直式：經文邊字/書名/接縫/浮動按鈕已過；剩標籤空白、總結卡遮、第11本完成鈕、結局長字幕第三行裁、片尾外部連結、首次結局無按鈕、結算縮圖空白（未驗需清進度）。

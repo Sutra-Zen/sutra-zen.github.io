@@ -17,7 +17,7 @@ const SPEEDS = Object.freeze([1, 1.5, 2]);
 const clamp = (n,min,max) => Math.max(min,Math.min(max,n));
 const getEvent = id => EVENT_BY_ID instanceof Map ? EVENT_BY_ID.get(id) : EVENT_BY_ID[id];
 export function initializeJourneyEnding({host=document.body,onCheckpoint,onComplete,onShelf,t,eventText,eventSource,onLocaleChange}={}) {
- const styleURL=new URL('./ending.css?v=ios-portrait-fix22-20261221-25',import.meta.url).href;
+ const styleURL=new URL('./ending.css?v=ios-portrait-fix23-20261221-26',import.meta.url).href;
  if(![...document.querySelectorAll('link[rel=stylesheet]')].some(n=>n.href===styleURL)) {
   const link=document.createElement('link');link.rel='stylesheet';link.href=styleURL;document.head.append(link);
  }
