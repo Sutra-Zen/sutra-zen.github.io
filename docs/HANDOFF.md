@@ -1,3 +1,21 @@
+# 2026-12-21｜閱讀器直式細節 fix14：幕標題可見、底部漸層、換幕捲動重置時機
+
+接續 main（PR #218–#229 已合併部署，版號 ios-portrait-fix13-20261221-16）。2026-12-21 17:46–17:49 iPhone 直式 vp=393x793：文字區約八成高、無大黑區、捲到底末行完整、頂部不重疊、書架版號正確（已修好勿回歸）；剩第2本第1幕/第3本第1幕初始最下行半行被卡片邊裁切、幕標題（如「我是誰？」「星空總結」）畫面未顯示、第2本第14幕進入首行上半被裁需上捲。橫式裝置無法切換未驗。
+
+## 本次修改（僅直式條件，橫式版面不變）
+
+- reader.js INJECTED_CSS 直式 media query：文字頁 #page-title/.ag-scene-title 顯示於頂部（置中粗體）；body::after 底部 40px 漸層取代硬半行裁切，作捲動提示，pointer-events none。
+- reader.js syncFromIframe：直式文字頁若無既有標題，以 page-select 選項文字（去編號）建立 .ag-scene-title 插入 scene 頂部；建立的標題在橫式 CSS display:none。換幕捲動重置改在版面 class 套用後執行並 rAF×2＋60ms 重置，避免版面位移後首行被裁。捲動重置與標題建立皆以 matchMedia 直式條件 gate，橫式不執行。
+- 版號 ios-portrait-fix14-20261221-17 統一全部入口頁與 import。
+- 共用路徑：僅版號 cache 更新（橫式載入新檔，內容除直式規則外相同）。
+
+## 驗證（本地，不等於實機）
+
+- node --check reader.js 通過。headless≠實機，實機直式未驗證；橫式未驗（裝置無法切換），版面改動僅直式 media query。
+- 複測：第2本第1/14幕、第3本第1幕標題可見、初始底部漸層非硬裁、捲到底末行完整、第14幕首行完整；插圖頁/地圖/進度不回歸；橫式快速回歸文字頁＋插圖頁＋地圖。
+
+---
+
 # 2026-12-21｜閱讀器直式 fix13：iframe 明確高度＋版號傳播修復（PR #228 後實機條狀裁切）
 
 接續 main（PR #218–#228 已合併部署，版號 ios-portrait-fix12-20261221-15）。地圖五站無白、序章/電車、尋路、半島交界小貓、城池、第1–5本已實機通過，勿回歸。2026-12-21 17:20–17:29 iPhone 直式 vp=393x793：書架重溫 reader URL 仍 fix11-14（版號傳播漏書架）；手動 fix12 URL 第2本第1/14幕、第3本第1幕文字卡只剩上段條狀可視區、下方大片黑、最下行被裁切邊切斷、標題看不到、第3本捲到底末行不可達；插圖頁橫向滿寬只佔中段上下留白；地圖/進度正常。
@@ -11,7 +29,7 @@
 ## 本次修改
 
 - `reader.css` 直式文字頁 frame：明確 height=calc(100dvh - top 偏移 - 92px - safe-bottom) !important、bottom auto、min-height 0 !important。393x793 模擬：safe 0/0 高611、safe 47/34 高552。
-- 版號統一 ios-portrait-fix13-20261221-16：全部入口頁＋reader-host.js import ?v=（app/reader/shelf）＋shelf.html 的 shelf.js ?v= 同步更新，READER_CACHE_VERSION 同版號。
+- 版號統一 ios-portrait-fix14-20261221-17：全部入口頁＋reader-host.js import ?v=（app/reader/shelf）＋shelf.html 的 shelf.js ?v= 同步更新，READER_CACHE_VERSION 同版號。
 
 ## 驗證（本地，不等於實機）
 
