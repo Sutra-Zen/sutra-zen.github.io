@@ -1,3 +1,26 @@
+# 2026-12-21｜閱讀器直式 fix18：第14幕標題中段遮字（CSS 覆寫根因）
+
+接續 main（PR #218–#233 已合併部署，版號 ios-portrait-fix17-20261221-20）。2026-12-21 19:29–19:32 iPhone 直式 vp=393x793：fix17 後第14幕三種進入標題在畫面中段遮一行內文；debug idx=50 sumTop=0 clientH=611 scrollH=921 titleOff=229 titleRel=229 docTop=0 guard=on；首行/捲到底/不拉回/其他幕正常；捲動後 sumTop 讀數未即時更新。橫式未驗。
+
+## 根因
+
+- 不是插入位置：標題本就 prepend 為 #art-summary 第一個子元素。fix15 直式規則（justify-content:flex-start、padding 18px）被 INJECTED_CSS 後段基礎規則（同 specificity、同 !important、較晚出現：justify-content:center、padding-top 74px）靜默覆寫，fix15–17 從未真正生效。
+- 幾何驗證：flex 置中溢出 (921-611)/2=155 + padding-top 74 = 229，與實機 titleOff=229 完全吻合；fix17 sticky top:0 在 offsetTop 229 處進入時停在中段並遮一行。
+
+## 本次修改（僅直式條件，橫式版面不變）
+
+- reader.js INJECTED_CSS 直式：summary 容器與標題選擇器提高 specificity（html body...page.summary-scene），justify flex-start 與 padding 18px 真正生效，標題 offsetTop 應約 18。
+- 移除 fix17 sticky 置頂（改 static，標題 order:-1），不再遮內文；JS 強制標題為 #art-summary firstElementChild。
+- debug 讀數每 300ms 即時刷新（僅 ?debug=1）。
+- 版號 ios-portrait-fix18-20261221-21 統一全部入口頁與 import。共用路徑僅版號 cache 更新。
+
+## 驗證（本地，不等於實機）
+
+- node --check reader.js 通過；幾何模擬如上。headless≠實機，實機直式未驗證；橫式未驗。
+- 複測（帶 ?debug=1）：第14幕三種進入標題在頂部不遮內文、titleOff≈18、首行完整、捲到底末行完整、捲動 sumTop 即時變化；第2本第1幕、第3本第1幕、插圖/地圖/進度不回歸；橫式快速回歸。
+
+---
+
 # 2026-12-21｜閱讀器直式 fix17：第2本第14幕標題 sticky 置頂＋進入守護＋debug 讀數
 
 接續 main（PR #218–#232 已合併部署，版號 ios-portrait-fix16-20261221-19）。2026-12-21 18:21–18:25 iPhone 直式 vp=393x793：fix16 後第14幕三種進入標題仍在可視區上方須上捲，等待數秒未自動校正；捲到底/不拉回/其他幕正常。橫式未驗。

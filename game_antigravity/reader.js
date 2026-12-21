@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix17-20261221-20';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix18-20261221-21';
 import { t, getLanguage } from './i18n.js?v=webp-sutra-20261216-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -779,7 +779,11 @@ const INJECTED_CSS = `
        prepended to .scene sits under the fixed art/summary layers.
        Portrait: top-align inside the safe-band frame; title is inserted
        into #art-summary by syncFromIframe. Landscape unchanged. */
-    body.ag-inner-text-page .summary-scene #art-summary {
+    /* fix18: higher specificity than the later base rule (justify center,
+       padding 74px) which silently overrode fix15 flex-start/padding:
+       flex centering put the prepended title at offsetTop 229 mid-screen.
+       html+class beats the later same-!important rule. Portrait only. */
+    html body.ag-inner-text-page .page.summary-scene #art-summary {
       justify-content: flex-start !important;
       /* fix16: inserting the scene title above the first line made the
          browser's scroll anchoring shift scrollTop down by the title
@@ -787,22 +791,15 @@ const INJECTED_CSS = `
       overflow-anchor: none !important;
       padding: 18px max(56px, 11vw) 56px !important;
     }
-    body.ag-inner-text-page .summary-scene #art-summary .ag-scene-title {
+    html body.ag-inner-text-page .page.summary-scene #art-summary .ag-scene-title {
+      order: -1 !important;
       width: 100% !important;
       max-width: 740px !important;
       margin-left: auto !important;
       margin-right: auto !important;
-      /* fix17: fix16 scrollTop resets did not hold on device (title still
-         above the visible area on entry). Pin the title to the top of the
-         summary scroll container so it is visible on entry regardless of
-         the container's scrollTop; background keeps scrolled text legible
-         underneath. Portrait only. */
-      position: sticky !important;
-      top: 0 !important;
-      z-index: 6 !important;
-      padding: 6px 0 10px !important;
-      background: linear-gradient(180deg, rgba(10,13,18,0.88), rgba(10,13,18,0.72)) !important;
-      border-radius: 12px !important;
+      /* fix18: no sticky (fix17 sticky at offsetTop 229 covered a line
+         mid-screen); title is first child + order -1 at true top. */
+      position: static !important;
     }
     body.ag-inner-text-page .page.heart-scene .scene {
       margin-top: 0 !important;
@@ -1649,6 +1646,13 @@ function startSummaryTopGuard(summaryEl) {
 let agDebugEl = null;
 function updateReaderDebug(summaryEl, pos) {
   if (params.get('debug') !== '1') return;
+  // fix18: refresh readout live (scrolling did not update sumTop on device)
+  if (!updateReaderDebug.timer) {
+    updateReaderDebug.timer = setInterval(() => {
+      const el = frameDoc?.querySelector('.page.summary-scene #art-summary');
+      if (el && agDebugEl) updateReaderDebug(el, readInnerPosition());
+    }, 300);
+  }
   if (!agDebugEl) {
     agDebugEl = document.createElement('div');
     agDebugEl.style.cssText = 'position:fixed;left:4px;right:4px;top:4px;z-index:9999;background:rgba(0,0,0,.82);color:#7CFC00;font:11px/1.5 monospace;padding:4px 6px;border-radius:6px;pointer-events:none;white-space:pre-wrap;word-break:break-all';
@@ -1706,7 +1710,7 @@ function syncFromIframe() {
           titleEl2 = frameDoc.createElement('div');
           titleEl2.className = 'ag-scene-title';
         }
-        if (titleEl2.parentNode !== titleHost) titleHost.prepend(titleEl2);
+        if (titleEl2.parentNode !== titleHost || titleHost.firstElementChild !== titleEl2) titleHost.prepend(titleEl2);
         if (titleEl2.textContent !== rawTitle) titleEl2.textContent = rawTitle;
         // fix16: title insertion can land in a later sync than the scene
         // change (isNewTextScene already false), and scroll anchoring then
