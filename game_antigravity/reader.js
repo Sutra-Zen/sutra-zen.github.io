@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix26-20261221-29';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix27-20261221-30';
 import { t, getLanguage } from './i18n.js?v=webp-sutra-20261216-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -1790,27 +1790,72 @@ function syncFromIframe() {
       const ctx = cv.getContext('2d');
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, vw, vh);
-      let drawn = 0;
+      // fix27: expanding each box to its widest line made neighbouring
+      // labels overlap on device (Dharma-follower covered by
+      // Stream-entry). Wrap long lines at spaces/hyphens instead of
+      // widening, then nudge/shrink any boxes that still overlap so
+      // every label's full text stays visible. Portrait only (above).
+      const items = [];
       for (const label of labels) {
         const r = label.getBoundingClientRect();
-        const lines = (label.innerText || label.textContent || '')
+        const rawLines = (label.innerText || label.textContent || '')
           .split('\n').map(s => s.trim()).filter(Boolean);
-        if (!lines.length || r.width < 8 || r.height < 8) continue;
-        const fs = Math.max(11, Math.min(20, (r.height / lines.length) * 0.72));
-        ctx.font = `700 ${fs}px "PingFang TC","Noto Sans TC",sans-serif`;
-        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        const widest = Math.max(...lines.map(s => ctx.measureText(s).width));
+        if (!rawLines.length || r.width < 8 || r.height < 8) continue;
+        let fs = Math.max(11, Math.min(20, (r.height / rawLines.length) * 0.72));
+        const setFont = () => { ctx.font = `700 ${fs}px "PingFang TC","Noto Sans TC",sans-serif`; };
+        setFont();
+        const maxTextW = Math.min(128, r.width + 26);
+        const lines = [];
+        for (const raw of rawLines) {
+          if (ctx.measureText(raw).width <= maxTextW) { lines.push(raw); continue; }
+          const tokens = raw.match(/[^ \t-]+-?|[ \t]+/g) || [raw];
+          let cur = '';
+          for (const tok of tokens) {
+            const next = cur + tok;
+            if (cur.trim() && ctx.measureText(next.trim()).width > maxTextW) {
+              lines.push(cur.trim()); cur = tok.trimStart();
+            } else cur = next;
+          }
+          if (cur.trim()) lines.push(cur.trim());
+        }
+        let widest = Math.max(...lines.map(s => ctx.measureText(s).width));
+        if (widest > maxTextW) { // single unbreakable token: shrink to fit
+          fs = Math.max(8.5, fs * maxTextW / widest); setFont();
+          widest = Math.max(...lines.map(s => ctx.measureText(s).width));
+        }
         const bw = Math.min(vw - 8, Math.max(r.width, widest + 14));
         const bh = Math.max(r.height, lines.length * fs * 1.25 + 8);
         const cx = Math.min(Math.max(r.left + r.width / 2, bw / 2 + 2), vw - bw / 2 - 2);
-        const cy = r.top + r.height / 2;
+        items.push({ lines, fs, bw, bh, cx, cy: r.top + r.height / 2 });
+      }
+      for (let iter = 0; iter < 4; iter++) {
+        let moved = false;
+        for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++) {
+          const a = items[i], b = items[j];
+          const yOverlap = Math.abs(a.cy - b.cy) < (a.bh + b.bh) / 2;
+          const xOverlap = (a.bw + b.bw) / 2 - Math.abs(a.cx - b.cx);
+          if (!yOverlap || xOverlap <= 0) continue;
+          moved = true;
+          const dir = a.cx <= b.cx ? 1 : -1, shift = xOverlap / 2 + 1;
+          a.cx = Math.min(Math.max(a.cx - dir * shift, a.bw / 2 + 2), vw - a.bw / 2 - 2);
+          b.cx = Math.min(Math.max(b.cx + dir * shift, b.bw / 2 + 2), vw - b.bw / 2 - 2);
+          if ((a.bw + b.bw) / 2 - Math.abs(a.cx - b.cx) > 0) {
+            for (const it of [a, b]) { it.fs = Math.max(8.5, it.fs * 0.9); it.bw *= 0.92; }
+          }
+        }
+        if (!moved) break;
+      }
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      let drawn = 0;
+      for (const it of items) {
+        ctx.font = `700 ${it.fs}px "PingFang TC","Noto Sans TC",sans-serif`;
         ctx.fillStyle = 'rgba(255,248,225,0.94)';
         ctx.beginPath();
-        ctx.roundRect(cx - bw / 2, cy - bh / 2, bw, bh, 6);
+        ctx.roundRect(it.cx - it.bw / 2, it.cy - it.bh / 2, it.bw, it.bh, 6);
         ctx.fill();
         ctx.fillStyle = '#3a2a18';
-        lines.forEach((s, i) => {
-          ctx.fillText(s, cx, cy + (i - (lines.length - 1) / 2) * fs * 1.25, bw - 8);
+        it.lines.forEach((s, i) => {
+          ctx.fillText(s, it.cx, it.cy + (i - (it.lines.length - 1) / 2) * it.fs * 1.25, it.bw - 8);
         });
         drawn++;
       }
