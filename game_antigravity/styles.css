@@ -3255,6 +3255,12 @@ html[lang="en"] .ag-sm-truths__row .ag-sm-pill > span:last-child {
      unpainted areas should show the stage ocean, never white/blue slabs. */
   #wisdom-world .continuous-art { background-color: transparent !important; }
   #wisdom-world .continuous-piece-tile { display: block; background: transparent; }
+  /* fix10: viewport canvas already paints mainland art and samples colored,
+     yet white stations persist under scenery plates/occluders in the huge
+     transformed tree. Hide those DOM layers on portrait phones (canvas art
+     contains the painting); peninsula DOM art is in .continuous-piece, kept. */
+  #wisdom-world .continuous-scenery-plate,
+  #wisdom-world .continuous-occluder { display: none !important; }
 }
 .ag-debug-panel{position:fixed;left:8px;top:8px;z-index:9999;background:rgba(255,0,0,.85);color:#fff;font:12px monospace;padding:6px 8px;max-width:90vw;word-break:break-all;pointer-events:none}
 body.ag-debug #wisdom-stage{outline:6px solid red;outline-offset:-6px}

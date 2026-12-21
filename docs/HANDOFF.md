@@ -1,3 +1,33 @@
+# 2026-12-21｜PR #225 後地圖白仍在：直式隱藏 scenery/occluder DOM 層、debug 凍結修復
+
+接續 `main`（PR #218–#225 已合併部署，版號 `ios-portrait-fix9-20261221-12`）。2026-12-21 13:15–13:38 iPhone 直式：序章/電車、尋路回收、八正道半島交界小貓進出可見、城池、第 1–5 本 5/14 皆正常；地圖法輪左約 41% 純白、五陰下方約 55% 純白、六處完整、輪庭幾乎整屏純白、八正道完整；vpCanvas=1 vpSample 有色。勿回歸上述已修好項目。
+
+## 診斷
+
+- 幾何模擬：wisdom piece 與各站鏡頭交集目的矩形為 0,0 393x793 全覆蓋視口，canvas 繪製座標無誤、中心取樣有色。白在 canvas 之上：`.continuous-scenery-plate` img 與 `.continuous-occluder` 在巨大 transformed 圖層樹內未繪製露白，蓋住 canvas。
+- debug 凍結：第 1 本回地圖 URL 變 index.html#map 遺失 debug 參數，world.js 每幀重查參數故停止更新。改為 latch `window.__agDebug`。
+- 閱讀器第 2/3 本首頁末行仍被自動播放/進度覆蓋：直式 scripture band 底部留白 86→128px。
+
+## 本次修改
+
+- `game_antigravity/styles.css`：直式手機隱藏 `.continuous-scenery-plate` 與 `.continuous-occluder`（canvas 已含 mainland 繪畫；peninsula DOM piece 保留，八正道勿回歸）。
+- `game25D/continuous/artwork.js`：debug 新增 vpSamples（左/右/上/下像素）、vpRects（目的矩形）、vpDraws 累計。
+- `game_antigravity/world.js`：debug latch；新增 atL/atB elementsFromPoint 鏈取樣。
+- `game_antigravity/reader.css`：直式底部留白加大。
+- 版號 `ios-portrait-fix10-20261221-13` 更新全部入口頁。
+
+## 驗證（本地，不等於實機通過）
+
+- `node --check` artwork.js/world.js 通過；逐站幾何模擬 canvas 全覆蓋。headless≠實機，實機直式未驗證。
+- 若仍白：看 vpSamples 四邊是否透明（來源圖 alpha 洞）、atL/atB 覆蓋鏈是哪個元素；下一步 canvas 填海洋底色或來源圖換不透明版。
+
+## 實機複測清單（合併部署後，iPhone 直式 `?debug=1`）
+
+1. 法輪/五陰/六處/輪庭/八正道/城池無純白，記錄 vpSamples/vpRects/atL/atB，debug 回地圖後仍即時更新。
+2. 序章/電車、尋路、半島交界小貓、第 1–5 本不回歸；第 2/3 本末行不被遮。
+
+---
+
 # 2026-12-21｜PR #224 後尋路阻塞：清除進度後貓困在已關閉 gate 的驛站平台
 
 接續 `main`（PR #218–#224 已合併部署，版號 `ios-portrait-fix8-20261221-11`）。2026-12-21 11:50–12:30 iPhone 直式：出生/法輪涼亭地圖無白條（vpCanvas=1、vpSample 有色）、城池正常、第 1–5 本 5/14；但自動尋路在平台反覆失敗（toast 路窄、搖桿/WASD 無法下台階），五陰/六處/輪庭/八正道地圖實景未驗。勿回歸：序章/電車插圖、viewport canvas 地圖、第 1–5 本。
