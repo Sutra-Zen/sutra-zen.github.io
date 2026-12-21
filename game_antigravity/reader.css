@@ -682,7 +682,7 @@ body[data-portrait-cohesive="true"] .ag-caption-band {
 body[data-portrait-cohesive="true"] .ag-scripture-band {
   top: var(--ag-portrait-scr-top, auto);
   bottom: auto;
-  padding: 16px 18px 18px !important;
+  padding: 16px 18px calc(64px + var(--ag-effective-safe-bottom)) !important;
   background: linear-gradient(
     180deg,
     rgba(10, 16, 22, 0) 0%,

@@ -1,3 +1,31 @@
+# 2026-12-21｜PR #224 後尋路阻塞：清除進度後貓困在已關閉 gate 的驛站平台
+
+接續 `main`（PR #218–#224 已合併部署，版號 `ios-portrait-fix8-20261221-11`）。2026-12-21 11:50–12:30 iPhone 直式：出生/法輪涼亭地圖無白條（vpCanvas=1、vpSample 有色）、城池正常、第 1–5 本 5/14；但自動尋路在平台反覆失敗（toast 路窄、搖桿/WASD 無法下台階），五陰/六處/輪庭/八正道地圖實景未驗。勿回歸：序章/電車插圖、viewport canvas 地圖、第 1–5 本。
+
+## 根因與證據（模擬定案，非 PR #224 造成）
+
+- 實機 footAtlas=10972,3033 正是八正道驛站（path_station）interaction pixel（10972.5,3032.5），不是出生點（entry atlas 10210,3095）。上一輪停在驛站存了位置；清除進度（resetJourney）不清位置、world.refreshProgress 不搬貓，驛站 gate 關閉後該點 `isWalkable=false`。
+- Node 模擬（terrain+navigation 同參數）：出生點到五站 plan 皆成功、八方向移動皆可；驛站點在進度 0–3（gate 關）時到五站 plan 全 NULL、八方向移動距離全 0；進度 4（gate 開）全成功。與實機完全吻合。
+
+## 本次修改
+
+- `game_antigravity/world.js`：新增 `recoverIfTrapped()`——目前位置不可走時先找 2.6 內最近可走點，找不到回收到 entry 並存檔；在 `refreshProgress()`（清除/進度變更後）與 `beginWalkToPoint()`（自動尋路前）呼叫。
+- debug 專用站點跳轉：`?debug=1&station=<landmarkId>` 直接出生在該站 interaction 點（正常玩家無影響；此模式下不回收，方便驗地圖實景）。
+- `game_antigravity/reader.css`：直式 scripture band 底部留白 18px→64px+safe，避免自動播放按鈕遮住末行（第 3/5 本小瑕疵）。
+- 版號 `ios-portrait-fix9-20261221-12` 更新全部入口頁（含 reader.css 引用）。
+
+## 驗證（本地，不等於實機通過）
+
+- `node --check` world.js 通過；尋路模擬：出生點→五站 plan 成功、驛站被困重現、gate 開後成功。headless≠實機，實機直式未驗證。
+
+## 實機複測清單（合併部署後，iPhone 直式，建議 `?debug=1`）
+
+1. 清除進度後從出生/法輪按前往下一站，應自動沿路抵達五陰，依序完成第 1–5 本。
+2. 各站地圖無純白（或用 `?debug=1&station=aggregates_lake` 等逐站跳轉看實景，記錄 vpCanvas/vpSample）。
+3. 序章/電車、城池不回歸；第 3/5 本底部文字不被自動播放遮住。
+
+---
+
 # 2026-12-21｜PR #223 實機地圖仍白：visTiles=2 幾何正確、直式改單一 viewport canvas 繪製地圖
 
 接續 `main`（PR #218–#223 已合併部署，版號 `ios-portrait-fix7-20261221-10`）。2026-12-21 11:21–11:40 iPhone 直式（vp 393×793，`?debug=1`）：法輪左 1/3 純白、五陰湖大半純白、輪庭近乎全白；六處抵達一度填滿、八正道抵達填滿；debug tiles=70 canvasTiles=70 visTiles=2 visPieces=2[wisdom,peninsula] cull hidden=95/118 camAtlas=9988,2418。已修好勿回歸：序章/電車插圖、第 1–5 本、城池/八正道滿版。
