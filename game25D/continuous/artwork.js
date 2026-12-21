@@ -59,6 +59,17 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
  // and in foreground cutouts, including the tree beside the timber landing.
  const scenery=(await prepareScenery(doc)).sort((a,b)=>(a.spec.ownerLayerOrder??0)-(b.spec.ownerLayerOrder??0));
  const pieces=[],foreground=[],patches=[],seams=[],waters=[],copies=[],canvasPieces=[];let viewportCanvas=null,lastCanvasView='';let ambient=null,regionId=null,disposed=false,lastView=null,lastProgress=null;
+ // fix21: portrait scenery plates (transition/coast) are hidden DOM layers
+ // (fix10) and were never painted into the viewport canvas, leaving piece
+ // gaps/feather bands showing stage ocean as seams. Decode them for canvas.
+ const portraitPhoneArt=doc.defaultView.matchMedia?.('(orientation: portrait) and (max-width: 760px)').matches;
+ const canvasScenery=[],canvasOcean={image:null};
+ if(portraitPhoneArt){
+  await Promise.all(scenery.map(async painting=>{
+   try{const image=new Image();image.src=painting.url;await image.decode();if(image.naturalWidth)canvasScenery.push({spec:painting.spec,image});}catch{}
+  }));
+  try{const image=new Image();image.src=ocean.url;await image.decode();if(image.naturalWidth)canvasOcean.image=image;}catch{}
+ }
  const makeCopy=async(parent,map)=>{
   const root=doc.createElement('div');root.className='continuous-art'+(map?' map-copy':'');root.style.width=C.width+'px';root.style.height=C.height+'px';root.style.backgroundImage='url("'+ocean.url+'")';parent.append(root);copies.push(root);
   patches.push(await mountNorthernScenery({host:root,space:'atlas'}));
@@ -164,6 +175,13 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
   if(viewportCanvas.width!==w||viewportCanvas.height!==h){viewportCanvas.width=w;viewportCanvas.height=h;}
   const ctx=viewportCanvas.getContext('2d');if(!ctx)return;
   ctx.clearRect(0,0,w,h);let drawn=0;
+  // fix21: fill with atlas-aligned ocean first so feather bands blend into
+  // the same sea instead of the stage's different tile.
+  if(canvasOcean.image){
+   const tile=1567.5*view.scale,img=canvasOcean.image;
+   const ox=((view.x%tile)+tile)%tile-tile,oy=((view.y%tile)+tile)%tile-tile;
+   for(let x=ox;x<w;x+=tile)for(let y=oy;y<h;y+=tile)ctx.drawImage(img,x,y,tile,tile);
+  }
   const viewAtlas={left:-view.x/view.scale,top:-view.y/view.scale,right:(w-view.x)/view.scale,bottom:(h-view.y)/view.scale};
   for(const {p,spec,source} of canvasPieces){
    const ix1=Math.max(p.atlasRect.left,viewAtlas.left),iy1=Math.max(p.atlasRect.top,viewAtlas.top);
@@ -173,7 +191,16 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
    ctx.drawImage(source,(ix1-p.offset.x)*rx,(iy1-p.offset.y)*ry,(ix2-ix1)*rx,(iy2-iy1)*ry,ix1*view.scale+view.x,iy1*view.scale+view.y,(ix2-ix1)*view.scale,(iy2-iy1)*view.scale);
    drawn++;
   }
-  const dbg=doc.defaultView.__agPieceDebug??={};dbg.vpCanvasDrawn=drawn;dbg.vpCanvasAt=Date.now();dbg.vpDraws=(dbg.vpDraws||0)+drawn;dbg.vpRects=canvasPieces.filter(({p})=>p.atlasRect.left<viewAtlas.right&&p.atlasRect.right>viewAtlas.left&&p.atlasRect.top<viewAtlas.bottom&&p.atlasRect.bottom>viewAtlas.top).map(({p})=>p.regionId+':'+Math.round(Math.max(p.atlasRect.left,viewAtlas.left)*view.scale+view.x)+','+Math.round(Math.max(p.atlasRect.top,viewAtlas.top)*view.scale+view.y)+' '+Math.round((Math.min(p.atlasRect.right,viewAtlas.right)-Math.max(p.atlasRect.left,viewAtlas.left))*view.scale)+'x'+Math.round((Math.min(p.atlasRect.bottom,viewAtlas.bottom)-Math.max(p.atlasRect.top,viewAtlas.top))*view.scale)).join(' ');
+  // fix21: scenery transition/coast plates over piece edges (DOM order)
+  for(const {spec,image} of canvasScenery){
+   const ix1=Math.max(spec.left,viewAtlas.left),iy1=Math.max(spec.top,viewAtlas.top);
+   const ix2=Math.min(spec.left+spec.width,viewAtlas.right),iy2=Math.min(spec.top+spec.height,viewAtlas.bottom);
+   if(ix2<=ix1||iy2<=iy1)continue;
+   const rx=image.naturalWidth/spec.width,ry=image.naturalHeight/spec.height;
+   ctx.drawImage(image,(ix1-spec.left)*rx,(iy1-spec.top)*ry,(ix2-ix1)*rx,(iy2-iy1)*ry,ix1*view.scale+view.x,iy1*view.scale+view.y,(ix2-ix1)*view.scale,(iy2-iy1)*view.scale);
+   drawn++;
+  }
+  const dbg=doc.defaultView.__agPieceDebug??={};dbg.vpCanvasDrawn=drawn;dbg.vpScenery=canvasScenery.length;dbg.vpCanvasAt=Date.now();dbg.vpDraws=(dbg.vpDraws||0)+drawn;dbg.vpRects=canvasPieces.filter(({p})=>p.atlasRect.left<viewAtlas.right&&p.atlasRect.right>viewAtlas.left&&p.atlasRect.top<viewAtlas.bottom&&p.atlasRect.bottom>viewAtlas.top).map(({p})=>p.regionId+':'+Math.round(Math.max(p.atlasRect.left,viewAtlas.left)*view.scale+view.x)+','+Math.round(Math.max(p.atlasRect.top,viewAtlas.top)*view.scale+view.y)+' '+Math.round((Math.min(p.atlasRect.right,viewAtlas.right)-Math.max(p.atlasRect.left,viewAtlas.left))*view.scale)+'x'+Math.round((Math.min(p.atlasRect.bottom,viewAtlas.bottom)-Math.max(p.atlasRect.top,viewAtlas.top))*view.scale)).join(' ');
   try{const smp=(x,y)=>{const px=ctx.getImageData(x,y,1,1).data;return [px[0],px[1],px[2],px[3]].join(',');};dbg.vpCanvasSample=smp(Math.floor(w/2),Math.floor(h/2));dbg.vpSamples='L'+smp(8,Math.floor(h/2))+' R'+smp(w-9,Math.floor(h/2))+' T'+smp(Math.floor(w/2),8)+' B'+smp(Math.floor(w/2),h-9);}catch{dbg.vpCanvasSample='err';}
   doc.defaultView.__agPieceDebug=dbg;
  }

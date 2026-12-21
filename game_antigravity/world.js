@@ -22,7 +22,7 @@ import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
 import { createStorybookTraveller } from './traveller.js?v=webp-sutra-20261216-1';
-import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ios-portrait-fix20-20261221-23';
+import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ios-portrait-fix21-20261221-24';
 import { createScrollOverview } from './scroll-overview.js?v=webp-sutra-20261216-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
@@ -625,8 +625,10 @@ export function createWorldController({
       obstacles,
       footprint: actorFootprint(),
     });
-    if (isPortrait && terrain && !terrain.isSailing(position)) {
+    if (isPortrait && terrain) {
       const regionId = terrain.locate?.(position)?.regionId || terrain.sample(position.x, position.z, { radius: 0 })?.regionId;
+      // fix21: sailing clamp only for northsea (peak blue rectangle); mainland sailing keeps free view
+      if (!terrain.isSailing(position) || regionId === 'northsea') {
       if (MAINLAND_PORTRAIT_REGIONS.has(regionId) || regionId === 'northsea') {
         // fix20: northsea was excluded from the portrait camera clamp, so at
         // the peak station the view could rise above the scene top edge and
@@ -637,8 +639,13 @@ export function createWorldController({
             || L.pieces.filter(p => p.regionId === 'northsea').sort((a,b)=>Math.abs((a.atlasRect.left+a.atlasRect.right)/2-foot.x)-Math.abs((b.atlasRect.left+b.atlasRect.right)/2-foot.x))[0])
           : L.pieces.find(p => p.regionId === regionId);
         if (piece) {
-          const scaledLeft = piece.atlasRect.left * next.scale;
-          const scaledRight = piece.atlasRect.right * next.scale;
+          // fix21: union bounds across the 180px inter-piece gap + transition
+          // plate band (canvas now paints scenery plates), so crossing a
+          // connector no longer snaps the view by >500px / loses the cat.
+          const expandX = regionId === 'northsea' ? 0 : 260;
+          const expandY = regionId === 'northsea' ? 0 : 480;
+          const scaledLeft = (piece.atlasRect.left - expandX) * next.scale;
+          const scaledRight = (piece.atlasRect.right + expandX) * next.scale;
           if (scaledRight - scaledLeft >= width) {
             const minX = Math.max(width - C.width * next.scale, width - scaledRight);
             const maxX = Math.min(0, -scaledLeft);
@@ -651,8 +658,8 @@ export function createWorldController({
               next.x = Math.max(minX, Math.min(maxX, Math.max(safeMinX, Math.min(safeMaxX, clampedX))));
             }
           }
-          const scaledTop = piece.atlasRect.top * next.scale;
-          const scaledBottom = piece.atlasRect.bottom * next.scale;
+          const scaledTop = (piece.atlasRect.top - expandY) * next.scale;
+          const scaledBottom = (piece.atlasRect.bottom + expandY) * next.scale;
           if (scaledBottom - scaledTop >= height) {
             const minY = Math.max(height - C.height * next.scale, height - scaledBottom);
             const maxY = Math.min(0, -scaledTop);
@@ -666,6 +673,7 @@ export function createWorldController({
             }
           }
         }
+      }
       }
     }
     Object.assign(view, { x: next.x, y: next.y, scale: next.scale });
@@ -1791,14 +1799,14 @@ export function createWorldController({
         title: '正念沙海',
         regionId: 'sandsea',
         tone: 'peach',
-        items: [['mindfulness_pavilion', '四念處與對治四顛倒']],
+        items: [['mindfulness_pavilion', '四念處與四顛倒']],
       },
       {
         virt: '勤',
         title: '精進平原',
         regionId: 'effort',
         tone: 'sun',
-        items: [['effort_garden', '四正勤與十善業道']],
+        items: [['effort_garden', '四正勤']],
       },
       {
         virt: '定',
@@ -1823,22 +1831,23 @@ export function createWorldController({
       },
       {
         virt: finalRevealed ? '滅' : '終',
-        title: finalRevealed ? '滅諦・涅槃（四果）' : '尚未揭曉的旅程',
+        title: finalRevealed ? '滅諦山花海・四向四果與十結' : '尚未揭曉的旅程',
         regionId: 'wisdom-final',
         tone: 'sky',
-        items: [['fruition_valley', '滅諦・涅槃（四果）']],
+        items: [['fruition_valley', '四向四果與十結']],
       },
     ];
 
+    const mobileHereRegion = hereRegion === 'wisdom' && nearPoint('fruition_valley') ? 'wisdom-final' : hereRegion;
     for (const grp of mobileGroups) {
       const sec = document.createElement('section');
-      sec.className = `ag-mm-group ag-mm-group--${grp.tone}${hereRegion === grp.regionId ? ' is-here' : ''}`;
+      sec.className = `ag-mm-group ag-mm-group--${grp.tone}${mobileHereRegion === grp.regionId ? ' is-here' : ''}`;
       const head = document.createElement('div');
       head.className = 'ag-mm-group__head';
       head.innerHTML =
         `<span class="ag-mm-group__virt">${grp.virt}</span>` +
         `<span class="ag-mm-group__title">${grp.title}</span>` +
-        (hereRegion === grp.regionId ? '<span class="ag-dharma-here">小貓在此</span>' : '');
+        (mobileHereRegion === grp.regionId ? '<span class="ag-dharma-here">小貓在此</span>' : '');
       const list = document.createElement('div');
       list.className = 'ag-mm-group__list';
       for (const [id, lbl] of grp.items) {

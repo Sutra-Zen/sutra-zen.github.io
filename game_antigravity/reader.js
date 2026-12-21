@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix18-20261221-21';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix21-20261221-24';
 import { t, getLanguage } from './i18n.js?v=webp-sutra-20261216-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -772,6 +772,22 @@ const INJECTED_CSS = `
       pointer-events: none !important;
       z-index: 5 !important;
     }
+    /* fix21: scene-art labels use mix-blend-mode:multiply against a
+       transparent backdrop (wide art lives outside #art-frame); iOS drops
+       that layer in portrait, leaving empty sign frames. Normal blend with
+       the same dark-brown colour paints. */
+    body.ag-inner-illustrated .scene-art-label {
+      mix-blend-mode: normal !important;
+    }
+    /* fix21: mindfulness summary card geometry reserved ~160px on the right
+       for a next-arrow that is actually the bottom finish button, leaving a
+       ~170px left-hugging card with clipped text. Widen inside safe band. */
+    html body.ag-inner-text-page .page.summary-scene .scene #summary-overlay {
+      left: 64px !important;
+      width: calc(100vw - 80px) !important;
+      top: 56px !important;
+      max-height: calc(100dvh - 68px) !important;
+    }
     /* fix15: summary-scene (e.g. Five Aggregates scene 14 starry sky) is a
        fixed full-bleed overlay whose #art-summary is its own scroll
        container. Base justify-content:center clips the top when content is
@@ -1421,7 +1437,7 @@ function layoutInnerArtwork() {
     const hasScr = Boolean(scriptureBand && !scriptureBand.hidden && scripturePreview.textContent.trim());
     const capH = hasCap ? Math.min(Math.ceil(captionContent.scrollHeight + 24), Math.round(vh * 0.24)) : 0;
     const scrRectH = hasScr ? Math.ceil(scriptureBand.getBoundingClientRect().height || 110) : 0;
-    const scrH = hasScr ? Math.min(Math.max(scrRectH, 76), Math.round(vh * 0.25)) : 0;
+    const scrH = hasScr ? Math.max(scrRectH, 76) : 0; // fix21: actual height; 25% cap let panel invade controls
     const gap = 12;
     const stackH = (capH ? capH + gap : 0) + h + (scrH ? gap + scrH : 0);
     const availH = Math.max(h + 40, controlsTop - topbarBottom);
@@ -1440,7 +1456,7 @@ function layoutInnerArtwork() {
     wideArt?.style.setProperty('--ag-art-top', `${artCenterY}px`);
     document.documentElement.style.setProperty('--ag-art-center-y', `${artCenterY}px`);
     captionBand?.style.setProperty('--ag-portrait-cap-top', `${Math.max(topbarBottom, Math.round(artTop - gap - capH))}px`);
-    scriptureBand?.style.setProperty('--ag-portrait-scr-top', `${Math.max(Math.round(artTop + h + 6), scrTop)}px`);
+    scriptureBand?.style.setProperty('--ag-portrait-scr-top', `${Math.min(scrTop, controlsTop - scrH)}px`); // fix21: never push panel into bottom controls
   } else {
     clearPortraitCohesiveLayout(artFrame, wideArt);
   }

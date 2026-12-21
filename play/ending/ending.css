@@ -34,3 +34,10 @@
 
 .journey-ending__art-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 @media(orientation:portrait) and (max-width:760px){.journey-ending__viewport{mask-image:none;-webkit-mask-image:none}.journey-ending__copy{will-change:auto}}
+
+/* fix21: rewatch controls wrap to two rows on portrait phones and the footer
+   (z3) invaded the crawl viewport (z1) by ~18px, covering subtitle line 2. */
+@media(orientation:portrait) and (max-width:760px){
+  .journey-ending:has(.journey-ending__rewatch-btn:not([hidden])) .journey-ending__viewport{bottom:calc(124px + env(safe-area-inset-bottom,0px))}
+  .journey-ending__copy{width:calc(100% - 48px);letter-spacing:0;overflow-wrap:break-word;box-sizing:border-box}
+}
