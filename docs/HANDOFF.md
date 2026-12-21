@@ -1,3 +1,21 @@
+# 2026-12-21｜直式 fix24：標籤空白＋總結卡遮字
+
+接續 main（PR #239 已合併部署，版號 ios-portrait-fix23-20261221-26）。實機直式 vp=393x793：完成按鈕、結局字幕已過；未過第6本第1幕四標籤框空白米色牌（DOM有字）、第7本總結卡左圓鈕遮「觀」字。
+
+## 診斷
+- 標籤實際 DOM：#art-scene-labels > .scene-art-label.art-label（book.js renderSceneArtLabels 產生，font-size cqw 容器單位、mix-blend multiply、容器 z-index 0）。CSS-only 三輪（fix21-23）實機仍空白，疑同 specificity 後段 book 規則覆寫或容器單位在直式失效。
+- 總結卡：#summary-overlay/.summary-row，book.css 有 reader-unified-controls 同 specificity 規則與 left 2% 基礎規則，CSS-only 未生效。
+
+## 修改（僅直式）
+reader.js syncFromIframe 直式時以 inline !important 強制：標籤容器 display/z40、標籤 normal blend/深棕字/淺底/z41、字級下限 13px、子元素同色；總結卡 left76/寬 calc(100vw-92px)/padding-left20、row static/padding-left8（文字 x>=104，清圓鈕 x10-52）。
+版號 ios-portrait-fix24-20261221-27。
+
+## 驗證
+node --check 全部 JS 通過。headless≠實機，實機直式未驗證；橫式未驗。
+複測：第6本1幕四標籤文字、第7本總結觀心完整、完成鈕/結局字幕不回歸、橫式快速回歸。
+
+---
+
 # 2026-12-21｜直式 fix23：剩餘四項
 
 接續 main（PR #238 已合併部署，版號 ios-portrait-fix22-20261221-25）。實機直式 vp=393x793：片尾站內連結與結局按鈕已過；未過標籤空白、總結卡遮觀心、第11本完成鈕擠出、結局長字幕裁切。
@@ -7,7 +25,7 @@
 2. 總結卡 left88/寬 calc(100vw-104px)/padding18，summary-row left0/width100% 高 specificity 壓後段 max(86px) 規則。
 3. 完成鈕 fixed right16/bottom168/z80 高 specificity，浮於經文面板上。
 4. 結局 viewport bottom184、字級18/行高1.6 高 specificity，清兩排 footer。
-- 版號 ios-portrait-fix23-20261221-26。
+- 版號 ios-portrait-fix24-20261221-27。
 
 ## 驗證
 node --check 通過；幾何：總結卡文字 x>=110 清圓鈕 x10-52；完成鈕底距168；結局 viewport 底距184>footer。headless≠實機，實機直式未驗證；橫式未驗。
