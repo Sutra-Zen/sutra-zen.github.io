@@ -1,3 +1,29 @@
+# 2026-12-21｜直式 fix19：結局黑屏＋北境白塊
+
+接續 main（PR #218–#234 已合併部署，版號 ios-portrait-fix18-20261221-21）。2026-12-21 19:42–20:14 iPhone 直式 vp=393x793 第6–14本通關 14/14：結局字幕/回家/片尾三段幾乎全黑（插畫字幕不可見、僅按鈕、DOM 有字幕）；第12本五根五力群島中央約半屏白、第13本念覺支峰下半屏白小貓不可見、航行白塊（region=northsea、pieceImgs 全 true）。橫式未驗、橫式原本正常。
+
+## 診斷
+
+- 結局：play/ending 全屏 img＋shade 漸層＋viewport mask＋copy will-change transform 爬字，底下還有整個世界地圖圖層；與過場 fix6 前多層全屏堆疊 iOS 不繪製同型。
+- 北境：mainland 已用 viewport canvas（fix8）修好，northsea 仍是 chart DOM piece（巨大 transformed 圖層），iOS 未繪製露白；prepared northsea painting 本就在 images 預載。
+
+## 本次修改（僅直式條件，橫式版面不變）
+
+- play/ending/ending.js＋ending.css：直式手機結局插畫改單一 viewport canvas（contain＋烘焙 shade），paint 後 img/shade 移出圖層樹；直式移除 viewport mask 與 copy will-change；結局期間底下 underlay visibility hidden 釋放圖層預算，結束還原。debug 可看 overlay dataset canvasSample。
+- game25D/continuous/artwork.js：直式手機 northsea piece 比照 mainland 進 canvasPieces 用 viewport canvas 裁切繪製，DOM piece 隱藏，不再 clone chart。peninsula 不動。
+- 版號 ios-portrait-fix19-20261221-22 統一入口頁/import（含 world.js artwork import、story-overlay ending import、ending.css）。共用路徑僅版號 cache 更新。
+
+## 驗證（本地，不等於實機）
+
+- node --check artwork/ending/world/story-overlay/app 通過；結局 contain 幾何 393x221 置中。headless≠實機，實機直式未驗證；橫式未驗。
+- 複測：設定重播結局（或 14/14 觸發）三段插畫字幕可見、片尾經文可見、回地圖正常；直式前往五根五力群島/念覺支峰/航行無白塊小貓可見；mainland 五站、序章/電車、閱讀器不回歸；橫式快速回歸結局＋地圖。
+
+## 待修（本次未處理，實機清單）
+
+地圖接縫錯位（7→8 垂直接縫、沙海水平模糊帶）、小貓被竹屋/提示遮、尋路第14本卡住需微調、插圖標籤空白框、經文邊字被翻頁鈕遮、最後一幕版式（第7本總結窄、第11本完成鈕被遮）、書名不一致（第7/8/14本）、書架小貓徽章誤標、城池初載綠底。
+
+---
+
 # 2026-12-21｜閱讀器直式 fix18：第14幕標題中段遮字（CSS 覆寫根因）
 
 接續 main（PR #218–#233 已合併部署，版號 ios-portrait-fix17-20261221-20）。2026-12-21 19:29–19:32 iPhone 直式 vp=393x793：fix17 後第14幕三種進入標題在畫面中段遮一行內文；debug idx=50 sumTop=0 clientH=611 scrollH=921 titleOff=229 titleRel=229 docTop=0 guard=on；首行/捲到底/不拉回/其他幕正常；捲動後 sumTop 讀數未即時更新。橫式未驗。

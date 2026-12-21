@@ -66,7 +66,13 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
   for(const p of L.pieces){
    const spec=SPECS[p.regionId],outer=doc.createElement('div'),content=doc.createElement('div');outer.className='continuous-piece';outer.dataset.region=p.regionId;outer.dataset.piece=p.id;rect(outer,p.atlasRect);
    content.className='continuous-piece-content';rect(content,{left:-p.sourceRect.left,top:-p.sourceRect.top,width:spec.scene.width,height:spec.scene.height});
-   if(p.regionId==='northsea'){
+   const portraitPhonePiece=!map&&doc.defaultView.matchMedia?.('(orientation: portrait) and (max-width: 760px)').matches;
+   if(p.regionId==='northsea'&&portraitPhonePiece&&p.atlasRect.width>700&&images.get(spec.art)){
+    // fix19: northsea chart DOM pieces stayed unpainted (white blocks) on
+    // iOS portrait, same as mainland before fix8. Draw the prepared
+    // northsea painting cropped onto the viewport canvas instead.
+    canvasPieces.push({p,spec,source:images.get(spec.art)});outer.style.visibility='hidden';outer.dataset.canvasDrawn='1';
+   }else if(p.regionId==='northsea'){
     const chart=templates[map?1:0].querySelector('.northsea-chart').cloneNode(true);
     for(const node of chart.querySelectorAll('.northsea-chart-water,.northsea-chart-northern-fill,.northsea-chart-coast,.northsea-chart-northern-scenery,.northsea-chart-snow-fragment'))node.remove();chart.style.background='transparent';content.append(chart);
    }else if(p.regionId!=='peninsula'){
