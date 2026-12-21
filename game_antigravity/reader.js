@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix25-20261221-28';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix26-20261221-29';
 import { t, getLanguage } from './i18n.js?v=webp-sutra-20261216-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -1708,7 +1708,8 @@ function updateReaderDebug(summaryEl, pos) {
   const sumCard = frameDoc?.querySelector('.page.summary-scene #summary-overlay');
   const sumRect = sumCard?.getBoundingClientRect();
   const prevRect = prevBtn?.getBoundingClientRect();
-  const extra = ` lab=${lab ? `${labCss.color}/${labCss.fontSize}/${labCss.mixBlendMode}@${Math.round(labRect.left)},${Math.round(labRect.top)} ${Math.round(labRect.width)}x${Math.round(labRect.height)}` : '-'} card=${sumRect ? `${Math.round(sumRect.left)},${Math.round(sumRect.top)} ${Math.round(sumRect.width)}x${Math.round(sumRect.height)}` : '-'} prev=${prevRect ? `${Math.round(prevRect.left)}-${Math.round(prevRect.right)}` : '-'}`;
+  const labCv = frameDoc?.getElementById('ag-label-canvas');
+  const extra = ` lab=${lab ? `${labCss.color}/${labCss.fontSize}/${labCss.mixBlendMode}@${Math.round(labRect.left)},${Math.round(labRect.top)} ${Math.round(labRect.width)}x${Math.round(labRect.height)}` : '-'} labCv=${labCv ? labCv.dataset.agDrawn : '-'} card=${sumRect ? `${Math.round(sumRect.left)},${Math.round(sumRect.top)} ${Math.round(sumRect.width)}x${Math.round(sumRect.height)}` : '-'} prev=${prevRect ? `${Math.round(prevRect.left)}-${Math.round(prevRect.right)}` : '-'}`;
   agDebugEl.textContent = extra + ' ' + (summaryEl
     ? `dbg idx=${pos?.index} sumTop=${Math.round(summaryEl.scrollTop)} clientH=${summaryEl.clientHeight} scrollH=${summaryEl.scrollHeight} titleOff=${titleEl ? titleEl.offsetTop : '-'} titleRel=${tRect && sRect ? Math.round(tRect.top - sRect.top) : '-'} docTop=${Math.round(frameDoc?.documentElement?.scrollTop || 0)} marker=${summaryEl.dataset.agTopResetFor || '-'} guard=${agSummaryGuard ? (agSummaryGuard.userMoved ? 'user' : 'on') : 'off'}`
     : `dbg idx=${pos?.index} no-summary docTop=${Math.round(frameDoc?.documentElement?.scrollTop || 0)}`);
@@ -1765,6 +1766,57 @@ function syncFromIframe() {
           setImp(child, 'visibility', 'visible');
         }
       }
+      // fix26: device debug showed labels sized/dark/normal-blend yet
+      // glyphs never painted (iOS drops the label layer inside the
+      // container-type art-frame, same family as cutscene/map layers).
+      // Draw label text into a fresh fixed canvas in the inner document
+      // (single layer, like the proven cutscene canvas) at each label's
+      // measured rect; original DOM stays for accessibility.
+      const labels = [...labelHost.querySelectorAll('.scene-art-label')];
+      let cv = frameDoc.getElementById('ag-label-canvas');
+      if (!cv) {
+        cv = frameDoc.createElement('canvas');
+        cv.id = 'ag-label-canvas';
+        cv.setAttribute('aria-hidden', 'true');
+        cv.style.cssText = 'position:fixed;inset:0;z-index:90;pointer-events:none';
+        frameDoc.body.appendChild(cv);
+      }
+      const vw = frameWin.innerWidth, vh = frameWin.innerHeight;
+      const dpr = Math.min(frameWin.devicePixelRatio || 1, 2);
+      if (cv.width !== Math.round(vw * dpr) || cv.height !== Math.round(vh * dpr)) {
+        cv.width = Math.round(vw * dpr); cv.height = Math.round(vh * dpr);
+        cv.style.width = vw + 'px'; cv.style.height = vh + 'px';
+      }
+      const ctx = cv.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, vw, vh);
+      let drawn = 0;
+      for (const label of labels) {
+        const r = label.getBoundingClientRect();
+        const lines = (label.innerText || label.textContent || '')
+          .split('\n').map(s => s.trim()).filter(Boolean);
+        if (!lines.length || r.width < 8 || r.height < 8) continue;
+        const fs = Math.max(11, Math.min(20, (r.height / lines.length) * 0.72));
+        ctx.font = `700 ${fs}px "PingFang TC","Noto Sans TC",sans-serif`;
+        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        const widest = Math.max(...lines.map(s => ctx.measureText(s).width));
+        const bw = Math.min(vw - 8, Math.max(r.width, widest + 14));
+        const bh = Math.max(r.height, lines.length * fs * 1.25 + 8);
+        const cx = Math.min(Math.max(r.left + r.width / 2, bw / 2 + 2), vw - bw / 2 - 2);
+        const cy = r.top + r.height / 2;
+        ctx.fillStyle = 'rgba(255,248,225,0.94)';
+        ctx.beginPath();
+        ctx.roundRect(cx - bw / 2, cy - bh / 2, bw, bh, 6);
+        ctx.fill();
+        ctx.fillStyle = '#3a2a18';
+        lines.forEach((s, i) => {
+          ctx.fillText(s, cx, cy + (i - (lines.length - 1) / 2) * fs * 1.25, bw - 8);
+        });
+        drawn++;
+      }
+      cv.dataset.agDrawn = String(drawn);
+    } else {
+      frameDoc.getElementById('ag-label-canvas')?.remove();
     }
     const summaryOverlay = frameDoc.querySelector('.page.summary-scene #summary-overlay');
     if (summaryOverlay) {

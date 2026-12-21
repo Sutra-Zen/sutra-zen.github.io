@@ -1,3 +1,19 @@
+# 2026-12-21｜直式 fix26：插圖標籤空白（canvas overlay）
+
+接續 main（PR #241 已合併部署，版號 ios-portrait-fix25-20261221-28）。實機直式 vp=393x793：總結卡已過；標籤仍空白，debug lab=rgb(58,42,24)/13px/normal@124,263 62x34，元素有尺寸深色字、DOM 文字存在，字形未渲染。CSS/inline 五輪（fix21-25）皆未生效。
+
+## 診斷
+標籤在 #art-frame（container-type:inline-size）內的 #art-scene-labels，transform translate(-50%,-50%) rotate；computed 顏色/字級/blend 皆正常且有 rect，屬 iOS 未繪製該圖層（同過場黑屏、地圖白塊家族），非覆寫/遮蓋問題（背景淺底亦未見，牌面米色為插圖本身）。
+
+## 修改（僅直式）
+reader.js syncFromIframe 直式時，把每個 .scene-art-label 的文字（innerText 分行）繪入內頁文件全新 fixed canvas #ag-label-canvas（單層，DPR 上限 2，依 label rect 置中、淺底深棕字、寬度依量測文字），原 DOM 保留無障礙；無標籤時移除 canvas。debug 加 labCv=繪製數。版號 ios-portrait-fix26-20261221-29 統一入口頁/import。
+
+## 驗證
+node --check 全部 JS 通過。headless≠實機，實機直式未驗證；橫式未驗（canvas 僅直式建立）。
+複測：第6本1幕四標籤文字可見（debug labCv=4）、其他本標籤、總結卡/完成鈕/結局不回歸、橫式快速回歸。
+
+---
+
 # 2026-12-21｜直式 fix25：標籤空白＋總結卡遮字（內頁產生處）
 
 接續 main（PR #240 已合併部署，版號 ios-portrait-fix24-20261221-27）。實機直式 vp=393x793：標籤仍空白、總結卡「觀」仍被圓鈕遮，fix24 inline !important 未生效。
