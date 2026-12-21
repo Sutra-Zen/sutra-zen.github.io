@@ -78,14 +78,26 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
     // the single-layer path. Cost: ~15 extra divs per mainland piece.
     const portraitPhone=!map&&doc.defaultView.matchMedia?.('(orientation: portrait) and (max-width: 760px)').matches;
     if(portraitPhone&&p.atlasRect.width>700){
-     const TILE=512;let tileCount=0;
+     // fix7: background-position tiles still reference the whole scene
+     // painting; WebKit may rasterize the full 2455px background behind each
+     // 512px tile and leave it unpainted (white) on iOS, which matches the
+     // fix5/fix6 device evidence (tiles=70, images loaded, stations white).
+     // Draw each tile as a cropped canvas instead: the backing store is only
+     // the tile (512 CSS px x2), like the cutscene canvas that now paints.
+     const TILE=512;let tileCount=0;const source=images.get(spec.art);
+     const rx=source?source.naturalWidth/spec.scene.width:1,ry=source?source.naturalHeight/spec.scene.height:1;
      for(let ty=0;ty<p.atlasRect.height;ty+=TILE)for(let tx=0;tx<p.atlasRect.width;tx+=TILE){
-      const tile=doc.createElement('div');tile.className='continuous-piece-tile';
       const tw=Math.min(TILE,p.atlasRect.width-tx),th=Math.min(TILE,p.atlasRect.height-ty);
-      Object.assign(tile.style,{position:'absolute',left:(p.sourceRect.left+tx)+'px',top:(p.sourceRect.top+ty)+'px',width:tw+'px',height:th+'px',backgroundImage:'url("'+spec.art+'")',backgroundRepeat:'no-repeat',backgroundSize:spec.scene.width+'px '+spec.scene.height+'px',backgroundPosition:(-(p.sourceRect.left+tx))+'px '+(-(p.sourceRect.top+ty))+'px'});
+      const tile=doc.createElement(source?'canvas':'div');tile.className='continuous-piece-tile';tile.dataset.region=p.regionId;
+      Object.assign(tile.style,{position:'absolute',left:(p.sourceRect.left+tx)+'px',top:(p.sourceRect.top+ty)+'px',width:tw+'px',height:th+'px',background:'transparent'});
+      if(source){
+       tile.width=Math.round(tw*2);tile.height=Math.round(th*2);
+       const ctx=tile.getContext('2d');
+       if(ctx)ctx.drawImage(source,(p.sourceRect.left+tx)*rx,(p.sourceRect.top+ty)*ry,tw*rx,th*ry,0,0,tile.width,tile.height);
+      }else Object.assign(tile.style,{backgroundImage:'url("'+spec.art+'")',backgroundRepeat:'no-repeat',backgroundSize:spec.scene.width+'px '+spec.scene.height+'px',backgroundPosition:(-(p.sourceRect.left+tx))+'px '+(-(p.sourceRect.top+ty))+'px'});
       content.append(tile);tileCount++;
      }
-     const dbg=doc.defaultView.__agPieceDebug??={tiles:0,pieces:[]};dbg.tiles+=tileCount;dbg.pieces.push(p.regionId+':'+tileCount);doc.defaultView.__agPieceDebug=dbg;
+     const dbg=doc.defaultView.__agPieceDebug??={tiles:0,pieces:[]};dbg.tiles+=tileCount;dbg.canvasTiles=(dbg.canvasTiles||0)+(source?tileCount:0);dbg.pieces.push(p.regionId+':'+tileCount);doc.defaultView.__agPieceDebug=dbg;
     }else content.style.backgroundImage='url("'+spec.art+'")';
    }
    outer.append(content);root.append(outer);pieces.push({outer,p,map,content});
