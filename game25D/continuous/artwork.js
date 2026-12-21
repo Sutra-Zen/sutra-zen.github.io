@@ -58,7 +58,7 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
  // Late complete-object contexts must own the same pixels in the background
  // and in foreground cutouts, including the tree beside the timber landing.
  const scenery=(await prepareScenery(doc)).sort((a,b)=>(a.spec.ownerLayerOrder??0)-(b.spec.ownerLayerOrder??0));
- const pieces=[],foreground=[],patches=[],seams=[],waters=[],copies=[];let ambient=null,regionId=null,disposed=false,lastView=null,lastProgress=null;
+ const pieces=[],foreground=[],patches=[],seams=[],waters=[],copies=[],canvasPieces=[];let viewportCanvas=null,lastCanvasView='';let ambient=null,regionId=null,disposed=false,lastView=null,lastProgress=null;
  const makeCopy=async(parent,map)=>{
   const root=doc.createElement('div');root.className='continuous-art'+(map?' map-copy':'');root.style.width=C.width+'px';root.style.height=C.height+'px';root.style.backgroundImage='url("'+ocean.url+'")';parent.append(root);copies.push(root);
   patches.push(await mountNorthernScenery({host:root,space:'atlas'}));
@@ -78,26 +78,17 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
     // the single-layer path. Cost: ~15 extra divs per mainland piece.
     const portraitPhone=!map&&doc.defaultView.matchMedia?.('(orientation: portrait) and (max-width: 760px)').matches;
     if(portraitPhone&&p.atlasRect.width>700){
-     // fix7: background-position tiles still reference the whole scene
-     // painting; WebKit may rasterize the full 2455px background behind each
-     // 512px tile and leave it unpainted (white) on iOS, which matches the
-     // fix5/fix6 device evidence (tiles=70, images loaded, stations white).
-     // Draw each tile as a cropped canvas instead: the backing store is only
-     // the tile (512 CSS px x2), like the cutscene canvas that now paints.
-     const TILE=512;let tileCount=0;const source=images.get(spec.art);
-     const rx=source?source.naturalWidth/spec.scene.width:1,ry=source?source.naturalHeight/spec.scene.height:1;
-     for(let ty=0;ty<p.atlasRect.height;ty+=TILE)for(let tx=0;tx<p.atlasRect.width;tx+=TILE){
-      const tw=Math.min(TILE,p.atlasRect.width-tx),th=Math.min(TILE,p.atlasRect.height-ty);
-      const tile=doc.createElement(source?'canvas':'div');tile.className='continuous-piece-tile';tile.dataset.region=p.regionId;
-      Object.assign(tile.style,{position:'absolute',left:(p.sourceRect.left+tx)+'px',top:(p.sourceRect.top+ty)+'px',width:tw+'px',height:th+'px',background:'transparent'});
-      if(source){
-       tile.width=Math.round(tw*2);tile.height=Math.round(th*2);
-       const ctx=tile.getContext('2d');
-       if(ctx)ctx.drawImage(source,(p.sourceRect.left+tx)*rx,(p.sourceRect.top+ty)*ry,tw*rx,th*ry,0,0,tile.width,tile.height);
-      }else Object.assign(tile.style,{backgroundImage:'url("'+spec.art+'")',backgroundRepeat:'no-repeat',backgroundSize:spec.scene.width+'px '+spec.scene.height+'px',backgroundPosition:(-(p.sourceRect.left+tx))+'px '+(-(p.sourceRect.top+ty))+'px'});
-      content.append(tile);tileCount++;
-     }
-     const dbg=doc.defaultView.__agPieceDebug??={tiles:0,pieces:[]};dbg.tiles+=tileCount;dbg.canvasTiles=(dbg.canvasTiles||0)+(source?tileCount:0);dbg.pieces.push(p.regionId+':'+tileCount);doc.defaultView.__agPieceDebug=dbg;
+     // fix8: visTiles=2 on device was geometrically correct (one 512px tile
+     // column x two rows exactly cover a 393x793 viewport at scale 0.95),
+     // yet the canvas tiles inside the huge transformed world tree stayed
+     // white on iOS. The cutscene fix proved a single viewport-sized DPR1
+     // canvas paints. So portrait mainland pieces are drawn cropped onto
+     // one viewport canvas (see drawViewportCanvas in update) and their DOM
+     // piece is hidden, removing 70 tile layers from the tree entirely.
+     const source=images.get(spec.art);
+     if(source){canvasPieces.push({p,spec,source});outer.style.visibility='hidden';outer.dataset.canvasDrawn='1';}
+     else content.style.backgroundImage='url("'+spec.art+'")';
+     const dbg=doc.defaultView.__agPieceDebug??={tiles:0,pieces:[]};dbg.tiles=0;dbg.canvasTiles=0;dbg.canvasPieces=canvasPieces.length;doc.defaultView.__agPieceDebug=dbg;
     }else content.style.backgroundImage='url("'+spec.art+'")';
    }
    outer.append(content);root.append(outer);pieces.push({outer,p,map,content});
@@ -156,6 +147,30 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
  }
  const fitMap=()=>{map.style.transform='scale('+(overviewHost.clientWidth/C.width)+')';};
  const observer=new ResizeObserver(fitMap);observer.observe(overviewHost);fitMap();
+
+ function drawViewportCanvas(view){
+  if(!canvasPieces.length)return;
+  const stage=worldHost.parentElement;if(!stage)return;
+  if(!viewportCanvas){viewportCanvas=doc.createElement('canvas');viewportCanvas.className='ag-map-viewport-canvas';Object.assign(viewportCanvas.style,{position:'absolute',left:'0',top:'0',width:'100%',height:'100%',pointerEvents:'none',zIndex:'0'});stage.insertBefore(viewportCanvas,worldHost);}
+  const w=Math.round(view.width),h=Math.round(view.height);
+  const key=[w,h,view.x.toFixed(1),view.y.toFixed(1),view.scale.toFixed(3)].join('|');
+  if(key===lastCanvasView)return;lastCanvasView=key;
+  if(viewportCanvas.width!==w||viewportCanvas.height!==h){viewportCanvas.width=w;viewportCanvas.height=h;}
+  const ctx=viewportCanvas.getContext('2d');if(!ctx)return;
+  ctx.clearRect(0,0,w,h);let drawn=0;
+  const viewAtlas={left:-view.x/view.scale,top:-view.y/view.scale,right:(w-view.x)/view.scale,bottom:(h-view.y)/view.scale};
+  for(const {p,spec,source} of canvasPieces){
+   const ix1=Math.max(p.atlasRect.left,viewAtlas.left),iy1=Math.max(p.atlasRect.top,viewAtlas.top);
+   const ix2=Math.min(p.atlasRect.right,viewAtlas.right),iy2=Math.min(p.atlasRect.bottom,viewAtlas.bottom);
+   if(ix2<=ix1||iy2<=iy1)continue;
+   const rx=source.naturalWidth/spec.scene.width,ry=source.naturalHeight/spec.scene.height;
+   ctx.drawImage(source,(ix1-p.offset.x)*rx,(iy1-p.offset.y)*ry,(ix2-ix1)*rx,(iy2-iy1)*ry,ix1*view.scale+view.x,iy1*view.scale+view.y,(ix2-ix1)*view.scale,(iy2-iy1)*view.scale);
+   drawn++;
+  }
+  const dbg=doc.defaultView.__agPieceDebug??={};dbg.vpCanvasDrawn=drawn;dbg.vpCanvasAt=Date.now();
+  try{const px=ctx.getImageData(Math.floor(w/2),Math.floor(h/2),1,1).data;dbg.vpCanvasSample=[px[0],px[1],px[2],px[3]].join(',');}catch{dbg.vpCanvasSample='err';}
+  doc.defaultView.__agPieceDebug=dbg;
+ }
  function update({position,view,actorRect=null,labelBounds=null,labelObstacles=[],modal=false,progress}={}){
   if(disposed||!position||!view)return;lastView={...view};lastProgress=progress;
   const markers=new Map(getContinuousBoardingMarkers(terrain,{position}).map(m=>[m.id,m]));
@@ -175,6 +190,7 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
    element.hidden=!placement||placement.actorOverlap>0;element.dataset.boardingPlacement=element.hidden?'limited':'visible';
    if(placement){element.style.left=((placement.left+placement.width/2-view.x)/view.scale)+'px';element.style.top=((placement.bottom-view.y)/view.scale)+'px';}
   }
+  drawViewportCanvas(view);
   const margin=300,bounds={left:-view.x/view.scale-margin,top:-view.y/view.scale-margin,right:(view.width-view.x)/view.scale+margin,bottom:(view.height-view.y)/view.scale+margin};
   // fix6: on portrait phones world.js owns piece culling; this second system
   // (margin 300 vs 600, different timing) fought it and left white holes.
@@ -187,5 +203,5 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
   if(next&&next!==regionId){regionId=next;ambient?.destroy();ambient=createAmbientDrift({host:doc.querySelector('#wisdom-stage'),region:regionId});rememberRegionVisit(regionId,progress);const title=doc.querySelector('.wisdom-task>p:first-child');if(title)title.textContent='繪本山海・'+(SPECS[regionId]?.title||'山海之路');}
   ambient?.setPaused(modal);for(const p of patches)p.update?.({position,view,modal,progress});
  }
- return{update,inspect:()=>({version:C.version,kind:'single continuous world, rigid native artwork chunks',size:{width:C.width,height:C.height},copies:2,loadedImages:images.size,currentRegion:regionId,visibleChunks:pieces.filter(p=>!p.map&&p.outer.style.visibility!=='hidden').map(p=>p.p.regionId+':'+p.p.id),chunks:L.pieces.length,connections:terrain.connections?.length,sourceScale:L.sourceScale,northsea:north.inspect(),wisdomBridges:SPECS.wisdom.nativeBridges??null,water:waters.map(w=>w.water.inspect()),ambient:ambient?.inspect()??null,bridgePatches:patches.map(p=>p.inspect?.()),nativeForeground:foreground.filter(o=>o.nativeTree).map(o=>({id:o.id,sourceId:o.sourceId,footPixel:o.footPixel,depth:o.depth,visible:!o.e.hidden,layerDepth:o.e.dataset.depth})),rendererOwner:'original single traveller',view:lastView,disposed}),dispose(){if(disposed)return;disposed=true;observer.disconnect();ambient?.destroy();waters.forEach(w=>w.water.destroy());patches.forEach(p=>p.dispose?.());north.dispose();copies.forEach(c=>c.remove());new Set(foreground.map(f=>f.layer)).forEach(e=>e.remove());images.clear();}};
+ return{update,inspect:()=>({version:C.version,kind:'single continuous world, rigid native artwork chunks',size:{width:C.width,height:C.height},copies:2,loadedImages:images.size,currentRegion:regionId,visibleChunks:pieces.filter(p=>!p.map&&p.outer.style.visibility!=='hidden').map(p=>p.p.regionId+':'+p.p.id),chunks:L.pieces.length,connections:terrain.connections?.length,sourceScale:L.sourceScale,northsea:north.inspect(),wisdomBridges:SPECS.wisdom.nativeBridges??null,water:waters.map(w=>w.water.inspect()),ambient:ambient?.inspect()??null,bridgePatches:patches.map(p=>p.inspect?.()),nativeForeground:foreground.filter(o=>o.nativeTree).map(o=>({id:o.id,sourceId:o.sourceId,footPixel:o.footPixel,depth:o.depth,visible:!o.e.hidden,layerDepth:o.e.dataset.depth})),rendererOwner:'original single traveller',view:lastView,disposed}),dispose(){if(disposed)return;disposed=true;observer.disconnect();ambient?.destroy();waters.forEach(w=>w.water.destroy());patches.forEach(p=>p.dispose?.());north.dispose();copies.forEach(c=>c.remove());viewportCanvas?.remove();new Set(foreground.map(f=>f.layer)).forEach(e=>e.remove());images.clear();}};
 }

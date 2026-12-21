@@ -22,7 +22,7 @@ import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
 import { createStorybookTraveller } from './traveller.js?v=webp-sutra-20261216-1';
-import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ios-portrait-fix7-20261221-10';
+import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ios-portrait-fix8-20261221-11';
 import { createScrollOverview } from './scroll-overview.js?v=webp-sutra-20261216-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
@@ -679,7 +679,7 @@ export function createWorldController({
       const stageRect=stage.getBoundingClientRect();
       const visTiles=[...document.querySelectorAll('#wisdom-world .continuous-piece-tile')].filter(el=>{const r=el.getBoundingClientRect();return r.right>stageRect.left&&r.left<stageRect.right&&r.bottom>stageRect.top&&r.top<stageRect.bottom;}).length;
       const regionId=terrain?.locate?.(position)?.regionId||'?';
-      dbg.textContent=`debug vp=${width}x${height} scale=${view.scale.toFixed(3)} x=${Math.round(view.x)} y=${Math.round(view.y)} camAtlas=${Math.round(-view.x/view.scale)},${Math.round(-view.y/view.scale)} footAtlas=${Math.round(foot.x)},${Math.round(foot.y)} region=${regionId} cull hidden=${hidden}/${cullItems.length} stageBg=${getComputedStyle(stage).backgroundColor} tiles=${pd?pd.tiles:'?'} canvasTiles=${pd?pd.canvasTiles||0:'?'} visTiles=${visTiles} visPieces=${visNames.length}[${visNames.join(',')}] pieceImgs=${pd?pd.images.join(' '):'?'}`;
+      dbg.textContent=`debug vp=${width}x${height} scale=${view.scale.toFixed(3)} x=${Math.round(view.x)} y=${Math.round(view.y)} camAtlas=${Math.round(-view.x/view.scale)},${Math.round(-view.y/view.scale)} footAtlas=${Math.round(foot.x)},${Math.round(foot.y)} region=${regionId} cull hidden=${hidden}/${cullItems.length} stageBg=${getComputedStyle(stage).backgroundColor} tiles=${pd?pd.tiles:'?'} canvasTiles=${pd?pd.canvasTiles||0:'?'} visTiles=${visTiles} vpCanvas=${pd?pd.vpCanvasDrawn??'?':'?'} vpSample=${pd?pd.vpCanvasSample||'?':'?'} t=${Date.now()%100000} visPieces=${visNames.length}[${visNames.join(',')}] pieceImgs=${pd?pd.images.join(' '):'?'}`;
     }
     traveller?.setDisplayScale(view.scale);
     placeLabels();
