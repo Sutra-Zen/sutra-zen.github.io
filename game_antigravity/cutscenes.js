@@ -128,6 +128,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     artCanvas.className = 'ag-cutscene__art ag-cutscene__art-canvas';
     artCanvas.setAttribute('aria-hidden', 'true');
     let canvasPainted = false;
+    let scrimEl = null;
     let drawCount = 0;
     let drawSample = 'none';
     let decodeState = 'pending';
@@ -137,7 +138,8 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       if (!sw || !overlay) return false;
       const w = overlay.clientWidth || window.innerWidth;
       const h = overlay.clientHeight || window.innerHeight;
-      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      const portraitPhone = h > w && w <= 760;
+      const dpr = portraitPhone ? 1 : Math.min(2, window.devicePixelRatio || 1);
       const cw = Math.round(w * dpr);
       const ch = Math.round(h * dpr);
       // Setting width/height clears the canvas; only resize when changed.
@@ -152,15 +154,26 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       const dx = (cw - dw) * (portrait ? 0.5 : 0.46);
       const dy = (ch - dh) * (portrait ? 0.42 : 0.5);
       ctx.drawImage(source, dx, dy, dw, dh);
+      // fix6: bake the scrim gradient into the canvas and drop the separate
+      // scrim/img layers on portrait phones. Debug proved canvas pixels are
+      // correct (sample=real art colour) yet the screen stayed black with
+      // img+canvas+scrim+marquee stacked; a single art layer is the test.
+      const grad = ctx.createLinearGradient(0, 0, 0, ch);
+      grad.addColorStop(0, 'rgba(6,12,18,0.56)');
+      grad.addColorStop(0.26, 'rgba(9,17,25,0.24)');
+      grad.addColorStop(0.64, 'rgba(9,17,25,0.38)');
+      grad.addColorStop(1, 'rgba(5,10,15,0.80)');
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, cw, ch);
       drawCount += 1;
       canvasPainted = true;
       try {
         const px = ctx.getImageData(Math.floor(cw / 2), Math.floor(ch / 3), 1, 1).data;
         drawSample = `${px[0]},${px[1]},${px[2]},${px[3]}`;
       } catch { drawSample = 'err'; }
-      // Keep the img visible underneath: if the canvas layer is dropped by
-      // iOS the img is the fallback, and hiding it before decode() settled
-      // may have left decode() pending forever (gate=false on device).
+      // fix6: once painted, remove img+scrim from the layer tree on portrait
+      // phones (decode already settled, so hiding cannot stall the gate).
+      if (portraitPhone) { img.style.display = 'none'; scrimEl?.remove(); }
       return true;
     };
     // Draw only after decode settles (load alone can precede decode on iOS,
@@ -242,6 +255,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     // src assigned after overlay is appended (see below) so iOS paints on first frame.
 
     const scrim = document.createElement('div');
+    scrimEl = scrim;
     scrim.className = 'ag-cutscene__scrim';
     scrim.setAttribute('aria-hidden', 'true');
 
@@ -301,7 +315,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     img.src = primarySrc;
     if (new URLSearchParams(location.search).has('debug')) {
       const dbg=document.createElement('div');dbg.className='ag-debug-panel';dbg.textContent='cutscene loading '+primarySrc.split('/').pop();overlay.append(dbg);
-      const upd=()=>{const cs=getComputedStyle(img),cc=getComputedStyle(artCanvas),r=img.getBoundingClientRect();const el=document.elementFromPoint(innerWidth/2,innerHeight/3);dbg.textContent=`cutscene complete=${img.complete} natural=${img.naturalWidth}x${img.naturalHeight} current=${(img.currentSrc||'').split('/').pop()} gate=${artGateReleased} canvas=${canvasPainted} ${artCanvas.width}x${artCanvas.height} draws=${drawCount} sample=${drawSample} decode=${decodeState} img op=${cs.opacity} vis=${cs.visibility} disp=${cs.display} z=${cs.zIndex} rect=${Math.round(r.width)}x${Math.round(r.height)}@${Math.round(r.left)},${Math.round(r.top)} tf=${cs.transform} clip=${cs.clipPath} filter=${cs.filter} canvasVis=${cc.visibility} canvasZ=${cc.zIndex} atPoint=${el?el.className||el.tagName:'null'}`;};
+      const upd=()=>{const cs=getComputedStyle(img),cc=getComputedStyle(artCanvas),r=img.getBoundingClientRect();const el=document.elementFromPoint(innerWidth/2,innerHeight/3);const chain=document.elementsFromPoint(innerWidth/2,innerHeight/3).map(e=>e.className||e.tagName).join('>');dbg.textContent=`cutscene complete=${img.complete} natural=${img.naturalWidth}x${img.naturalHeight} current=${(img.currentSrc||'').split('/').pop()} gate=${artGateReleased} canvas=${canvasPainted} ${artCanvas.width}x${artCanvas.height} draws=${drawCount} sample=${drawSample} decode=${decodeState} img op=${cs.opacity} vis=${cs.visibility} disp=${cs.display} z=${cs.zIndex} rect=${Math.round(r.width)}x${Math.round(r.height)}@${Math.round(r.left)},${Math.round(r.top)} tf=${cs.transform} clip=${cs.clipPath} filter=${cs.filter} canvasVis=${cc.visibility} canvasZ=${cc.zIndex} atPoint=${el?el.className||el.tagName:'null'} chain=${chain}`;};
       img.addEventListener('load',upd);img.addEventListener('error',upd);setInterval(upd,1000);
     }
 

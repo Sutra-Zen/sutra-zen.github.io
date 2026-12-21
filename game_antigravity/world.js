@@ -22,7 +22,7 @@ import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
 import { createStorybookTraveller } from './traveller.js?v=webp-sutra-20261216-1';
-import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ios-portrait-fix5-20261221-8';
+import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ios-portrait-fix6-20261221-9';
 import { createScrollOverview } from './scroll-overview.js?v=webp-sutra-20261216-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
@@ -513,13 +513,12 @@ export function createWorldController({
     // artwork.js update) set visibility on the same pieces; arrival frames left
     // visible pieces hidden/unpainted (white) until a tap restarted movement.
     // CSS also forces .continuous-piece visible !important in this condition.
-    if (v.height > v.width && v.width < 650) {
-      for (const item of cullItems) {
-        if (item.hidden) { item.hidden = false; item.el.style.visibility = ''; }
-      }
-      lastCullBounds = null;
-      return;
-    }
+    // fix6: portrait cull re-enabled as the SINGLE cull system. Forcing all
+    // pieces visible (fix4 A/B) kept 118 pieces + 70 tiles + occluders in the
+    // layer tree and iOS left visible tiles unpainted (white) at wisdom/fjord/
+    // sandsea while bamboo/peninsula painted. artwork.js piece cull is now
+    // disabled on portrait phones so the two systems cannot fight, and
+    // forceMapRepaint() re-runs this on arrival/return.
     const margin = v.height > v.width && v.width < 650 ? 600 : 420;
     const left = -v.x / v.scale - margin;
     const top = -v.y / v.scale - margin;
@@ -675,7 +674,7 @@ export function createWorldController({
       let dbg=document.querySelector('.ag-debug-panel');
       if(!dbg){dbg=document.createElement('div');dbg.className='ag-debug-panel';document.body.append(dbg);}
       const hidden=cullItems.filter(i=>i.hidden).length;
-      const pd=window.__agPieceDebug;dbg.textContent=`debug vp=${width}x${height} scale=${view.scale.toFixed(3)} x=${Math.round(view.x)} y=${Math.round(view.y)} cull hidden=${hidden}/${cullItems.length} stageBg=${getComputedStyle(stage).backgroundColor} tiles=${pd?pd.tiles:'?'} pieceImgs=${pd?pd.images.join(' '):'?'}`;
+      const pd=window.__agPieceDebug;dbg.textContent=`debug vp=${width}x${height} scale=${view.scale.toFixed(3)} x=${Math.round(view.x)} y=${Math.round(view.y)} cull hidden=${hidden}/${cullItems.length} stageBg=${getComputedStyle(stage).backgroundColor} tiles=${pd?pd.tiles:'?'} visPieces=${document.querySelectorAll('#wisdom-world .continuous-art > .continuous-piece:not([style*="hidden"])').length} pieceImgs=${pd?pd.images.join(' '):'?'}`;
     }
     traveller?.setDisplayScale(view.scale);
     placeLabels();

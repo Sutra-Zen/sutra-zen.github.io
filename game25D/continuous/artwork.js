@@ -164,7 +164,10 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
    if(placement){element.style.left=((placement.left+placement.width/2-view.x)/view.scale)+'px';element.style.top=((placement.bottom-view.y)/view.scale)+'px';}
   }
   const margin=300,bounds={left:-view.x/view.scale-margin,top:-view.y/view.scale-margin,right:(view.width-view.x)/view.scale+margin,bottom:(view.height-view.y)/view.scale+margin};
-  for(const item of pieces)if(!item.map)item.outer.style.visibility=overlaps(item.p.atlasRect,bounds)?'visible':'hidden';
+  // fix6: on portrait phones world.js owns piece culling; this second system
+  // (margin 300 vs 600, different timing) fought it and left white holes.
+  const portraitPhoneCull=doc.defaultView.matchMedia?.('(orientation: portrait) and (max-width: 760px)').matches;
+  if(!portraitPhoneCull)for(const item of pieces)if(!item.map)item.outer.style.visibility=overlaps(item.p.atlasRect,bounds)?'visible':'hidden';
   for(const item of waters)item.water.setPaused(modal||!overlaps(item.p.atlasRect,bounds));
   const depth=position.z*Math.cos(Math.PI/4)+position.y*Math.sin(Math.PI/4);
   for(const o of foreground){const front=depth<o.depth;o.e.hidden=!front||!overlaps(o.bounds,bounds);if(o.nativeTree)o.e.dataset.depth=front?'front':'back';}

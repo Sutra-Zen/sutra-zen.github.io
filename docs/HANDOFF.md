@@ -1,3 +1,33 @@
+# 2026-12-21｜PR #221 實機仍黑／白：過場單一 canvas 圖層、地圖恢復單一 cull 系統
+
+接續 `main`（PR #218–#221 已合併部署，版號 `ios-portrait-fix5-20261221-8`）。2026-12-21 08:33–08:58 iPhone 直式全程（vp 393×793，`?debug=1`，環境正常未變橫式）：序章／電車截圖仍黑，但 debug 證明 canvas 已畫出（gate=true、draws=6、sample 序章 128,113,63,255／電車 253,224,202,255、decode=decoded、img/canvas 皆 visible、rect 全屏）。地圖 tiles=70、pieceImgs 全 true、cull hidden=0/118；六處瀑布與八正道驛站滿版無白（tile 有效），法輪左約 1/3 純白直條、五陰湖下方大半純白、輪庭幾乎整片純白。勿回歸：第 1–5 本 5/14、第 5 本載入、假失敗未再現、首次載入未逾時、無閃退。
+
+## 根因與證據（重新檢視）
+
+- **過場黑**：canvas 像素為真實圖色、scrim 漸層最高 0.8 蓋不黑、無其他全屏覆蓋層（z-index 盤點完成）。剩 img＋canvas＋scrim＋跑馬燈多層全屏疊加時 iOS 合成層未呈現底層。修法改為單一圖層定案。
+- **地圖白**：tile 幾何逐 piece 模擬正確（mainland sourceRect.left=0，tile 覆蓋精確，fjord/sandsea/effort/bamboo 各 15、wisdom 10，共 70）。白站與滿版站並存、圖全載入，指向 fix4 起「強制全部 118 piece 可見」使圖層樹過大、iOS 丟棄部分 tile；六處（bamboo）／八正道（peninsula）後到時已繪製。cull A/B 已定案：全顯示有害。
+
+## 本次修改
+
+- `game_antigravity/cutscenes.js`：直式手機 scrim 漸層直接畫進 canvas，paint 後移除 scrim 元素並 `img display:none`（decode 已 settle，不卡 gate），canvas DPR 降為 1（393×793），只剩 canvas＋文字＋footer 三層；debug 新增 `chain=`（elementsFromPoint 鏈）。
+- `game_antigravity/styles.css`：canvas z-index 0→1（原 scrim 層，文字 viewport z2 之下）；移除直式 `.continuous-piece{visibility:visible !important}` 強制全顯示。
+- `game_antigravity/world.js`：直式 cull 恢復啟用（margin 600，抵達／回地圖 forceMapRepaint 重算），debug 新增 visPieces。
+- `game25D/continuous/artwork.js`：直式手機停用自身 piece cull，world.js 為唯一 cull 系統，雙系統不再互打。
+- 版號 `ios-portrait-fix6-20261221-9` 更新全部入口頁（index/shelf/reader/app/reader-host/story-overlay/world import）。
+
+## 驗證（本地，不等於實機通過）
+
+- 異動 JS `node --check` 通過；cull 幾何模擬（wisdom 鏡頭 x=-9489 y=-2297 scale 0.95 margin 600）僅 wisdom piece 可見、其餘 mainland 隱藏，圖層數大幅下降。headless 無法重現 iOS 合成，實機未驗證。
+- 若仍黑：chain 看 canvas 上方元素；下一步 canvas 改 CSS background 或拆半。若仍白：看 visPieces 與白站對應；下一步 scenery/occluder 圖層納入 cull 或 tile 降 384px。
+
+## 實機複測清單（合併部署後，iPhone 直式，建議 `?debug=1`）
+
+1. 清除進度：序章／電車是否有插圖（記錄 sample/chain）。
+2. 法輪、五陰、六處、輪庭、城池、八正道：無純白；記錄 visPieces、接縫、流暢度。
+3. 第 1–5 本進度；第 1 本無假失敗。回歸：閱讀器、《心經》、設定／自動播放、首次載入。
+
+---
+
 # 2026-12-21｜PR #220 實機仍黑／白：過場 decode 競速逾時＋bitmap 重畫、地圖 mainland piece 切 512px tile
 
 接續 `main`（PR #218／#219／#220 已合併部署，版號 `ios-portrait-fix4-20261221-7`）。2026-12-21 07:39–07:46 iPhone 直式（vp 393×793，`?debug=1`；中途瀏覽器換雲端橫式而停，六處／輪庭／城池／八正道與第 2–5 本未驗）：序章／電車仍黑，debug `complete=true natural=780x1688 current=cutscene-prologue-portrait.webp gate=false canvas=true 786x1586 img vis=hidden canvasVis=visible atPoint=ag-cutscene__line`——canvas 存在且 visible 但黑，且 gate 未轉 true（上輪會轉）。地圖白條在 cull 全停用（hidden=0/118）下仍存在：法輪左 0–31% 寬、19–93% 高純白，五陰湖大面積純白等 6 秒未補，stageBg 藍。勿回歸：第 1 本完成 1/14、假失敗覆蓋層未再現、首次地圖載入數秒完成、移動無卡死閃退。
