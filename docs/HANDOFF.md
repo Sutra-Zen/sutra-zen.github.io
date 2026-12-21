@@ -1,3 +1,31 @@
+# 2026-12-21｜閱讀器直式 fix13：iframe 明確高度＋版號傳播修復（PR #228 後實機條狀裁切）
+
+接續 main（PR #218–#228 已合併部署，版號 ios-portrait-fix12-20261221-15）。地圖五站無白、序章/電車、尋路、半島交界小貓、城池、第1–5本已實機通過，勿回歸。2026-12-21 17:20–17:29 iPhone 直式 vp=393x793：書架重溫 reader URL 仍 fix11-14（版號傳播漏書架）；手動 fix12 URL 第2本第1/14幕、第3本第1幕文字卡只剩上段條狀可視區、下方大片黑、最下行被裁切邊切斷、標題看不到、第3本捲到底末行不可達；插圖頁橫向滿寬只佔中段上下留白；地圖/進度正常。
+
+## 根因
+
+- iframe 是 replaced element：fix12 的 top+bottom+height:auto 不會拉伸，只保留 intrinsic 高度 150px，文字頁被壓成條狀，下方黑區是 frame 外的 body 底色，捲動範圍與可視高不一致使末行不可達、標題被裁。
+- 版號傳播：app.js/reader.js/shelf.js import reader-host.js 的 ?v= 一直是 singleton-store-20261220-2，READER_CACHE_VERSION 更新從未傳播到書架/地圖入口，書架重溫因此開舊版 reader。
+- 插圖頁中段留白：16:9 圖 contain 於直式視口的既有設計（完整不裁切，ambient 模糊填邊），非 fix12 引入；本次不改。
+
+## 本次修改
+
+- `reader.css` 直式文字頁 frame：明確 height=calc(100dvh - top 偏移 - 92px - safe-bottom) !important、bottom auto、min-height 0 !important。393x793 模擬：safe 0/0 高611、safe 47/34 高552。
+- 版號統一 ios-portrait-fix13-20261221-16：全部入口頁＋reader-host.js import ?v=（app/reader/shelf）＋shelf.html 的 shelf.js ?v= 同步更新，READER_CACHE_VERSION 同版號。
+
+## 驗證（本地，不等於實機）
+
+- node --check 全部異動 JS 通過；幾何模擬如上。headless≠實機，實機直式未驗證。
+- 複測：書架重溫 reader URL 應為 fix13-16；第2本第1/14幕、第3本第1幕標題可見、文字區約550–610px、初始末行不被裁、捲到底末行可達；插圖頁、地圖/序章/第1–5本不回歸。
+- 橫式快速回歸：閱讀器文字頁＋插圖頁＋地圖各看一眼，版面與行為應與修復前相同。
+
+## 橫式影響範圍（2026-12-21 Tsai 確認）
+
+- 本次 fix13 版面改動僅 reader.css `@media (max-width:719px) and (orientation:portrait)` 內文字頁 frame，橫式不套用、版面不變。
+- 共用路徑（橫式也會走，屬行為修正非版面變更）：版號傳播（cache ?v= 更新，橫式只會載入新版檔案，內容除直式規則外相同）；歷次共用修正含換幕捲回頂部（文字幕新幕從標題開始，橫式同）、reader ambient 插入修正（第5–14本載入）、尋路 recoverIfTrapped、對話 CTA 冷卻。地圖 viewport canvas/cull/隱藏 scenery、過場 canvas 皆直式條件，橫式走原路徑。
+
+---
+
 # 2026-12-21｜閱讀器直式遮字 fix12：iframe 縮進安全區（PR #227 後實機仍遮）
 
 接續 main（PR #218–#227 已合併部署，版號 ios-portrait-fix11-20261221-14）。地圖五站無白、序章/電車、尋路、半島交界小貓、城池、第1–5本已實機通過，勿回歸。2026-12-21 17:11–17:13 iPhone 直式 vp=393x793 書架重溫：PR #227 後第2本第1幕初始末行仍被「2%・剩9分/自動播放」遮、捲到底完整、捲動頂部與回到地圖重疊；第2本第14幕捲到絕對底末行仍被「96%・剩3分」遮、標題未出現；第3本第1幕初始底部多行被遮、捲到底完整、頂部重疊。

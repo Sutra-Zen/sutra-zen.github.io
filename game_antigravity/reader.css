@@ -781,9 +781,19 @@ body[data-portrait-cohesive="true"] .ag-scripture-band {
    keep the full-bleed frame. */
 @media (max-width: 719px) and (orientation: portrait) {
   body[data-illustrated="false"] .ag-reader-frame {
+    /* fix13: an iframe is a replaced element, so top+bottom with
+       height:auto does NOT stretch it — it keeps its intrinsic 150px
+       height and the text page collapses to a strip (fix12 real-device
+       failure). Give the safe band an explicit height instead:
+       393x793, safe 0/0 -> top 90, height 611, bottom gap 92;
+       safe 47/34 -> top 115, height 552. !important beats the
+       standalone 100lvh frame rules above. */
     top: calc(max(22px, var(--ag-effective-safe-top)) + 68px);
-    bottom: calc(92px + var(--ag-effective-safe-bottom));
-    height: auto;
-    min-height: 0;
+    bottom: auto;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: calc(100dvh - max(22px, var(--ag-effective-safe-top)) - 68px - 92px - var(--ag-effective-safe-bottom)) !important;
+    min-height: 0 !important;
   }
 }
