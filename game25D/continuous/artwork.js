@@ -167,8 +167,8 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
    ctx.drawImage(source,(ix1-p.offset.x)*rx,(iy1-p.offset.y)*ry,(ix2-ix1)*rx,(iy2-iy1)*ry,ix1*view.scale+view.x,iy1*view.scale+view.y,(ix2-ix1)*view.scale,(iy2-iy1)*view.scale);
    drawn++;
   }
-  const dbg=doc.defaultView.__agPieceDebug??={};dbg.vpCanvasDrawn=drawn;dbg.vpCanvasAt=Date.now();
-  try{const px=ctx.getImageData(Math.floor(w/2),Math.floor(h/2),1,1).data;dbg.vpCanvasSample=[px[0],px[1],px[2],px[3]].join(',');}catch{dbg.vpCanvasSample='err';}
+  const dbg=doc.defaultView.__agPieceDebug??={};dbg.vpCanvasDrawn=drawn;dbg.vpCanvasAt=Date.now();dbg.vpDraws=(dbg.vpDraws||0)+drawn;dbg.vpRects=canvasPieces.filter(({p})=>p.atlasRect.left<viewAtlas.right&&p.atlasRect.right>viewAtlas.left&&p.atlasRect.top<viewAtlas.bottom&&p.atlasRect.bottom>viewAtlas.top).map(({p})=>p.regionId+':'+Math.round(Math.max(p.atlasRect.left,viewAtlas.left)*view.scale+view.x)+','+Math.round(Math.max(p.atlasRect.top,viewAtlas.top)*view.scale+view.y)+' '+Math.round((Math.min(p.atlasRect.right,viewAtlas.right)-Math.max(p.atlasRect.left,viewAtlas.left))*view.scale)+'x'+Math.round((Math.min(p.atlasRect.bottom,viewAtlas.bottom)-Math.max(p.atlasRect.top,viewAtlas.top))*view.scale)).join(' ');
+  try{const smp=(x,y)=>{const px=ctx.getImageData(x,y,1,1).data;return [px[0],px[1],px[2],px[3]].join(',');};dbg.vpCanvasSample=smp(Math.floor(w/2),Math.floor(h/2));dbg.vpSamples='L'+smp(8,Math.floor(h/2))+' R'+smp(w-9,Math.floor(h/2))+' T'+smp(Math.floor(w/2),8)+' B'+smp(Math.floor(w/2),h-9);}catch{dbg.vpCanvasSample='err';}
   doc.defaultView.__agPieceDebug=dbg;
  }
  function update({position,view,actorRect=null,labelBounds=null,labelObstacles=[],modal=false,progress}={}){

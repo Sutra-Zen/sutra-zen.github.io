@@ -659,7 +659,7 @@ body[data-pure="true"] .ag-auto-toggle:not([aria-pressed="true"]) {
 
 @media (max-width: 560px) and (orientation: portrait) {
   .ag-scripture-band {
-    padding: 26px 16px calc(86px + var(--ag-effective-safe-bottom)) 16px !important;
+    padding: 26px 16px calc(128px + var(--ag-effective-safe-bottom)) 16px !important;
   }
   .ag-reader-eta {
     font-size: 11px;

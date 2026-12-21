@@ -22,7 +22,7 @@ import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
 import { createStorybookTraveller } from './traveller.js?v=webp-sutra-20261216-1';
-import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ios-portrait-fix9-20261221-12';
+import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ios-portrait-fix10-20261221-13';
 import { createScrollOverview } from './scroll-overview.js?v=webp-sutra-20261216-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
@@ -669,7 +669,7 @@ export function createWorldController({
       stage.style.backgroundSize = `${(1567.5 * view.scale).toFixed(2)}px auto`;
     }
     cullWorldElements(view);
-    if (new URLSearchParams(location.search).has('debug')) {
+    if (window.__agDebug||new URLSearchParams(location.search).has('debug')) {window.__agDebug=true;
       document.body.classList.add('ag-debug');
       let dbg=document.querySelector('.ag-debug-panel');
       if(!dbg){dbg=document.createElement('div');dbg.className='ag-debug-panel';document.body.append(dbg);}
@@ -679,7 +679,7 @@ export function createWorldController({
       const stageRect=stage.getBoundingClientRect();
       const visTiles=[...document.querySelectorAll('#wisdom-world .continuous-piece-tile')].filter(el=>{const r=el.getBoundingClientRect();return r.right>stageRect.left&&r.left<stageRect.right&&r.bottom>stageRect.top&&r.top<stageRect.bottom;}).length;
       const regionId=terrain?.locate?.(position)?.regionId||'?';
-      dbg.textContent=`debug vp=${width}x${height} scale=${view.scale.toFixed(3)} x=${Math.round(view.x)} y=${Math.round(view.y)} camAtlas=${Math.round(-view.x/view.scale)},${Math.round(-view.y/view.scale)} footAtlas=${Math.round(foot.x)},${Math.round(foot.y)} region=${regionId} cull hidden=${hidden}/${cullItems.length} stageBg=${getComputedStyle(stage).backgroundColor} tiles=${pd?pd.tiles:'?'} canvasTiles=${pd?pd.canvasTiles||0:'?'} visTiles=${visTiles} vpCanvas=${pd?pd.vpCanvasDrawn??'?':'?'} vpSample=${pd?pd.vpCanvasSample||'?':'?'} t=${Date.now()%100000} visPieces=${visNames.length}[${visNames.join(',')}] pieceImgs=${pd?pd.images.join(' '):'?'}`;
+      dbg.textContent=`debug vp=${width}x${height} scale=${view.scale.toFixed(3)} x=${Math.round(view.x)} y=${Math.round(view.y)} camAtlas=${Math.round(-view.x/view.scale)},${Math.round(-view.y/view.scale)} footAtlas=${Math.round(foot.x)},${Math.round(foot.y)} region=${regionId} cull hidden=${hidden}/${cullItems.length} stageBg=${getComputedStyle(stage).backgroundColor} tiles=${pd?pd.tiles:'?'} canvasTiles=${pd?pd.canvasTiles||0:'?'} visTiles=${visTiles} vpCanvas=${pd?pd.vpCanvasDrawn??'?':'?'} vpSample=${pd?pd.vpCanvasSample||'?':'?'} vpSamples=${pd?pd.vpSamples||'?':'?'} vpRects=${pd?pd.vpRects||'?':'?'} vpDraws=${pd?pd.vpDraws||0:0} atL=${document.elementsFromPoint(20,Math.floor(height/2)).slice(0,4).map(e=>e.className||e.id||e.tagName).join('>')} atB=${document.elementsFromPoint(Math.floor(width/2),height-20).slice(0,4).map(e=>e.className||e.id||e.tagName).join('>')} t=${Date.now()%100000} visPieces=${visNames.length}[${visNames.join(',')}] pieceImgs=${pd?pd.images.join(' '):'?'}`;
     }
     traveller?.setDisplayScale(view.scale);
     placeLabels();
