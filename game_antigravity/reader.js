@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix13-20261221-16';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix14-20261221-17';
 import { t, getLanguage } from './i18n.js?v=webp-sutra-20261216-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -747,6 +747,31 @@ const INJECTED_CSS = `
          even where flex container bottom padding is clipped */
       margin: 0 auto 24px !important;
     }
+    /* fix14: scene title visible at top of portrait text pages */
+    body.ag-inner-text-page .page:not(.heart-scene) #page-title,
+    body.ag-inner-text-page .ag-scene-title {
+      display: block !important;
+      position: static !important;
+      visibility: visible !important;
+      clip-path: none !important;
+      width: auto !important;
+      height: auto !important;
+      margin: 0 0 14px !important;
+      font-size: 1.25rem !important;
+      font-weight: 700 !important;
+      line-height: 1.4 !important;
+      text-align: center !important;
+    }
+    /* fix14: bottom fade instead of hard half-line cut = scroll hint */
+    body.ag-inner-text-page::after {
+      content: "" !important;
+      position: fixed !important;
+      left: 0 !important; right: 0 !important; bottom: 0 !important;
+      height: 40px !important;
+      background: linear-gradient(180deg, rgba(20,27,33,0), rgba(20,27,33,0.92)) !important;
+      pointer-events: none !important;
+      z-index: 5 !important;
+    }
     body.ag-inner-text-page .page.heart-scene .scene {
       margin-top: 0 !important;
       padding: 12px 10px !important;
@@ -761,6 +786,7 @@ const INJECTED_CSS = `
       line-height: 1.72 !important;
     }
   }
+  .ag-scene-title { display: none; }
   /* English Heart Sutra renders as readable horizontal prose rather than vertical CJK columns */
   html[lang="en"] body.ag-inner-text-page .heart-scene .verse-body {
     display: block !important;
@@ -1566,13 +1592,7 @@ function syncFromIframe() {
   const effectiveTotal = effectiveLast + 1;
   const illustrated = isIllustratedPage();
   const isHeartScene = Boolean(frameDoc.querySelector('.page.heart-scene'));
-  // fix12: a new text scene must start at its title, not inherit the
-  // previous scene's scroll offset (book 2 scene 14 title was missing).
-  if (!illustrated && pos && pos.index !== currentState.index) {
-    frameWin?.scrollTo(0, 0);
-    frameDoc.documentElement.scrollTop = 0;
-    frameDoc.body.scrollTop = 0;
-  }
+  const isNewTextScene = !illustrated && pos && pos.index !== currentState.index;
   currentState = {
     index: pos?.index ?? currentState.index,
     total: pos?.total ?? currentState.total,
@@ -1582,6 +1602,35 @@ function syncFromIframe() {
   frameDoc.body.classList.toggle('ag-inner-illustrated', illustrated);
   frameDoc.body.classList.toggle('ag-inner-text-page', !illustrated);
   document.body.dataset.illustrated = String(illustrated);
+  // fix14: portrait text scene title + scroll reset AFTER layout classes
+  // apply (resetting before layout let content shift and clip line 1).
+  if (!illustrated && window.matchMedia('(max-width: 719px) and (orientation: portrait)').matches) {
+    const scene = frameDoc.querySelector('.page:not(.heart-scene) .scene');
+    const existingTitle = frameDoc.querySelector('.page:not(.heart-scene) #page-title');
+    if (scene && (!existingTitle || !existingTitle.textContent.trim())) {
+      let titleEl2 = scene.querySelector('.ag-scene-title');
+      const opt = frameDoc.getElementById('page-select')?.selectedOptions?.[0];
+      const rawTitle = (opt?.textContent || '').replace(/^\s*[\d０-９]+\s*[.、:：\-]\s*/, '').trim();
+      if (rawTitle) {
+        if (!titleEl2) {
+          titleEl2 = frameDoc.createElement('div');
+          titleEl2.className = 'ag-scene-title';
+          scene.prepend(titleEl2);
+        }
+        if (titleEl2.textContent !== rawTitle) titleEl2.textContent = rawTitle;
+      }
+    }
+    if (isNewTextScene) {
+      const resetScroll = () => {
+        frameWin?.scrollTo(0, 0);
+        frameDoc.documentElement.scrollTop = 0;
+        frameDoc.body.scrollTop = 0;
+      };
+      resetScroll();
+      requestAnimationFrame(() => requestAnimationFrame(resetScroll));
+      setTimeout(resetScroll, 60);
+    }
+  }
 
   // Hide pure-art toggle on text-only / Heart Sutra / summary pages
   if (pureToggle.hidden !== !illustrated) pureToggle.hidden = !illustrated;

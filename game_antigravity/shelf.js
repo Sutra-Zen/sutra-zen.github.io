@@ -5,7 +5,7 @@ import { routeStatus } from '../play/route/selectors.js?v=joy-walk-game-1';
 import { canReviewGameBook } from '../play/route/eligibility.js?v=singleton-store-20261220-2';
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=ios-portrait-fix13-20261221-16';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=ios-portrait-fix14-20261221-17';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=webp-sutra-20261216-1';
 import { formatBookEstimate } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 
