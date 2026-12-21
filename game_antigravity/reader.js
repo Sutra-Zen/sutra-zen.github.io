@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix16-20261221-19';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix17-20261221-20';
 import { t, getLanguage } from './i18n.js?v=webp-sutra-20261216-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -792,6 +792,17 @@ const INJECTED_CSS = `
       max-width: 740px !important;
       margin-left: auto !important;
       margin-right: auto !important;
+      /* fix17: fix16 scrollTop resets did not hold on device (title still
+         above the visible area on entry). Pin the title to the top of the
+         summary scroll container so it is visible on entry regardless of
+         the container's scrollTop; background keeps scrolled text legible
+         underneath. Portrait only. */
+      position: sticky !important;
+      top: 0 !important;
+      z-index: 6 !important;
+      padding: 6px 0 10px !important;
+      background: linear-gradient(180deg, rgba(10,13,18,0.88), rgba(10,13,18,0.72)) !important;
+      border-radius: 12px !important;
     }
     body.ag-inner-text-page .page.heart-scene .scene {
       margin-top: 0 !important;
@@ -1601,6 +1612,56 @@ function stepAcrossSkippedPages(direction = 1) {
   return moved;
 }
 
+// fix17: summary-scene entry guard. fix16's one-shot scrollTop=0 resets
+// (immediate + rAF + 60/250ms) did not hold on iPhone: the title was still
+// above the visible area seconds after entry, i.e. the displacement either
+// happens after 250ms (late layout/font/image) or the reset path was skipped
+// (title already present). Guard the true top for 2.5s after entry, stopping
+// the moment the user touches/wheels the summary, so normal scrolling after
+// entry is never fought. Portrait only (called from the portrait gate).
+let agSummaryGuard = null;
+function startSummaryTopGuard(summaryEl) {
+  if (!summaryEl) return;
+  if (agSummaryGuard) agSummaryGuard.stop();
+  let userMoved = false;
+  const onUser = () => { userMoved = true; };
+  summaryEl.addEventListener('touchstart', onUser, { passive: true });
+  summaryEl.addEventListener('pointerdown', onUser);
+  summaryEl.addEventListener('wheel', onUser, { passive: true });
+  const started = Date.now();
+  const tick = () => {
+    if (!userMoved && summaryEl.scrollTop !== 0) summaryEl.scrollTop = 0;
+    if (userMoved || Date.now() - started > 2500) stop();
+  };
+  const timer = setInterval(tick, 50);
+  const stop = () => {
+    clearInterval(timer);
+    summaryEl.removeEventListener('touchstart', onUser);
+    summaryEl.removeEventListener('pointerdown', onUser);
+    summaryEl.removeEventListener('wheel', onUser);
+    if (agSummaryGuard && agSummaryGuard.el === summaryEl) agSummaryGuard = null;
+  };
+  agSummaryGuard = { el: summaryEl, stop, get userMoved() { return userMoved; } };
+  tick();
+}
+
+// fix17: ?debug=1 readout for the next device pass (normal players unaffected).
+let agDebugEl = null;
+function updateReaderDebug(summaryEl, pos) {
+  if (params.get('debug') !== '1') return;
+  if (!agDebugEl) {
+    agDebugEl = document.createElement('div');
+    agDebugEl.style.cssText = 'position:fixed;left:4px;right:4px;top:4px;z-index:9999;background:rgba(0,0,0,.82);color:#7CFC00;font:11px/1.5 monospace;padding:4px 6px;border-radius:6px;pointer-events:none;white-space:pre-wrap;word-break:break-all';
+    document.body.appendChild(agDebugEl);
+  }
+  const titleEl = summaryEl?.querySelector('.ag-scene-title, #page-title');
+  const sRect = summaryEl?.getBoundingClientRect();
+  const tRect = titleEl?.getBoundingClientRect();
+  agDebugEl.textContent = summaryEl
+    ? `dbg idx=${pos?.index} sumTop=${Math.round(summaryEl.scrollTop)} clientH=${summaryEl.clientHeight} scrollH=${summaryEl.scrollHeight} titleOff=${titleEl ? titleEl.offsetTop : '-'} titleRel=${tRect && sRect ? Math.round(tRect.top - sRect.top) : '-'} docTop=${Math.round(frameDoc?.documentElement?.scrollTop || 0)} marker=${summaryEl.dataset.agTopResetFor || '-'} guard=${agSummaryGuard ? (agSummaryGuard.userMoved ? 'user' : 'on') : 'off'}`
+    : `dbg idx=${pos?.index} no-summary docTop=${Math.round(frameDoc?.documentElement?.scrollTop || 0)}`;
+}
+
 function syncFromIframe() {
   if (!frameDoc) return;
   if (isSkippedCurrentPage()) {
@@ -1654,14 +1715,17 @@ function syncFromIframe() {
         // user scrolling (guarded by dataset marker).
         if (summaryEl && (titleMoved || summaryEl.dataset.agTopResetFor !== String(pos?.index))) {
           summaryEl.dataset.agTopResetFor = String(pos?.index);
-          const toTop = () => { summaryEl.scrollTop = 0; };
-          toTop();
-          requestAnimationFrame(() => requestAnimationFrame(toTop));
-          setTimeout(toTop, 60);
-          setTimeout(toTop, 250);
+          startSummaryTopGuard(summaryEl);
         }
       }
     }
+    // fix17: guard entry even when the title already existed (insertion
+    // block above skipped) — that path never reset scroll in fix16.
+    if (summaryEl && summaryEl.dataset.agTopResetFor !== String(pos?.index)) {
+      summaryEl.dataset.agTopResetFor = String(pos?.index);
+      startSummaryTopGuard(summaryEl);
+    }
+    updateReaderDebug(summaryEl, pos);
     if (isNewTextScene) {
       const resetScroll = () => {
         frameWin?.scrollTo(0, 0);
