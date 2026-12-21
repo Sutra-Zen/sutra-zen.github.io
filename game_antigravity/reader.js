@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix14-20261221-17';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix15-20261221-18';
 import { t, getLanguage } from './i18n.js?v=webp-sutra-20261216-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -771,6 +771,23 @@ const INJECTED_CSS = `
       background: linear-gradient(180deg, rgba(20,27,33,0), rgba(20,27,33,0.92)) !important;
       pointer-events: none !important;
       z-index: 5 !important;
+    }
+    /* fix15: summary-scene (e.g. Five Aggregates scene 14 starry sky) is a
+       fixed full-bleed overlay whose #art-summary is its own scroll
+       container. Base justify-content:center clips the top when content is
+       taller than the frame (unreachable at scrollTop 0), and a title
+       prepended to .scene sits under the fixed art/summary layers.
+       Portrait: top-align inside the safe-band frame; title is inserted
+       into #art-summary by syncFromIframe. Landscape unchanged. */
+    body.ag-inner-text-page .summary-scene #art-summary {
+      justify-content: flex-start !important;
+      padding: 18px max(56px, 11vw) 56px !important;
+    }
+    body.ag-inner-text-page .summary-scene #art-summary .ag-scene-title {
+      width: 100% !important;
+      max-width: 740px !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
     }
     body.ag-inner-text-page .page.heart-scene .scene {
       margin-top: 0 !important;
@@ -1606,17 +1623,25 @@ function syncFromIframe() {
   // apply (resetting before layout let content shift and clip line 1).
   if (!illustrated && window.matchMedia('(max-width: 719px) and (orientation: portrait)').matches) {
     const scene = frameDoc.querySelector('.page:not(.heart-scene) .scene');
-    const existingTitle = frameDoc.querySelector('.page:not(.heart-scene) #page-title');
-    if (scene && (!existingTitle || !existingTitle.textContent.trim())) {
-      let titleEl2 = scene.querySelector('.ag-scene-title');
+    // fix15: summary-scene title must live inside #art-summary (the fixed
+    // scroll overlay); in .scene it is covered by art/summary layers.
+    const summaryEl = frameDoc.querySelector('.page.summary-scene #art-summary');
+    const titleHost = summaryEl || scene;
+    const existingTitle = summaryEl
+      ? summaryEl.querySelector('#page-title')
+      : frameDoc.querySelector('.page:not(.heart-scene) #page-title');
+    if (titleHost && (!existingTitle || !existingTitle.textContent.trim())) {
+      let titleEl2 = titleHost.querySelector('.ag-scene-title')
+        || frameDoc.querySelector('.page.summary-scene .ag-scene-title');
       const opt = frameDoc.getElementById('page-select')?.selectedOptions?.[0];
       const rawTitle = (opt?.textContent || '').replace(/^\s*[\d０-９]+\s*[.、:：\-]\s*/, '').trim();
       if (rawTitle) {
         if (!titleEl2) {
           titleEl2 = frameDoc.createElement('div');
           titleEl2.className = 'ag-scene-title';
-          scene.prepend(titleEl2);
+          titleHost.prepend(titleEl2);
         }
+        if (titleEl2.parentNode !== titleHost) titleHost.prepend(titleEl2);
         if (titleEl2.textContent !== rawTitle) titleEl2.textContent = rawTitle;
       }
     }
@@ -1625,6 +1650,8 @@ function syncFromIframe() {
         frameWin?.scrollTo(0, 0);
         frameDoc.documentElement.scrollTop = 0;
         frameDoc.body.scrollTop = 0;
+        // fix15: summary-scene scrolls inside #art-summary, not the window
+        if (summaryEl) summaryEl.scrollTop = 0;
       };
       resetScroll();
       requestAnimationFrame(() => requestAnimationFrame(resetScroll));

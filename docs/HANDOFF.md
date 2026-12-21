@@ -1,3 +1,26 @@
+# 2026-12-21｜閱讀器直式 fix15：第2本第14幕 summary-scene 標題與首行
+
+接續 main（PR #218–#230 已合併部署，版號 ios-portrait-fix14-20261221-17）。2026-12-21 18:02–18:05 iPhone 直式 vp=393x793：fix14 後第2本第1幕、第3本第1幕標題/底部漸層/捲到底全過，插圖/地圖/進度正常；剩第2本第14幕「星空總結・五受陰與放下」標題不可見（上捲到頂仍未見），續讀/選單跳入/第13幕下一頁三種進入首行都在畫面上方、第二行半行，手動上捲首行才完整，底部/捲到底/星空背景正常。橫式未驗。
+
+## 根因（第14幕特殊性）
+
+- 第14幕是 `.page.summary-scene`（星空全幅總結 overlay），`isIllustratedPage()` 分類為文字頁（data-illustrated=false），故 fix12–14 直式文字頁路徑有套用；但其版面與一般文字頁不同：`.scene`/`#art-frame`/`#art-summary` 皆 position:fixed inset:0，捲動容器是 `#art-summary` 本身（overflow-y:auto），不是 window。
+- 標題不可見：fix14 把 `.ag-scene-title` prepend 到 `.scene`，被 fixed 的 art-frame 與 #art-summary（z-index 5）蓋住。
+- 首行被裁：`#art-summary` 基礎樣式 display:flex column + justify-content:center，內容高於 frame 時上下溢出、頂部在 scrollTop=0 不可達；且 fix14 捲動重置只捲 window/document，沒重置 #art-summary.scrollTop，進入時保留舊捲動位置。
+
+## 本次修改（僅直式條件，橫式版面不變）
+
+- reader.js INJECTED_CSS 直式 media query：`.summary-scene #art-summary` 改 justify-content:flex-start、padding 18px/max(56px,11vw)/56px（frame 已在安全區，不需基礎樣式的 74px 頂距）；標題寬度對齊內文 740px。
+- reader.js syncFromIframe（直式 gate 內）：summary-scene 標題改插入 `#art-summary`（含搬移舊位置的標題）；捲動重置加 `summaryEl.scrollTop=0`。
+- 版號 ios-portrait-fix15-20261221-18 統一全部入口頁與 import。共用路徑僅版號 cache 更新；橫式不套用上述 CSS/JS（matchMedia 直式 gate），版面與行為不變。
+
+## 驗證（本地，不等於實機）
+
+- node --check 全部異動 JS 通過；幾何模擬：frame 高約 611px、內容約 760px 時置中溢出頂部裁約 74px（首行+標題不可達），改 flex-start 後頂距 18px、標題與首行可見、捲動範圍約 223px。headless≠實機，實機直式未驗證；橫式未驗。
+- 複測：第2本第14幕三種進入（續讀/選單跳入/第13幕下一頁）標題可見、首行完整不需上捲、捲到底末行完整；第2本第1幕、第3本第1幕、插圖/地圖/進度不回歸；橫式快速回歸文字頁＋插圖頁＋地圖。
+
+---
+
 # 2026-12-21｜閱讀器直式細節 fix14：幕標題可見、底部漸層、換幕捲動重置時機
 
 接續 main（PR #218–#229 已合併部署，版號 ios-portrait-fix13-20261221-16）。2026-12-21 17:46–17:49 iPhone 直式 vp=393x793：文字區約八成高、無大黑區、捲到底末行完整、頂部不重疊、書架版號正確（已修好勿回歸）；剩第2本第1幕/第3本第1幕初始最下行半行被卡片邊裁切、幕標題（如「我是誰？」「星空總結」）畫面未顯示、第2本第14幕進入首行上半被裁需上捲。橫式裝置無法切換未驗。
