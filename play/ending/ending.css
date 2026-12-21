@@ -48,3 +48,9 @@
   .journey-ending__copy{font-size:20px;line-height:1.7}
   .journey-ending__viewport{bottom:calc(132px + env(safe-area-inset-bottom,0px))}
 }
+
+/* fix23: crawl viewport bottom still under two-row footer in portrait */
+@media(orientation:portrait) and (max-width:760px){
+  .journey-ending .journey-ending__viewport{bottom:calc(184px + env(safe-area-inset-bottom,0px))!important}
+  .journey-ending .journey-ending__copy{font-size:18px!important;line-height:1.6!important}
+}

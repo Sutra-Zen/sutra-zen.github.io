@@ -812,3 +812,16 @@ body[data-portrait-cohesive="true"] .ag-scripture-band {
 @media (max-width: 719px) and (orientation: portrait) {
   .ag-nav-arrow--next.is-finish { z-index: 60 !important; bottom: calc(84px + var(--ag-effective-safe-bottom, 0px)) !important; }
 }
+
+/* fix23: finish button was squeezed out by scripture panel in portrait;
+   lift well above panel+controls, high specificity */
+@media (max-width: 719px) and (orientation: portrait) {
+  html body .ag-nav-arrow--next.is-finish {
+    position: fixed !important;
+    right: 16px !important;
+    bottom: calc(168px + var(--ag-effective-safe-bottom, 0px)) !important;
+    z-index: 80 !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+}
