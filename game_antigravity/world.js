@@ -22,7 +22,7 @@ import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
 import { createStorybookTraveller } from './traveller.js?v=webp-sutra-20261216-1';
-import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ios-portrait-fix6-20261221-9';
+import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ios-portrait-fix7-20261221-10';
 import { createScrollOverview } from './scroll-overview.js?v=webp-sutra-20261216-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
@@ -674,7 +674,12 @@ export function createWorldController({
       let dbg=document.querySelector('.ag-debug-panel');
       if(!dbg){dbg=document.createElement('div');dbg.className='ag-debug-panel';document.body.append(dbg);}
       const hidden=cullItems.filter(i=>i.hidden).length;
-      const pd=window.__agPieceDebug;dbg.textContent=`debug vp=${width}x${height} scale=${view.scale.toFixed(3)} x=${Math.round(view.x)} y=${Math.round(view.y)} cull hidden=${hidden}/${cullItems.length} stageBg=${getComputedStyle(stage).backgroundColor} tiles=${pd?pd.tiles:'?'} visPieces=${document.querySelectorAll('#wisdom-world .continuous-art > .continuous-piece:not([style*="hidden"])').length} pieceImgs=${pd?pd.images.join(' '):'?'}`;
+      const pd=window.__agPieceDebug;
+      const visNames=[...document.querySelectorAll('#wisdom-world .continuous-art > .continuous-piece')].filter(el=>el.style.visibility!=='hidden').map(el=>el.dataset.region+':'+el.dataset.piece);
+      const stageRect=stage.getBoundingClientRect();
+      const visTiles=[...document.querySelectorAll('#wisdom-world .continuous-piece-tile')].filter(el=>{const r=el.getBoundingClientRect();return r.right>stageRect.left&&r.left<stageRect.right&&r.bottom>stageRect.top&&r.top<stageRect.bottom;}).length;
+      const regionId=terrain?.locate?.(position)?.regionId||'?';
+      dbg.textContent=`debug vp=${width}x${height} scale=${view.scale.toFixed(3)} x=${Math.round(view.x)} y=${Math.round(view.y)} camAtlas=${Math.round(-view.x/view.scale)},${Math.round(-view.y/view.scale)} footAtlas=${Math.round(foot.x)},${Math.round(foot.y)} region=${regionId} cull hidden=${hidden}/${cullItems.length} stageBg=${getComputedStyle(stage).backgroundColor} tiles=${pd?pd.tiles:'?'} canvasTiles=${pd?pd.canvasTiles||0:'?'} visTiles=${visTiles} visPieces=${visNames.length}[${visNames.join(',')}] pieceImgs=${pd?pd.images.join(' '):'?'}`;
     }
     traveller?.setDisplayScale(view.scale);
     placeLabels();

@@ -1,3 +1,32 @@
+# 2026-12-21｜PR #222 過場已修好、地圖白條仍在：直式 tile 改 canvas 裁切繪製
+
+接續 `main`（PR #218–#222 已合併部署，版號 `ios-portrait-fix6-20261221-9`）。2026-12-21 09:06–09:26 iPhone 直式（vp 393×793，`?debug=1`）：序章／電車滿版插圖已修好（勿回歸）；地圖法輪左約 1/3 純白、五陰湖上下左大片白、輪庭幾乎整片白，六處到站滿版、八正道／城池滿版；debug 各站 scale=0.950 x=-9490 y=-2297 cull hidden=95/118 tiles=70 visPieces=2 pieceImgs 全 true。第 1–5 本 5/14、載入正常。
+
+## 根因與證據（重新檢視）
+
+- 第 1–5 站（法輪／五陰／六處／輪庭／八正道）全部屬 wisdom region（`game25D/wisdom/routes.js`），同一 piece（atlas 9397.5,2251.25，2455×1001.25）。debug x/y 各站相同是鏡頭都在 wisdom 內、非 debug 凍結；模擬 margin 600 cull 在該鏡頭可見 piece 正是 wisdom＋peninsula-wisdom 共 2 個，與 visPieces=2 吻合，cull 未漏算。
+- fix5 的 512px tile 是 `background-position` 切片，仍引用整幅 2455px 背景圖；WebKit 可能以整圖 raster 背景再裁切，iOS 未繪製即露白——與「tiles=70、圖全載入、白站與滿版站並存」吻合。過場改單一 canvas 後出圖，證明小 canvas backing 可繪製。
+
+## 本次修改
+
+- `game25D/continuous/artwork.js`：直式手機 mainland tile 改 canvas 裁切繪製（backing 512×2=1024px 上限，`drawImage` 只畫該 tile 來源區），無已解碼圖時才退回 background tile；debug 新增 canvasTiles。
+- `game_antigravity/styles.css`：直式 `.continuous-art` 背景改透明（11920×5100 根元素不自繪圖層，未繪區露 stage 海洋）；tile 透明底。
+- `game_antigravity/world.js`：debug 新增即時 camAtlas、footAtlas、region、可見 piece 名稱、visTiles、canvasTiles。
+- 版號 `ios-portrait-fix7-20261221-10` 更新全部入口頁。
+
+## 驗證（本地，不等於實機通過）
+
+- 異動 JS `node --check` 通過；wisdom tile 幾何模擬：364 個鏡頭位置掃描、視口∩piece 取樣未覆蓋 0；canvas backing 最大 1024px。headless 無法重現 iOS 合成，實機未驗證。
+- 若仍白：看 debug visTiles/canvasTiles 與白區是否對應 occluder/scenery 圖層，下一步把 occluder/scenery 大圖層同法 canvas 切分或直式停用 occluder。
+
+## 實機複測清單（合併部署後，iPhone 直式，建議 `?debug=1`）
+
+1. 序章／電車插圖不回歸。
+2. 法輪、五陰、六處、輪庭、城池、八正道：無純白；記錄 visTiles、canvasTiles、visPieces 名稱、footAtlas。
+3. 第 1–5 本進度；回歸閱讀器、《心經》、設定／自動播放、首次載入。
+
+---
+
 # 2026-12-21｜PR #221 實機仍黑／白：過場單一 canvas 圖層、地圖恢復單一 cull 系統
 
 接續 `main`（PR #218–#221 已合併部署，版號 `ios-portrait-fix5-20261221-8`）。2026-12-21 08:33–08:58 iPhone 直式全程（vp 393×793，`?debug=1`，環境正常未變橫式）：序章／電車截圖仍黑，但 debug 證明 canvas 已畫出（gate=true、draws=6、sample 序章 128,113,63,255／電車 253,224,202,255、decode=decoded、img/canvas 皆 visible、rect 全屏）。地圖 tiles=70、pieceImgs 全 true、cull hidden=0/118；六處瀑布與八正道驛站滿版無白（tile 有效），法輪左約 1/3 純白直條、五陰湖下方大半純白、輪庭幾乎整片純白。勿回歸：第 1–5 本 5/14、第 5 本載入、假失敗未再現、首次載入未逾時、無閃退。
