@@ -22,7 +22,7 @@ import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
 import { createStorybookTraveller } from './traveller.js?v=webp-sutra-20261216-1';
-import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ios-portrait-fix8-20261221-11';
+import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ios-portrait-fix9-20261221-12';
 import { createScrollOverview } from './scroll-overview.js?v=webp-sutra-20261216-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
@@ -1207,6 +1207,7 @@ export function createWorldController({
 
   function beginWalkToPoint(targetPoint, { targetId = null, targetLabel = '指定位置', onArrived = null } = {}) {
     if (!canControl() || !targetPoint) return false;
+    recoverIfTrapped();
     stop();
     const token = ++autoToken;
     autoPlanning = true;
@@ -2254,6 +2255,11 @@ export function createWorldController({
   });
 
   function resolveInitialPosition() {
+    // Debug-only station jump for device verification: ?debug=1&station=<landmarkId>
+    if (params.get('debug') === '1' && params.has('station')) {
+      const p = pointFor(params.get('station'));
+      if (p && Number.isFinite(p.x) && Number.isFinite(p.z)) return { point: p, yaw: 0.22 };
+    }
     const region = REGION_IDS.includes(params.get('region')) ? params.get('region') : 'wisdom';
     const saved = readJSON(POSITION_KEY);
     if (
@@ -2305,11 +2311,26 @@ export function createWorldController({
     return { point: { ...terrain.entry }, yaw: 0.22 };
   }
 
+  // If progress was cleared/reset while the cat stands in a now-gated area
+  // (e.g. saved at the Eightfold Path station, then progress reset to 0/14),
+  // that spot becomes unwalkable and every path plan fails. Recover to entry.
+  function recoverIfTrapped() {
+    if (params.get('debug') === '1' && params.has('station')) return false;
+    if (terrain.isWalkable(position.x, position.z, C.footRadius)) return false;
+    const near = terrain.nearestWalkable?.(position, { radius: C.footRadius, maxRadius: 2.6 });
+    const target = near && terrain.isWalkable(near.x, near.z, C.footRadius) ? near : terrain.entry;
+    stop();
+    Object.assign(position, { x: target.x, z: target.z, y: terrain.heightAt(target.x, target.z) ?? target.y ?? 0 });
+    savePosition();
+    return true;
+  }
+
   function refreshProgress() {
     if (disposed || navigating) return;
     progress = getLiveWorldProgress();
     accessCache.clear();
     updatePortals();
+    recoverIfTrapped();
     if (ready) {
       updateDecorations();
       updatePrimaryCta();
