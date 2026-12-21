@@ -774,3 +774,16 @@ body[data-portrait-cohesive="true"] .ag-scripture-band {
     right: max(10px, calc(6px + var(--ag-effective-safe-right)));
   }
 }
+
+/* Portrait text pages: shrink the iframe itself into the safe band between
+   the fixed topbar and the bottom eta/auto-play controls, so scrolling text
+   can never pass underneath the outer controls (fix12). Illustrated pages
+   keep the full-bleed frame. */
+@media (max-width: 719px) and (orientation: portrait) {
+  body[data-illustrated="false"] .ag-reader-frame {
+    top: calc(max(22px, var(--ag-effective-safe-top)) + 68px);
+    bottom: calc(92px + var(--ag-effective-safe-bottom));
+    height: auto;
+    min-height: 0;
+  }
+}
