@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix23-20261221-26';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix24-20261221-27';
 import { t, getLanguage } from './i18n.js?v=webp-sutra-20261216-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -1729,6 +1729,51 @@ function syncFromIframe() {
   frameDoc.body.classList.toggle('ag-inner-illustrated', illustrated);
   frameDoc.body.classList.toggle('ag-inner-text-page', !illustrated);
   document.body.dataset.illustrated = String(illustrated);
+  // fix24: labels/summary card still failed on device after CSS-only
+  // rounds (equal-specificity later book rules / container units).
+  // Inline !important styles beat every stylesheet rule. Portrait only.
+  if (window.matchMedia('(max-width: 719px) and (orientation: portrait)').matches) {
+    const setImp = (el, prop, val) => el?.style.setProperty(prop, val, 'important');
+    const labelHost = frameDoc.getElementById('art-scene-labels');
+    if (labelHost && labelHost.children.length) {
+      labelHost.hidden = false;
+      setImp(labelHost, 'display', 'block');
+      setImp(labelHost, 'z-index', '40');
+      setImp(labelHost, 'opacity', '1');
+      setImp(labelHost, 'visibility', 'visible');
+      for (const label of labelHost.querySelectorAll('.scene-art-label')) {
+        setImp(label, 'mix-blend-mode', 'normal');
+        setImp(label, 'opacity', '1');
+        setImp(label, 'visibility', 'visible');
+        setImp(label, 'color', '#3a2a18');
+        setImp(label, '-webkit-text-fill-color', '#3a2a18');
+        setImp(label, 'background-color', 'rgba(255,248,225,0.94)');
+        setImp(label, 'z-index', '41');
+        const fs = parseFloat(frameWin.getComputedStyle(label).fontSize);
+        if (!Number.isFinite(fs) || fs < 12) setImp(label, 'font-size', '13px');
+        for (const child of label.querySelectorAll('*')) {
+          setImp(child, 'color', '#3a2a18');
+          setImp(child, '-webkit-text-fill-color', '#3a2a18');
+          setImp(child, 'opacity', '1');
+          setImp(child, 'visibility', 'visible');
+        }
+      }
+    }
+    const summaryOverlay = frameDoc.querySelector('.page.summary-scene #summary-overlay');
+    if (summaryOverlay) {
+      setImp(summaryOverlay, 'left', '76px');
+      setImp(summaryOverlay, 'right', 'auto');
+      setImp(summaryOverlay, 'width', 'calc(100vw - 92px)');
+      setImp(summaryOverlay, 'padding-left', '20px');
+      setImp(summaryOverlay, 'box-sizing', 'border-box');
+      for (const row of summaryOverlay.querySelectorAll('.summary-row')) {
+        setImp(row, 'position', 'static');
+        setImp(row, 'left', 'auto');
+        setImp(row, 'width', 'auto');
+        setImp(row, 'padding-left', '8px');
+      }
+    }
+  }
   // fix14: portrait text scene title + scroll reset AFTER layout classes
   // apply (resetting before layout let content shift and clip line 1).
   if (!illustrated && window.matchMedia('(max-width: 719px) and (orientation: portrait)').matches) {
