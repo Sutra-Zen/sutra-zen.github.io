@@ -128,24 +128,67 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     artCanvas.className = 'ag-cutscene__art ag-cutscene__art-canvas';
     artCanvas.setAttribute('aria-hidden', 'true');
     let canvasPainted = false;
-    const paintArtCanvas = () => {
-      if (!img.naturalWidth || !overlay) return;
+    let drawCount = 0;
+    let drawSample = 'none';
+    let decodeState = 'pending';
+    const paintArtCanvas = (source = img) => {
+      const sw = source.naturalWidth || source.width;
+      const sh = source.naturalHeight || source.height;
+      if (!sw || !overlay) return false;
       const w = overlay.clientWidth || window.innerWidth;
       const h = overlay.clientHeight || window.innerHeight;
       const dpr = Math.min(2, window.devicePixelRatio || 1);
-      artCanvas.width = Math.round(w * dpr);
-      artCanvas.height = Math.round(h * dpr);
+      const cw = Math.round(w * dpr);
+      const ch = Math.round(h * dpr);
+      // Setting width/height clears the canvas; only resize when changed.
+      if (artCanvas.width !== cw) artCanvas.width = cw;
+      if (artCanvas.height !== ch) artCanvas.height = ch;
       const ctx = artCanvas.getContext('2d');
-      if (!ctx) return;
-      const scale = Math.max(artCanvas.width / img.naturalWidth, artCanvas.height / img.naturalHeight);
-      const dw = img.naturalWidth * scale;
-      const dh = img.naturalHeight * scale;
+      if (!ctx) return false;
+      const scale = Math.max(cw / sw, ch / sh);
+      const dw = sw * scale;
+      const dh = sh * scale;
       const portrait = h > w;
-      const dx = (artCanvas.width - dw) * (portrait ? 0.5 : 0.46);
-      const dy = (artCanvas.height - dh) * (portrait ? 0.42 : 0.5);
-      ctx.drawImage(img, dx, dy, dw, dh);
+      const dx = (cw - dw) * (portrait ? 0.5 : 0.46);
+      const dy = (ch - dh) * (portrait ? 0.42 : 0.5);
+      ctx.drawImage(source, dx, dy, dw, dh);
+      drawCount += 1;
       canvasPainted = true;
-      img.style.visibility = 'hidden';
+      try {
+        const px = ctx.getImageData(Math.floor(cw / 2), Math.floor(ch / 3), 1, 1).data;
+        drawSample = `${px[0]},${px[1]},${px[2]},${px[3]}`;
+      } catch { drawSample = 'err'; }
+      // Keep the img visible underneath: if the canvas layer is dropped by
+      // iOS the img is the fallback, and hiding it before decode() settled
+      // may have left decode() pending forever (gate=false on device).
+      return true;
+    };
+    // Draw only after decode settles (load alone can precede decode on iOS,
+    // and drawImage of an undecoded img paints transparent). Race decode
+    // against a timeout so a hung decode() cannot block paint or the gate.
+    const schedulePaint = () => {
+      if (myToken !== decodeToken || !overlay) return;
+      const attempt = async () => {
+        if (myToken !== decodeToken || !overlay || !img.naturalWidth) return;
+        let source = img;
+        try {
+          if (typeof createImageBitmap === 'function') source = await createImageBitmap(img);
+        } catch { source = img; }
+        if (myToken !== decodeToken || !overlay) return;
+        paintArtCanvas(source);
+        requestAnimationFrame(() => { if (myToken === decodeToken && overlay) paintArtCanvas(source); });
+        setTimeout(() => { if (myToken === decodeToken && overlay) paintArtCanvas(source); }, 350);
+      };
+      if (typeof img.decode === 'function') {
+        decodeState = 'decoding';
+        Promise.race([
+          img.decode().then(() => { decodeState = 'decoded'; }),
+          new Promise(r => setTimeout(() => { if (decodeState === 'decoding') decodeState = 'decode-timeout'; r(); }, 900)),
+        ]).then(attempt, attempt);
+      } else {
+        decodeState = 'no-decode-api';
+        attempt();
+      }
     };
 
     const fallbackQueue = [];
@@ -173,9 +216,13 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     const verifyAndRelease = () => {
       if (artGateReleased || myToken !== decodeToken || !overlay) return;
       if (typeof img.decode === 'function') {
-        img.decode().then(releaseArtGate, () => {
-          // Decode/paint failure must try the next fallback instead of releasing with a black frame.
-          if (fallbackIndex < fallbackQueue.length) { img.src = fallbackQueue[fallbackIndex++]; return; }
+        // Race decode() against a timeout: on device gate stayed false with
+        // a complete img, i.e. decode() never settled. The crawl must start.
+        Promise.race([
+          img.decode(),
+          new Promise((_, reject) => setTimeout(() => reject(new Error('decode-timeout')), 1000)),
+        ]).then(releaseArtGate, err => {
+          if (err?.message !== 'decode-timeout' && fallbackIndex < fallbackQueue.length) { img.src = fallbackQueue[fallbackIndex++]; return; }
           releaseArtGate();
         });
       } else {
@@ -183,7 +230,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       }
     };
 
-    listen(img, 'load', () => { paintArtCanvas(); verifyAndRelease(); });
+    listen(img, 'load', () => { schedulePaint(); verifyAndRelease(); });
     listen(img, 'error', () => {
       if (myToken !== decodeToken || !overlay) return;
       if (fallbackIndex < fallbackQueue.length) {
@@ -254,7 +301,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     img.src = primarySrc;
     if (new URLSearchParams(location.search).has('debug')) {
       const dbg=document.createElement('div');dbg.className='ag-debug-panel';dbg.textContent='cutscene loading '+primarySrc.split('/').pop();overlay.append(dbg);
-      const upd=()=>{const cs=getComputedStyle(img),cc=getComputedStyle(artCanvas),r=img.getBoundingClientRect();const el=document.elementFromPoint(innerWidth/2,innerHeight/3);dbg.textContent=`cutscene complete=${img.complete} natural=${img.naturalWidth}x${img.naturalHeight} current=${(img.currentSrc||'').split('/').pop()} gate=${artGateReleased} canvas=${canvasPainted} ${artCanvas.width}x${artCanvas.height} img op=${cs.opacity} vis=${cs.visibility} disp=${cs.display} z=${cs.zIndex} rect=${Math.round(r.width)}x${Math.round(r.height)}@${Math.round(r.left)},${Math.round(r.top)} tf=${cs.transform} clip=${cs.clipPath} filter=${cs.filter} canvasVis=${cc.visibility} canvasZ=${cc.zIndex} atPoint=${el?el.className||el.tagName:'null'}`;};
+      const upd=()=>{const cs=getComputedStyle(img),cc=getComputedStyle(artCanvas),r=img.getBoundingClientRect();const el=document.elementFromPoint(innerWidth/2,innerHeight/3);dbg.textContent=`cutscene complete=${img.complete} natural=${img.naturalWidth}x${img.naturalHeight} current=${(img.currentSrc||'').split('/').pop()} gate=${artGateReleased} canvas=${canvasPainted} ${artCanvas.width}x${artCanvas.height} draws=${drawCount} sample=${drawSample} decode=${decodeState} img op=${cs.opacity} vis=${cs.visibility} disp=${cs.display} z=${cs.zIndex} rect=${Math.round(r.width)}x${Math.round(r.height)}@${Math.round(r.left)},${Math.round(r.top)} tf=${cs.transform} clip=${cs.clipPath} filter=${cs.filter} canvasVis=${cc.visibility} canvasZ=${cc.zIndex} atPoint=${el?el.className||el.tagName:'null'}`;};
       img.addEventListener('load',upd);img.addEventListener('error',upd);setInterval(upd,1000);
     }
 
@@ -359,7 +406,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       if (nextSrc && img.getAttribute('src') !== nextSrc && fallbackIndex === 0) {
         img.src = nextSrc;
       }
-      if (canvasPainted) paintArtCanvas();
+      if (canvasPainted) schedulePaint();
       scheduleLayout();
     });
     listen(document, 'visibilitychange', () => {
@@ -374,11 +421,12 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       observer.observe(copy);
     }
 
-    // Release gate as soon as image decodes (typically <40ms when warmed), or at 1200ms safety timeout
+    // Always arm the safety timer, even when the img is already complete:
+    // a hung decode() previously left gate=false forever with no fallback.
+    decodeTimer = window.setTimeout(releaseArtGate, 1500);
     if (img.complete && img.naturalWidth > 0) {
+      schedulePaint();
       verifyAndRelease();
-    } else {
-      decodeTimer = window.setTimeout(releaseArtGate, 1200);
     }
     primaryBtn.focus({ preventScroll: true });
   }

@@ -69,7 +69,25 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
    if(p.regionId==='northsea'){
     const chart=templates[map?1:0].querySelector('.northsea-chart').cloneNode(true);
     for(const node of chart.querySelectorAll('.northsea-chart-water,.northsea-chart-northern-fill,.northsea-chart-coast,.northsea-chart-northern-scenery,.northsea-chart-snow-fragment'))node.remove();chart.style.background='transparent';content.append(chart);
-   }else if(p.regionId!=='peninsula')content.style.backgroundImage='url("'+spec.art+'")';
+   }else if(p.regionId!=='peninsula'){
+    // Portrait phones: a mainland piece is 2088-2455 atlas px wide; at
+    // scale 0.95 x DPR3 its single background layer rasters ~7000px and iOS
+    // leaves it unpainted (white) even with cull fully disabled. Present the
+    // same painting as 512px background-position tiles (each ~1460 device
+    // px) so tiles rasterize independently. Desktop/landscape/map copy keep
+    // the single-layer path. Cost: ~15 extra divs per mainland piece.
+    const portraitPhone=!map&&doc.defaultView.matchMedia?.('(orientation: portrait) and (max-width: 760px)').matches;
+    if(portraitPhone&&p.atlasRect.width>700){
+     const TILE=512;let tileCount=0;
+     for(let ty=0;ty<p.atlasRect.height;ty+=TILE)for(let tx=0;tx<p.atlasRect.width;tx+=TILE){
+      const tile=doc.createElement('div');tile.className='continuous-piece-tile';
+      const tw=Math.min(TILE,p.atlasRect.width-tx),th=Math.min(TILE,p.atlasRect.height-ty);
+      Object.assign(tile.style,{position:'absolute',left:(p.sourceRect.left+tx)+'px',top:(p.sourceRect.top+ty)+'px',width:tw+'px',height:th+'px',backgroundImage:'url("'+spec.art+'")',backgroundRepeat:'no-repeat',backgroundSize:spec.scene.width+'px '+spec.scene.height+'px',backgroundPosition:(-(p.sourceRect.left+tx))+'px '+(-(p.sourceRect.top+ty))+'px'});
+      content.append(tile);tileCount++;
+     }
+     const dbg=doc.defaultView.__agPieceDebug??={tiles:0,pieces:[]};dbg.tiles+=tileCount;dbg.pieces.push(p.regionId+':'+tileCount);doc.defaultView.__agPieceDebug=dbg;
+    }else content.style.backgroundImage='url("'+spec.art+'")';
+   }
    outer.append(content);root.append(outer);pieces.push({outer,p,map,content});
    if(!map){
     const water=createWaterShimmer({host:content,scene:spec.scene,region:p.regionId});waters.push({water,outer,p});
@@ -107,6 +125,7 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
   return root;
  };
  const world=await makeCopy(worldHost,false),map=await makeCopy(overviewHost,true);
+ {const dbg=doc.defaultView.__agPieceDebug??={tiles:0,pieces:[]};dbg.images=[...images.entries()].map(([src,im])=>(src.startsWith('data:')?'data':src.split('/').pop())+':'+im.complete+'/'+im.naturalWidth+'x'+im.naturalHeight);doc.defaultView.__agPieceDebug=dbg;}
  // This whole tree crosses the old regional source boundary. Its visible
  // branches reuse the exact prepared painting, with real background holes,
  // rather than an obsolete regional silhouette or a rectangle over the road.
