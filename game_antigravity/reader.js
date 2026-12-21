@@ -726,12 +726,19 @@ const INJECTED_CSS = `
     }
   }
   @media (max-width: 719px) and (orientation: portrait) {
+    body.ag-inner-text-page {
+      scroll-padding-top: calc(max(22px, env(safe-area-inset-top, 0px)) + 102px) !important;
+      scroll-padding-bottom: calc(104px + env(safe-area-inset-bottom, 0px)) !important;
+    }
     body.ag-inner-text-page main.reader {
       padding:
         calc(max(22px, env(safe-area-inset-top, 0px)) + 102px)
         max(52px, calc(12px + env(safe-area-inset-right, 0px)))
-        calc(72px + env(safe-area-inset-bottom, 0px))
+        calc(104px + env(safe-area-inset-bottom, 0px))
         max(52px, calc(12px + env(safe-area-inset-left, 0px))) !important;
+    }
+    body.ag-inner-text-page .page:not(.summary-scene) {
+      margin: 0 auto !important;
     }
     body.ag-inner-text-page .page.heart-scene .scene {
       margin-top: 0 !important;
