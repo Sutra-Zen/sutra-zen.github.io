@@ -1,3 +1,25 @@
+# 2026-12-21｜直式 fix21：小問題清單（結局字幕/經文邊字/標籤空框/書名徽章/地圖接縫/最後一幕）
+
+接續 main（PR #218–#236 已合併部署，版號 ios-portrait-fix20-20261221-23）。2026-12-21 iPhone 直式 vp=393x793 實機清單：結局字幕第二行被底部按鈕遮右端裁、經文邊字被翻頁圓鈕遮（8–11本）、插圖標籤空框（多本 DOM 有字）、書名不一致（7/8/14本）＋小貓徽章誤標智慧王都、地圖接縫（7→8 垂直接縫右半拉伸、沙海下方模糊帶、念覺支峰右緣小藍矩形）、最後一幕（第7本總結窄靠左底部截、第11本完成鈕被經文面板遮）。橫式未驗、橫式原本正常；書名統一屬內容修正（橫式書架地圖清單同字串，一併統一向 catalog）。
+
+## 診斷與修改（僅直式條件，橫式版面不變；書名除外如上）
+
+1. 結局：重播四按鈕換兩排 footer 高 98px 侵入字幕 viewport 18px。ending.css 直式重播時 viewport bottom 90→124px，copy 寬 calc(100%-48px)、letter-spacing 0。
+2. 經文：cohesive !important padding 18px 使 JS 左右保留寬成死碼，文字 x18–375 與圓鈕 x10–52/341–383 重疊。reader.css 直式 cohesive 經文左右 padding 60px。代價預覽可見字數減少，全文 sheet 不受影響。
+3. 標籤：.scene-art-label mix-blend-mode:multiply，底圖在 #art-frame 外、框內透明，iOS 直式丟棄該層留空框。reader.js INJECTED_CSS 直式改 mix-blend-mode:normal（深棕字色不變）。需實機 A/B 確認。
+4. 書名/徽章：權威 catalog（四念處與四顛倒/四正勤/四向四果與十結），world.js 直式清單硬編碼長名改向 catalog，群組標題改滅諦山花海・四向四果與十結。徽章 regionId wisdom-final 不存在於地形、locate 永遠回 wisdom；直式清單改 nearPoint('fruition_valley') 子區映射，桌面古卷不動。
+5. 接縫：piece 間隙 180px＋羽化 88px，transition/coast plate 直式隱藏且不在 canvas，clamp 釘單 piece 跨界跳變 >500px。artwork.js 直式把 scenery plate 解碼繪入 viewport canvas（piece 之後 DOM 序）、canvas 先以 atlas 對齊 ocean tile 填滿；world.js clamp 改 union bounds（mainland x±260/y±480）、northsea 航行也 clamp；styles.css 直式隱藏 ag-effort-bridge-seam DOM patch。canvas 仍 DPR1（模糊部分未解，DPR2 需實機驗證不回歸白屏）。
+6. 最後一幕：第7本總結卡右保留誤算完成鈕寬致卡寬 ~170px；INJECTED_CSS 直式 #summary-overlay left64/width calc(100vw-80px)/top56/max-height calc(100dvh-68px)。第11本 scrH 25% 上限小於面板實際高且 scrTop 可推入控制區；reader.js 直式 cohesive 改實際高度、scrTop 封頂 controlsTop-scrH。
+- 版號 ios-portrait-fix21-20261221-24 統一入口頁/import（含 reader.js 落後的 reader-host import）。共用路徑僅版號與書名內容。
+
+## 驗證（本地，不等於實機）
+
+- node --check 全部異動 JS 通過；幾何模擬：結局 footer 頂 y685 vs viewport 底 703→669 清空；經文文字 x60–333 清圓鈕；總結卡寬 313px。
+- headless≠實機，實機直式未驗證；橫式未驗。
+- 複測：重播結局字幕兩行完整；第8–11本經文邊字；第6本1/2/8幕、第11本路標、第14本貪瞋標籤；書架地圖書名與滅諦山花海徽章；7→8 途中接縫、沙海/精進底部、念覺支峰右緣；第7本總結、第11本完成鈕；mainland五站/北境/序章/閱讀器1–5本不回歸；橫式快速回歸。
+
+---
+
 # 2026-12-21｜直式 fix20：念覺支峰白底
 
 接續 main（PR #218–#235 已合併部署，版號 ios-portrait-fix19-20261221-22）。2026-12-21 20:30–20:37 iPhone 直式 vp=393x793 14/14：結局三段已修好；五根五力群島/航行無白塊小貓可見；mainland/序章/電車/閱讀器正常；念覺支峰抵達後上半部大片白底、峰體圖未見，debug visPieces=0（northsea），移除 debug 仍白。橫式未驗、橫式原本正常。

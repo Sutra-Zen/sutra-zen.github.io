@@ -797,3 +797,13 @@ body[data-portrait-cohesive="true"] .ag-scripture-band {
     min-height: 0 !important;
   }
 }
+
+/* fix21: portrait scripture text must clear the 42px nav arrows (x10-52 /
+   341-383 at 393 wide); cohesive !important padding 18px killed the JS
+   clearance variables, so edge characters sat under the arrows. */
+@media (max-width: 719px) and (orientation: portrait) {
+  body[data-portrait-cohesive="true"] .ag-scripture-band {
+    padding-left: 60px !important;
+    padding-right: 60px !important;
+  }
+}
