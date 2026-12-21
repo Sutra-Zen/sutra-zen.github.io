@@ -726,19 +726,26 @@ const INJECTED_CSS = `
     }
   }
   @media (max-width: 719px) and (orientation: portrait) {
+    /* fix12: the outer frame already sits in the safe band between the
+       topbar and bottom controls (reader.css), so inner padding only needs
+       breathing room. Large top/bottom padding inside a full-height iframe
+       could not stop mid-scroll text passing under the outer controls. */
     body.ag-inner-text-page {
-      scroll-padding-top: calc(max(22px, env(safe-area-inset-top, 0px)) + 102px) !important;
-      scroll-padding-bottom: calc(104px + env(safe-area-inset-bottom, 0px)) !important;
+      scroll-padding-top: 12px !important;
+      scroll-padding-bottom: 24px !important;
     }
     body.ag-inner-text-page main.reader {
+      min-height: 100% !important;
       padding:
-        calc(max(22px, env(safe-area-inset-top, 0px)) + 102px)
+        16px
         max(52px, calc(12px + env(safe-area-inset-right, 0px)))
-        calc(104px + env(safe-area-inset-bottom, 0px))
+        24px
         max(52px, calc(12px + env(safe-area-inset-left, 0px))) !important;
     }
     body.ag-inner-text-page .page:not(.summary-scene) {
-      margin: 0 auto !important;
+      /* margin (not container padding) guarantees end-of-scroll clearance
+         even where flex container bottom padding is clipped */
+      margin: 0 auto 24px !important;
     }
     body.ag-inner-text-page .page.heart-scene .scene {
       margin-top: 0 !important;
@@ -1559,6 +1566,13 @@ function syncFromIframe() {
   const effectiveTotal = effectiveLast + 1;
   const illustrated = isIllustratedPage();
   const isHeartScene = Boolean(frameDoc.querySelector('.page.heart-scene'));
+  // fix12: a new text scene must start at its title, not inherit the
+  // previous scene's scroll offset (book 2 scene 14 title was missing).
+  if (!illustrated && pos && pos.index !== currentState.index) {
+    frameWin?.scrollTo(0, 0);
+    frameDoc.documentElement.scrollTop = 0;
+    frameDoc.body.scrollTop = 0;
+  }
   currentState = {
     index: pos?.index ?? currentState.index,
     total: pos?.total ?? currentState.total,
