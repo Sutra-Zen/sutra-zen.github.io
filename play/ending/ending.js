@@ -17,12 +17,12 @@ const SPEEDS = Object.freeze([1, 1.5, 2]);
 const clamp = (n,min,max) => Math.max(min,Math.min(max,n));
 const getEvent = id => EVENT_BY_ID instanceof Map ? EVENT_BY_ID.get(id) : EVENT_BY_ID[id];
 export function initializeJourneyEnding({host=document.body,onCheckpoint,onComplete,onShelf,t,eventText,eventSource,onLocaleChange}={}) {
- const styleURL=new URL('./ending.css?v=ux-polish-20261215-2',import.meta.url).href;
+ const styleURL=new URL('./ending.css?v=ios-portrait-fix19-20261221-22',import.meta.url).href;
  if(![...document.querySelectorAll('link[rel=stylesheet]')].some(n=>n.href===styleURL)) {
   const link=document.createElement('link');link.rel='stylesheet';link.href=styleURL;document.head.append(link);
  }
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
- let overlay=null,art=null,viewport=null,copy=null,footer=null,controls=null,pauseButton=null,speedButton=null,nextStepButton=null,jumpVerseButton=null,pageButton=null,versePanel=null,notice=null,retryButton=null,homeSign=null;
+ let overlay=null,art=null,artCanvas=null,viewport=null,copy=null,footer=null,controls=null,pauseButton=null,speedButton=null,nextStepButton=null,jumpVerseButton=null,pageButton=null,versePanel=null,notice=null,retryButton=null,homeSign=null;
  let sceneIndex=0,paragraphIndex=0,paragraphs=[],phase='crawl',animation=null,duration=0,paused=false,layoutFrame=0,imageReady=false,imageToken=0,previousFocus=null;
  let elapsed=0,clockStartedAt=0,clockTimer=0,clockRevision=0,playbackToken=0,paintFrame=0,decodedImageToken=0,suspended=false;
  let staticNeedsEndExposure=false,bottomElapsed=0,bottomStartedAt=0;
@@ -51,10 +51,10 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
  }
  function lockUnderlay(){
   underlay=[...host.children].filter(n=>n!==overlay&&!['SCRIPT','STYLE','LINK'].includes(n.tagName)).map(node=>({node,inert:node.getAttribute('inert'),aria:node.getAttribute('aria-hidden')}));
-  for(const {node} of underlay){node.setAttribute('inert','');node.setAttribute('aria-hidden','true');}
+  for(const {node} of underlay){node.setAttribute('inert','');node.setAttribute('aria-hidden','true');if(matchMedia('(orientation: portrait) and (max-width: 760px)').matches){node.dataset.endingPrevVisibility=node.style.visibility;node.style.visibility='hidden';}}
  }
  function restoreUnderlay(){
-  for(const {node,inert,aria} of underlay){if(inert===null)node.removeAttribute('inert');else node.setAttribute('inert',inert);if(aria===null)node.removeAttribute('aria-hidden');else node.setAttribute('aria-hidden',aria);}
+  for(const {node,inert,aria} of underlay){if(inert===null)node.removeAttribute('inert');else node.setAttribute('inert',inert);if(aria===null)node.removeAttribute('aria-hidden');else node.setAttribute('aria-hidden',aria);if(node.dataset.endingPrevVisibility!==undefined){node.style.visibility=node.dataset.endingPrevVisibility;delete node.dataset.endingPrevVisibility;}}
   underlay=[];
  }
  function currentElapsed(){return animation?Number(animation.currentTime||0):elapsed+(clockStartedAt?(performance.now()-clockStartedAt)*effectiveSpeed():0);}
@@ -182,9 +182,30 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
  function advanceParagraph(focus=true){if(phase!=='crawl')return;showParagraph(paragraphIndex+1,{focus});}
  function showNotice(msg){notice.textContent=msg;notice.hidden=!msg;}
  function currentImage(token,source){return Boolean(overlay&&token===imageToken&&art.getAttribute('src')===source);}
+ function paintArtCanvas(){
+  // fix19: iOS portrait left ending img+shade+masked crawl unpainted
+  // (black, buttons only), same multi-layer drop as cutscenes fix6.
+  // Single viewport canvas with baked shade; img/shade removed from tree.
+  if(!overlay||!artCanvas||!art.naturalWidth)return;
+  if(!matchMedia('(orientation: portrait) and (max-width: 760px)').matches)return;
+  const w=overlay.clientWidth||innerWidth,h=overlay.clientHeight||innerHeight;
+  if(artCanvas.width!==w)artCanvas.width=w;
+  if(artCanvas.height!==h)artCanvas.height=h;
+  const ctx=artCanvas.getContext('2d');if(!ctx)return;
+  ctx.fillStyle='#111c24';ctx.fillRect(0,0,w,h);
+  const scale=Math.min(w/art.naturalWidth,h/art.naturalHeight),dw=art.naturalWidth*scale,dh=art.naturalHeight*scale;
+  ctx.drawImage(art,(w-dw)/2,(h-dh)/2,dw,dh);
+  const grad=ctx.createLinearGradient(0,0,0,h);
+  grad.addColorStop(0,'rgba(16,24,33,0.33)');grad.addColorStop(0.42,'rgba(16,24,33,0.55)');
+  grad.addColorStop(0.72,'rgba(16,24,33,0.60)');grad.addColorStop(1,'rgba(16,24,33,0.65)');
+  ctx.fillStyle=grad;ctx.fillRect(0,0,w,h);
+  art.style.display='none';
+  const shade=overlay.querySelector('.journey-ending__shade');if(shade)shade.style.display='none';
+  try{const px=ctx.getImageData(Math.floor(w/2),Math.floor(h/3),1,1).data;overlay.dataset.canvasSample=[px[0],px[1],px[2],px[3]].join(',');}catch{overlay.dataset.canvasSample='err';}
+ }
  function paintDecodedArt(token,source){
   if(!currentImage(token,source)||decodedImageToken!==token||document.hidden||suspended||imageReady)return;
-  cancelAnimationFrame(paintFrame);art.style.visibility='visible';setArtGeometry();overlay.dataset.artState='painting';
+  cancelAnimationFrame(paintFrame);art.style.visibility='visible';art.style.display='';setArtGeometry();paintArtCanvas();requestAnimationFrame(paintArtCanvas);setTimeout(paintArtCanvas,350);overlay.dataset.artState='painting';
   paintFrame=requestAnimationFrame(()=>{
    paintFrame=0;if(!currentImage(token,source)||document.hidden||suspended)return;
    paintFrame=requestAnimationFrame(()=>{
@@ -282,8 +303,8 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   suspended=false;elapsed=0;duration=0;speedIndex=0;holdBoost=false;rewatchUnlocked=Boolean(rewatch);
   previousFocus=document.activeElement;
   overlay=document.createElement('section');overlay.className='journey-ending';overlay.dataset.journeyEnding='';overlay.dataset.rewatch=String(rewatchUnlocked);overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-label','旅程結尾');
-  overlay.innerHTML='<img class="journey-ending__art" alt="" draggable="false"><div class="journey-ending__shade" aria-hidden="true"></div><div class="journey-ending__viewport" aria-label="旅程結尾字幕"><p class="journey-ending__copy" id="journey-ending-copy"></p></div><span class="journey-ending__home" aria-hidden="true">回家 →</span><div class="journey-ending__footer"><p class="journey-ending__notice" role="status" hidden></p><button type="button" class="journey-ending__retry" hidden>重新載入插畫</button><div class="journey-ending__controls"><button type="button" data-ending-pause>暫停字幕</button><button type="button" class="journey-ending__speed" data-ending-speed>1x</button><button type="button" class="journey-ending__rewatch-btn" data-ending-next hidden>下一段</button><button type="button" class="journey-ending__rewatch-btn" data-ending-verse hidden>直接看片尾經文</button></div><button type="button" class="journey-ending__page" hidden>點一下看下一頁</button></div><section class="journey-ending__verse" aria-label="片尾經文" hidden><div class="journey-ending__verse-card"><div class="journey-ending__verse-copy"></div><p class="journey-ending__source"><a href="https://agama.buddhason.org/SA/SA0262.htm" target="_blank" rel="noopener">《雜阿含經》卷十・第262經</a></p></div><div class="journey-ending__return"><button type="button" data-ending-map>回到地圖</button><button type="button" data-ending-shelf>到書架複習</button></div></section>';
-  art=overlay.querySelector('.journey-ending__art');viewport=overlay.querySelector('.journey-ending__viewport');copy=overlay.querySelector('.journey-ending__copy');footer=overlay.querySelector('.journey-ending__footer');controls=overlay.querySelector('.journey-ending__controls');pauseButton=overlay.querySelector('[data-ending-pause]');speedButton=overlay.querySelector('[data-ending-speed]');nextStepButton=overlay.querySelector('[data-ending-next]');jumpVerseButton=overlay.querySelector('[data-ending-verse]');pageButton=overlay.querySelector('.journey-ending__page');versePanel=overlay.querySelector('.journey-ending__verse');notice=overlay.querySelector('.journey-ending__notice');retryButton=overlay.querySelector('.journey-ending__retry');homeSign=overlay.querySelector('.journey-ending__home');
+  overlay.innerHTML='<img class="journey-ending__art" alt="" draggable="false"><canvas class="journey-ending__art-canvas" aria-hidden="true"></canvas><div class="journey-ending__shade" aria-hidden="true"></div><div class="journey-ending__viewport" aria-label="旅程結尾字幕"><p class="journey-ending__copy" id="journey-ending-copy"></p></div><span class="journey-ending__home" aria-hidden="true">回家 →</span><div class="journey-ending__footer"><p class="journey-ending__notice" role="status" hidden></p><button type="button" class="journey-ending__retry" hidden>重新載入插畫</button><div class="journey-ending__controls"><button type="button" data-ending-pause>暫停字幕</button><button type="button" class="journey-ending__speed" data-ending-speed>1x</button><button type="button" class="journey-ending__rewatch-btn" data-ending-next hidden>下一段</button><button type="button" class="journey-ending__rewatch-btn" data-ending-verse hidden>直接看片尾經文</button></div><button type="button" class="journey-ending__page" hidden>點一下看下一頁</button></div><section class="journey-ending__verse" aria-label="片尾經文" hidden><div class="journey-ending__verse-card"><div class="journey-ending__verse-copy"></div><p class="journey-ending__source"><a href="https://agama.buddhason.org/SA/SA0262.htm" target="_blank" rel="noopener">《雜阿含經》卷十・第262經</a></p></div><div class="journey-ending__return"><button type="button" data-ending-map>回到地圖</button><button type="button" data-ending-shelf>到書架複習</button></div></section>';
+  art=overlay.querySelector('.journey-ending__art');artCanvas=overlay.querySelector('.journey-ending__art-canvas');viewport=overlay.querySelector('.journey-ending__viewport');copy=overlay.querySelector('.journey-ending__copy');footer=overlay.querySelector('.journey-ending__footer');controls=overlay.querySelector('.journey-ending__controls');pauseButton=overlay.querySelector('[data-ending-pause]');speedButton=overlay.querySelector('[data-ending-speed]');nextStepButton=overlay.querySelector('[data-ending-next]');jumpVerseButton=overlay.querySelector('[data-ending-verse]');pageButton=overlay.querySelector('.journey-ending__page');versePanel=overlay.querySelector('.journey-ending__verse');notice=overlay.querySelector('.journey-ending__notice');retryButton=overlay.querySelector('.journey-ending__retry');homeSign=overlay.querySelector('.journey-ending__home');
   host.append(overlay);lockUnderlay();
   // Localization is opt-in for the 2.5D host. Other callers keep the original
   // Traditional Chinese controls, sources, narration and playback lifecycle.
