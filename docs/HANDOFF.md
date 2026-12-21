@@ -1,3 +1,29 @@
+# 2026-12-21｜PR #223 實機地圖仍白：visTiles=2 幾何正確、直式改單一 viewport canvas 繪製地圖
+
+接續 `main`（PR #218–#223 已合併部署，版號 `ios-portrait-fix7-20261221-10`）。2026-12-21 11:21–11:40 iPhone 直式（vp 393×793，`?debug=1`）：法輪左 1/3 純白、五陰湖大半純白、輪庭近乎全白；六處抵達一度填滿、八正道抵達填滿；debug tiles=70 canvasTiles=70 visTiles=2 visPieces=2[wisdom,peninsula] cull hidden=95/118 camAtlas=9988,2418。已修好勿回歸：序章/電車插圖、第 1–5 本、城池/八正道滿版。
+
+## 根因與證據（重新檢視）
+
+- **visTiles=2 不是判定錯誤**：wisdom piece atlas (9397.5,2251.25) 2455×1001.25，鏡頭 atlas (9988,2418)、視口 atlas 414×835，512px tile 只有 1 欄×2 列與視口相交且正好全覆蓋，模擬 visTiles=2 與實機一致。tile 幾何與可見計數都正確，白是 canvas tile 在巨大 transformed 圖層樹（11920×5100 world）內未被 iOS 繪製，露白蓋住 stage 海洋藍。
+- 過場證明單一 viewport 尺寸 DPR1 canvas 可繪製；地圖比照辦理。
+
+## 本次修改
+
+- `game25D/continuous/artwork.js`：直式手機 mainland piece 不再建 70 個 canvas tile，改註冊到單一 viewport canvas（DPR1、393×793、stage 內 world 之下、pointer-events none），`update()` 依鏡頭把相交 piece 裁切 drawImage 到畫布；DOM piece 隱藏移除白層。peninsula/northsea 維持原 DOM（八正道已滿版勿回歸）。debug 新增 vpCanvasDrawn/vpCanvasSample（中心像素）/vpCanvasAt。
+- `game_antigravity/world.js`：debug 新增 vpCanvas、vpSample、即時時間戳 t（確認 debug 即時更新）。
+- 版號 `ios-portrait-fix8-20261221-11` 更新全部入口頁。
+
+## 驗證（本地，不等於實機通過）
+
+- 異動 JS `node --check` 通過；幾何模擬 visTiles=2 正確、canvas 交集全覆蓋視口。headless 無法重現 iOS 合成，實機未驗證。
+- 若仍白：看 vpCanvas/vpSample——sample 有色但畫面白＝canvas 被上層蓋，查 scenery/occluder 白層；vpCanvas=0＝update 未呼叫或 piece 未註冊。
+
+## 實機複測清單（合併部署後，iPhone 直式，建議 `?debug=1`）
+
+1. 序章/電車不回歸。2. 法輪、五陰、六處、輪庭、城池、八正道無純白，記錄 vpCanvas/vpSample。3. 第 1–5 本進度與回歸項。
+
+---
+
 # 2026-12-21｜PR #222 過場已修好、地圖白條仍在：直式 tile 改 canvas 裁切繪製
 
 接續 `main`（PR #218–#222 已合併部署，版號 `ios-portrait-fix6-20261221-9`）。2026-12-21 09:06–09:26 iPhone 直式（vp 393×793，`?debug=1`）：序章／電車滿版插圖已修好（勿回歸）；地圖法輪左約 1/3 純白、五陰湖上下左大片白、輪庭幾乎整片白，六處到站滿版、八正道／城池滿版；debug 各站 scale=0.950 x=-9490 y=-2297 cull hidden=95/118 tiles=70 visPieces=2 pieceImgs 全 true。第 1–5 本 5/14、載入正常。
