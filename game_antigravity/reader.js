@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix15-20261221-18';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix16-20261221-19';
 import { t, getLanguage } from './i18n.js?v=webp-sutra-20261216-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -781,6 +781,10 @@ const INJECTED_CSS = `
        into #art-summary by syncFromIframe. Landscape unchanged. */
     body.ag-inner-text-page .summary-scene #art-summary {
       justify-content: flex-start !important;
+      /* fix16: inserting the scene title above the first line made the
+         browser's scroll anchoring shift scrollTop down by the title
+         height, leaving the title above the visible area on entry */
+      overflow-anchor: none !important;
       padding: 18px max(56px, 11vw) 56px !important;
     }
     body.ag-inner-text-page .summary-scene #art-summary .ag-scene-title {
@@ -1636,13 +1640,26 @@ function syncFromIframe() {
       const opt = frameDoc.getElementById('page-select')?.selectedOptions?.[0];
       const rawTitle = (opt?.textContent || '').replace(/^\s*[\d０-９]+\s*[.、:：\-]\s*/, '').trim();
       if (rawTitle) {
+        const titleMoved = !titleEl2 || titleEl2.parentNode !== titleHost;
         if (!titleEl2) {
           titleEl2 = frameDoc.createElement('div');
           titleEl2.className = 'ag-scene-title';
-          titleHost.prepend(titleEl2);
         }
         if (titleEl2.parentNode !== titleHost) titleHost.prepend(titleEl2);
         if (titleEl2.textContent !== rawTitle) titleEl2.textContent = rawTitle;
+        // fix16: title insertion can land in a later sync than the scene
+        // change (isNewTextScene already false), and scroll anchoring then
+        // leaves #art-summary scrolled past the title. Force true top on
+        // insertion/move, once per scene index, without fighting later
+        // user scrolling (guarded by dataset marker).
+        if (summaryEl && (titleMoved || summaryEl.dataset.agTopResetFor !== String(pos?.index))) {
+          summaryEl.dataset.agTopResetFor = String(pos?.index);
+          const toTop = () => { summaryEl.scrollTop = 0; };
+          toTop();
+          requestAnimationFrame(() => requestAnimationFrame(toTop));
+          setTimeout(toTop, 60);
+          setTimeout(toTop, 250);
+        }
       }
     }
     if (isNewTextScene) {
