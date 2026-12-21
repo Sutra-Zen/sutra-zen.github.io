@@ -17,6 +17,12 @@
 
 - node --check 全部異動 JS 通過；幾何模擬如上。headless≠實機，實機直式未驗證。
 - 複測：書架重溫 reader URL 應為 fix13-16；第2本第1/14幕、第3本第1幕標題可見、文字區約550–610px、初始末行不被裁、捲到底末行可達；插圖頁、地圖/序章/第1–5本不回歸。
+- 橫式快速回歸：閱讀器文字頁＋插圖頁＋地圖各看一眼，版面與行為應與修復前相同。
+
+## 橫式影響範圍（2026-12-21 Tsai 確認）
+
+- 本次 fix13 版面改動僅 reader.css `@media (max-width:719px) and (orientation:portrait)` 內文字頁 frame，橫式不套用、版面不變。
+- 共用路徑（橫式也會走，屬行為修正非版面變更）：版號傳播（cache ?v= 更新，橫式只會載入新版檔案，內容除直式規則外相同）；歷次共用修正含換幕捲回頂部（文字幕新幕從標題開始，橫式同）、reader ambient 插入修正（第5–14本載入）、尋路 recoverIfTrapped、對話 CTA 冷卻。地圖 viewport canvas/cull/隱藏 scenery、過場 canvas 皆直式條件，橫式走原路徑。
 
 ---
 
@@ -34,7 +40,7 @@
 - `reader.css`：直式手機文字頁（body[data-illustrated="false"]）iframe 本身縮進安全區：top=max(22,safe-top)+68px（topbar 底+6）、bottom=92+safe-bottom（eta 頂距底81+11間距），height auto。插圖頁維持滿版。
 - `reader.js` INJECTED_CSS 直式文字頁：內層 padding 改 16/24px 呼吸間距、scroll-padding 12/24、.page margin-bottom 24px 保捲到底間距（不用容器 padding）。
 - `reader.js` syncFromIframe：換到新文字幕時 iframe 捲回頂部，標題不再消失。
-- 版號 ios-portrait-fix13-20261221-16 更新全部入口頁。
+- 版號 ios-portrait-fix12-20261221-15 更新全部入口頁。
 
 ## 驗證（本地，不等於實機）
 
