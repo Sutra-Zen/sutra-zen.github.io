@@ -1299,9 +1299,12 @@ body[data-ag-world-state="error"] .continuous-boarding-hint {
 }
 
 .ag-story-host .story-dialogue--reward .wm-reward-feature-art {
+  display: block;
   width: 72px;
   height: 72px;
   object-fit: contain;
+  opacity: 1;
+  visibility: visible;
 }
 
 .ag-story-host .story-dialogue--reward .wm-compact-reward p {

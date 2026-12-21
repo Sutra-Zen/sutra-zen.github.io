@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix21-20261221-24';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix22-20261221-25';
 import { t, getLanguage } from './i18n.js?v=webp-sutra-20261216-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -776,15 +776,23 @@ const INJECTED_CSS = `
        transparent backdrop (wide art lives outside #art-frame); iOS drops
        that layer in portrait, leaving empty sign frames. Normal blend with
        the same dark-brown colour paints. */
-    body.ag-inner-illustrated .scene-art-label {
+    /* fix22: fix21 targeted .scene-art-label which no book uses; real
+       labels are #art-label/#art-labels/#overlay-labels/.art-overlay.
+       Force paint: normal blend, opaque, dark text fill. */
+    body.ag-inner-illustrated :is(#art-label,#art-labels>*,#overlay-labels>*,#art-overlays>.art-overlay,.art-label,.art-overlay,.overlay-label,.scene-art-label) {
       mix-blend-mode: normal !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+      color: #3a2a18 !important;
+      -webkit-text-fill-color: #3a2a18 !important;
     }
     /* fix21: mindfulness summary card geometry reserved ~160px on the right
        for a next-arrow that is actually the bottom finish button, leaving a
        ~170px left-hugging card with clipped text. Widen inside safe band. */
     html body.ag-inner-text-page .page.summary-scene .scene #summary-overlay {
-      left: 64px !important;
-      width: calc(100vw - 80px) !important;
+      left: 72px !important;
+      width: calc(100vw - 88px) !important;
+      padding-left: 14px !important;
       top: 56px !important;
       max-height: calc(100dvh - 68px) !important;
     }
