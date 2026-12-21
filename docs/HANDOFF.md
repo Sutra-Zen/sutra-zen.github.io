@@ -26,7 +26,7 @@ node --check 全部 JS 通過。headless≠實機，實機直式未驗證；橫�
 - reader.js：總結卡 inline left 改 76-parentRect.left（卡片 viewport x=76，文字 x>=104）；debug 讀數加標籤 computed color/fontSize/blend/rect、總結卡 rect、上一頁鈕 rect，插圖頁也顯示。
 - four-purities-six-recollections/book/book.js：renderSceneArtLabels 直式產生時 inline !important 強制標籤容器/標籤/子元素 paint（normal blend、深棕字、淺底、字級下限 13px、z40/41）。
 - mindfulness/book/book.js：syncSummaryReadingCard 直式 left 下限 76（viewport 座標）、卡片/row padding-left inline。
-- 兩書 index.html book.js 版號、入口頁/import 版號 ios-portrait-fix26-20261221-29。
+- 兩書 index.html book.js 版號、入口頁/import 版號 ios-portrait-fix25-20261221-28。
 
 ## 驗證
 node --check 全部 JS 通過；幾何：parent.left=-69 時 fix24 文字 x=35（遮），fix25 left=145、卡片 x=76、文字 x=104 清圓鈕。headless≠實機，實機直式未驗證；橫式未驗。
