@@ -807,3 +807,8 @@ body[data-portrait-cohesive="true"] .ag-scripture-band {
     padding-right: 60px !important;
   }
 }
+
+/* fix22: finish button must paint above scripture band in portrait */
+@media (max-width: 719px) and (orientation: portrait) {
+  .ag-nav-arrow--next.is-finish { z-index: 60 !important; bottom: calc(84px + var(--ag-effective-safe-bottom, 0px)) !important; }
+}

@@ -17,7 +17,7 @@ const SPEEDS = Object.freeze([1, 1.5, 2]);
 const clamp = (n,min,max) => Math.max(min,Math.min(max,n));
 const getEvent = id => EVENT_BY_ID instanceof Map ? EVENT_BY_ID.get(id) : EVENT_BY_ID[id];
 export function initializeJourneyEnding({host=document.body,onCheckpoint,onComplete,onShelf,t,eventText,eventSource,onLocaleChange}={}) {
- const styleURL=new URL('./ending.css?v=ios-portrait-fix21-20261221-24',import.meta.url).href;
+ const styleURL=new URL('./ending.css?v=ios-portrait-fix22-20261221-25',import.meta.url).href;
  if(![...document.querySelectorAll('link[rel=stylesheet]')].some(n=>n.href===styleURL)) {
   const link=document.createElement('link');link.rel='stylesheet';link.href=styleURL;document.head.append(link);
  }
@@ -133,7 +133,7 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   speedButton.classList.toggle('is-boosted',rate>1);
  }
  function syncRewatchControls(){
-  const showRewatch=Boolean(rewatchUnlocked&&phase==='crawl');
+  const showRewatch=Boolean(phase==='crawl'); /* fix22: first viewing too */
   if(nextStepButton)nextStepButton.hidden=!showRewatch;
   if(jumpVerseButton)jumpVerseButton.hidden=!showRewatch;
  }
@@ -247,7 +247,7 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   const sourceCopy=versePanel.querySelector('.journey-ending__source');
   const details=typeof eventSource==='function'?eventSource(ENDING_VERSE_ID):null;
   const link=document.createElement('a');
-  link.href=details?.href||'https://agama.buddhason.org/SA/SA0262.htm';link.target='_blank';link.rel='noopener';
+  link.href=details?.href||new URL('../../sutra-reader/?topic=mindfulness&entry=sn22.90&text=sa262-original',import.meta.url).href;link.target='_blank';link.rel='noopener';
   link.textContent=details?.label||text('《雜阿含經》卷十・第262經');sourceCopy.replaceChildren(link);
   overlay.classList.toggle('has-localized-source',Boolean(details?.credits||details?.originalHref));
   if(details?.credits){const credits=document.createElement('span');credits.className='journey-ending__credits';credits.textContent=Array.isArray(details.credits)?details.credits.join('\n'):String(details.credits);sourceCopy.append(credits);}
@@ -303,7 +303,7 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   suspended=false;elapsed=0;duration=0;speedIndex=0;holdBoost=false;rewatchUnlocked=Boolean(rewatch);
   previousFocus=document.activeElement;
   overlay=document.createElement('section');overlay.className='journey-ending';overlay.dataset.journeyEnding='';overlay.dataset.rewatch=String(rewatchUnlocked);overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-label','旅程結尾');
-  overlay.innerHTML='<img class="journey-ending__art" alt="" draggable="false"><canvas class="journey-ending__art-canvas" aria-hidden="true"></canvas><div class="journey-ending__shade" aria-hidden="true"></div><div class="journey-ending__viewport" aria-label="旅程結尾字幕"><p class="journey-ending__copy" id="journey-ending-copy"></p></div><span class="journey-ending__home" aria-hidden="true">回家 →</span><div class="journey-ending__footer"><p class="journey-ending__notice" role="status" hidden></p><button type="button" class="journey-ending__retry" hidden>重新載入插畫</button><div class="journey-ending__controls"><button type="button" data-ending-pause>暫停字幕</button><button type="button" class="journey-ending__speed" data-ending-speed>1x</button><button type="button" class="journey-ending__rewatch-btn" data-ending-next hidden>下一段</button><button type="button" class="journey-ending__rewatch-btn" data-ending-verse hidden>直接看片尾經文</button></div><button type="button" class="journey-ending__page" hidden>點一下看下一頁</button></div><section class="journey-ending__verse" aria-label="片尾經文" hidden><div class="journey-ending__verse-card"><div class="journey-ending__verse-copy"></div><p class="journey-ending__source"><a href="https://agama.buddhason.org/SA/SA0262.htm" target="_blank" rel="noopener">《雜阿含經》卷十・第262經</a></p></div><div class="journey-ending__return"><button type="button" data-ending-map>回到地圖</button><button type="button" data-ending-shelf>到書架複習</button></div></section>';
+  overlay.innerHTML='<img class="journey-ending__art" alt="" draggable="false"><canvas class="journey-ending__art-canvas" aria-hidden="true"></canvas><div class="journey-ending__shade" aria-hidden="true"></div><div class="journey-ending__viewport" aria-label="旅程結尾字幕"><p class="journey-ending__copy" id="journey-ending-copy"></p></div><span class="journey-ending__home" aria-hidden="true">回家 →</span><div class="journey-ending__footer"><p class="journey-ending__notice" role="status" hidden></p><button type="button" class="journey-ending__retry" hidden>重新載入插畫</button><div class="journey-ending__controls"><button type="button" data-ending-pause>暫停字幕</button><button type="button" class="journey-ending__speed" data-ending-speed>1x</button><button type="button" class="journey-ending__rewatch-btn" data-ending-next hidden>下一段</button><button type="button" class="journey-ending__rewatch-btn" data-ending-verse hidden>直接看片尾經文</button></div><button type="button" class="journey-ending__page" hidden>點一下看下一頁</button></div><section class="journey-ending__verse" aria-label="片尾經文" hidden><div class="journey-ending__verse-card"><div class="journey-ending__verse-copy"></div><p class="journey-ending__source"><a href="../../sutra-reader/?topic=mindfulness&entry=sn22.90&text=sa262-original" target="_blank" rel="noopener">《雜阿含經》卷十・第262經</a></p></div><div class="journey-ending__return"><button type="button" data-ending-map>回到地圖</button><button type="button" data-ending-shelf>到書架複習</button></div></section>';
   art=overlay.querySelector('.journey-ending__art');artCanvas=overlay.querySelector('.journey-ending__art-canvas');viewport=overlay.querySelector('.journey-ending__viewport');copy=overlay.querySelector('.journey-ending__copy');footer=overlay.querySelector('.journey-ending__footer');controls=overlay.querySelector('.journey-ending__controls');pauseButton=overlay.querySelector('[data-ending-pause]');speedButton=overlay.querySelector('[data-ending-speed]');nextStepButton=overlay.querySelector('[data-ending-next]');jumpVerseButton=overlay.querySelector('[data-ending-verse]');pageButton=overlay.querySelector('.journey-ending__page');versePanel=overlay.querySelector('.journey-ending__verse');notice=overlay.querySelector('.journey-ending__notice');retryButton=overlay.querySelector('.journey-ending__retry');homeSign=overlay.querySelector('.journey-ending__home');
   host.append(overlay);lockUnderlay();
   // Localization is opt-in for the 2.5D host. Other callers keep the original
@@ -313,12 +313,12 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   listen(pauseButton,'click',event=>{eat(event);if(phase!=='crawl'||!imageReady)return;paused=!paused;setPauseLabel();if(paused)pausePlayback();else resumePlayback();});
   listen(speedButton,'click',event=>{eat(event);if(phase!=='crawl'||!imageReady)return;speedIndex=(speedIndex+1)%SPEEDS.length;applyPlaybackSpeed();});
   listen(nextStepButton,'click',event=>{
-   eat(event);if(!rewatchUnlocked||phase!=='crawl'||!imageReady)return;
+   eat(event);if(phase!=='crawl'||!imageReady)return;
    if(paragraphIndex+1<paragraphs.length)showParagraph(paragraphIndex+1,{focus:false});
    else if(sceneIndex<2)showScene(sceneIndex+1);
    else showVerse();
   });
-  listen(jumpVerseButton,'click',event=>{eat(event);if(!rewatchUnlocked||!imageReady)return;showVerse();});
+  listen(jumpVerseButton,'click',event=>{eat(event);if(!imageReady)return;showVerse();});
   const endHold=()=>{clearTimeout(holdTimer);holdTimer=0;if(holdBoost){holdBoost=false;applyPlaybackSpeed();}};
   listen(viewport,'pointerdown',event=>{
    if(phase!=='crawl'||!imageReady||paused||event.button>0)return;

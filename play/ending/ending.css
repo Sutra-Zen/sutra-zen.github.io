@@ -41,3 +41,10 @@
   .journey-ending:has(.journey-ending__rewatch-btn:not([hidden])) .journey-ending__viewport{bottom:calc(124px + env(safe-area-inset-bottom,0px))}
   .journey-ending__copy{width:calc(100% - 48px);letter-spacing:0;overflow-wrap:break-word;box-sizing:border-box}
 }
+
+/* fix22: long subtitle paragraphs clipped from line 3 in portrait;
+   smaller type + taller viewport above two-row controls */
+@media(orientation:portrait) and (max-width:760px){
+  .journey-ending__copy{font-size:20px;line-height:1.7}
+  .journey-ending__viewport{bottom:calc(132px + env(safe-area-inset-bottom,0px))}
+}
