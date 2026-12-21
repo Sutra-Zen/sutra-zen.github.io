@@ -22,7 +22,7 @@ import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
 import { createStorybookTraveller } from './traveller.js?v=webp-sutra-20261216-1';
-import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ios-portrait-fix19-20261221-22';
+import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ios-portrait-fix20-20261221-23';
 import { createScrollOverview } from './scroll-overview.js?v=webp-sutra-20261216-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
@@ -627,8 +627,15 @@ export function createWorldController({
     });
     if (isPortrait && terrain && !terrain.isSailing(position)) {
       const regionId = terrain.locate?.(position)?.regionId || terrain.sample(position.x, position.z, { radius: 0 })?.regionId;
-      if (MAINLAND_PORTRAIT_REGIONS.has(regionId)) {
-        const piece = L.pieces.find(p => p.regionId === regionId);
+      if (MAINLAND_PORTRAIT_REGIONS.has(regionId) || regionId === 'northsea') {
+        // fix20: northsea was excluded from the portrait camera clamp, so at
+        // the peak station the view could rise above the scene top edge and
+        // expose a white upper half (visPieces=0: canvas pieces are hidden
+        // DOM by design). Clamp to the northsea piece containing the foot.
+        const piece = regionId === 'northsea'
+          ? (L.pieces.find(p => p.regionId === 'northsea' && foot.x >= p.atlasRect.left && foot.x <= p.atlasRect.right && foot.y >= p.atlasRect.top && foot.y <= p.atlasRect.bottom)
+            || L.pieces.filter(p => p.regionId === 'northsea').sort((a,b)=>Math.abs((a.atlasRect.left+a.atlasRect.right)/2-foot.x)-Math.abs((b.atlasRect.left+b.atlasRect.right)/2-foot.x))[0])
+          : L.pieces.find(p => p.regionId === regionId);
         if (piece) {
           const scaledLeft = piece.atlasRect.left * next.scale;
           const scaledRight = piece.atlasRect.right * next.scale;

@@ -1,3 +1,24 @@
+# 2026-12-21｜直式 fix20：念覺支峰白底
+
+接續 main（PR #218–#235 已合併部署，版號 ios-portrait-fix19-20261221-22）。2026-12-21 20:30–20:37 iPhone 直式 vp=393x793 14/14：結局三段已修好；五根五力群島/航行無白塊小貓可見；mainland/序章/電車/閱讀器正常；念覺支峰抵達後上半部大片白底、峰體圖未見，debug visPieces=0（northsea），移除 debug 仍白。橫式未驗、橫式原本正常。
+
+## 診斷
+
+- visPieces 只數 DOM `.continuous-piece` visibility；fix19 後 northsea piece 改 viewport canvas 繪製、DOM 本就 hidden，visPieces=0 本身不是未註冊證據，峰站周圍又無其他 DOM piece 可見。
+- 真因兩路：(1) 直式相機 clamp 只涵蓋 mainland 五區，northsea 未 clamp，峰站靠場景上緣時 view 可升到 atlas y<0 以上，上半部落在場景外露白；(2) 峰體/北境景物是 `.continuous-northsea-peaks`/`.continuous-northern-scenery` DOM 圖層，位於 11920x5100 transformed 圖層樹，同 fix10 scenery-plate/occluder 型 iOS 未繪製露白，蓋住 canvas。
+- 幾何：northsea piece 高 1500、寬 1250–2000 atlas px，scale 0.95 下 1425px 高 > 793 視口、寬 >393，clamp 可完整覆蓋視口。
+
+## 本次修改（僅直式條件，橫式版面不變）
+
+- game_antigravity/world.js：直式 clamp 加入 northsea，選含 foot 的 northsea piece（無則最近 piece）做 X/Y clamp，同 mainland piece-bounds 優先邏輯。
+- game_antigravity/styles.css：直式手機隱藏 `.continuous-northsea-peaks` 與 `.continuous-northern-scenery` DOM 層，viewport canvas 已繪 prepared northsea painting。
+- 版號 ios-portrait-fix20-20261221-23 統一入口頁/import。共用路徑僅版號 cache 更新。
+
+## 驗證（本地，不等於實機）
+
+- node --check world.js 通過；幾何模擬如上。headless≠實機，實機直式未驗證；橫式未驗。
+- 複測：直式前往念覺支峰完整顯示無白底小貓可見（debug vpCanvas>=1、vpRects 含 northsea 覆蓋視口）；五根五力群島/航行、結局、mainland 五站、序章/電車、閱讀器不回歸；橫式快速回歸北境＋地圖。
+
 # 2026-12-21｜直式 fix19：結局黑屏＋北境白塊
 
 接續 main（PR #218–#234 已合併部署，版號 ios-portrait-fix18-20261221-21）。2026-12-21 19:42–20:14 iPhone 直式 vp=393x793 第6–14本通關 14/14：結局字幕/回家/片尾三段幾乎全黑（插畫字幕不可見、僅按鈕、DOM 有字幕）；第12本五根五力群島中央約半屏白、第13本念覺支峰下半屏白小貓不可見、航行白塊（region=northsea、pieceImgs 全 true）。橫式未驗、橫式原本正常。
@@ -11,7 +32,7 @@
 
 - play/ending/ending.js＋ending.css：直式手機結局插畫改單一 viewport canvas（contain＋烘焙 shade），paint 後 img/shade 移出圖層樹；直式移除 viewport mask 與 copy will-change；結局期間底下 underlay visibility hidden 釋放圖層預算，結束還原。debug 可看 overlay dataset canvasSample。
 - game25D/continuous/artwork.js：直式手機 northsea piece 比照 mainland 進 canvasPieces 用 viewport canvas 裁切繪製，DOM piece 隱藏，不再 clone chart。peninsula 不動。
-- 版號 ios-portrait-fix19-20261221-22 統一入口頁/import（含 world.js artwork import、story-overlay ending import、ending.css）。共用路徑僅版號 cache 更新。
+- 版號 ios-portrait-fix20-20261221-23 統一入口頁/import（含 world.js artwork import、story-overlay ending import、ending.css）。共用路徑僅版號 cache 更新。
 
 ## 驗證（本地，不等於實機）
 
