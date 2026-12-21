@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix24-20261221-27';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix25-20261221-28';
 import { t, getLanguage } from './i18n.js?v=webp-sutra-20261216-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -1702,9 +1702,16 @@ function updateReaderDebug(summaryEl, pos) {
   const titleEl = summaryEl?.querySelector('.ag-scene-title, #page-title');
   const sRect = summaryEl?.getBoundingClientRect();
   const tRect = titleEl?.getBoundingClientRect();
-  agDebugEl.textContent = summaryEl
+  const lab = frameDoc?.querySelector('#art-scene-labels .scene-art-label');
+  const labCss = lab ? frameWin.getComputedStyle(lab) : null;
+  const labRect = lab?.getBoundingClientRect();
+  const sumCard = frameDoc?.querySelector('.page.summary-scene #summary-overlay');
+  const sumRect = sumCard?.getBoundingClientRect();
+  const prevRect = prevBtn?.getBoundingClientRect();
+  const extra = ` lab=${lab ? `${labCss.color}/${labCss.fontSize}/${labCss.mixBlendMode}@${Math.round(labRect.left)},${Math.round(labRect.top)} ${Math.round(labRect.width)}x${Math.round(labRect.height)}` : '-'} card=${sumRect ? `${Math.round(sumRect.left)},${Math.round(sumRect.top)} ${Math.round(sumRect.width)}x${Math.round(sumRect.height)}` : '-'} prev=${prevRect ? `${Math.round(prevRect.left)}-${Math.round(prevRect.right)}` : '-'}`;
+  agDebugEl.textContent = extra + ' ' + (summaryEl
     ? `dbg idx=${pos?.index} sumTop=${Math.round(summaryEl.scrollTop)} clientH=${summaryEl.clientHeight} scrollH=${summaryEl.scrollHeight} titleOff=${titleEl ? titleEl.offsetTop : '-'} titleRel=${tRect && sRect ? Math.round(tRect.top - sRect.top) : '-'} docTop=${Math.round(frameDoc?.documentElement?.scrollTop || 0)} marker=${summaryEl.dataset.agTopResetFor || '-'} guard=${agSummaryGuard ? (agSummaryGuard.userMoved ? 'user' : 'on') : 'off'}`
-    : `dbg idx=${pos?.index} no-summary docTop=${Math.round(frameDoc?.documentElement?.scrollTop || 0)}`;
+    : `dbg idx=${pos?.index} no-summary docTop=${Math.round(frameDoc?.documentElement?.scrollTop || 0)}`);
 }
 
 function syncFromIframe() {
@@ -1761,7 +1768,12 @@ function syncFromIframe() {
     }
     const summaryOverlay = frameDoc.querySelector('.page.summary-scene #summary-overlay');
     if (summaryOverlay) {
-      setImp(summaryOverlay, 'left', '76px');
+      // fix25: #summary-overlay's parent (#closing-shade) can start
+      // off-screen (wide-art centering, parent.left ~ -69), so a plain
+      // left:76px landed the card at viewport x~7 under the prev button.
+      // Offset by the parent's actual rect so the card sits at x=76.
+      const parentRect = summaryOverlay.parentElement?.getBoundingClientRect();
+      setImp(summaryOverlay, 'left', `${Math.round(76 - (parentRect?.left || 0))}px`);
       setImp(summaryOverlay, 'right', 'auto');
       setImp(summaryOverlay, 'width', 'calc(100vw - 92px)');
       setImp(summaryOverlay, 'padding-left', '20px');
@@ -1828,6 +1840,10 @@ function syncFromIframe() {
       requestAnimationFrame(() => requestAnimationFrame(resetScroll));
       setTimeout(resetScroll, 60);
     }
+  }
+  // fix25: debug readout also on illustrated pages (scene labels live there)
+  if (illustrated && params.get('debug') === '1') {
+    updateReaderDebug(frameDoc.querySelector('.page.summary-scene #art-summary'), pos);
   }
 
   // Hide pure-art toggle on text-only / Heart Sutra / summary pages
