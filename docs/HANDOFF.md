@@ -1,3 +1,27 @@
+# 2026-12-21｜閱讀器直式 fix17：第2本第14幕標題 sticky 置頂＋進入守護＋debug 讀數
+
+接續 main（PR #218–#232 已合併部署，版號 ios-portrait-fix16-20261221-19）。2026-12-21 18:21–18:25 iPhone 直式 vp=393x793：fix16 後第14幕三種進入標題仍在可視區上方須上捲，等待數秒未自動校正；捲到底/不拉回/其他幕正常。橫式未驗。
+
+## 診斷（fix16 為何未生效）
+
+- 內頁 showPage() 每次 render 都 `artSummary.replaceChildren(...)` 清掉已插入標題並 `artSummary.scrollTop=0`，之後 syncFromIframe 才重新插入標題；fix16 的 overflow-anchor:none＋插入時一次性重置（即時/rAF/60/250ms）實機仍未把標題留在可視區，等待數秒也未校正，表示位移發生在 250ms 之後（晚到版面/字體/圖片）或重置路徑被跳過。
+- 跳過路徑確認存在：標題插入與重置都在 `!existingTitle` 條件內，標題已存在時整段不執行、從不重置。dataset 標記在 #art-summary 元素上跨幕保留，以 pos.index 區分，本身無誤。
+- 實際捲動容器確認是 #art-summary（fixed inset:0、overflow-y:auto，內頁與注入 CSS 一致），非 window/iframe document。
+
+## 本次修改（僅直式條件，橫式版面不變）
+
+- reader.js INJECTED_CSS 直式：summary 標題改 position:sticky top:0 置頂（半透明深底＋圓角），不論容器 scrollTop 為何，進入時標題都在可視區頂部；捲動時標題常駐頂部，內文在其下捲動。
+- reader.js：進入守護 startSummaryTopGuard——進入 summary 幕後 2.5 秒內每 50ms 把 #art-summary.scrollTop 歸零，使用者 touch/pointer/wheel 即停止，不與正常捲動對抗；標題已存在路徑也啟動（fix16 跳過路徑補上）。
+- reader.js：?debug=1 時外層顯示讀數（idx、summary scrollTop/clientHeight/scrollHeight、標題 offsetTop/相對頂距、document scrollTop、dataset 標記、守護狀態），正常玩家無影響，供下輪實機判讀。
+- 版號 ios-portrait-fix17-20261221-20 統一全部入口頁與 import。共用路徑僅版號 cache 更新；CSS/JS 皆直式條件（debug 讀數僅 ?debug=1），橫式不套用。
+
+## 驗證（本地，不等於實機）
+
+- node --check reader.js 通過。headless≠實機，實機直式未驗證；橫式未驗。
+- 複測（帶 ?debug=1）：第2本第14幕三種進入標題在可視區頂部、首行完整不需上捲、捲到底末行完整、捲動後不被拉回、debug 讀數 sumTop/titleRel 合理；第2本第1幕、第3本第1幕、插圖/地圖/進度不回歸；橫式快速回歸文字頁＋插圖頁＋地圖。
+
+---
+
 # 2026-12-21｜閱讀器直式 fix16：第2本第14幕標題進入時在可視區頂部
 
 接續 main（PR #218–#231 已合併部署，版號 ios-portrait-fix15-20261221-18）。2026-12-21 18:12–18:16 iPhone 直式 vp=393x793：fix15 後第14幕三種進入首行完整、捲到底末行完整（已修好勿回歸），但標題在可視區上方、必須上捲才見；其他幕/插圖/地圖/進度正常。橫式未驗。
