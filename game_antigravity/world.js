@@ -22,7 +22,7 @@ import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
 import { createStorybookTraveller } from './traveller.js?v=webp-sutra-20261216-1';
-import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ios-portrait-fix27-20261221-30';
+import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=portrait-refactor-20261222-1';
 import { createScrollOverview } from './scroll-overview.js?v=webp-sutra-20261216-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
@@ -34,7 +34,7 @@ import { getCoveredRegionView } from '../game25D/region-camera.js?v=faith-fjord-
 import { getRegionExitLabelPlacement } from '../game25D/region-wayfinding.js?v=edge-wayfinding-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=webp-sutra-20261216-1';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-refactor-20261222-1';
 import { formatBookEstimate } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 
 const POSITION_KEY = 'sutrazen.play.continuous-position.v1';
@@ -106,6 +106,8 @@ export function createWorldController({
   let lastTransport = 'walk';
   let ctaAction = null;
   let refreshDockActionPill = () => {};
+  let findDockTransferLink = () => null;
+  let performDockTransfer = () => false;
   let cullItems = [];
   let lastCullBounds = null;
   let lastViewportW = 0;
@@ -449,15 +451,12 @@ export function createWorldController({
     return { step, heading: Number.isFinite(curYaw) ? curYaw : targetHeading };
   }
 
-  const MAINLAND_PORTRAIT_REGIONS = new Set(['wisdom', 'bamboo', 'effort', 'sandsea', 'fjord']);
-
   function defaultScale() {
     const w = stage.clientWidth || window.innerWidth || 1024;
     const h = stage.clientHeight || window.innerHeight || 768;
     if (h > w) {
-      // Keep narrow 3x-DPR portrait phones near 0.95–1.12 so textures stay well
-      // below iOS Safari's GPU backing-store limits; allow 2x-DPR portrait iPads
-      // (>= 650px wide, height > 1121px) up to 1.42 so tall screens stay filled.
+      // Keep narrow portrait phones near 0.95–1.12 so textures stay comfortably
+      // within iOS memory budgets; allow taller iPads (>= 650px wide) up to 1.42.
       const maxPortrait = w >= 650 ? 1.42 : 1.12;
       return Math.max(0.95, Math.min(maxPortrait, (h + 40) / 1001.25));
     }
@@ -480,7 +479,7 @@ export function createWorldController({
       '.continuous-art > .continuous-piece, .continuous-art > img, .continuous-northern-scenery > *, .continuous-northsea-peaks > *, #wisdom-world > .continuous-piece, #wisdom-world > img.ag-fg-occluder',
     );
     for (const el of candidates) {
-      if (seen.has(el)) continue;
+      if (seen.has(el) || el.dataset.canvasDrawn === '1') continue;
       seen.add(el);
       const left = parseAtlasDim(el.style.left, C.width);
       const top = parseAtlasDim(el.style.top, C.height);
@@ -509,16 +508,6 @@ export function createWorldController({
 
   function cullWorldElements(v, { force = false } = {}) {
     if (!cullItems.length || !v || !(v.scale > 0)) return;
-    // Portrait phones: cull disabled (A/B decisive). Two cull systems (here +
-    // artwork.js update) set visibility on the same pieces; arrival frames left
-    // visible pieces hidden/unpainted (white) until a tap restarted movement.
-    // CSS also forces .continuous-piece visible !important in this condition.
-    // fix6: portrait cull re-enabled as the SINGLE cull system. Forcing all
-    // pieces visible (fix4 A/B) kept 118 pieces + 70 tiles + occluders in the
-    // layer tree and iOS left visible tiles unpainted (white) at wisdom/fjord/
-    // sandsea while bamboo/peninsula painted. artwork.js piece cull is now
-    // disabled on portrait phones so the two systems cannot fight, and
-    // forceMapRepaint() re-runs this on arrival/return.
     const margin = v.height > v.width && v.width < 650 ? 600 : 420;
     const left = -v.x / v.scale - margin;
     const top = -v.y / v.scale - margin;
@@ -540,7 +529,6 @@ export function createWorldController({
       const shouldHide = !(item.left < right && item.right > left && item.top < bottom && item.bottom > top);
       if (shouldHide !== item.hidden) {
         item.hidden = shouldHide;
-        // visibility (not display) keeps the raster cached, avoiding white re-raster tiles when re-entering the viewport on iOS.
         item.el.style.visibility = shouldHide ? 'hidden' : '';
       }
     }
@@ -573,23 +561,6 @@ export function createWorldController({
     const custom = m?.kind === 'service' && finitePoint(a?.labelPoint);
     const p = display || projection.project(custom ? a.labelPoint : pointFor(id));
     return { ...p, y: p.y - 16 };
-  }
-
-  let repaintFrame = 0;
-  function forceMapRepaint() {
-    cancelAnimationFrame(repaintFrame);
-    repaintFrame = requestAnimationFrame(() => {
-      repaintFrame = requestAnimationFrame(() => {
-        if (disposed || !ready) return;
-        updateView();
-        placeActor();
-        // Nudge transform by a sub-pixel to force iOS tile re-rasterization.
-        world.style.transform = `translate(${view.x}px,${view.y + 0.01}px) scale(${view.scale})`;
-        requestAnimationFrame(() => {
-          if (!disposed && ready) world.style.transform = `translate(${view.x}px,${view.y}px) scale(${view.scale})`;
-        });
-      });
-    });
   }
 
   function updateView() {
@@ -625,77 +596,15 @@ export function createWorldController({
       obstacles,
       footprint: actorFootprint(),
     });
-    if (isPortrait && terrain) {
-      const regionId = terrain.locate?.(position)?.regionId || terrain.sample(position.x, position.z, { radius: 0 })?.regionId;
-      // fix21: sailing clamp only for northsea (peak blue rectangle); mainland sailing keeps free view
-      if (!terrain.isSailing(position) || regionId === 'northsea') {
-      if (MAINLAND_PORTRAIT_REGIONS.has(regionId) || regionId === 'northsea') {
-        // fix20: northsea was excluded from the portrait camera clamp, so at
-        // the peak station the view could rise above the scene top edge and
-        // expose a white upper half (visPieces=0: canvas pieces are hidden
-        // DOM by design). Clamp to the northsea piece containing the foot.
-        const piece = regionId === 'northsea'
-          ? (L.pieces.find(p => p.regionId === 'northsea' && foot.x >= p.atlasRect.left && foot.x <= p.atlasRect.right && foot.y >= p.atlasRect.top && foot.y <= p.atlasRect.bottom)
-            || L.pieces.filter(p => p.regionId === 'northsea').sort((a,b)=>Math.abs((a.atlasRect.left+a.atlasRect.right)/2-foot.x)-Math.abs((b.atlasRect.left+b.atlasRect.right)/2-foot.x))[0])
-          : L.pieces.find(p => p.regionId === regionId);
-        if (piece) {
-          // fix21: union bounds across the 180px inter-piece gap + transition
-          // plate band (canvas now paints scenery plates), so crossing a
-          // connector no longer snaps the view by >500px / loses the cat.
-          const expandX = regionId === 'northsea' ? 0 : 260;
-          const expandY = regionId === 'northsea' ? 0 : 480;
-          const scaledLeft = (piece.atlasRect.left - expandX) * next.scale;
-          const scaledRight = (piece.atlasRect.right + expandX) * next.scale;
-          if (scaledRight - scaledLeft >= width) {
-            const minX = Math.max(width - C.width * next.scale, width - scaledRight);
-            const maxX = Math.min(0, -scaledLeft);
-            if (minX <= maxX) {
-              const padX = Math.min(44, width * 0.1);
-              const safeMinX = padX - foot.x * next.scale;
-              const safeMaxX = width - padX - foot.x * next.scale;
-              const clampedX = Math.max(minX, Math.min(maxX, next.x));
-              // Piece bounds win over safe-pad: re-clamp so the safe range cannot push the view outside the painted piece (white bands).
-              next.x = Math.max(minX, Math.min(maxX, Math.max(safeMinX, Math.min(safeMaxX, clampedX))));
-            }
-          }
-          const scaledTop = (piece.atlasRect.top - expandY) * next.scale;
-          const scaledBottom = (piece.atlasRect.bottom + expandY) * next.scale;
-          if (scaledBottom - scaledTop >= height) {
-            const minY = Math.max(height - C.height * next.scale, height - scaledBottom);
-            const maxY = Math.min(0, -scaledTop);
-            if (minY <= maxY) {
-              const padTop = 76;
-              const padBottom = 56;
-              const safeMinY = padTop - foot.y * next.scale;
-              const safeMaxY = height - padBottom - foot.y * next.scale;
-              const clampedY = Math.max(minY, Math.min(maxY, next.y));
-              next.y = Math.max(minY, Math.min(maxY, Math.max(safeMinY, Math.min(safeMaxY, clampedY))));
-            }
-          }
-        }
-      }
-      }
-    }
     Object.assign(view, { x: next.x, y: next.y, scale: next.scale });
     world.style.setProperty('--label-scale', String(1 / view.scale));
     world.style.transform = `translate(${view.x}px,${view.y}px) scale(${view.scale})`;
+    artwork?.syncViewport?.(view);
     if (stageOceanActive) {
       stage.style.backgroundPosition = `${view.x.toFixed(2)}px ${view.y.toFixed(2)}px`;
       stage.style.backgroundSize = `${(1567.5 * view.scale).toFixed(2)}px auto`;
     }
     cullWorldElements(view);
-    if (window.__agDebug||new URLSearchParams(location.search).has('debug')) {window.__agDebug=true;
-      document.body.classList.add('ag-debug');
-      let dbg=document.querySelector('.ag-debug-panel');
-      if(!dbg){dbg=document.createElement('div');dbg.className='ag-debug-panel';document.body.append(dbg);}
-      const hidden=cullItems.filter(i=>i.hidden).length;
-      const pd=window.__agPieceDebug;
-      const visNames=[...document.querySelectorAll('#wisdom-world .continuous-art > .continuous-piece')].filter(el=>el.style.visibility!=='hidden').map(el=>el.dataset.region+':'+el.dataset.piece);
-      const stageRect=stage.getBoundingClientRect();
-      const visTiles=[...document.querySelectorAll('#wisdom-world .continuous-piece-tile')].filter(el=>{const r=el.getBoundingClientRect();return r.right>stageRect.left&&r.left<stageRect.right&&r.bottom>stageRect.top&&r.top<stageRect.bottom;}).length;
-      const regionId=terrain?.locate?.(position)?.regionId||'?';
-      dbg.textContent=`debug vp=${width}x${height} scale=${view.scale.toFixed(3)} x=${Math.round(view.x)} y=${Math.round(view.y)} camAtlas=${Math.round(-view.x/view.scale)},${Math.round(-view.y/view.scale)} footAtlas=${Math.round(foot.x)},${Math.round(foot.y)} region=${regionId} cull hidden=${hidden}/${cullItems.length} stageBg=${getComputedStyle(stage).backgroundColor} tiles=${pd?pd.tiles:'?'} canvasTiles=${pd?pd.canvasTiles||0:'?'} visTiles=${visTiles} vpCanvas=${pd?pd.vpCanvasDrawn??'?':'?'} vpSample=${pd?pd.vpCanvasSample||'?':'?'} vpSamples=${pd?pd.vpSamples||'?':'?'} vpRects=${pd?pd.vpRects||'?':'?'} vpDraws=${pd?pd.vpDraws||0:0} atL=${document.elementsFromPoint(20,Math.floor(height/2)).slice(0,4).map(e=>e.className||e.id||e.tagName).join('>')} atB=${document.elementsFromPoint(Math.floor(width/2),height-20).slice(0,4).map(e=>e.className||e.id||e.tagName).join('>')} t=${Date.now()%100000} visPieces=${visNames.length}[${visNames.join(',')}] pieceImgs=${pd?pd.images.join(' '):'?'}`;
-    }
     traveller?.setDisplayScale(view.scale);
     placeLabels();
   }
@@ -1348,6 +1257,45 @@ export function createWorldController({
     pointerDownInfo = null;
     if (!canControl() || Math.hypot(dx, dy) > maxSlop || elapsed > 700) return;
     if (e.target.closest('button,a,.sz-joystick,.ag-top-left,.ag-top-right,#ag-primary-cta,#ag-story-host,dialog')) return;
+
+    // 1-Tap boarding/landing when tapping a visible floating dock hint tag.
+    let hintEl = e.target.closest('.continuous-boarding-hint:not(.overview-hint)');
+    if (!hintEl) {
+      for (const candidate of world.querySelectorAll('.continuous-boarding-hint:not(.overview-hint)')) {
+        if (candidate.hidden) continue;
+        const hr = candidate.getBoundingClientRect();
+        if (hr.width > 0 && e.clientX >= hr.left - 8 && e.clientX <= hr.right + 8 && e.clientY >= hr.top - 8 && e.clientY <= hr.bottom + 8) {
+          hintEl = candidate;
+          break;
+        }
+      }
+    }
+    if (hintEl && hintEl.dataset.boardingId) {
+      const dockId = hintEl.dataset.boardingId.split(':').slice(2).join(':');
+      const link = findDockTransferLink({ dockId, unrestricted: true });
+      if (link) {
+        audioFx.playWalkClick();
+        const distFrom = Math.hypot(position.x - link.from.x, position.z - link.from.z);
+        const distTo = Math.hypot(position.x - link.to.x, position.z - link.to.z);
+        if (distFrom <= 7.5 || distTo <= 9.0) {
+          performDockTransfer(link);
+        } else {
+          const dockInfo = (terrain.boardingAreas || []).find(d => d.id === link.dockId);
+          spawnRipple(link.from, 'walk');
+          beginWalkToPoint(link.from, {
+            targetLabel: dockInfo?.label || '碼頭',
+            onArrived: () => {
+              if (!performDockTransfer(link)) {
+                updatePrimaryCta();
+                refreshDockActionPill();
+                savePosition();
+              }
+            },
+          });
+        }
+        return;
+      }
+    }
 
     const rect = stage.getBoundingClientRect();
     const px = (e.clientX - rect.left - view.x) / view.scale;
@@ -2271,11 +2219,6 @@ export function createWorldController({
   });
 
   function resolveInitialPosition() {
-    // Debug-only station jump for device verification: ?debug=1&station=<landmarkId>
-    if (params.get('debug') === '1' && params.has('station')) {
-      const p = pointFor(params.get('station'));
-      if (p && Number.isFinite(p.x) && Number.isFinite(p.z)) return { point: p, yaw: 0.22 };
-    }
     const region = REGION_IDS.includes(params.get('region')) ? params.get('region') : 'wisdom';
     const saved = readJSON(POSITION_KEY);
     if (
@@ -2331,7 +2274,6 @@ export function createWorldController({
   // (e.g. saved at the Eightfold Path station, then progress reset to 0/14),
   // that spot becomes unwalkable and every path plan fails. Recover to entry.
   function recoverIfTrapped() {
-    if (params.get('debug') === '1' && params.has('station')) return false;
     if (terrain.isWalkable(position.x, position.z, C.footRadius)) return false;
     const near = terrain.nearestWalkable?.(position, { radius: C.footRadius, maxRadius: 2.6 });
     const target = near && terrain.isWalkable(near.x, near.z, C.footRadius) ? near : terrain.entry;
@@ -2351,7 +2293,7 @@ export function createWorldController({
       updateDecorations();
       updatePrimaryCta();
       updateView();
-      forceMapRepaint();
+      placeActor();
       if (overview?.open) renderOverview();
     }
   }
@@ -2876,19 +2818,25 @@ export function createWorldController({
       });
     }
 
-    // 1-Tap nearby dock landing pill (prevents accidental disembark when sailing through narrow 淨信峽灣 harbor channel)
+    // 1-Tap contextual dock transfer pill (both boarding on land & disembarking from boat)
     const dockBtn = $('#ag-dock-action');
     const dockBtnLabel = $('#ag-dock-action-label');
     let activeDockLink = null;
 
-    function findNearbyLandingLink() {
-      if (!terrain.isSailing(position) || !Array.isArray(terrain.transportLinks)) return null;
+    function resolveDockTransferLink({ dockId = null, unrestricted = false } = {}) {
+      if (!Array.isArray(terrain.transportLinks)) return null;
+      const sailing = terrain.isSailing(position);
+      const wantFrom = sailing ? 'boat' : 'walk';
+      const wantTo = sailing ? 'walk' : 'boat';
+      const maxFrom = sailing ? 9.0 : 7.5;
+      const maxTo = sailing ? 9.5 : 9.0;
       let best = null;
       for (const link of terrain.transportLinks) {
-        if (link.modeFrom !== 'boat' || link.modeTo !== 'walk') continue;
+        if (link.modeFrom !== wantFrom || link.modeTo !== wantTo) continue;
+        if (dockId && link.dockId !== dockId) continue;
         const dFrom = Math.hypot(position.x - link.from.x, position.z - link.from.z);
         const dTo = Math.hypot(position.x - link.to.x, position.z - link.to.z);
-        if (dFrom > 9.0 && dTo > 9.5) continue;
+        if (!unrestricted && dFrom > maxFrom && dTo > maxTo) continue;
         if (!terrain.validTransportLink?.(link)) continue;
         const score = Math.min(dFrom, dTo);
         if (!best || score < best.score) best = { link, score };
@@ -2896,31 +2844,41 @@ export function createWorldController({
       return best?.link || null;
     }
 
-    function updateDockActionPill() {
-      if (!dockBtn) return;
-      activeDockLink = !autoWalk && canControl() ? findNearbyLandingLink() : null;
-      dockBtn.hidden = !activeDockLink;
-      if (activeDockLink && dockBtnLabel) {
-        const dockInfo = (terrain.boardingAreas || []).find(d => d.id === activeDockLink.dockId);
-        dockBtnLabel.textContent = dockInfo?.label ? t('靠岸下船（{label}）', { label: t(dockInfo.label) }) : t('靠岸下船');
-      }
-    }
-
-    dockBtn?.addEventListener('click', () => {
-      if (!canControl() || !activeDockLink) return;
+    function executeDockTransfer(link) {
+      if (!canControl() || !link || !terrain.validTransportLink?.(link)) return false;
       audioFx.unlock();
       audioFx.playSoftUi();
       cancelAuto();
-      const target = activeDockLink.to;
+      const target = link.to;
       Object.assign(position, { x: target.x, z: target.z, y: terrain.heightAt(target.x, target.z) ?? target.y ?? 0 });
-      traveller.update({ position, distance: 0, moving: false, dt: 0, now: performance.now(), displayScale: view.scale, teleport: true, yaw: activeDockLink.yaw });
+      traveller.update({ position, distance: 0, moving: false, dt: 0, now: performance.now(), displayScale: view.scale, teleport: true, yaw: link.yaw });
       updateActorContrastMode();
       updateView();
       updatePrimaryCta();
       placeActor();
       updateDockActionPill();
       savePosition();
-      toast('小貓已靠岸下船，可自由步行探索。');
+      toast(link.modeTo === 'boat'
+        ? '小貓已登船出海，可點擊海面航行。'
+        : '小貓已靠岸下船，可自由步行探索。');
+      return true;
+    }
+
+    function updateDockActionPill() {
+      if (!dockBtn) return;
+      activeDockLink = !autoWalk && canControl() ? resolveDockTransferLink() : null;
+      dockBtn.hidden = !activeDockLink;
+      if (activeDockLink && dockBtnLabel) {
+        const dockInfo = (terrain.boardingAreas || []).find(d => d.id === activeDockLink.dockId);
+        const boarding = activeDockLink.modeTo === 'boat';
+        dockBtnLabel.textContent = dockInfo?.label
+          ? t(boarding ? '登船出海（{label}）' : '靠岸下船（{label}）', { label: t(dockInfo.label) })
+          : t(boarding ? '登船出海' : '靠岸下船');
+      }
+    }
+
+    dockBtn?.addEventListener('click', () => {
+      executeDockTransfer(activeDockLink);
     });
 
     view.scale = defaultScale();
@@ -2937,6 +2895,8 @@ export function createWorldController({
 
     ready = true;
     refreshDockActionPill = updateDockActionPill;
+    findDockTransferLink = resolveDockTransferLink;
+    performDockTransfer = executeDockTransfer;
     updateDockActionPill();
     $('#wisdom-loading').hidden = true;
     document.body.dataset.agWorldState = 'ready';
@@ -3131,11 +3091,9 @@ export function createWorldController({
         placeActor();
         updateDockActionPill();
       } else if (wasMoving) {
-        // Arrival frame: final camera/artwork bounds were never recomputed after
-        // movement stopped, leaving white unpainted areas until the next tap.
         updateView();
         placeActor();
-        forceMapRepaint();
+        updateDockActionPill();
       }
       wasMoving = moving;
       traveller.render(ts);
@@ -3208,7 +3166,7 @@ export function createWorldController({
       if (ready) {
         updatePrimaryCta();
         updateView();
-        forceMapRepaint();
+        placeActor();
         refreshDockActionPill();
       }
     },

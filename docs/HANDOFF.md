@@ -1,3 +1,42 @@
+# 2026-12-22｜直式重整（拆違建）、跨區順暢行走、一鍵上下船與畫質效能修復
+
+接續 `main`（`c22e6c2`，PR #243），在獨立分支 `refactor/ios-portrait-cleanup-and-boarding` 進行作者核准的就地重整（保留已驗證的 iOS 單一 `<canvas>` 防丟層保護與不搶先預解碼地圖策略，拆除疊層補丁與除錯技術債）。
+
+## 變更摘要
+1. **拆除疊層補丁與全部 `?debug=1` 除錯殘留**
+   - 合併重寫 `play/ending/ending.css`、`game_antigravity/reader.css`、`game_antigravity/styles.css` 內互壓的 `fix21`–`fix23` 區塊（並補齊 `.ag-nav-arrow--next.is-finish` 的 hover/active/focus 狀態優先權，避免點擊位移）。
+   - 移除 `game_antigravity/reader.js` 已被 `#ag-label-canvas` 取代的 `fix21/22/24` DOM 樣式硬蓋與 `updateReaderDebug` 面板／計時器，離開直式時同步移除 `#ag-label-canvas`。
+   - 還原官網獨立繪本 `mindfulness/book/book.js`（`index.html`）與 `four-purities-six-recollections/book/book.js`（`index.html`），直式遊戲調整全數收斂回 `game_antigravity/reader.js`。
+   - 徹底清除 `artwork.js`、`world.js`、`cutscenes.js`、`reader.js`、`styles.css`、`ending.js` 的 `?debug=1` 面板、`?station=` 鉤子、`__agPieceDebug`、`__agDebug`、洩漏 `setInterval` 與所有 `ctx.getImageData()` 除錯讀回。
+2. **效能與畫質恢復（維持 iOS 防丟層單層畫布）**
+   - `game25D/continuous/artwork.js`：移除每幀 5 次同步 `ctx.getImageData()` GPU 讀回；將直式地圖畫布倍率由 `DPR=1` 恢復為安全清晰上限 `Math.min(devicePixelRatio || 1, 2)`，並匯出 `syncViewport(view)` 供 `world.js` 於 `updateView()` 同幀重繪。
+   - `game_antigravity/cutscenes.js`、`play/ending/ending.js`：維持單一烘焙遮罩畫布，倍率同步恢復為 `Math.min(devicePixelRatio || 1, 2)`。
+3. **直式跨區行走（王都↔竹林、王都→八正道半島）順暢化**
+   - `game_antigravity/world.js`：移除按單一 `regionId` 硬夾（`MAINLAND_PORTRAIT_REGIONS`）與 `forceMapRepaint()` 的 `+0.01px` 停步抖動；`buildWorldCullIndex` 略過已由畫布接手的 `canvasDrawn` 節點；由 `getCoveredRegionView` 連續平滑夾緊整片世界並於 `updateView()` 同幀呼叫 `artwork.syncViewport(view)`。
+4. **上下船一鍵操作與介面細節**
+   - `game_antigravity/world.js`、`game_antigravity/ui-translations.js`：`#ag-dock-action` 擴充為雙向支援「登船出海（碼頭名）」與「靠岸下船（碼頭名）」（四語同步）；地圖上浮動的「登船出海」提示標籤支援直接點擊（近距立刻轉乘、遠距自動走到碼頭後登船）。
+   - `game_antigravity/styles.css`：設定／確認視窗右上 `×` 按鈕熱區加大至 `48×48px`。
+5. **結尾首看規則恢復**
+   - `play/ending/ending.js`：恢復「首看僅保留暫停與倍速（`1x/1.5x/2x`），重看（`rewatchUnlocked`）才顯示並啟用『下一段』與『直接看片尾經文』」，同時保留站內 `sutra-reader` 片尾經文連結。
+6. **統一快取版號**
+   - 所有受影響入口與模組統一更新為 `portrait-refactor-20261222-1`（含 `i18n.js`／`ui-translations.js` 單一實例）。
+
+## 驗證結果
+- `node --check` 全部修改 JS 通過。
+- `python3 -B scripts/build-seo.py --check` 通過；根目錄 `googlee0c995331ec518ae.html` SHA-256 不變。
+- `node play/route/check-route.mjs`、`node scripts/check-game25d-display-landmarks.mjs` 全數通過。
+- Headless Chromium Playwright（直式 `393×793 @ DPR 2` ＋ 橫式 `1280×800`）：
+  - 過場／地圖／結尾直式畫布皆為 `786×1586`（DPR 2），帶 `?debug=1` 亦無任何除錯面板或全域變數。
+  - 直式行走鏡頭每 `120ms` 最大位移 `19.2px`（無邊界瞬跳）。
+  - 碼頭陸側顯示「登船出海（四不壞淨港）」→ 點按登船切為「靠岸下船（四不壞淨港）」→ 點按回岸 → 直接點浮動「登船出海」標籤一鍵登船皆通過。
+  - 設定頁 `×` 實測 `48×48px`。
+  - 結尾首看隱藏跳段鈕、重看解鎖跳段鈕並保留站內經文連結。
+  - 0 console error、0 page error；橫式無回歸。
+- **未驗證限制**：以上為 headless Chromium 驗證，尚未於實體 iPhone Safari 實機驗證 DPR 2 單層畫布顯存與觸控手感。
+- **發佈狀態**：已開立審閱分支與 PR，待作者確認後再合併發佈。
+
+---
+
 # 2026-12-21｜直式 fix27：標籤 canvas 重疊
 
 接續 main（PR #242 已合併部署，版號 ios-portrait-fix26-20261221-29）。實機直式 vp=393x793：標籤 canvas 已可見（labCv=4），其他本標籤完整；僅第6本第1幕 Dharma-follower 尾端被 Stream-entry 標籤遮住。

@@ -226,27 +226,6 @@ function renderSceneArtLabels(visible) {
     return label;
   }));
   artSceneLabels.hidden = items.length === 0;
-  // fix25: portrait labels were blank on device despite outer reader
-  // inline styles (sync timing / rebuild). Force paint at creation in
-  // this document. Portrait phones only; landscape unchanged.
-  if (matchMedia('(max-width:719px) and (orientation:portrait)').matches && items.length) {
-    const imp=(el,prop,val)=>el.style.setProperty(prop,val,'important');
-    imp(artSceneLabels,'display','block'); imp(artSceneLabels,'z-index','40');
-    imp(artSceneLabels,'opacity','1'); imp(artSceneLabels,'visibility','visible');
-    for (const label of artSceneLabels.children) {
-      imp(label,'mix-blend-mode','normal'); imp(label,'opacity','1');
-      imp(label,'visibility','visible'); imp(label,'color','#3a2a18');
-      imp(label,'-webkit-text-fill-color','#3a2a18');
-      imp(label,'background-color','rgba(255,248,225,0.94)');
-      imp(label,'z-index','41');
-      const fs=parseFloat(getComputedStyle(label).fontSize);
-      if (!Number.isFinite(fs)||fs<12) imp(label,'font-size','13px');
-      for (const child of label.querySelectorAll('*')) {
-        imp(child,'color','#3a2a18'); imp(child,'-webkit-text-fill-color','#3a2a18');
-        imp(child,'opacity','1'); imp(child,'visibility','visible');
-      }
-    }
-  }
   applySceneArtResponsiveLayout();
   syncEndArrowAvoidance();
   if (items.some(item => item.opticalCenter)) queueArtworkGeometry();

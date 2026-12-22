@@ -105,7 +105,6 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
      const source=images.get(spec.art);
      if(source){canvasPieces.push({p,spec,source});outer.style.visibility='hidden';outer.dataset.canvasDrawn='1';}
      else content.style.backgroundImage='url("'+spec.art+'")';
-     const dbg=doc.defaultView.__agPieceDebug??={tiles:0,pieces:[]};dbg.tiles=0;dbg.canvasTiles=0;dbg.canvasPieces=canvasPieces.length;doc.defaultView.__agPieceDebug=dbg;
     }else content.style.backgroundImage='url("'+spec.art+'")';
    }
    outer.append(content);root.append(outer);pieces.push({outer,p,map,content});
@@ -145,7 +144,6 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
   return root;
  };
  const world=await makeCopy(worldHost,false),map=await makeCopy(overviewHost,true);
- {const dbg=doc.defaultView.__agPieceDebug??={tiles:0,pieces:[]};dbg.images=[...images.entries()].map(([src,im])=>(src.startsWith('data:')?'data':src.split('/').pop())+':'+im.complete+'/'+im.naturalWidth+'x'+im.naturalHeight);doc.defaultView.__agPieceDebug=dbg;}
  // This whole tree crosses the old regional source boundary. Its visible
  // branches reuse the exact prepared painting, with real background holes,
  // rather than an obsolete regional silhouette or a rectangle over the road.
@@ -166,17 +164,20 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
  const observer=new ResizeObserver(fitMap);observer.observe(overviewHost);fitMap();
 
  function drawViewportCanvas(view){
-  if(!canvasPieces.length)return;
+  if(disposed||!canvasPieces.length||!view)return;
   const stage=worldHost.parentElement;if(!stage)return;
   if(!viewportCanvas){viewportCanvas=doc.createElement('canvas');viewportCanvas.className='ag-map-viewport-canvas';Object.assign(viewportCanvas.style,{position:'absolute',left:'0',top:'0',width:'100%',height:'100%',pointerEvents:'none',zIndex:'0'});stage.insertBefore(viewportCanvas,worldHost);}
   const w=Math.round(view.width),h=Math.round(view.height);
-  const key=[w,h,view.x.toFixed(1),view.y.toFixed(1),view.scale.toFixed(3)].join('|');
+  if(w<=0||h<=0)return;
+  const dpr=Math.min(doc.defaultView.devicePixelRatio||1,2);
+  const key=[w,h,dpr,view.x.toFixed(2),view.y.toFixed(2),view.scale.toFixed(4)].join('|');
   if(key===lastCanvasView)return;lastCanvasView=key;
-  if(viewportCanvas.width!==w||viewportCanvas.height!==h){viewportCanvas.width=w;viewportCanvas.height=h;}
+  const cw=Math.round(w*dpr),ch=Math.round(h*dpr);
+  if(viewportCanvas.width!==cw||viewportCanvas.height!==ch){viewportCanvas.width=cw;viewportCanvas.height=ch;}
   const ctx=viewportCanvas.getContext('2d');if(!ctx)return;
-  ctx.clearRect(0,0,w,h);let drawn=0;
-  // fix21: fill with atlas-aligned ocean first so feather bands blend into
-  // the same sea instead of the stage's different tile.
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  ctx.clearRect(0,0,w,h);
+  // Paint atlas-aligned ocean first so coast/feather bands blend seamlessly everywhere.
   if(canvasOcean.image){
    const tile=1567.5*view.scale,img=canvasOcean.image;
    const ox=((view.x%tile)+tile)%tile-tile,oy=((view.y%tile)+tile)%tile-tile;
@@ -189,20 +190,15 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
    if(ix2<=ix1||iy2<=iy1)continue;
    const rx=source.naturalWidth/spec.scene.width,ry=source.naturalHeight/spec.scene.height;
    ctx.drawImage(source,(ix1-p.offset.x)*rx,(iy1-p.offset.y)*ry,(ix2-ix1)*rx,(iy2-iy1)*ry,ix1*view.scale+view.x,iy1*view.scale+view.y,(ix2-ix1)*view.scale,(iy2-iy1)*view.scale);
-   drawn++;
   }
-  // fix21: scenery transition/coast plates over piece edges (DOM order)
+  // Paint scenery transition, coast, and peninsula plates in layer order.
   for(const {spec,image} of canvasScenery){
    const ix1=Math.max(spec.left,viewAtlas.left),iy1=Math.max(spec.top,viewAtlas.top);
    const ix2=Math.min(spec.left+spec.width,viewAtlas.right),iy2=Math.min(spec.top+spec.height,viewAtlas.bottom);
    if(ix2<=ix1||iy2<=iy1)continue;
    const rx=image.naturalWidth/spec.width,ry=image.naturalHeight/spec.height;
    ctx.drawImage(image,(ix1-spec.left)*rx,(iy1-spec.top)*ry,(ix2-ix1)*rx,(iy2-iy1)*ry,ix1*view.scale+view.x,iy1*view.scale+view.y,(ix2-ix1)*view.scale,(iy2-iy1)*view.scale);
-   drawn++;
   }
-  const dbg=doc.defaultView.__agPieceDebug??={};dbg.vpCanvasDrawn=drawn;dbg.vpScenery=canvasScenery.length;dbg.vpCanvasAt=Date.now();dbg.vpDraws=(dbg.vpDraws||0)+drawn;dbg.vpRects=canvasPieces.filter(({p})=>p.atlasRect.left<viewAtlas.right&&p.atlasRect.right>viewAtlas.left&&p.atlasRect.top<viewAtlas.bottom&&p.atlasRect.bottom>viewAtlas.top).map(({p})=>p.regionId+':'+Math.round(Math.max(p.atlasRect.left,viewAtlas.left)*view.scale+view.x)+','+Math.round(Math.max(p.atlasRect.top,viewAtlas.top)*view.scale+view.y)+' '+Math.round((Math.min(p.atlasRect.right,viewAtlas.right)-Math.max(p.atlasRect.left,viewAtlas.left))*view.scale)+'x'+Math.round((Math.min(p.atlasRect.bottom,viewAtlas.bottom)-Math.max(p.atlasRect.top,viewAtlas.top))*view.scale)).join(' ');
-  try{const smp=(x,y)=>{const px=ctx.getImageData(x,y,1,1).data;return [px[0],px[1],px[2],px[3]].join(',');};dbg.vpCanvasSample=smp(Math.floor(w/2),Math.floor(h/2));dbg.vpSamples='L'+smp(8,Math.floor(h/2))+' R'+smp(w-9,Math.floor(h/2))+' T'+smp(Math.floor(w/2),8)+' B'+smp(Math.floor(w/2),h-9);}catch{dbg.vpCanvasSample='err';}
-  doc.defaultView.__agPieceDebug=dbg;
  }
  function update({position,view,actorRect=null,labelBounds=null,labelObstacles=[],modal=false,progress}={}){
   if(disposed||!position||!view)return;lastView={...view};lastProgress=progress;
@@ -225,8 +221,6 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
   }
   drawViewportCanvas(view);
   const margin=300,bounds={left:-view.x/view.scale-margin,top:-view.y/view.scale-margin,right:(view.width-view.x)/view.scale+margin,bottom:(view.height-view.y)/view.scale+margin};
-  // fix6: on portrait phones world.js owns piece culling; this second system
-  // (margin 300 vs 600, different timing) fought it and left white holes.
   const portraitPhoneCull=doc.defaultView.matchMedia?.('(orientation: portrait) and (max-width: 760px)').matches;
   if(!portraitPhoneCull)for(const item of pieces)if(!item.map)item.outer.style.visibility=overlaps(item.p.atlasRect,bounds)?'visible':'hidden';
   for(const item of waters)item.water.setPaused(modal||!overlaps(item.p.atlasRect,bounds));
@@ -236,5 +230,5 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
   if(next&&next!==regionId){regionId=next;ambient?.destroy();ambient=createAmbientDrift({host:doc.querySelector('#wisdom-stage'),region:regionId});rememberRegionVisit(regionId,progress);const title=doc.querySelector('.wisdom-task>p:first-child');if(title)title.textContent='繪本山海・'+(SPECS[regionId]?.title||'山海之路');}
   ambient?.setPaused(modal);for(const p of patches)p.update?.({position,view,modal,progress});
  }
- return{update,inspect:()=>({version:C.version,kind:'single continuous world, rigid native artwork chunks',size:{width:C.width,height:C.height},copies:2,loadedImages:images.size,currentRegion:regionId,visibleChunks:pieces.filter(p=>!p.map&&p.outer.style.visibility!=='hidden').map(p=>p.p.regionId+':'+p.p.id),chunks:L.pieces.length,connections:terrain.connections?.length,sourceScale:L.sourceScale,northsea:north.inspect(),wisdomBridges:SPECS.wisdom.nativeBridges??null,water:waters.map(w=>w.water.inspect()),ambient:ambient?.inspect()??null,bridgePatches:patches.map(p=>p.inspect?.()),nativeForeground:foreground.filter(o=>o.nativeTree).map(o=>({id:o.id,sourceId:o.sourceId,footPixel:o.footPixel,depth:o.depth,visible:!o.e.hidden,layerDepth:o.e.dataset.depth})),rendererOwner:'original single traveller',view:lastView,disposed}),dispose(){if(disposed)return;disposed=true;observer.disconnect();ambient?.destroy();waters.forEach(w=>w.water.destroy());patches.forEach(p=>p.dispose?.());north.dispose();copies.forEach(c=>c.remove());viewportCanvas?.remove();new Set(foreground.map(f=>f.layer)).forEach(e=>e.remove());images.clear();}};
+ return{update,syncViewport:drawViewportCanvas,inspect:()=>({version:C.version,kind:'single continuous world, rigid native artwork chunks',size:{width:C.width,height:C.height},copies:2,loadedImages:images.size,currentRegion:regionId,visibleChunks:pieces.filter(p=>!p.map&&p.outer.style.visibility!=='hidden').map(p=>p.p.regionId+':'+p.p.id),chunks:L.pieces.length,connections:terrain.connections?.length,sourceScale:L.sourceScale,northsea:north.inspect(),wisdomBridges:SPECS.wisdom.nativeBridges??null,water:waters.map(w=>w.water.inspect()),ambient:ambient?.inspect()??null,bridgePatches:patches.map(p=>p.inspect?.()),nativeForeground:foreground.filter(o=>o.nativeTree).map(o=>({id:o.id,sourceId:o.sourceId,footPixel:o.footPixel,depth:o.depth,visible:!o.e.hidden,layerDepth:o.e.dataset.depth})),rendererOwner:'original single traveller',view:lastView,disposed}),dispose(){if(disposed)return;disposed=true;observer.disconnect();ambient?.destroy();waters.forEach(w=>w.water.destroy());patches.forEach(p=>p.dispose?.());north.dispose();copies.forEach(c=>c.remove());viewportCanvas?.remove();new Set(foreground.map(f=>f.layer)).forEach(e=>e.remove());images.clear();}};
 }

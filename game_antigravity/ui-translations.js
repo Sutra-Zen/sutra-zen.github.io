@@ -2560,10 +2560,20 @@ export const UI_TRANSLATIONS = {
     "en": "Dock and Disembark ({label})",
     "ja": "岸に着けて船を降りる（{label}）"
   },
+  "登船出海（{label}）": {
+    "zh-Hans": "登船出海（{label}）",
+    "en": "Board and Sail ({label})",
+    "ja": "船に乗って海へ（{label}）"
+  },
   "小貓已靠岸下船，可自由步行探索。": {
     "zh-Hans": "小猫已靠岸下船，可自由步行探索。",
     "en": "The kitten has disembarked. You can explore freely on foot.",
     "ja": "子猫が岸に着いて船を降りました。自由に歩いて探索できます。"
+  },
+  "小貓已登船出海，可點擊海面航行。": {
+    "zh-Hans": "小猫已登船出海，可点击海面航行。",
+    "en": "The kitten has boarded the boat. Tap the sea to sail.",
+    "ja": "子猫が船に乗りました。海面をタップして航海できます。"
   },
   "前方路況稍窄，請點擊鄰近路面或使用方向鍵微調。": {
     "zh-Hans": "前方路况稍窄，请点击附近路面或使用方向键微调。",
