@@ -33,24 +33,8 @@
 @media(prefers-reduced-motion:reduce){.journey-ending__copy{will-change:auto}.journey-ending__home{transition:none}}
 
 .journey-ending__art-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-@media(orientation:portrait) and (max-width:760px){.journey-ending__viewport{mask-image:none;-webkit-mask-image:none}.journey-ending__copy{will-change:auto}}
-
-/* fix21: rewatch controls wrap to two rows on portrait phones and the footer
-   (z3) invaded the crawl viewport (z1) by ~18px, covering subtitle line 2. */
 @media(orientation:portrait) and (max-width:760px){
-  .journey-ending:has(.journey-ending__rewatch-btn:not([hidden])) .journey-ending__viewport{bottom:calc(124px + env(safe-area-inset-bottom,0px))}
-  .journey-ending__copy{width:calc(100% - 48px);letter-spacing:0;overflow-wrap:break-word;box-sizing:border-box}
-}
-
-/* fix22: long subtitle paragraphs clipped from line 3 in portrait;
-   smaller type + taller viewport above two-row controls */
-@media(orientation:portrait) and (max-width:760px){
-  .journey-ending__copy{font-size:20px;line-height:1.7}
-  .journey-ending__viewport{bottom:calc(132px + env(safe-area-inset-bottom,0px))}
-}
-
-/* fix23: crawl viewport bottom still under two-row footer in portrait */
-@media(orientation:portrait) and (max-width:760px){
-  .journey-ending .journey-ending__viewport{bottom:calc(184px + env(safe-area-inset-bottom,0px))!important}
-  .journey-ending .journey-ending__copy{font-size:18px!important;line-height:1.6!important}
+  .journey-ending__viewport{mask-image:none;-webkit-mask-image:none;bottom:calc(128px + env(safe-area-inset-bottom,0px))}
+  .journey-ending:has(.journey-ending__rewatch-btn:not([hidden])) .journey-ending__viewport{bottom:calc(184px + env(safe-area-inset-bottom,0px))}
+  .journey-ending__copy{width:calc(100% - 48px);font-size:19px;line-height:1.65;letter-spacing:0;overflow-wrap:break-word;box-sizing:border-box;will-change:auto}
 }

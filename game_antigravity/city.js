@@ -14,7 +14,7 @@ import { initializeCityThoughts } from '../play/city/thoughts.js?v=city-labels-t
 import { T } from '../play/city/text.js?v=city-labels-top-20261213-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=singleton-store-20261220-2';
-import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=webp-sutra-20261216-1';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-refactor-20261222-1';
 import { getCityCanonicalEdition } from './city-source-i18n.js?v=game-four-languages-20261212-1';
 import { buildSutraReaderUrl, openInAppSutraReader } from './sutra-modal.js?v=sutra-ref-20261219-1';
 

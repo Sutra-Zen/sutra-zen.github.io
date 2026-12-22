@@ -6,7 +6,7 @@ import { canReadGameBook, canReviewGameBook } from '../play/route/eligibility.js
 import { entryComplete, getRequiredStoryEvent } from '../play/story/flow.js?v=singleton-store-20261220-2';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
 import { readerEntryLabel } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
-import { t, getLanguage, onLocaleChange } from './i18n.js?v=webp-sutra-20261216-1';
+import { t, getLanguage, onLocaleChange } from './i18n.js?v=portrait-refactor-20261222-1';
 
 const BOOK_IDS = new Set(CATALOG.map(book => book.id));
 const BASE = new URL('./', import.meta.url);
@@ -15,7 +15,7 @@ const SUTRA_READER_BASE = new URL('../sutra-reader/', import.meta.url);
 const SUTRA_READER_PATHS = new Set([SUTRA_READER_BASE.pathname, new URL('index.html', SUTRA_READER_BASE).pathname]);
 const MAP_PATH = new URL('index.html', BASE).pathname;
 const OWNER_KEY = 'sutrazenAGView';
-const READER_CACHE_VERSION = 'ios-portrait-fix27-20261221-30';
+const READER_CACHE_VERSION = 'portrait-refactor-20261222-1';
 
 export function connectReaderHost() {
   try {

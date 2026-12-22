@@ -13,8 +13,8 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-portrait-fix27-20261221-30';
-import { t, getLanguage } from './i18n.js?v=webp-sutra-20261216-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=portrait-refactor-20261222-1';
+import { t, getLanguage } from './i18n.js?v=portrait-refactor-20261222-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
 
@@ -772,57 +772,15 @@ const INJECTED_CSS = `
       pointer-events: none !important;
       z-index: 5 !important;
     }
-    /* fix21: scene-art labels use mix-blend-mode:multiply against a
-       transparent backdrop (wide art lives outside #art-frame); iOS drops
-       that layer in portrait, leaving empty sign frames. Normal blend with
-       the same dark-brown colour paints. */
-    /* fix22: fix21 targeted .scene-art-label which no book uses; real
-       labels are #art-label/#art-labels/#overlay-labels/.art-overlay.
-       Force paint: normal blend, opaque, dark text fill. */
-    html body.ag-inner-illustrated :is(#art-label,#art-labels>*,#overlay-labels>*,#art-overlays>.art-overlay,.art-label,.art-overlay,.overlay-label,.scene-art-label,[data-label]),
-    html body.ag-inner-illustrated :is(#art-label,#art-labels>*,#overlay-labels>*,#art-overlays>.art-overlay,.art-label,.art-overlay,.overlay-label) * {
-      mix-blend-mode: normal !important;
-      opacity: 1 !important;
-      visibility: visible !important;
-      color: #3a2a18 !important;
-      -webkit-text-fill-color: #3a2a18 !important;
-      background-color: rgba(255,248,225,0.94) !important;
-      text-shadow: none !important;
-      z-index: 30 !important;
-    }
-    html body.ag-inner-illustrated :is(#art-label,#art-labels>*,#overlay-labels>*,.art-overlay,.art-label,[data-label])::before,
-    html body.ag-inner-illustrated :is(#art-label,#art-labels>*,#overlay-labels>*,.art-overlay,.art-label,[data-label])::after {
-      color: #3a2a18 !important;
-      -webkit-text-fill-color: #3a2a18 !important;
-      opacity: 1 !important;
-      visibility: visible !important;
-    }
-    /* fix21: mindfulness summary card geometry reserved ~160px on the right
-       for a next-arrow that is actually the bottom finish button, leaving a
-       ~170px left-hugging card with clipped text. Widen inside safe band. */
+    /* Portrait summary overlays: top-align #art-summary so inserted titles stay
+       at scrollTop 0, and keep #summary-overlay within the viewport height. */
     html body.ag-inner-text-page .page.summary-scene .scene #summary-overlay {
-      left: 88px !important;
-      width: calc(100vw - 104px) !important;
-      padding-left: 18px !important;
       top: 56px !important;
       max-height: calc(100dvh - 68px) !important;
+      box-sizing: border-box !important;
     }
-    /* fix15: summary-scene (e.g. Five Aggregates scene 14 starry sky) is a
-       fixed full-bleed overlay whose #art-summary is its own scroll
-       container. Base justify-content:center clips the top when content is
-       taller than the frame (unreachable at scrollTop 0), and a title
-       prepended to .scene sits under the fixed art/summary layers.
-       Portrait: top-align inside the safe-band frame; title is inserted
-       into #art-summary by syncFromIframe. Landscape unchanged. */
-    /* fix18: higher specificity than the later base rule (justify center,
-       padding 74px) which silently overrode fix15 flex-start/padding:
-       flex centering put the prepended title at offsetTop 229 mid-screen.
-       html+class beats the later same-!important rule. Portrait only. */
     html body.ag-inner-text-page .page.summary-scene #art-summary {
       justify-content: flex-start !important;
-      /* fix16: inserting the scene title above the first line made the
-         browser's scroll anchoring shift scrollTop down by the title
-         height, leaving the title above the visible area on entry */
       overflow-anchor: none !important;
       padding: 18px max(56px, 11vw) 56px !important;
     }
@@ -832,14 +790,13 @@ const INJECTED_CSS = `
       max-width: 740px !important;
       margin-left: auto !important;
       margin-right: auto !important;
-      /* fix18: no sticky (fix17 sticky at offsetTop 229 covered a line
-         mid-screen); title is first child + order -1 at true top. */
       position: static !important;
     }
     html body.ag-inner-text-page .page.summary-scene .scene #summary-overlay .summary-row {
-      left: 0 !important;
-      width: 100% !important;
-      padding-left: 4px !important;
+      position: static !important;
+      left: auto !important;
+      width: auto !important;
+      padding-left: 8px !important;
       box-sizing: border-box !important;
     }
     body.ag-inner-text-page .page.heart-scene .scene {
@@ -1683,38 +1640,6 @@ function startSummaryTopGuard(summaryEl) {
   tick();
 }
 
-// fix17: ?debug=1 readout for the next device pass (normal players unaffected).
-let agDebugEl = null;
-function updateReaderDebug(summaryEl, pos) {
-  if (params.get('debug') !== '1') return;
-  // fix18: refresh readout live (scrolling did not update sumTop on device)
-  if (!updateReaderDebug.timer) {
-    updateReaderDebug.timer = setInterval(() => {
-      const el = frameDoc?.querySelector('.page.summary-scene #art-summary');
-      if (el && agDebugEl) updateReaderDebug(el, readInnerPosition());
-    }, 300);
-  }
-  if (!agDebugEl) {
-    agDebugEl = document.createElement('div');
-    agDebugEl.style.cssText = 'position:fixed;left:4px;right:4px;top:4px;z-index:9999;background:rgba(0,0,0,.82);color:#7CFC00;font:11px/1.5 monospace;padding:4px 6px;border-radius:6px;pointer-events:none;white-space:pre-wrap;word-break:break-all';
-    document.body.appendChild(agDebugEl);
-  }
-  const titleEl = summaryEl?.querySelector('.ag-scene-title, #page-title');
-  const sRect = summaryEl?.getBoundingClientRect();
-  const tRect = titleEl?.getBoundingClientRect();
-  const lab = frameDoc?.querySelector('#art-scene-labels .scene-art-label');
-  const labCss = lab ? frameWin.getComputedStyle(lab) : null;
-  const labRect = lab?.getBoundingClientRect();
-  const sumCard = frameDoc?.querySelector('.page.summary-scene #summary-overlay');
-  const sumRect = sumCard?.getBoundingClientRect();
-  const prevRect = prevBtn?.getBoundingClientRect();
-  const labCv = frameDoc?.getElementById('ag-label-canvas');
-  const extra = ` lab=${lab ? `${labCss.color}/${labCss.fontSize}/${labCss.mixBlendMode}@${Math.round(labRect.left)},${Math.round(labRect.top)} ${Math.round(labRect.width)}x${Math.round(labRect.height)}` : '-'} labCv=${labCv ? labCv.dataset.agDrawn : '-'} card=${sumRect ? `${Math.round(sumRect.left)},${Math.round(sumRect.top)} ${Math.round(sumRect.width)}x${Math.round(sumRect.height)}` : '-'} prev=${prevRect ? `${Math.round(prevRect.left)}-${Math.round(prevRect.right)}` : '-'}`;
-  agDebugEl.textContent = extra + ' ' + (summaryEl
-    ? `dbg idx=${pos?.index} sumTop=${Math.round(summaryEl.scrollTop)} clientH=${summaryEl.clientHeight} scrollH=${summaryEl.scrollHeight} titleOff=${titleEl ? titleEl.offsetTop : '-'} titleRel=${tRect && sRect ? Math.round(tRect.top - sRect.top) : '-'} docTop=${Math.round(frameDoc?.documentElement?.scrollTop || 0)} marker=${summaryEl.dataset.agTopResetFor || '-'} guard=${agSummaryGuard ? (agSummaryGuard.userMoved ? 'user' : 'on') : 'off'}`
-    : `dbg idx=${pos?.index} no-summary docTop=${Math.round(frameDoc?.documentElement?.scrollTop || 0)}`);
-}
-
 function syncFromIframe() {
   if (!frameDoc) return;
   if (isSkippedCurrentPage()) {
@@ -1737,41 +1662,13 @@ function syncFromIframe() {
   frameDoc.body.classList.toggle('ag-inner-illustrated', illustrated);
   frameDoc.body.classList.toggle('ag-inner-text-page', !illustrated);
   document.body.dataset.illustrated = String(illustrated);
-  // fix24: labels/summary card still failed on device after CSS-only
-  // rounds (equal-specificity later book rules / container units).
-  // Inline !important styles beat every stylesheet rule. Portrait only.
-  if (window.matchMedia('(max-width: 719px) and (orientation: portrait)').matches) {
-    const setImp = (el, prop, val) => el?.style.setProperty(prop, val, 'important');
+  const isPortraitPhone = window.matchMedia('(max-width: 719px) and (orientation: portrait)').matches;
+  if (isPortraitPhone) {
     const labelHost = frameDoc.getElementById('art-scene-labels');
     if (labelHost && labelHost.children.length) {
       labelHost.hidden = false;
-      setImp(labelHost, 'display', 'block');
-      setImp(labelHost, 'z-index', '40');
-      setImp(labelHost, 'opacity', '1');
-      setImp(labelHost, 'visibility', 'visible');
-      for (const label of labelHost.querySelectorAll('.scene-art-label')) {
-        setImp(label, 'mix-blend-mode', 'normal');
-        setImp(label, 'opacity', '1');
-        setImp(label, 'visibility', 'visible');
-        setImp(label, 'color', '#3a2a18');
-        setImp(label, '-webkit-text-fill-color', '#3a2a18');
-        setImp(label, 'background-color', 'rgba(255,248,225,0.94)');
-        setImp(label, 'z-index', '41');
-        const fs = parseFloat(frameWin.getComputedStyle(label).fontSize);
-        if (!Number.isFinite(fs) || fs < 12) setImp(label, 'font-size', '13px');
-        for (const child of label.querySelectorAll('*')) {
-          setImp(child, 'color', '#3a2a18');
-          setImp(child, '-webkit-text-fill-color', '#3a2a18');
-          setImp(child, 'opacity', '1');
-          setImp(child, 'visibility', 'visible');
-        }
-      }
-      // fix26: device debug showed labels sized/dark/normal-blend yet
-      // glyphs never painted (iOS drops the label layer inside the
-      // container-type art-frame, same family as cutscene/map layers).
-      // Draw label text into a fresh fixed canvas in the inner document
-      // (single layer, like the proven cutscene canvas) at each label's
-      // measured rect; original DOM stays for accessibility.
+      // On iOS portrait phones, paint scene-art labels onto a single DPR-2 canvas
+      // so glyphs are never dropped inside container-type art-frames.
       const labels = [...labelHost.querySelectorAll('.scene-art-label')];
       let cv = frameDoc.getElementById('ag-label-canvas');
       if (!cv) {
@@ -1790,11 +1687,6 @@ function syncFromIframe() {
       const ctx = cv.getContext('2d');
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, vw, vh);
-      // fix27: expanding each box to its widest line made neighbouring
-      // labels overlap on device (Dharma-follower covered by
-      // Stream-entry). Wrap long lines at spaces/hyphens instead of
-      // widening, then nudge/shrink any boxes that still overlap so
-      // every label's full text stays visible. Portrait only (above).
       const items = [];
       for (const label of labels) {
         const r = label.getBoundingClientRect();
@@ -1819,7 +1711,7 @@ function syncFromIframe() {
           if (cur.trim()) lines.push(cur.trim());
         }
         let widest = Math.max(...lines.map(s => ctx.measureText(s).width));
-        if (widest > maxTextW) { // single unbreakable token: shrink to fit
+        if (widest > maxTextW) {
           fs = Math.max(8.5, fs * maxTextW / widest); setFont();
           widest = Math.max(...lines.map(s => ctx.measureText(s).width));
         }
@@ -1846,7 +1738,6 @@ function syncFromIframe() {
         if (!moved) break;
       }
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      let drawn = 0;
       for (const it of items) {
         ctx.font = `700 ${it.fs}px "PingFang TC","Noto Sans TC",sans-serif`;
         ctx.fillStyle = 'rgba(255,248,225,0.94)';
@@ -1857,38 +1748,26 @@ function syncFromIframe() {
         it.lines.forEach((s, i) => {
           ctx.fillText(s, it.cx, it.cy + (i - (it.lines.length - 1) / 2) * it.fs * 1.25, it.bw - 8);
         });
-        drawn++;
       }
-      cv.dataset.agDrawn = String(drawn);
     } else {
       frameDoc.getElementById('ag-label-canvas')?.remove();
     }
+
     const summaryOverlay = frameDoc.querySelector('.page.summary-scene #summary-overlay');
     if (summaryOverlay) {
-      // fix25: #summary-overlay's parent (#closing-shade) can start
-      // off-screen (wide-art centering, parent.left ~ -69), so a plain
-      // left:76px landed the card at viewport x~7 under the prev button.
-      // Offset by the parent's actual rect so the card sits at x=76.
+      // Offset relative to parent (#closing-shade) so the card clears the outer prev arrow.
       const parentRect = summaryOverlay.parentElement?.getBoundingClientRect();
-      setImp(summaryOverlay, 'left', `${Math.round(76 - (parentRect?.left || 0))}px`);
-      setImp(summaryOverlay, 'right', 'auto');
-      setImp(summaryOverlay, 'width', 'calc(100vw - 92px)');
-      setImp(summaryOverlay, 'padding-left', '20px');
-      setImp(summaryOverlay, 'box-sizing', 'border-box');
-      for (const row of summaryOverlay.querySelectorAll('.summary-row')) {
-        setImp(row, 'position', 'static');
-        setImp(row, 'left', 'auto');
-        setImp(row, 'width', 'auto');
-        setImp(row, 'padding-left', '8px');
-      }
+      summaryOverlay.style.setProperty('left', `${Math.round(76 - (parentRect?.left || 0))}px`, 'important');
+      summaryOverlay.style.setProperty('right', 'auto', 'important');
+      summaryOverlay.style.setProperty('width', 'calc(100vw - 92px)', 'important');
+      summaryOverlay.style.setProperty('padding-left', '20px', 'important');
     }
+  } else {
+    frameDoc.getElementById('ag-label-canvas')?.remove();
   }
-  // fix14: portrait text scene title + scroll reset AFTER layout classes
-  // apply (resetting before layout let content shift and clip line 1).
-  if (!illustrated && window.matchMedia('(max-width: 719px) and (orientation: portrait)').matches) {
+
+  if (!illustrated && isPortraitPhone) {
     const scene = frameDoc.querySelector('.page:not(.heart-scene) .scene');
-    // fix15: summary-scene title must live inside #art-summary (the fixed
-    // scroll overlay); in .scene it is covered by art/summary layers.
     const summaryEl = frameDoc.querySelector('.page.summary-scene #art-summary');
     const titleHost = summaryEl || scene;
     const existingTitle = summaryEl
@@ -1907,40 +1786,27 @@ function syncFromIframe() {
         }
         if (titleEl2.parentNode !== titleHost || titleHost.firstElementChild !== titleEl2) titleHost.prepend(titleEl2);
         if (titleEl2.textContent !== rawTitle) titleEl2.textContent = rawTitle;
-        // fix16: title insertion can land in a later sync than the scene
-        // change (isNewTextScene already false), and scroll anchoring then
-        // leaves #art-summary scrolled past the title. Force true top on
-        // insertion/move, once per scene index, without fighting later
-        // user scrolling (guarded by dataset marker).
         if (summaryEl && (titleMoved || summaryEl.dataset.agTopResetFor !== String(pos?.index))) {
           summaryEl.dataset.agTopResetFor = String(pos?.index);
           startSummaryTopGuard(summaryEl);
         }
       }
     }
-    // fix17: guard entry even when the title already existed (insertion
-    // block above skipped) — that path never reset scroll in fix16.
     if (summaryEl && summaryEl.dataset.agTopResetFor !== String(pos?.index)) {
       summaryEl.dataset.agTopResetFor = String(pos?.index);
       startSummaryTopGuard(summaryEl);
     }
-    updateReaderDebug(summaryEl, pos);
     if (isNewTextScene) {
       const resetScroll = () => {
         frameWin?.scrollTo(0, 0);
         frameDoc.documentElement.scrollTop = 0;
         frameDoc.body.scrollTop = 0;
-        // fix15: summary-scene scrolls inside #art-summary, not the window
         if (summaryEl) summaryEl.scrollTop = 0;
       };
       resetScroll();
       requestAnimationFrame(() => requestAnimationFrame(resetScroll));
       setTimeout(resetScroll, 60);
     }
-  }
-  // fix25: debug readout also on illustrated pages (scene labels live there)
-  if (illustrated && params.get('debug') === '1') {
-    updateReaderDebug(frameDoc.querySelector('.page.summary-scene #art-summary'), pos);
   }
 
   // Hide pure-art toggle on text-only / Heart Sutra / summary pages

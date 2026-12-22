@@ -12,15 +12,15 @@ import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
 import { ENDING_FINISHED_ID, entryComplete } from '../play/story/flow.js?v=singleton-store-20261220-2';
 import { BOOK_FLOWS, ENDING_EVENTS, ENDING_TRIGGER_ID } from '../play/story/handoff.js?v=webp-sutra-20261216-1';
 import { STORY_ACTORS, STORY_SCENES, canonicalStoryId } from '../play/story/data.js?v=webp-sutra-20261216-1';
-import { initializeStoryDialogue } from '../play/story/dialogue.js?v=ios-portrait-fix27-20261221-30';
+import { initializeStoryDialogue } from '../play/story/dialogue.js?v=portrait-refactor-20261222-1';
 import { initializeDoubtStage } from '../play/story/doubt-stage.js?v=game-four-languages-20261212-1';
-import { initializeJourneyEnding } from '../play/ending/ending.js?v=ios-portrait-fix27-20261221-30';
+import { initializeJourneyEnding } from '../play/ending/ending.js?v=portrait-refactor-20261222-1';
 import { consumeFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
 import { compactCompletionFeedback } from '../play/worldmap-v4/completion-feedback.js?v=webp-sutra-20261216-1';
 import { createStoryStage, warmStoryStageAssets } from './story-stage.js?v=webp-sutra-20261216-1';
 import { cityStore } from '../play/city/modules/store.js?v=joy-walk-game-1';
 import { MODULE_UI } from '../play/city/modules/text.js?v=joy-walk-game-1';
-import { t, getLanguage, onLocaleChange } from './i18n.js?v=webp-sutra-20261216-1';
+import { t, getLanguage, onLocaleChange } from './i18n.js?v=portrait-refactor-20261222-1';
 import { getStoryText, getStoryActorName, getStorySource } from './story-i18n.js?v=webp-sutra-20261216-1';
 
 const booksById = new Map(CATALOG.map(book => [book.id, book]));

@@ -3238,12 +3238,13 @@ html[lang="en"] .ag-sm-truths__row .ag-sm-pill > span:last-child {
   overflow-wrap: normal;
 }
 
-/* Portrait phones: mainland pieces are 2455 atlas px wide; at scale 0.95 x DPR3 the
-   raster is ~7000px, and mask-image/contain:paint/overflow:hidden on the piece and the
-   11600x5100 .continuous-art force single offscreen surfaces iOS leaves unpainted (white).
-   Drop those traps on portrait phones so tiles can rasterize independently. */
+/* Portrait phones: mainland, northsea, and scenery plates are rendered onto
+   the single viewport canvas to stay within iOS CoreAnimation layer budgets. */
 @media (orientation: portrait) and (max-width: 760px) {
-  #wisdom-world .continuous-art { overflow: visible !important; }
+  #wisdom-world .continuous-art {
+    overflow: visible !important;
+    background-color: transparent !important;
+  }
   #wisdom-world .continuous-piece,
   #wisdom-world .continuous-seam {
     mask-image: none !important;
@@ -3251,26 +3252,28 @@ html[lang="en"] .ag-sm-truths__row .ag-sm-pill > span:last-child {
     contain: none !important;
     overflow: visible !important;
   }
-  /* fix6: cull A/B concluded - forcing all 118 pieces + 70 tiles + occluders
-     visible overloads iOS layer budget and tiles stay white. world.js is now
-     the single cull system (artwork.js cull disabled on portrait phones). */
-  /* fix7: the 11920x5100 art root must not paint its own background layer;
-     unpainted areas should show the stage ocean, never white/blue slabs. */
-  #wisdom-world .continuous-art { background-color: transparent !important; }
-  #wisdom-world .continuous-piece-tile { display: block; background: transparent; }
-  /* fix10: viewport canvas already paints mainland art and samples colored,
-     yet white stations persist under scenery plates/occluders in the huge
-     transformed tree. Hide those DOM layers on portrait phones (canvas art
-     contains the painting); peninsula DOM art is in .continuous-piece, kept. */
   #wisdom-world .continuous-scenery-plate,
-  #wisdom-world .continuous-occluder { display: none !important; }
-  /* fix20: northsea peak/northern DOM layers in the huge transformed tree
-     stay unpainted (white upper half at the peak station); the viewport
-     canvas already paints the prepared northsea painting. */
+  #wisdom-world .continuous-occluder,
   #wisdom-world .continuous-northsea-peaks,
-  #wisdom-world .continuous-northern-scenery { display: none !important; }
-  /* fix21: 1411px DOM seam patch rasterised blurry over canvas bottom */
-  #wisdom-world .ag-effort-bridge-seam { display: none !important; }
+  #wisdom-world .continuous-northern-scenery,
+  #wisdom-world .ag-effort-bridge-seam {
+    display: none !important;
+  }
 }
-.ag-debug-panel{position:fixed;left:8px;top:8px;z-index:9999;background:rgba(255,0,0,.85);color:#fff;font:12px monospace;padding:6px 8px;max-width:90vw;word-break:break-all;pointer-events:none}
-body.ag-debug #wisdom-stage{outline:6px solid red;outline-offset:-6px}
+
+/* Make live dock boarding hint tags tappable for 1-tap walk-and-board. */
+#wisdom-world .continuous-boarding-hint:not(.overview-hint) {
+  pointer-events: auto;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+/* Larger tap hit target for modal close (×) buttons on phones. */
+.ag-settings__header .ag-icon-btn {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  min-height: 48px;
+  margin: -4px -6px -4px 0;
+  font-size: 24px;
+}

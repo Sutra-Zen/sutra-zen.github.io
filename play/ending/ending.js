@@ -17,7 +17,7 @@ const SPEEDS = Object.freeze([1, 1.5, 2]);
 const clamp = (n,min,max) => Math.max(min,Math.min(max,n));
 const getEvent = id => EVENT_BY_ID instanceof Map ? EVENT_BY_ID.get(id) : EVENT_BY_ID[id];
 export function initializeJourneyEnding({host=document.body,onCheckpoint,onComplete,onShelf,t,eventText,eventSource,onLocaleChange}={}) {
- const styleURL=new URL('./ending.css?v=ios-portrait-fix27-20261221-30',import.meta.url).href;
+ const styleURL=new URL('./ending.css?v=portrait-refactor-20261222-1',import.meta.url).href;
  if(![...document.querySelectorAll('link[rel=stylesheet]')].some(n=>n.href===styleURL)) {
   const link=document.createElement('link');link.rel='stylesheet';link.href=styleURL;document.head.append(link);
  }
@@ -133,7 +133,7 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   speedButton.classList.toggle('is-boosted',rate>1);
  }
  function syncRewatchControls(){
-  const showRewatch=Boolean(phase==='crawl'); /* fix22: first viewing too */
+  const showRewatch=Boolean(rewatchUnlocked&&phase==='crawl');
   if(nextStepButton)nextStepButton.hidden=!showRewatch;
   if(jumpVerseButton)jumpVerseButton.hidden=!showRewatch;
  }
@@ -183,15 +183,15 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
  function showNotice(msg){notice.textContent=msg;notice.hidden=!msg;}
  function currentImage(token,source){return Boolean(overlay&&token===imageToken&&art.getAttribute('src')===source);}
  function paintArtCanvas(){
-  // fix19: iOS portrait left ending img+shade+masked crawl unpainted
-  // (black, buttons only), same multi-layer drop as cutscenes fix6.
-  // Single viewport canvas with baked shade; img/shade removed from tree.
   if(!overlay||!artCanvas||!art.naturalWidth)return;
   if(!matchMedia('(orientation: portrait) and (max-width: 760px)').matches)return;
   const w=overlay.clientWidth||innerWidth,h=overlay.clientHeight||innerHeight;
-  if(artCanvas.width!==w)artCanvas.width=w;
-  if(artCanvas.height!==h)artCanvas.height=h;
+  const dpr=Math.min(window.devicePixelRatio||1,2);
+  const cw=Math.round(w*dpr),ch=Math.round(h*dpr);
+  if(artCanvas.width!==cw)artCanvas.width=cw;
+  if(artCanvas.height!==ch)artCanvas.height=ch;
   const ctx=artCanvas.getContext('2d');if(!ctx)return;
+  ctx.setTransform(dpr,0,0,dpr,0,0);
   ctx.fillStyle='#111c24';ctx.fillRect(0,0,w,h);
   const scale=Math.min(w/art.naturalWidth,h/art.naturalHeight),dw=art.naturalWidth*scale,dh=art.naturalHeight*scale;
   ctx.drawImage(art,(w-dw)/2,(h-dh)/2,dw,dh);
@@ -201,7 +201,6 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   ctx.fillStyle=grad;ctx.fillRect(0,0,w,h);
   art.style.display='none';
   const shade=overlay.querySelector('.journey-ending__shade');if(shade)shade.style.display='none';
-  try{const px=ctx.getImageData(Math.floor(w/2),Math.floor(h/3),1,1).data;overlay.dataset.canvasSample=[px[0],px[1],px[2],px[3]].join(',');}catch{overlay.dataset.canvasSample='err';}
  }
  function paintDecodedArt(token,source){
   if(!currentImage(token,source)||decodedImageToken!==token||document.hidden||suspended||imageReady)return;
@@ -313,12 +312,12 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   listen(pauseButton,'click',event=>{eat(event);if(phase!=='crawl'||!imageReady)return;paused=!paused;setPauseLabel();if(paused)pausePlayback();else resumePlayback();});
   listen(speedButton,'click',event=>{eat(event);if(phase!=='crawl'||!imageReady)return;speedIndex=(speedIndex+1)%SPEEDS.length;applyPlaybackSpeed();});
   listen(nextStepButton,'click',event=>{
-   eat(event);if(phase!=='crawl'||!imageReady)return;
+   eat(event);if(!rewatchUnlocked||phase!=='crawl'||!imageReady)return;
    if(paragraphIndex+1<paragraphs.length)showParagraph(paragraphIndex+1,{focus:false});
    else if(sceneIndex<2)showScene(sceneIndex+1);
    else showVerse();
   });
-  listen(jumpVerseButton,'click',event=>{eat(event);if(!imageReady)return;showVerse();});
+  listen(jumpVerseButton,'click',event=>{eat(event);if(!rewatchUnlocked||!imageReady)return;showVerse();});
   const endHold=()=>{clearTimeout(holdTimer);holdTimer=0;if(holdBoost){holdBoost=false;applyPlaybackSpeed();}};
   listen(viewport,'pointerdown',event=>{
    if(phase!=='crawl'||!imageReady||paused||event.button>0)return;

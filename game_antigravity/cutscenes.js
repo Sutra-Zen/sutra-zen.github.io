@@ -6,7 +6,7 @@ import { STORY_SCENES } from '../play/story/data.js?v=webp-sutra-20261216-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { PROLOGUE_EVENTS } from '../play/story/handoff.js?v=webp-sutra-20261216-1';
-import { t, onLocaleChange } from './i18n.js?v=webp-sutra-20261216-1';
+import { t, onLocaleChange } from './i18n.js?v=portrait-refactor-20261222-1';
 import { getStoryText } from './story-i18n.js?v=webp-sutra-20261216-1';
 
 const TITLE_CAT_ART_FALLBACK = new URL('../play/assets/CC1A7C32-0620-4DB2-BCD2-A9457A83C259.jpeg', import.meta.url).href;
@@ -129,9 +129,6 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     artCanvas.setAttribute('aria-hidden', 'true');
     let canvasPainted = false;
     let scrimEl = null;
-    let drawCount = 0;
-    let drawSample = 'none';
-    let decodeState = 'pending';
     const paintArtCanvas = (source = img) => {
       const sw = source.naturalWidth || source.width;
       const sh = source.naturalHeight || source.height;
@@ -139,7 +136,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       const w = overlay.clientWidth || window.innerWidth;
       const h = overlay.clientHeight || window.innerHeight;
       const portraitPhone = h > w && w <= 760;
-      const dpr = portraitPhone ? 1 : Math.min(2, window.devicePixelRatio || 1);
+      const dpr = Math.min(2, window.devicePixelRatio || 1);
       const cw = Math.round(w * dpr);
       const ch = Math.round(h * dpr);
       // Setting width/height clears the canvas; only resize when changed.
@@ -154,10 +151,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       const dx = (cw - dw) * (portrait ? 0.5 : 0.46);
       const dy = (ch - dh) * (portrait ? 0.42 : 0.5);
       ctx.drawImage(source, dx, dy, dw, dh);
-      // fix6: bake the scrim gradient into the canvas and drop the separate
-      // scrim/img layers on portrait phones. Debug proved canvas pixels are
-      // correct (sample=real art colour) yet the screen stayed black with
-      // img+canvas+scrim+marquee stacked; a single art layer is the test.
+      // Bake the dark vertical scrim into the single art canvas to avoid stacking extra layers on iOS.
       const grad = ctx.createLinearGradient(0, 0, 0, ch);
       grad.addColorStop(0, 'rgba(6,12,18,0.56)');
       grad.addColorStop(0.26, 'rgba(9,17,25,0.24)');
@@ -165,20 +159,13 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       grad.addColorStop(1, 'rgba(5,10,15,0.80)');
       ctx.fillStyle = grad;
       ctx.fillRect(0, 0, cw, ch);
-      drawCount += 1;
       canvasPainted = true;
-      try {
-        const px = ctx.getImageData(Math.floor(cw / 2), Math.floor(ch / 3), 1, 1).data;
-        drawSample = `${px[0]},${px[1]},${px[2]},${px[3]}`;
-      } catch { drawSample = 'err'; }
-      // fix6: once painted, remove img+scrim from the layer tree on portrait
-      // phones (decode already settled, so hiding cannot stall the gate).
-      if (portraitPhone) { img.style.display = 'none'; scrimEl?.remove(); }
+      if (portraitPhone) {
+        img.style.display = 'none';
+        scrimEl?.remove();
+      }
       return true;
     };
-    // Draw only after decode settles (load alone can precede decode on iOS,
-    // and drawImage of an undecoded img paints transparent). Race decode
-    // against a timeout so a hung decode() cannot block paint or the gate.
     const schedulePaint = () => {
       if (myToken !== decodeToken || !overlay) return;
       const attempt = async () => {
@@ -186,20 +173,20 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
         let source = img;
         try {
           if (typeof createImageBitmap === 'function') source = await createImageBitmap(img);
-        } catch { source = img; }
+        } catch {
+          source = img;
+        }
         if (myToken !== decodeToken || !overlay) return;
         paintArtCanvas(source);
         requestAnimationFrame(() => { if (myToken === decodeToken && overlay) paintArtCanvas(source); });
         setTimeout(() => { if (myToken === decodeToken && overlay) paintArtCanvas(source); }, 350);
       };
       if (typeof img.decode === 'function') {
-        decodeState = 'decoding';
         Promise.race([
-          img.decode().then(() => { decodeState = 'decoded'; }),
-          new Promise(r => setTimeout(() => { if (decodeState === 'decoding') decodeState = 'decode-timeout'; r(); }, 900)),
+          img.decode(),
+          new Promise(r => setTimeout(r, 900)),
         ]).then(attempt, attempt);
       } else {
-        decodeState = 'no-decode-api';
         attempt();
       }
     };
@@ -313,11 +300,6 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     overlay.append(img, artCanvas, scrim, viewport, footer);
     (host || document.body).append(overlay);
     img.src = primarySrc;
-    if (new URLSearchParams(location.search).has('debug')) {
-      const dbg=document.createElement('div');dbg.className='ag-debug-panel';dbg.textContent='cutscene loading '+primarySrc.split('/').pop();overlay.append(dbg);
-      const upd=()=>{const cs=getComputedStyle(img),cc=getComputedStyle(artCanvas),r=img.getBoundingClientRect();const el=document.elementFromPoint(innerWidth/2,innerHeight/3);const chain=document.elementsFromPoint(innerWidth/2,innerHeight/3).map(e=>e.className||e.tagName).join('>');dbg.textContent=`cutscene complete=${img.complete} natural=${img.naturalWidth}x${img.naturalHeight} current=${(img.currentSrc||'').split('/').pop()} gate=${artGateReleased} canvas=${canvasPainted} ${artCanvas.width}x${artCanvas.height} draws=${drawCount} sample=${drawSample} decode=${decodeState} img op=${cs.opacity} vis=${cs.visibility} disp=${cs.display} z=${cs.zIndex} rect=${Math.round(r.width)}x${Math.round(r.height)}@${Math.round(r.left)},${Math.round(r.top)} tf=${cs.transform} clip=${cs.clipPath} filter=${cs.filter} canvasVis=${cc.visibility} canvasZ=${cc.zIndex} atPoint=${el?el.className||el.tagName:'null'} chain=${chain}`;};
-      img.addEventListener('load',upd);img.addEventListener('error',upd);setInterval(upd,1000);
-    }
 
     try {
       const music = initializeGameMusic();
