@@ -15,7 +15,7 @@ import { createStoryOverlay } from './story-overlay.js?v=portrait-refactor-20261
 import { createCutsceneController } from './cutscenes.js?v=portrait-refactor-20261222-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { createReaderHost } from './reader-host.js?v=portrait-refactor-20261222-1';
+import { createReaderHost } from './reader-host.js?v=reader-labels-fix-20261224-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-refactor-20261222-1';
 import { readerEntryLabel, openSutraReader } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 

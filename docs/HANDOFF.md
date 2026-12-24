@@ -1,6 +1,29 @@
+# 2026-12-24｜根治直式繪本標籤雙字（修正 `#image-stage` 堆疊層級並移除 `#ag-label-canvas`）
+
+接續 `main`（PR #244，`f8f1d2a`），回應實機直式《五陰》第 4 幕雙字與阿欣全冊盤點報告。
+
+## 根因
+- 第 5～14 本書的 HTML 以 `<div id="image-stage">` 包住 `#art-frame`（第 1～4 本無此層），而 `game_antigravity/reader.js` 的 `INJECTED_CSS` 僅對 `#image-stage` 設了 `position: fixed !important;` 卻未設 `z-index`，在瀏覽器與 iOS Safari 建立 `z-index: 0` 獨立堆疊層，被外層 `<img id="wide-art" style="z-index: 1">` 直接蓋住，導致第 5～14 本寬圖頁的 `#art-scene-labels` 全部被壓在插畫後方。
+- 先前 PR #242/#243 另建 `z-index: 90` 的 `#ag-label-canvas` 覆畫米色方塊，雖蓋過 `#wide-art` 讓第 6 本顯字，卻在原生 DOM 原本就可見的書（如《五陰》等）造成雙字、位移與破壞手繪字體／旋轉／振假名樣式。
+
+## 修改
+- `game_antigravity/reader.js`：
+  - 為 `html body.ag-inner-illustrated .page .scene #image-stage` 補上 `z-index: 2 !important; background: transparent !important;`，讓第 5～14 本的 `#art-frame`、`#art-scene-labels` 與 `#art-overlays` 原生位於 `#wide-art`（`z-index: 1`）之上，同時不擋住後方 `#ag-ambient-bg`。
+  - 在 `ag-has-wide-art` 狀態下對 `#art-frame` 設 `isolation: auto !important;` 並對 `#art-scene-labels .scene-art-label` 設 `mix-blend-mode: normal !important;`，避免 WebKit／iOS Safari 在透明隔離層下因 `multiply` 漏繪字形，同時完整保留原本透明底、字體、角度與 `<ruby>` 樣式。
+  - 徹底移除 `#ag-label-canvas` 整段繪製邏輯（約 90 行）；離開直式手機時自動清除 `#summary-overlay` 的直式 inline 偏移。
+- 統一閱讀器相關入口與模組快取版號為 `reader-labels-fix-20261224-1`（`reader.html`、`reader-host.js`、`reader.js`、`app.js`、`shelf.js`、`index.html`、`shelf.html`）。
+
+## 驗證
+- `node --check` 全部修改 JS 通過；`python3 -B scripts/build-seo.py --check` 通過；`googlee0c995331ec518ae.html` SHA-256 保持不變。
+- Headless Chromium Playwright 直式 `393×793 @ DPR 2` 實測並人工檢視截圖：
+  - 《五陰》第 4 幕（色）、《四不壞淨與六念》第 1 幕（繁中四牌與英文版）、《八正道》第 3 幕（DANGER/TOXIC）、《四念處》第 6 幕（行住坐臥寤 10 標籤）、《安那般那》第 1 幕、《四禪》第 1 幕——7 組全數無 `#ag-label-canvas`、全數 `allAboveWideArt: true`、單一原生清晰標籤、零雙字、零米色方塊、0 console/page error。
+- **未驗證限制**：實體 iPhone Safari 待上線後實機複測。
+
+---
+
 # 2026-12-22｜直式重整（拆違建）、跨區順暢行走、一鍵上下船與畫質效能修復
 
-接續 `main`（`c22e6c2`，PR #243），在獨立分支 `refactor/ios-portrait-cleanup-and-boarding` 進行作者核准的就地重整（保留已驗證的 iOS 單一 `<canvas>` 防丟層保護與不搶先預解碼地圖策略，拆除疊層補丁與除錯技術債）。
+接續 `main`（`c22e6c2`，PR #243），於 PR #244（合併 SHA `f8f1d2a`，已部署）完成作者核准的就地重整（保留已驗證的 iOS 單一 `<canvas>` 防丟層保護與不搶先預解碼地圖策略，拆除疊層補丁與除錯技術債）。
 
 ## 變更摘要
 1. **拆除疊層補丁與全部 `?debug=1` 除錯殘留**
@@ -33,7 +56,7 @@
   - 結尾首看隱藏跳段鈕、重看解鎖跳段鈕並保留站內經文連結。
   - 0 console error、0 page error；橫式無回歸。
 - **未驗證限制**：以上為 headless Chromium 驗證，尚未於實體 iPhone Safari 實機驗證 DPR 2 單層畫布顯存與觸控手感。
-- **發佈狀態**：已開立審閱分支與 PR，待作者確認後再合併發佈。
+- **發佈狀態**：PR #244 已合併發佈（`f8f1d2a`，Pages Run `#51189709149` 成功）。
 
 ---
 

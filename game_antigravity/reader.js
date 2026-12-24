@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=portrait-refactor-20261222-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=reader-labels-fix-20261224-1';
 import { t, getLanguage } from './i18n.js?v=portrait-refactor-20261222-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -456,6 +456,13 @@ const INJECTED_CSS = `
     align-items: center !important;
     justify-content: center !important;
   }
+  /* Books 5–14 wrap #art-frame inside #image-stage while #wide-art sits outside at z-index: 1.
+     Lift #image-stage above #wide-art with a transparent backdrop so #art-scene-labels and
+     #art-overlays inside #art-frame are never covered by #wide-art or block #ag-ambient-bg. */
+  html body.ag-inner-illustrated .page .scene #image-stage {
+    z-index: 2 !important;
+    background: transparent !important;
+  }
   html body.ag-inner-illustrated .page .scene #art-frame,
   html body.ag-inner-illustrated.reader-unified-controls .page.reader-stable-artwork .scene #art-frame {
     position: fixed !important;
@@ -524,6 +531,12 @@ const INJECTED_CSS = `
     box-shadow: none !important;
     background: transparent !important;
     overflow: visible !important;
+    isolation: auto !important;
+  }
+  /* When wide-art renders outside #art-frame and #art is transparent, keep native
+     labels on normal blend so iOS Safari never drops multiply-on-transparent glyphs. */
+  html body.ag-inner-illustrated.ag-has-wide-art #art-scene-labels .scene-art-label {
+    mix-blend-mode: normal !important;
   }
   html body.ag-inner-illustrated.ag-has-wide-art .page #art-frame #art {
     opacity: 0 !important;
@@ -1663,107 +1676,21 @@ function syncFromIframe() {
   frameDoc.body.classList.toggle('ag-inner-text-page', !illustrated);
   document.body.dataset.illustrated = String(illustrated);
   const isPortraitPhone = window.matchMedia('(max-width: 719px) and (orientation: portrait)').matches;
-  if (isPortraitPhone) {
-    const labelHost = frameDoc.getElementById('art-scene-labels');
-    if (labelHost && labelHost.children.length) {
-      labelHost.hidden = false;
-      // On iOS portrait phones, paint scene-art labels onto a single DPR-2 canvas
-      // so glyphs are never dropped inside container-type art-frames.
-      const labels = [...labelHost.querySelectorAll('.scene-art-label')];
-      let cv = frameDoc.getElementById('ag-label-canvas');
-      if (!cv) {
-        cv = frameDoc.createElement('canvas');
-        cv.id = 'ag-label-canvas';
-        cv.setAttribute('aria-hidden', 'true');
-        cv.style.cssText = 'position:fixed;inset:0;z-index:90;pointer-events:none';
-        frameDoc.body.appendChild(cv);
-      }
-      const vw = frameWin.innerWidth, vh = frameWin.innerHeight;
-      const dpr = Math.min(frameWin.devicePixelRatio || 1, 2);
-      if (cv.width !== Math.round(vw * dpr) || cv.height !== Math.round(vh * dpr)) {
-        cv.width = Math.round(vw * dpr); cv.height = Math.round(vh * dpr);
-        cv.style.width = vw + 'px'; cv.style.height = vh + 'px';
-      }
-      const ctx = cv.getContext('2d');
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      ctx.clearRect(0, 0, vw, vh);
-      const items = [];
-      for (const label of labels) {
-        const r = label.getBoundingClientRect();
-        const rawLines = (label.innerText || label.textContent || '')
-          .split('\n').map(s => s.trim()).filter(Boolean);
-        if (!rawLines.length || r.width < 8 || r.height < 8) continue;
-        let fs = Math.max(11, Math.min(20, (r.height / rawLines.length) * 0.72));
-        const setFont = () => { ctx.font = `700 ${fs}px "PingFang TC","Noto Sans TC",sans-serif`; };
-        setFont();
-        const maxTextW = Math.min(128, r.width + 26);
-        const lines = [];
-        for (const raw of rawLines) {
-          if (ctx.measureText(raw).width <= maxTextW) { lines.push(raw); continue; }
-          const tokens = raw.match(/[^ \t-]+-?|[ \t]+/g) || [raw];
-          let cur = '';
-          for (const tok of tokens) {
-            const next = cur + tok;
-            if (cur.trim() && ctx.measureText(next.trim()).width > maxTextW) {
-              lines.push(cur.trim()); cur = tok.trimStart();
-            } else cur = next;
-          }
-          if (cur.trim()) lines.push(cur.trim());
-        }
-        let widest = Math.max(...lines.map(s => ctx.measureText(s).width));
-        if (widest > maxTextW) {
-          fs = Math.max(8.5, fs * maxTextW / widest); setFont();
-          widest = Math.max(...lines.map(s => ctx.measureText(s).width));
-        }
-        const bw = Math.min(vw - 8, Math.max(r.width, widest + 14));
-        const bh = Math.max(r.height, lines.length * fs * 1.25 + 8);
-        const cx = Math.min(Math.max(r.left + r.width / 2, bw / 2 + 2), vw - bw / 2 - 2);
-        items.push({ lines, fs, bw, bh, cx, cy: r.top + r.height / 2 });
-      }
-      for (let iter = 0; iter < 4; iter++) {
-        let moved = false;
-        for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++) {
-          const a = items[i], b = items[j];
-          const yOverlap = Math.abs(a.cy - b.cy) < (a.bh + b.bh) / 2;
-          const xOverlap = (a.bw + b.bw) / 2 - Math.abs(a.cx - b.cx);
-          if (!yOverlap || xOverlap <= 0) continue;
-          moved = true;
-          const dir = a.cx <= b.cx ? 1 : -1, shift = xOverlap / 2 + 1;
-          a.cx = Math.min(Math.max(a.cx - dir * shift, a.bw / 2 + 2), vw - a.bw / 2 - 2);
-          b.cx = Math.min(Math.max(b.cx + dir * shift, b.bw / 2 + 2), vw - b.bw / 2 - 2);
-          if ((a.bw + b.bw) / 2 - Math.abs(a.cx - b.cx) > 0) {
-            for (const it of [a, b]) { it.fs = Math.max(8.5, it.fs * 0.9); it.bw *= 0.92; }
-          }
-        }
-        if (!moved) break;
-      }
-      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      for (const it of items) {
-        ctx.font = `700 ${it.fs}px "PingFang TC","Noto Sans TC",sans-serif`;
-        ctx.fillStyle = 'rgba(255,248,225,0.94)';
-        ctx.beginPath();
-        ctx.roundRect(it.cx - it.bw / 2, it.cy - it.bh / 2, it.bw, it.bh, 6);
-        ctx.fill();
-        ctx.fillStyle = '#3a2a18';
-        it.lines.forEach((s, i) => {
-          ctx.fillText(s, it.cx, it.cy + (i - (it.lines.length - 1) / 2) * it.fs * 1.25, it.bw - 8);
-        });
-      }
-    } else {
-      frameDoc.getElementById('ag-label-canvas')?.remove();
-    }
-
-    const summaryOverlay = frameDoc.querySelector('.page.summary-scene #summary-overlay');
-    if (summaryOverlay) {
+  const summaryOverlay = frameDoc.querySelector('.page.summary-scene #summary-overlay');
+  if (summaryOverlay) {
+    if (isPortraitPhone) {
       // Offset relative to parent (#closing-shade) so the card clears the outer prev arrow.
       const parentRect = summaryOverlay.parentElement?.getBoundingClientRect();
       summaryOverlay.style.setProperty('left', `${Math.round(76 - (parentRect?.left || 0))}px`, 'important');
       summaryOverlay.style.setProperty('right', 'auto', 'important');
       summaryOverlay.style.setProperty('width', 'calc(100vw - 92px)', 'important');
       summaryOverlay.style.setProperty('padding-left', '20px', 'important');
+    } else {
+      summaryOverlay.style.removeProperty('left');
+      summaryOverlay.style.removeProperty('right');
+      summaryOverlay.style.removeProperty('width');
+      summaryOverlay.style.removeProperty('padding-left');
     }
-  } else {
-    frameDoc.getElementById('ag-label-canvas')?.remove();
   }
 
   if (!illustrated && isPortraitPhone) {
