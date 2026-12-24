@@ -20,8 +20,8 @@ import { compactCompletionFeedback } from '../play/worldmap-v4/completion-feedba
 import { createStoryStage, warmStoryStageAssets } from './story-stage.js?v=webp-sutra-20261216-1';
 import { cityStore } from '../play/city/modules/store.js?v=joy-walk-game-1';
 import { MODULE_UI } from '../play/city/modules/text.js?v=joy-walk-game-1';
-import { t, getLanguage, onLocaleChange } from './i18n.js?v=portrait-refactor-20261222-1';
-import { getStoryText, getStoryActorName, getStorySource } from './story-i18n.js?v=webp-sutra-20261216-1';
+import { t, getLanguage, onLocaleChange } from './i18n.js?v=portrait-polish-20261224-1';
+import { getStoryText, getStoryActorName, getStorySource } from './story-i18n.js?v=portrait-polish-20261224-1';
 
 const booksById = new Map(CATALOG.map(book => [book.id, book]));
 

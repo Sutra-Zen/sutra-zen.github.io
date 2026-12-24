@@ -1,3 +1,31 @@
+# 2026-12-24｜直式閱讀器與古卷書架六項收尾（統一古卷書架、移除 fix14 殘留、底緣進度條、彈窗外點關閉、固定心經卡片與隱藏心經外部出處）
+
+接續 `main`（PR #247，`98eebe7`），回應作者實機回饋與 Muse 盤點確認，一次收斂六項直式體驗細節（官網 14 本獨立繪本與 `googlee0c995331ec518ae.html` 全數維持原樣）：
+
+## 修改
+1. **移除直式 `fix14` 殘留（插入標題與底部 40px 暗幕）**（`game_antigravity/reader.js`）：
+   - 移除直式文字／總結頁強制從目錄選單硬插 `.ag-scene-title`（例如「14 幕・星空總結・五受陰與放下」）與強顯 `#page-title` 的邏輯及 CSS，並一併清除 `fix14` 遺留的 `body.ag-inner-text-page::after` 底部 40px 暗幕，使直橫體驗完全一致乾淨（保留 `#art-summary` 開頁置頂保護）。
+2. **進度條改放最下方安全區正上方**（`game_antigravity/reader.css`）：
+   - `.ag-reader-progress` 改為 `top: auto; bottom: var(--ag-effective-safe-bottom, 0px); left/right` 避開左右安全區、高度 `2.5px`，不再被 iPhone 直式動態島／螢幕圓角遮擋，且貼近下方閱讀進度膠囊與底列。
+3. **方案 A：直式書架統一使用「三十七道品古卷」**（`game_antigravity/world.js`、`game_antigravity/styles.css`、`game_antigravity/ui-translations.js`）：
+   - 移除另外維護的手機直式分組清單（`.ag-mobile-map`）與切換鈕（`.ag-mobile-map-toggle`），直式與橫式統一呈現完整古卷矩陣（苦集滅道全數歸於「慧・智慧王都」），並新增 `scrollDharmaToActive()` 於開啟彈窗／切換分頁時自動水平置中至目前選取或主線節點，另於手機版顯示四語滑動提示 `↔ 左右滑動瀏覽完整古卷`。
+4. **彈窗點框框外即可關閉**（`game_antigravity/reader.js`、`game_antigravity/city.js`）：
+   - 為閱讀器經文彈窗（`#ag-scripture-sheet`）、分鏡目錄彈窗（`#ag-toc-dialog`）與城池彈窗（`#city-dialog`）補齊 `pointerdown`＋`click` 外側範圍判定關閉，與設定／確認／書架彈窗手感一致且不誤觸內部拖曳。
+5. **遊戲內《心經》頁隱藏外部出處連結**（`game_antigravity/reader.js`）：
+   - 僅於遊戲內閱讀器注入 `body.ag-inner-text-page .page.heart-scene #source-link { display: none !important; }`，避免點擊跳出站外或中斷遊戲流程（四本心經原書網頁維持不動）。
+6. **固定手機直式《心經》卡片垂直高度**（`game_antigravity/reader.js`、`game_antigravity/reader.css`）：
+   - 新增 `body[data-heart="true"]`，於手機直式鎖定固定 `--ag-text-frame-top`（中／日文保留 `144px`、英文保留 `168px` 上方旁白區），並讓上方旁白貼著固定線向上長，確保連續翻讀《心經》各步時卡片完全不上下移動。
+7. **快取版號統一**：更新相關 CSS/JS 與全站 10 處 `i18n.js` 匯入為 `portrait-polish-20261224-1`，維持 `i18n.js` 單一 ES Module 實例。
+
+## 驗證
+- `node --check` 全部改動 JS、`python3 -B scripts/build-seo.py --check`、`node play/route/check-route.mjs` 通過；`googlee0c995331ec518ae.html` SHA-256 保持不變。
+- Headless Chromium Playwright 實測與人工檢視截圖（0 console / page error）：
+  - `393×793 @ DPR 2`：《五陰》第 14 幕星空總結無插入標題、無底幕、`scrollTop = 0`，底部 `2.5px` 金色進度條清晰顯示；經文／目錄彈窗點框內不關、點框外即關；《四聖諦》中／英文心經全 5 步卡片 `cardTop` 全程 **0px 偏移**（ZH `249..249`、EN `273..273`）、4 行旁白無裁切且 `#source-link` 隱藏；直式書架直接開啟古卷（無直式清單與切換鍵）並自動捲動至右側智慧王都（`scrollLeft = 791`）。
+  - `852×393` 橫式底部進度條正常顯示；既有關於固定插畫位置之 `verify_fixed_art.py` 回歸測試全數通過。
+- **未驗證限制**：實體 iPhone Safari（含底部 Home Indicator 與全螢幕安全區）待上線後實機複測。
+
+---
+
 # 2026-12-24｜直式閱讀器插畫固定垂直位置（跨頁／有無經文／純賞圖零跳動）
 
 接續 `main`（PR #246，`7ead9ae`），回應作者實機回饋：直式翻頁時插畫會隨該頁字幕行數或有無下方經文而上下跳動。

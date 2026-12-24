@@ -387,14 +387,15 @@ html.ag-standalone .ag-reader-frame {
   display: none;
 }
 
-/* ---------- 2px Ultra-thin Top Progress Bar ---------- */
+/* ---------- 2.5px Ultra-thin Bottom Progress Bar ---------- */
 .ag-reader-progress {
   position: fixed;
   z-index: 35;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
+  top: auto;
+  bottom: var(--ag-effective-safe-bottom, 0px);
+  left: var(--ag-effective-safe-left, 0px);
+  right: var(--ag-effective-safe-right, 0px);
+  height: 2.5px;
   background: rgba(255, 245, 220, 0.14);
   pointer-events: none;
   transition: opacity 0.2s ease;
@@ -925,6 +926,20 @@ body[data-portrait-cohesive="true"] .ag-scripture-cue {
     width: 100%;
     height: calc(100dvh - var(--ag-text-frame-top, calc(max(22px, var(--ag-effective-safe-top)) + 68px)) - 88px - var(--ag-effective-safe-bottom)) !important;
     min-height: 0 !important;
+  }
+  body[data-heart="true"] .ag-caption-band {
+    top: var(--ag-heart-cap-top, calc(max(22px, var(--ag-effective-safe-top)) + 68px));
+    padding: 8px 18px 10px !important;
+    background: linear-gradient(
+      180deg,
+      rgba(10, 16, 22, 0) 0%,
+      rgba(10, 16, 22, 0.52) 18%,
+      rgba(10, 16, 22, 0.52) 82%,
+      rgba(10, 16, 22, 0) 100%
+    );
+  }
+  body[data-heart="true"] .ag-caption-content {
+    max-height: var(--ag-heart-cap-max-h, 112px);
   }
 }
 

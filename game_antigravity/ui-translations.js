@@ -2420,6 +2420,11 @@ export const UI_TRANSLATIONS = {
     "en": "Cessation · Nibbāna (Four Fruits)",
     "ja": "滅諦・涅槃（四果）"
   },
+  "↔ 左右滑動瀏覽完整古卷": {
+    "zh-Hans": "↔ 左右滑动浏览完整古卷",
+    "en": "↔ Swipe horizontally to view full scroll",
+    "ja": "↔ 左右にスワイプして古巻全体を見る"
+  },
   "南境半島・八正道": {
     "zh-Hans": "南境半岛・八正道",
     "en": "Southern Peninsula · Noble Eightfold Path",

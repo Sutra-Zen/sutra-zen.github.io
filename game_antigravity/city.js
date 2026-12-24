@@ -13,8 +13,8 @@ import { initializeModularCity } from '../play/city/modules/scene.js?v=webp-sutr
 import { initializeCityThoughts } from '../play/city/thoughts.js?v=city-labels-top-20261213-1';
 import { T } from '../play/city/text.js?v=city-labels-top-20261213-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=singleton-store-20261220-2';
-import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-refactor-20261222-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=portrait-polish-20261224-1';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
 import { getCityCanonicalEdition } from './city-source-i18n.js?v=game-four-languages-20261212-1';
 import { buildSutraReaderUrl, openInAppSutraReader } from './sutra-modal.js?v=sutra-ref-20261219-1';
 
@@ -188,7 +188,21 @@ const oldCam = scene.getState().camera;
 if (oldCam.canReturn) scene.returnFromOverview();
 else if (oldCam.overview) scene.focus('four-elements-base');
 
+let dialogPointerDownOutside = false;
+const isOutsideCityDialog = event => {
+  const rect = dialog.getBoundingClientRect();
+  return event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom;
+};
+dialog.addEventListener('pointerdown', e => {
+  dialogPointerDownOutside = e.target === dialog && isOutsideCityDialog(e);
+});
 dialog.addEventListener('click', e => {
+  const shouldCloseBackdrop = dialogPointerDownOutside && e.detail > 0 && e.target === dialog && isOutsideCityDialog(e);
+  dialogPointerDownOutside = false;
+  if (shouldCloseBackdrop && dialog.open) {
+    dialog.close();
+    return;
+  }
   if (e.target.closest('[data-city-close]')) {
     dialog.close();
     return;
