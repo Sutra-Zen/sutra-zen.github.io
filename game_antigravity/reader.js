@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=reader-labels-fix-20261224-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=portrait-bottom-bar-20261224-1';
 import { t, getLanguage } from './i18n.js?v=portrait-refactor-20261222-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -57,6 +57,8 @@ const READER_UI = {
     reviewDone: '複習完畢 ✓',
     next: '下一頁',
     prev: '上一頁',
+    nextShort: '下一頁',
+    prevShort: '上一頁',
   },
   'zh-Hans': {
     backMap: '← 回到地图',
@@ -81,6 +83,8 @@ const READER_UI = {
     reviewDone: '复习完毕 ✓',
     next: '下一页',
     prev: '上一页',
+    nextShort: '下一页',
+    prevShort: '上一页',
   },
   en: {
     backMap: '← Map',
@@ -105,6 +109,8 @@ const READER_UI = {
     reviewDone: 'Done ✓',
     next: 'Next page',
     prev: 'Previous page',
+    nextShort: 'Next',
+    prevShort: 'Prev',
   },
   ja: {
     backMap: '← マップへ',
@@ -129,6 +135,8 @@ const READER_UI = {
     reviewDone: '復習完了 ✓',
     next: '次のページ',
     prev: '前のページ',
+    nextShort: '次へ',
+    prevShort: '前へ',
   },
 };
 const ui = READER_UI[activeLang] || READER_UI['zh-Hant'];
@@ -225,7 +233,10 @@ bindHostedNavigation(hostedSession, { beforeNavigate: saveCurrentPosition });
 if (pureToggle) pureToggle.textContent = ui.pureArt;
 if (pureExit) pureExit.textContent = ui.pureExit;
 if (autoLabelEl) autoLabelEl.textContent = ui.autoPlay;
-if (autoToggle) autoToggle.title = ui.autoPlayTip;
+if (autoToggle) {
+  autoToggle.title = ui.autoPlayTip;
+  autoToggle.setAttribute('aria-label', ui.autoPlay);
+}
 const cueEl = scriptureBand?.querySelector('.ag-scripture-cue');
 if (cueEl) cueEl.textContent = ui.scriptureCue;
 const sheetTitleEl = $('#ag-sheet-title');
@@ -238,6 +249,10 @@ if (tocTitleEl) tocTitleEl.textContent = ui.tocTitle;
 const loadingP = loadingEl?.querySelector('p');
 if (loadingP) loadingP.textContent = ui.loading;
 prevBtn?.setAttribute('aria-label', ui.prev);
+const prevLabelEl = prevBtn?.querySelector('.ag-nav-arrow__label');
+if (prevLabelEl) prevLabelEl.textContent = ui.prevShort || ui.prev;
+const nextLabelEl = nextBtn?.querySelector('.ag-nav-arrow__label');
+if (nextLabelEl) nextLabelEl.textContent = ui.nextShort || ui.next;
 
 // Optional reader background music
 try {
@@ -298,6 +313,7 @@ function applyAutoPlayUI() {
   if (autoIconEl) autoIconEl.textContent = autoPlay ? '⏸' : '▶';
   if (autoLabelEl) autoLabelEl.textContent = autoPlay ? ui.autoPause : ui.autoPlay;
   autoToggle.title = autoPlay ? ui.autoPauseTip : ui.autoPlayTip;
+  autoToggle.setAttribute('aria-label', autoPlay ? ui.autoPause : ui.autoPlay);
   requestAnimationFrame(() => {
     syncOuterBandClearance();
     avoidOverlayLabelCollisions();
@@ -751,9 +767,9 @@ const INJECTED_CSS = `
       min-height: 100% !important;
       padding:
         16px
-        max(52px, calc(12px + env(safe-area-inset-right, 0px)))
+        max(18px, calc(12px + env(safe-area-inset-right, 0px)))
         24px
-        max(52px, calc(12px + env(safe-area-inset-left, 0px))) !important;
+        max(18px, calc(12px + env(safe-area-inset-left, 0px))) !important;
     }
     body.ag-inner-text-page .page:not(.summary-scene) {
       /* margin (not container padding) guarantees end-of-scroll clearance
@@ -788,14 +804,14 @@ const INJECTED_CSS = `
     /* Portrait summary overlays: top-align #art-summary so inserted titles stay
        at scrollTop 0, and keep #summary-overlay within the viewport height. */
     html body.ag-inner-text-page .page.summary-scene .scene #summary-overlay {
-      top: 56px !important;
-      max-height: calc(100dvh - 68px) !important;
+      top: 18px !important;
+      max-height: calc(100dvh - 36px) !important;
       box-sizing: border-box !important;
     }
     html body.ag-inner-text-page .page.summary-scene #art-summary {
       justify-content: flex-start !important;
       overflow-anchor: none !important;
-      padding: 18px max(56px, 11vw) 56px !important;
+      padding: 18px 20px 44px !important;
     }
     html body.ag-inner-text-page .page.summary-scene #art-summary .ag-scene-title {
       order: -1 !important;
@@ -963,6 +979,7 @@ function syncOuterBandClearance() {
   const vw = window.innerWidth;
   const vh = window.innerHeight;
   const isShortLandscape = vw > vh && vh <= 520;
+  const isPortraitPhoneBar = vw < 720 && vh > vw;
   // 1. Reserve tight per-side horizontal padding so top caption NEVER touches corner buttons
   //    without wasting space on the shorter left side (keeps CJK captions cleanly in 2 lines on phones).
   if (captionBand) {
@@ -979,6 +996,24 @@ function syncOuterBandClearance() {
       captionBand.style.removeProperty('--ag-cap-pad-r');
     }
   }
+
+  // On portrait phones, Option B places all controls cleanly in the single-row bottom bar
+  // with the centered progress pill directly above it; clear landscape inline offsets.
+  if (isPortraitPhoneBar) {
+    autoToggle?.style.removeProperty('--ag-auto-bottom');
+    etaEl?.style.removeProperty('--ag-eta-bottom');
+    pureToggle?.style.removeProperty('--ag-pure-bottom');
+    scriptureBand?.style.removeProperty('--ag-scripture-pad-r');
+    scriptureBand?.style.removeProperty('--ag-scripture-pad-l');
+    if (document.body.dataset.illustrated === 'false' && captionBand && !captionBand.hidden && captionContent.textContent.trim()) {
+      const capBottom = Math.ceil(captionContent.getBoundingClientRect().bottom + 10);
+      document.documentElement.style.setProperty('--ag-text-frame-top', `${capBottom}px`);
+    } else {
+      document.documentElement.style.removeProperty('--ag-text-frame-top');
+    }
+    return;
+  }
+  document.documentElement.style.removeProperty('--ag-text-frame-top');
 
   // 2. Keep 「自動播放」(bottom-left) and 「純賞圖」(bottom-right) tucked in the bottom corners
   // so they cover as little artwork as possible; only lift 「純賞圖」 above 「完成這本 ✓」 on the final page.
@@ -1140,7 +1175,8 @@ function avoidOverlayLabelCollisions() {
     .filter(r => r.width >= 4 && r.height >= 4 && !(r.width > vw * 0.72 && r.height > vh * 0.55));
   const boxHits = (a, b, gap = 4) =>
     a.left < b.right + gap && a.right > b.left - gap && a.top < b.bottom + gap && a.bottom > b.top - gap;
-  if (document.body.dataset.pure !== 'true' && frameDoc.body.dataset.readerFixedNavigation !== 'true' && visibleLabelBoxes.length) {
+  const isPortraitPhoneBar = vw < 720 && vh > vw;
+  if (!isPortraitPhoneBar && document.body.dataset.pure !== 'true' && frameDoc.body.dataset.readerFixedNavigation !== 'true' && visibleLabelBoxes.length) {
     const dodgeArrow = (btn, varName) => {
       if (!btn || btn.hidden || btn.disabled || btn.classList.contains('is-finish')) return;
       const r = btn.getBoundingClientRect();
@@ -1421,7 +1457,10 @@ function layoutInnerArtwork() {
         68,
       ) + 10,
     );
-    const bottomButtons = [etaEl, autoToggle, pureToggle, nextBtn?.classList.contains('is-finish') ? nextBtn : null];
+    const isPortraitPhoneBar = vw < 720;
+    const bottomButtons = isPortraitPhoneBar
+      ? [etaEl, autoToggle, pureToggle, prevBtn, nextBtn]
+      : [etaEl, autoToggle, pureToggle, nextBtn?.classList.contains('is-finish') ? nextBtn : null];
     let controlsTop = vh - 76;
     for (const btn of bottomButtons) {
       if (!btn || btn.hidden) continue;
@@ -1679,12 +1718,12 @@ function syncFromIframe() {
   const summaryOverlay = frameDoc.querySelector('.page.summary-scene #summary-overlay');
   if (summaryOverlay) {
     if (isPortraitPhone) {
-      // Offset relative to parent (#closing-shade) so the card clears the outer prev arrow.
+      // Offset relative to parent (#closing-shade) so the summary card spans symmetrically across the phone viewport.
       const parentRect = summaryOverlay.parentElement?.getBoundingClientRect();
-      summaryOverlay.style.setProperty('left', `${Math.round(76 - (parentRect?.left || 0))}px`, 'important');
+      summaryOverlay.style.setProperty('left', `${Math.round(14 - (parentRect?.left || 0))}px`, 'important');
       summaryOverlay.style.setProperty('right', 'auto', 'important');
-      summaryOverlay.style.setProperty('width', 'calc(100vw - 92px)', 'important');
-      summaryOverlay.style.setProperty('padding-left', '20px', 'important');
+      summaryOverlay.style.setProperty('width', 'calc(100vw - 28px)', 'important');
+      summaryOverlay.style.setProperty('padding-left', '16px', 'important');
     } else {
       summaryOverlay.style.removeProperty('left');
       summaryOverlay.style.removeProperty('right');
