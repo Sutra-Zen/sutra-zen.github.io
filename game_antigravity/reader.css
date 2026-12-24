@@ -678,7 +678,7 @@ body[data-pure="true"] .ag-auto-toggle:not([aria-pressed="true"]) {
 
 body[data-portrait-cohesive="true"] .ag-caption-band {
   top: var(--ag-portrait-cap-top, 92px);
-  padding: 14px 18px 16px !important;
+  padding: var(--ag-portrait-cap-pad-y, 14px) 18px !important;
   background: linear-gradient(
     180deg,
     rgba(10, 16, 22, 0) 0%,
@@ -688,10 +688,16 @@ body[data-portrait-cohesive="true"] .ag-caption-band {
   );
 }
 
+body[data-portrait-cohesive="true"] .ag-caption-content {
+  max-height: var(--ag-portrait-cap-max-h, 24dvh);
+}
+
 body[data-portrait-cohesive="true"] .ag-scripture-band {
   top: var(--ag-portrait-scr-top, auto);
   bottom: auto;
-  padding: 16px 18px calc(64px + var(--ag-effective-safe-bottom)) !important;
+  max-height: var(--ag-portrait-scr-max-h, none);
+  overflow: hidden;
+  padding: 14px 18px 14px !important;
   background: linear-gradient(
     180deg,
     rgba(10, 16, 22, 0) 0%,
@@ -699,6 +705,16 @@ body[data-portrait-cohesive="true"] .ag-scripture-band {
     rgba(10, 16, 22, 0.62) 82%,
     rgba(10, 16, 22, 0) 100%
   );
+}
+
+body[data-portrait-cohesive="true"] .ag-scripture-preview {
+  -webkit-line-clamp: var(--ag-portrait-scr-lines, 3);
+  flex: 0 1 auto;
+  min-height: 0;
+}
+
+body[data-portrait-cohesive="true"] .ag-scripture-cue {
+  flex: 0 0 auto;
 }
 
 /* ---------- Short Landscape Phones (e.g. iPhone 852x393 / 932x430) ---------- */
@@ -930,5 +946,12 @@ body[data-portrait-cohesive="true"] .ag-scripture-band {
   .ag-bottom-bar .ag-pure-toggle {
     padding: 8px 9px;
     font-size: 12.5px;
+  }
+}
+
+@media (max-width: 719px) and (orientation: portrait) and (max-height: 700px) {
+  body[data-portrait-cohesive="true"] .ag-caption-content {
+    font-size: 14px;
+    line-height: 1.45;
   }
 }

@@ -1,3 +1,30 @@
+# 2026-12-24｜直式閱讀器插畫固定垂直位置（跨頁／有無經文／純賞圖零跳動）
+
+接續 `main`（PR #246，`7ead9ae`），回應作者實機回饋：直式翻頁時插畫會隨該頁字幕行數或有無下方經文而上下跳動。
+
+## 根因
+- 原 `layoutInnerArtwork()` 以「上方字幕高＋插畫高＋下方經文高」整體堆疊高度重新計算垂直置中，導致有經文頁插畫上移約 100px、無經文頁或長字幕頁又下移；切換「純賞圖」時也會移除 `--ag-art-top` 回到 50% 產生跳動。
+
+## 修改
+- `game_antigravity/reader.js`：
+  - 直式模式（`vw < vh && vw <= 900`，含手機與直式 iPad 與「純賞圖」狀態）改將插畫中心固定鎖定於頂部列與底部控制列可用區間的 `49%` 視覺中心（`artCenterY`），並固定底部保留基準避免可選按鈕顯隱造成 `controlsTop` 浮動。
+  - 上方旁白字幕貼著固定圖緣往上長（以實際高度與 `--ag-portrait-cap-max-h` 確保不壓頂部列與插畫），下方經文貼著固定圖緣往下長（以 `--ag-portrait-scr-max-h` 與 `--ag-portrait-scr-lines` 確保短螢幕也不壓進度膠囊與底列）。
+  - 快取正常範圍插畫比例（`lastKnownArtRatio`，1.2–2.1）避免 3:2 繪本（如《五陰》）在下一張圖解碼瞬間高度抖動。
+- `game_antigravity/reader.css`：
+  - `body[data-portrait-cohesive="true"]` 改用動態 `--ag-portrait-cap-pad-y`、`--ag-portrait-cap-max-h`、`--ag-portrait-scr-max-h`、`--ag-portrait-scr-lines`，並移除直式 iPad 經文列遺留的 `64px` 底部空內距。
+  - 針對短高度直式手機（`max-height: 700px`，如 Safari 上下工具列同時展開的 `393×660`）微調字幕至 `14px / 1.45` 讓雙段長旁白於 3:2 插畫上方完整顯示不裁切。
+- 統一閱讀器相關快取版號為 `portrait-fixed-art-20261224-1`（`reader.html`、`reader-host.js`、`reader.js`、`app.js`、`shelf.js`、`index.html`、`shelf.html`）。
+
+## 驗證
+- `node --check` 全部改動 JS、`python3 -B scripts/build-seo.py --check`、`node play/route/check-route.mjs` 通過；`googlee0c995331ec518ae.html` SHA-256 保持不變。
+- Headless Chromium Playwright 實測＋人工截圖檢視（0 console / page error）：
+  - `393×793 @ DPR 2`：《五陰》連續 17 頁（含長短字幕、有無經文與切換純賞圖）`artTop = 259`、`centerY = 390` 全程 **0px 偏移**；《四念處》連續 15 頁 `centerY = 390` 全程 **0px 偏移**。
+  - `393×660` 短 Safari 視窗：《五陰》3:2 插畫＋50 字雙段旁白＋經文列＋底列全數無裁切、無重疊。
+  - `768×1024` 直式 iPad 連續 10 頁 `centerY = 517` 全程 **0px 偏移**；`852×393` 橫式維持滿高無回歸；Option B 9 組回歸測試全數通過。
+- **未驗證限制**：實體 iPhone Safari 實機工具列伸縮與翻頁體感待上線後確認。
+
+---
+
 # 2026-12-24｜手機直式閱讀器改用底部單排控制列（方案 B，不再壓住插畫左右緣）
 
 接續 `main`（PR #245，`42f72bd`），回應作者實機回饋：手機直式插畫左右空間狹小，原本浮在插畫兩側的上一頁／下一頁按鈕會壓住畫面與五格分鏡。依作者選定的方案 B，僅於手機直式（`@media (max-width: 719px) and (orientation: portrait)`）改為底部單排緊湊控制列；桌機、橫式與直式 iPad（`>= 720px`）維持原左右置中箭頭不變。

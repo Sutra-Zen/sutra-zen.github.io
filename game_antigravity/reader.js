@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=portrait-bottom-bar-20261224-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=portrait-fixed-art-20261224-1';
 import { t, getLanguage } from './i18n.js?v=portrait-refactor-20261222-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -1402,11 +1402,17 @@ function alignHeartSutraRightEdge(force = false) {
   });
 }
 
+let lastKnownArtRatio = 16 / 9;
+
 function clearPortraitCohesiveLayout(artFrame, wideArt) {
   delete document.body.dataset.portraitCohesive;
   document.documentElement.style.removeProperty('--ag-art-center-y');
   captionBand?.style.removeProperty('--ag-portrait-cap-top');
+  captionBand?.style.removeProperty('--ag-portrait-cap-max-h');
+  captionBand?.style.removeProperty('--ag-portrait-cap-pad-y');
   scriptureBand?.style.removeProperty('--ag-portrait-scr-top');
+  scriptureBand?.style.removeProperty('--ag-portrait-scr-max-h');
+  scriptureBand?.style.removeProperty('--ag-portrait-scr-lines');
   artFrame?.style.removeProperty('--ag-art-top');
   wideArt?.style.removeProperty('--ag-art-top');
 }
@@ -1423,12 +1429,14 @@ function layoutInnerArtwork() {
   }
   const vw = frameWin.innerWidth || window.innerWidth;
   const vh = frameWin.innerHeight || window.innerHeight;
-  const ratio =
-    art.complete && art.naturalWidth && art.naturalHeight
-      ? art.naturalWidth / art.naturalHeight
-      : 16 / 9;
+  const hasNaturalRatio = Boolean(art.complete && art.naturalWidth && art.naturalHeight);
+  const measuredRatio = hasNaturalRatio ? art.naturalWidth / art.naturalHeight : 0;
+  if (measuredRatio >= 1.2 && measuredRatio <= 2.1) {
+    lastKnownArtRatio = measuredRatio;
+  }
+  const ratio = measuredRatio || lastKnownArtRatio || 16 / 9;
 
-  // Always show complete uncropped artwork (full 4:3 or 16:9 contained as large as viewport allows)
+  // Always show complete uncropped artwork (full 4:3, 3:2, or 16:9 contained as large as viewport allows)
   const w = Math.min(vw, vh * ratio);
   const h = w / ratio;
   artFrame.style.setProperty('--ag-frame-w', `${w.toFixed(2)}px`);
@@ -1445,9 +1453,10 @@ function layoutInnerArtwork() {
     wideArt.style.setProperty('--ag-wide-h', `${h.toFixed(2)}px`);
   }
 
-  // On portrait phones/tablets, group narration + uncropped artwork + scripture cohesively
-  // over the warm ambient backdrop instead of leaving huge empty black slabs above & below.
-  const isPortraitCohesive = vw < vh && vw <= 900 && document.body.dataset.pure !== 'true';
+  // On portrait phones/tablets, lock the uncropped illustration to a fixed optical center
+  // between the top bar and bottom controls so artwork stays stationary across short/long
+  // captions, scripture/no-scripture pages, and Pure Art toggles.
+  const isPortraitCohesive = vw < vh && vw <= 900;
   if (isPortraitCohesive) {
     document.body.dataset.portraitCohesive = 'true';
     const topbarBottom = Math.ceil(
@@ -1458,39 +1467,46 @@ function layoutInnerArtwork() {
       ) + 10,
     );
     const isPortraitPhoneBar = vw < 720;
+    const safeBottom =
+      parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--ag-effective-safe-bottom')) || 0;
+    // Stable bottom reservation matching bottom bar + progress pill so controlsTop stays invariant.
+    let controlsTop = Math.floor(vh - (isPortraitPhoneBar ? 92 : 96) - safeBottom);
     const bottomButtons = isPortraitPhoneBar
       ? [etaEl, autoToggle, pureToggle, prevBtn, nextBtn]
       : [etaEl, autoToggle, pureToggle, nextBtn?.classList.contains('is-finish') ? nextBtn : null];
-    let controlsTop = vh - 76;
     for (const btn of bottomButtons) {
       if (!btn || btn.hidden) continue;
       const r = btn.getBoundingClientRect();
       if (r.height > 2) controlsTop = Math.min(controlsTop, Math.floor(r.top - 10));
     }
-    const hasCap = Boolean(captionBand && !captionBand.hidden && captionContent.textContent.trim());
-    const hasScr = Boolean(scriptureBand && !scriptureBand.hidden && scripturePreview.textContent.trim());
-    const capH = hasCap ? Math.min(Math.ceil(captionContent.scrollHeight + 24), Math.round(vh * 0.24)) : 0;
-    const scrRectH = hasScr ? Math.ceil(scriptureBand.getBoundingClientRect().height || 110) : 0;
-    const scrH = hasScr ? Math.max(scrRectH, 76) : 0; // fix21: actual height; 25% cap let panel invade controls
-    const gap = 12;
-    const stackH = (capH ? capH + gap : 0) + h + (scrH ? gap + scrH : 0);
     const availH = Math.max(h + 40, controlsTop - topbarBottom);
-    const stackTop = Math.max(topbarBottom, Math.round(topbarBottom + (availH - stackH) * 0.45));
-    const capTop = stackTop;
-    let artTop = capTop + (capH ? capH + gap : 0);
-    let scrTop = Math.round(artTop + h + gap);
-    if (hasScr && scrTop + scrH > controlsTop) {
-      const overflow = scrTop + scrH - controlsTop;
-      const shiftUp = Math.min(overflow, Math.max(0, artTop - (topbarBottom + (capH ? capH + 6 : 0))));
-      artTop -= shiftUp;
-      scrTop = Math.min(controlsTop - scrH, Math.round(artTop + h + 8));
-    }
-    const artCenterY = Math.round(artTop + h / 2);
+    const artCenterY = Math.round(topbarBottom + availH * 0.49);
+    const artTop = Math.round(artCenterY - h / 2);
+    const artBottom = Math.round(artTop + h);
+    const availAbove = artTop - topbarBottom;
+    const gap = availAbove < 126 ? 8 : 12;
+    const capPadY = availAbove < 126 ? 8 : 14;
+
     artFrame.style.setProperty('--ag-art-top', `${artCenterY}px`);
     wideArt?.style.setProperty('--ag-art-top', `${artCenterY}px`);
     document.documentElement.style.setProperty('--ag-art-center-y', `${artCenterY}px`);
-    captionBand?.style.setProperty('--ag-portrait-cap-top', `${Math.max(topbarBottom, Math.round(artTop - gap - capH))}px`);
-    scriptureBand?.style.setProperty('--ag-portrait-scr-top', `${Math.min(scrTop, controlsTop - scrH)}px`); // fix21: never push panel into bottom controls
+
+    // Narration sits directly above the fixed illustration and grows upward toward the top bar.
+    const hasCap = Boolean(captionBand && !captionBand.hidden && captionContent.textContent.trim());
+    const maxCapBandH = Math.max(56, availAbove - gap);
+    captionBand?.style.setProperty('--ag-portrait-cap-pad-y', `${capPadY}px`);
+    captionBand?.style.setProperty('--ag-portrait-cap-max-h', `${Math.max(40, maxCapBandH - capPadY * 2)}px`);
+    const capRectH = hasCap ? Math.ceil(captionBand.getBoundingClientRect().height || 0) : 0;
+    const capTop = Math.max(topbarBottom, Math.round(artTop - gap - capRectH));
+    captionBand?.style.setProperty('--ag-portrait-cap-top', `${capTop}px`);
+
+    // Scripture sits directly below the fixed illustration and grows downward toward bottom controls.
+    const scrTop = Math.round(artBottom + gap);
+    const maxScrBandH = Math.max(64, controlsTop - scrTop);
+    const scrLines = maxScrBandH >= 134 ? 3 : maxScrBandH >= 104 ? 2 : 1;
+    scriptureBand?.style.setProperty('--ag-portrait-scr-top', `${scrTop}px`);
+    scriptureBand?.style.setProperty('--ag-portrait-scr-max-h', `${maxScrBandH}px`);
+    scriptureBand?.style.setProperty('--ag-portrait-scr-lines', `${scrLines}`);
   } else {
     clearPortraitCohesiveLayout(artFrame, wideArt);
   }
