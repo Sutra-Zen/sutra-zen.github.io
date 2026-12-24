@@ -1,3 +1,32 @@
+# 2026-12-24｜手機直式閱讀器改用底部單排控制列（方案 B，不再壓住插畫左右緣）
+
+接續 `main`（PR #245，`42f72bd`），回應作者實機回饋：手機直式插畫左右空間狹小，原本浮在插畫兩側的上一頁／下一頁按鈕會壓住畫面與五格分鏡。依作者選定的方案 B，僅於手機直式（`@media (max-width: 719px) and (orientation: portrait)`）改為底部單排緊湊控制列；桌機、橫式與直式 iPad（`>= 720px`）維持原左右置中箭頭不變。
+
+## 修改
+- `game_antigravity/reader.html`：
+  - 新增 `<nav id="ag-bottom-bar" class="ag-bottom-bar">` 包住 `#ag-auto-toggle`、`#ag-prev`、`#ag-next`、`#ag-pure-toggle`（預設 `display: contents`，桌機／橫式／iPad 版面零變動）。
+  - 於 `#ag-prev` 與 `#ag-next` 內區分 `.ag-nav-arrow__glyph` 與 `.ag-nav-arrow__label`（僅手機直式顯示簡短四語文字）。
+- `game_antigravity/reader.css`：
+  - 手機直式（`max-width: 719px` 且直式）呈現單排 `[ ▶ ] [ ‹ 上一頁 ] [ 下一頁 › ] [ 純賞圖 ]`（最小熱區 `44px`），進度膠囊 `#ag-reader-eta` 置中排在控制列上方；最後一頁由 `[ 下一頁 › ]` 原位切換為金色 `[ 完成這本 ✓ ]`／`[ 複習完畢 ✓ ]`（使用 `:not(.is-finish)` 與顯式金色漸層避免未聚焦時被深底覆寫）。
+  - 以 `transform: none !important; translate: none !important; margin: 0 !important;` 阻斷原書腳本（如 `mindfulness/book/book.js`）對父層按鈕施加的縱向位移，確保各幕按鈕對齊平貼。
+  - 釋放直式經文列與純文字頁／《心經》的左右內距，並以 `--ag-text-frame-top` 動態避開《心經》頂部字幕。
+  - 針對 `360px` 窄手機（`max-width: 374px`）微調按鈕字級與間距，確保英文四鈕同列不溢位。
+- `game_antigravity/reader.js`：
+  - 補齊四語短標籤 `prevShort`／`nextShort`（繁中 `上一頁`/`下一頁`、簡中 `上一页`/`下一页`、EN `Prev`/`Next`、JA `前へ`/`次へ`）與自動播放圖示按鈕的無障礙 `aria-label`。
+  - 直式手機模式下取消 `dodgeArrow()`、清除橫式 inline 底部偏移、讓 `#summary-overlay` 全寬置中且回收 `INJECTED_CSS` 純文字頁左右留白；`layoutInnerArtwork()` 僅於 `vw < 720` 將上下頁納入底部保護，保留 768px 直式 iPad 側邊箭頭。
+- 統一閱讀器相關入口與模組快取版號為 `portrait-bottom-bar-20261224-1`（`reader.html`、`reader-host.js`、`reader.js`、`app.js`、`shelf.js`、`index.html`、`shelf.html`）。
+
+## 驗證
+- `node --check game_antigravity/reader.js game_antigravity/reader-host.js game_antigravity/app.js game_antigravity/shelf.js` 通過。
+- `python3 -B scripts/build-seo.py --check`、`node play/route/check-route.mjs` 通過；`googlee0c995331ec518ae.html` SHA-256 保持不變。
+- Headless Chromium Playwright 實測並人工檢視截圖（0 console / page error）：
+  - `393×793 @ DPR 2`：繁中《五陰》插畫頁、純賞圖切換與退出、英文《四不壞淨》插畫頁、日文《四念處》S01（按鈕平貼無偏移）、繁中《四聖諦》最後一頁《心經》（頂部字幕無壓字、底部金色完成鈕）、繁中《四念處》總結卡（全寬置中、未聚焦狀態下金色完成鈕對比正確）。
+  - `360×740 @ DPR 2`：英文版窄螢幕四鈕同列不擠壓、無溢位。
+  - `768×1024` 直式 iPad 與 `852×393` 橫式手機：維持原本左右置中箭頭，不顯示手機直式文字標籤。
+- **未驗證限制**：以上為 headless Chromium 驗證，實體 iPhone Safari 實機觸控手感與安全區待上線後確認。
+
+---
+
 # 2026-12-24｜根治直式繪本標籤雙字（修正 `#image-stage` 堆疊層級並移除 `#ag-label-canvas`）
 
 接續 `main`（PR #244，`f8f1d2a`），回應實機直式《五陰》第 4 幕雙字與阿欣全冊盤點報告。

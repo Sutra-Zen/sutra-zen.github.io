@@ -374,7 +374,16 @@ html.ag-standalone .ag-reader-frame {
   filter: brightness(1.06);
 }
 
-.ag-nav-arrow--next.is-finish .ag-nav-arrow__glyph {
+.ag-bottom-bar {
+  display: contents;
+}
+
+.ag-nav-arrow__label {
+  display: none;
+}
+
+.ag-nav-arrow--next.is-finish .ag-nav-arrow__glyph,
+.ag-nav-arrow--next.is-finish .ag-nav-arrow__label {
   display: none;
 }
 
@@ -775,31 +784,151 @@ body[data-portrait-cohesive="true"] .ag-scripture-band {
   }
 }
 
-/* Portrait phones: keep text-only iframe inside the safe band between topbar
-   and bottom controls, clear nav arrows on scripture band, and lift finish button. */
+/* Portrait phones (Option B): compact single-row bottom control bar
+   [ ▶ ] [ ‹ 上一頁 ] [ 下一頁 › ] [ 純賞圖 ] with centered progress pill above.
+   Keeps illustrations 100% unobstructed and frees full width for scripture/text pages. */
 @media (max-width: 719px) and (orientation: portrait) {
+  .ag-bottom-bar {
+    position: fixed;
+    z-index: 28;
+    left: max(10px, var(--ag-effective-safe-left));
+    right: max(10px, var(--ag-effective-safe-right));
+    bottom: calc(10px + var(--ag-effective-safe-bottom));
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  body[data-pure="true"] .ag-bottom-bar {
+    pointer-events: none;
+  }
+  .ag-bottom-bar .ag-auto-toggle,
+  .ag-bottom-bar .ag-nav-arrow,
+  .ag-bottom-bar .ag-pure-toggle {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    transform: none !important;
+    translate: none !important;
+    margin: 0 !important;
+    min-height: 44px;
+    border-radius: 13px;
+  }
+  .ag-bottom-bar .ag-auto-toggle {
+    flex: 0 0 44px;
+    width: 44px;
+    min-width: 44px;
+    padding: 0;
+    justify-content: center;
+  }
+  .ag-bottom-bar .ag-auto-toggle__label {
+    display: none;
+  }
+  .ag-bottom-bar .ag-auto-toggle__icon {
+    font-size: 14px;
+  }
+  body[data-pure="true"] .ag-bottom-bar .ag-auto-toggle[aria-pressed="true"] {
+    pointer-events: auto;
+  }
+  .ag-bottom-bar .ag-nav-arrow {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 8px 10px;
+    gap: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+  .ag-bottom-bar .ag-nav-arrow:not(.is-finish) {
+    background: rgba(14, 20, 26, 0.78);
+  }
+  .ag-bottom-bar .ag-nav-arrow__glyph {
+    font-size: 19px;
+    line-height: 1;
+    margin-top: -1px;
+  }
+  .ag-bottom-bar .ag-nav-arrow__label {
+    display: inline;
+  }
+  .ag-bottom-bar .ag-nav-arrow--next.is-finish,
+  .ag-bottom-bar .ag-nav-arrow--next.is-finish:hover:not(:disabled),
+  .ag-bottom-bar .ag-nav-arrow--next.is-finish:active:not(:disabled),
+  .ag-bottom-bar .ag-nav-arrow--next.is-finish:focus-visible {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    transform: none !important;
+    translate: none !important;
+    flex: 1.35 1 0;
+    min-height: 44px;
+    padding: 8px 14px;
+    border: 1.5px solid #fce39f;
+    border-radius: 13px;
+    background: linear-gradient(180deg, var(--agr-gold-1) 0%, var(--agr-gold-2) 56%, var(--agr-gold-3) 100%);
+    color: #241404;
+    font-size: 15px;
+    font-weight: 800;
+    text-shadow: 0 1px 0 rgba(255, 250, 232, 0.45);
+    box-shadow: 0 3px 0 #985e12, 0 8px 18px rgba(0, 0, 0, 0.42);
+  }
+  .ag-bottom-bar .ag-nav-arrow--next.is-finish .ag-nav-arrow__label {
+    display: none;
+  }
+  .ag-bottom-bar .ag-pure-toggle {
+    flex: 0 0 auto;
+    padding: 8px 12px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .ag-pure-exit {
+    bottom: calc(10px + var(--ag-effective-safe-bottom));
+    right: max(10px, var(--ag-effective-safe-right));
+    min-height: 44px;
+    border-radius: 13px;
+  }
+  .ag-reader-eta {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    bottom: calc(60px + var(--ag-effective-safe-bottom)) !important;
+    font-size: 11px;
+    padding: 2px 9px;
+  }
+  body[data-portrait-cohesive="true"] .ag-scripture-band {
+    padding: 14px 18px 14px !important;
+  }
   body[data-illustrated="false"] .ag-reader-frame {
-    top: calc(max(22px, var(--ag-effective-safe-top)) + 68px);
+    top: var(--ag-text-frame-top, calc(max(22px, var(--ag-effective-safe-top)) + 68px));
     bottom: auto;
     left: 0;
     right: 0;
     width: 100%;
-    height: calc(100dvh - max(22px, var(--ag-effective-safe-top)) - 68px - 92px - var(--ag-effective-safe-bottom)) !important;
+    height: calc(100dvh - var(--ag-text-frame-top, calc(max(22px, var(--ag-effective-safe-top)) + 68px)) - 88px - var(--ag-effective-safe-bottom)) !important;
     min-height: 0 !important;
   }
-  body[data-portrait-cohesive="true"] .ag-scripture-band {
-    padding-left: 60px !important;
-    padding-right: 60px !important;
+}
+
+@media (max-width: 374px) and (orientation: portrait) {
+  .ag-bottom-bar {
+    gap: 5px;
   }
-  .ag-nav-arrow--next.is-finish,
-  .ag-nav-arrow--next.is-finish:hover:not(:disabled),
-  .ag-nav-arrow--next.is-finish:active:not(:disabled),
-  .ag-nav-arrow--next.is-finish:focus-visible {
-    position: fixed;
-    right: max(16px, var(--ag-effective-safe-right));
-    bottom: calc(168px + var(--ag-effective-safe-bottom, 0px));
-    z-index: 80;
-    visibility: visible;
-    opacity: 1;
+  .ag-bottom-bar .ag-nav-arrow {
+    padding: 8px 7px;
+    font-size: 13px;
+  }
+  .ag-bottom-bar .ag-nav-arrow--next.is-finish,
+  .ag-bottom-bar .ag-nav-arrow--next.is-finish:hover:not(:disabled),
+  .ag-bottom-bar .ag-nav-arrow--next.is-finish:active:not(:disabled),
+  .ag-bottom-bar .ag-nav-arrow--next.is-finish:focus-visible {
+    padding: 8px 10px;
+    font-size: 13.5px;
+  }
+  .ag-bottom-bar .ag-pure-toggle {
+    padding: 8px 9px;
+    font-size: 12.5px;
   }
 }

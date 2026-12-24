@@ -18,7 +18,7 @@
       document.documentElement.classList.add('ag-standalone');
     }
   </script>
-  <link rel="stylesheet" href="./reader.css?v=portrait-refactor-20261222-1">
+  <link rel="stylesheet" href="./reader.css?v=portrait-bottom-bar-20261224-1">
 </head>
 <body class="ag-reader-body" data-fit="contain" data-pure="false" data-illustrated="true">
   <!-- Same-origin original picture book iframe (loaded without ?collection=1) -->
@@ -43,29 +43,33 @@
     </div>
   </header>
 
-  <!-- Bottom-left Kindle-style Progress & Auto-Play Toggle -->
+  <!-- Progress Pill & Bottom Controls (Desktop/Landscape: fixed corners + side arrows; Mobile Portrait: single compact bottom row) -->
   <div id="ag-reader-eta" class="ag-reader-eta" aria-live="polite" hidden></div>
-  <button type="button" id="ag-auto-toggle" class="ag-r-btn ag-auto-toggle" aria-pressed="false" title="自動依閱讀節奏翻頁">
-    <span class="ag-auto-toggle__icon" aria-hidden="true">▶</span>
-    <span class="ag-auto-toggle__label">自動播放</span>
-    <span class="ag-auto-toggle__bar" aria-hidden="true"></span>
-  </button>
+  <nav id="ag-bottom-bar" class="ag-bottom-bar" aria-label="閱讀控制">
+    <button type="button" id="ag-auto-toggle" class="ag-r-btn ag-auto-toggle" aria-pressed="false" title="自動依閱讀節奏翻頁">
+      <span class="ag-auto-toggle__icon" aria-hidden="true">▶</span>
+      <span class="ag-auto-toggle__label">自動播放</span>
+      <span class="ag-auto-toggle__bar" aria-hidden="true"></span>
+    </button>
+    <button type="button" id="ag-prev" class="ag-nav-arrow ag-nav-arrow--prev" aria-label="上一頁" disabled>
+      <span class="ag-nav-arrow__glyph" aria-hidden="true">‹</span>
+      <span class="ag-nav-arrow__label">上一頁</span>
+    </button>
+    <button type="button" id="ag-next" class="ag-nav-arrow ag-nav-arrow--next" aria-label="下一頁">
+      <span class="ag-nav-arrow__label">下一頁</span>
+      <span class="ag-nav-arrow__glyph" aria-hidden="true">›</span>
+      <span class="ag-nav-arrow__finish" hidden>完成這本 ✓</span>
+    </button>
+    <button type="button" id="ag-pure-toggle" class="ag-r-btn ag-pure-toggle" aria-pressed="false" title="隱藏文字純粹欣賞插畫">純賞圖</button>
+  </nav>
 
-  <!-- Bottom-right Pure Art Toggle & Exit Pill (same thumb spot) -->
-  <button type="button" id="ag-pure-toggle" class="ag-r-btn ag-pure-toggle" aria-pressed="false" title="隱藏文字純粹欣賞插畫">純賞圖</button>
+  <!-- Bottom-right Pure Art Exit Pill (same thumb spot) -->
   <button type="button" id="ag-pure-exit" class="ag-pure-exit" hidden>顯示字幕</button>
 
   <!-- Top Gradient Narration Band (illustrated pages) -->
   <section id="ag-caption-band" class="ag-caption-band" aria-live="polite" hidden>
     <div id="ag-caption-content" class="ag-caption-content"></div>
   </section>
-
-  <!-- Side Page Navigation Arrows -->
-  <button type="button" id="ag-prev" class="ag-nav-arrow ag-nav-arrow--prev" aria-label="上一頁" disabled>‹</button>
-  <button type="button" id="ag-next" class="ag-nav-arrow ag-nav-arrow--next" aria-label="下一頁">
-    <span class="ag-nav-arrow__glyph" aria-hidden="true">›</span>
-    <span class="ag-nav-arrow__finish" hidden>完成這本 ✓</span>
-  </button>
 
   <!-- Clickable Bottom Gradient Scripture Band (click to expand full scripture & source) -->
   <button type="button" id="ag-scripture-band" class="ag-scripture-band" aria-haspopup="dialog" aria-label="點擊展開完整本頁經文與經典出處" hidden>
@@ -112,6 +116,6 @@
     </div>
   </dialog>
 
-  <script type="module" src="./reader.js?v=reader-labels-fix-20261224-1"></script>
+  <script type="module" src="./reader.js?v=portrait-bottom-bar-20261224-1"></script>
 </body>
 </html>
