@@ -33,6 +33,8 @@ const hudRoot = $('#ag-hud');
 const storyHost = $('#ag-story-host');
 const doubtHost = $('#ag-doubt-layer');
 const settingsDialog = $('#ag-settings-dialog');
+const settingsBody = $('#ag-settings-body');
+const settingsMusicHost = settingsBody || settingsDialog;
 const settingsStatus = $('#ag-settings-status');
 let settingsStatusMessage = null;
 
@@ -58,7 +60,7 @@ let hostOpenedFromTitle = false;
 const viewHost = createReaderHost({
   store,
   storyStore,
-  getMusic: () => musicInstance || (musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t })),
+  getMusic: () => musicInstance || (musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsMusicHost, translate: t })),
   onOpen: ({ kind }) => {
     hostOpenedFromTitle = kind === 'sutra-reader' && !inWorld;
     inWorld = false;
@@ -367,7 +369,7 @@ function enterLiveWorld({ updateHash = true } = {}) {
   titleScreen.removeAttribute('data-prologue');
   document.body.dataset.agScreen = 'world';
   try {
-    musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t });
+    musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsMusicHost, translate: t });
     musicInstance?.syncScene?.();
   } catch {}
   if (world?.isReady) {
@@ -392,7 +394,7 @@ function showTitleScreen({ playPrologueOnStart = false } = {}) {
   hudRoot.hidden = true;
   document.body.dataset.agScreen = 'title';
   try {
-    musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t });
+    musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsMusicHost, translate: t });
     musicInstance?.syncScene?.();
   } catch {}
   titleStartBtn?.focus({ preventScroll: true });
@@ -423,7 +425,7 @@ titleStartBtn?.addEventListener('click', () => {
   titleScreen.hidden = true;
   titleScreen.removeAttribute('data-prologue');
   try {
-    musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t });
+    musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsMusicHost, translate: t });
     musicInstance?.startFromGesture?.();
   } catch {}
   const firstTrain = isFirstTrainNeeded();
@@ -573,12 +575,13 @@ function openSettings() {
   syncSettingsUI();
   if (!musicInstance) {
     try {
-      musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog, translate: t });
+      musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsMusicHost, translate: t });
     } catch {}
   }
   if (settingsStatus) settingsStatus.hidden = true;
   if (!settingsDialog.open) {
     settingsDialog.showModal();
+    if (settingsBody) settingsBody.scrollTop = 0;
     $('#ag-settings-close')?.focus({ preventScroll: true });
   }
 }

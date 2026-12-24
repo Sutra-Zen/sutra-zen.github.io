@@ -208,6 +208,63 @@ html.ag-standalone .ag-reader-frame {
   }
 }
 
+/* Landscape tablets & desktops: replace full-width top/bottom black curtains with compact,
+   naturally-sized centered translucent capsules so artwork edges stay unobstructed. */
+@media (min-width: 720px) and (min-height: 521px) and (orientation: landscape) {
+  body[data-illustrated="true"]:not([data-portrait-cohesive="true"]) .ag-caption-band {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    width: fit-content;
+    max-width: min(820px, calc(100vw - var(--ag-cap-sym-pad, 176px) * 2));
+    top: max(10px, calc(var(--ag-effective-safe-top) + 8px));
+    padding: 6px 18px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 240, 202, 0.14);
+    background: rgba(8, 13, 18, 0.72);
+  }
+  html.ag-standalone body[data-illustrated="true"]:not([data-portrait-cohesive="true"]) .ag-caption-band {
+    top: max(54px, calc(var(--ag-effective-safe-top) + 32px));
+  }
+  body[data-illustrated="true"]:not([data-portrait-cohesive="true"]) .ag-caption-content {
+    line-height: 1.5;
+  }
+  body[data-illustrated="true"]:not([data-portrait-cohesive="true"]) .ag-scripture-band {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    width: fit-content;
+    max-width: min(820px, calc(100vw - var(--ag-scripture-sym-pad, 156px) * 2));
+    bottom: calc(8px + var(--ag-effective-safe-bottom));
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 4px 10px;
+    padding: 6px 14px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 240, 202, 0.18);
+    background: rgba(7, 11, 16, 0.76);
+  }
+  body[data-illustrated="true"]:not([data-portrait-cohesive="true"]) .ag-scripture-band:hover {
+    background: rgba(10, 16, 22, 0.88);
+    border-color: rgba(247, 212, 124, 0.44);
+  }
+  body[data-illustrated="true"]:not([data-portrait-cohesive="true"]) .ag-scripture-preview {
+    max-width: 100%;
+    line-height: 1.45;
+  }
+  body[data-illustrated="true"]:not([data-portrait-cohesive="true"]) .ag-scripture-cue {
+    flex: 0 0 auto;
+  }
+}
+
+@media all and (display-mode: standalone) and (min-width: 720px) and (min-height: 521px) and (orientation: landscape) {
+  body[data-illustrated="true"]:not([data-portrait-cohesive="true"]) .ag-caption-band {
+    top: max(54px, calc(var(--ag-effective-safe-top) + 32px));
+  }
+}
+
 html[data-ag-ios-webkit="1"] .ag-r-btn,
 html[data-ag-ios-webkit="1"] .ag-nav-arrow,
 html[data-ag-ios-webkit="1"] .ag-reader-eta,

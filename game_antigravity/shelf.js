@@ -44,7 +44,7 @@ function render() {
       const estimate = book.revealed ? formatBookEstimate(book.id, lang) : '';
       const coverUrl = new URL(book.cover, catalogBase).href;
       const coverMarkup = done
-        ? `<img src="${coverUrl}" alt="${escape(t('《{title}》封面', { title }))}" loading="lazy">`
+        ? `<img src="${coverUrl}" alt="${escape(t('《{title}》封面', { title }))}" decoding="async">`
         : `<span class="ag-book-lock" aria-hidden="true">${isCurrent ? '✦' : '🔒'}</span>`;
       const statusText = t(done ? '✓ 已完成・點此複習' : isCurrent ? '★ 目前主線・請在地圖探索' : '尚未開放');
       const inner = `

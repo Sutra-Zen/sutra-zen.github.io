@@ -27,7 +27,7 @@
   <link rel="stylesheet" href="../game25D/continuous/continuous.css?v=title-north-books-1">
   <link rel="stylesheet" href="../play/story/dialogue.css?v=ipad-landscape-20261224-1">
   <link rel="stylesheet" href="../play/story/doubt-stage.css?v=ipad-landscape-20261224-1">
-  <link rel="stylesheet" href="./styles.css?v=ipad-landscape-20261224-1">
+  <link rel="stylesheet" href="./styles.css?v=ipad-landscape-20261224-2">
   <link rel="stylesheet" href="./story-stage.css?v=ipad-landscape-20261224-1">
   <link rel="stylesheet" href="./ending-presentation.css?v=game-four-languages-20261212-1">
   <link rel="stylesheet" href="./scroll-overview.css?v=webp-sutra-20261216-1">
@@ -214,83 +214,85 @@
   </dialog>
 
   <!-- Settings & Local Save Dialog -->
-  <dialog id="ag-settings-dialog" class="ag-settings" aria-labelledby="ag-settings-title">
+  <dialog id="ag-settings-dialog" class="ag-settings ag-settings--scrollable" aria-labelledby="ag-settings-title">
     <header class="ag-settings__header">
       <h2 id="ag-settings-title">旅程設定與存檔</h2>
       <button type="button" id="ag-settings-close" class="ag-icon-btn" aria-label="關閉">×</button>
     </header>
-    <p id="ag-settings-status" class="ag-settings__status" role="status" hidden></p>
+    <div id="ag-settings-body" class="ag-settings__body">
+      <p id="ag-settings-status" class="ag-settings__status" role="status" hidden></p>
 
-    <section class="ag-settings__group">
-      <h3>語言 / Language</h3>
-      <div class="ag-settings__row ag-lang-group" role="group" aria-label="語言選擇">
-        <button type="button" class="ag-chip-btn ag-lang-btn" data-lang="zh-Hant" aria-pressed="true">繁體中文</button>
-        <button type="button" class="ag-chip-btn ag-lang-btn" data-lang="zh-Hans" aria-pressed="false">简体中文</button>
-        <button type="button" class="ag-chip-btn ag-lang-btn" data-lang="en" aria-pressed="false">English</button>
-        <button type="button" class="ag-chip-btn ag-lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
-      </div>
-      <p class="ag-settings__hint">繪本、地圖介面與故事對話皆可即時切換四種語言。</p>
-    </section>
+      <section class="ag-settings__group">
+        <h3>語言 / Language</h3>
+        <div class="ag-settings__row ag-lang-group" role="group" aria-label="語言選擇">
+          <button type="button" class="ag-chip-btn ag-lang-btn" data-lang="zh-Hant" aria-pressed="true">繁體中文</button>
+          <button type="button" class="ag-chip-btn ag-lang-btn" data-lang="zh-Hans" aria-pressed="false">简体中文</button>
+          <button type="button" class="ag-chip-btn ag-lang-btn" data-lang="en" aria-pressed="false">English</button>
+          <button type="button" class="ag-chip-btn ag-lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+        </div>
+        <p class="ag-settings__hint">繪本、地圖介面與故事對話皆可即時切換四種語言。</p>
+      </section>
 
-    <section class="ag-settings__group">
-      <h3>操作與聲音</h3>
-      <label class="ag-toggle">
-        <input type="checkbox" id="ag-pref-sfx" checked>
-        <span>點擊尋路與地標輕柔音效</span>
-      </label>
-      <label class="ag-toggle">
-        <input type="checkbox" id="ag-pref-joystick">
-        <span>顯示左下虛擬搖桿（桌機預設隱藏）</span>
-      </label>
-    </section>
-
-    <section class="ag-settings__group">
-      <h3>過場與畫面</h3>
-      <div class="ag-settings__row">
-        <button type="button" id="ag-settings-replay" class="ag-chip-btn">重看序章與電車</button>
-        <button type="button" id="ag-settings-replay-ending" class="ag-chip-btn" hidden>重看旅程結局</button>
-        <button type="button" id="ag-settings-return-title" class="ag-chip-btn">回到標題頁</button>
-      </div>
-    </section>
-
-    <section class="ag-settings__group">
-      <h3>本機存檔管理</h3>
-      <div class="ag-settings__row">
-        <button type="button" id="ag-settings-backup" class="ag-chip-btn">匯出存檔備份</button>
-        <label class="ag-chip-btn ag-file-label">
-          還原備份檔案
-          <input type="file" id="ag-settings-import" accept="application/json,.json" hidden>
+      <section class="ag-settings__group">
+        <h3>操作與聲音</h3>
+        <label class="ag-toggle">
+          <input type="checkbox" id="ag-pref-sfx" checked>
+          <span>點擊尋路與地標輕柔音效</span>
         </label>
-        <button type="button" id="ag-settings-paste-toggle" class="ag-chip-btn" aria-expanded="false" aria-controls="ag-settings-paste-box">貼上備份 JSON</button>
-      </div>
-      <div id="ag-settings-paste-box" class="ag-paste-box" hidden>
-        <label class="ag-paste-box__label" for="ag-settings-paste-input">貼上先前匯出的 JSON 備份內容：</label>
-        <textarea id="ag-settings-paste-input" class="ag-paste-input" rows="4" spellcheck="false" placeholder="{&quot;version&quot;: ...}"></textarea>
-        <div class="ag-settings__row">
-          <button type="button" id="ag-settings-paste-apply" class="ag-gold-btn ag-gold-btn--compact">還原這段備份</button>
-          <button type="button" id="ag-settings-paste-cancel" class="ag-chip-btn">取消</button>
-        </div>
-      </div>
-      <div class="ag-jump-box">
-        <label class="ag-jump-box__label" for="ag-settings-jump-select">跨裝置進度跳轉（1–14 關）：</label>
-        <div class="ag-jump-box__row">
-          <select id="ag-settings-jump-select" class="ag-jump-select" aria-label="跨裝置進度跳轉"></select>
-          <button type="button" id="ag-settings-jump-apply" class="ag-gold-btn ag-gold-btn--compact">跳轉到此進度</button>
-        </div>
-        <p class="ag-settings__hint">更換裝置時可直接切到剛讀完第 N 本書的位置，從該站完讀對話接續旅程。</p>
-      </div>
-      <div class="ag-settings__row">
-        <button type="button" id="ag-settings-reset" class="ag-danger-btn">清除進度重新開始</button>
-      </div>
-    </section>
+        <label class="ag-toggle">
+          <input type="checkbox" id="ag-pref-joystick">
+          <span>顯示左下虛擬搖桿（桌機預設隱藏）</span>
+        </label>
+      </section>
 
-    <section class="ag-settings__group">
-      <h3>原典與網站</h3>
-      <div class="ag-settings__row">
-        <a class="ag-chip-btn" href="../index.html">SutraZen 原網站</a>
-        <a class="ag-chip-btn" href="../play/sources.html">佛典出處總覽</a>
-      </div>
-    </section>
+      <section class="ag-settings__group">
+        <h3>過場與畫面</h3>
+        <div class="ag-settings__row">
+          <button type="button" id="ag-settings-replay" class="ag-chip-btn">重看序章與電車</button>
+          <button type="button" id="ag-settings-replay-ending" class="ag-chip-btn" hidden>重看旅程結局</button>
+          <button type="button" id="ag-settings-return-title" class="ag-chip-btn">回到標題頁</button>
+        </div>
+      </section>
+
+      <section class="ag-settings__group">
+        <h3>本機存檔管理</h3>
+        <div class="ag-settings__row">
+          <button type="button" id="ag-settings-backup" class="ag-chip-btn">匯出存檔備份</button>
+          <label class="ag-chip-btn ag-file-label">
+            還原備份檔案
+            <input type="file" id="ag-settings-import" accept="application/json,.json" hidden>
+          </label>
+          <button type="button" id="ag-settings-paste-toggle" class="ag-chip-btn" aria-expanded="false" aria-controls="ag-settings-paste-box">貼上備份 JSON</button>
+        </div>
+        <div id="ag-settings-paste-box" class="ag-paste-box" hidden>
+          <label class="ag-paste-box__label" for="ag-settings-paste-input">貼上先前匯出的 JSON 備份內容：</label>
+          <textarea id="ag-settings-paste-input" class="ag-paste-input" rows="4" spellcheck="false" placeholder="{&quot;version&quot;: ...}"></textarea>
+          <div class="ag-settings__row">
+            <button type="button" id="ag-settings-paste-apply" class="ag-gold-btn ag-gold-btn--compact">還原這段備份</button>
+            <button type="button" id="ag-settings-paste-cancel" class="ag-chip-btn">取消</button>
+          </div>
+        </div>
+        <div class="ag-jump-box">
+          <label class="ag-jump-box__label" for="ag-settings-jump-select">跨裝置進度跳轉（1–14 關）：</label>
+          <div class="ag-jump-box__row">
+            <select id="ag-settings-jump-select" class="ag-jump-select" aria-label="跨裝置進度跳轉"></select>
+            <button type="button" id="ag-settings-jump-apply" class="ag-gold-btn ag-gold-btn--compact">跳轉到此進度</button>
+          </div>
+          <p class="ag-settings__hint">更換裝置時可直接切到剛讀完第 N 本書的位置，從該站完讀對話接續旅程。</p>
+        </div>
+        <div class="ag-settings__row">
+          <button type="button" id="ag-settings-reset" class="ag-danger-btn">清除進度重新開始</button>
+        </div>
+      </section>
+
+      <section class="ag-settings__group">
+        <h3>原典與網站</h3>
+        <div class="ag-settings__row">
+          <a class="ag-chip-btn" href="../index.html">SutraZen 原網站</a>
+          <a class="ag-chip-btn" href="../play/sources.html">佛典出處總覽</a>
+        </div>
+      </section>
+    </div>
   </dialog>
 
   <!-- In-game Reset Confirmation Dialog (replaces native window.confirm for PWA/WebView reliability) -->
@@ -307,6 +309,6 @@
   </dialog>
 
   <noscript>此遊戲需要啟用 JavaScript。<a href="../index.html#books">前往繪本書架</a></noscript>
-  <script type="module" src="./app.js?v=ipad-landscape-20261224-1"></script>
+  <script type="module" src="./app.js?v=ipad-landscape-20261224-2"></script>
 </body>
 </html>

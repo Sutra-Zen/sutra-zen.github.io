@@ -957,11 +957,14 @@ function syncOuterBandClearance() {
       const gap = isShortLandscape ? 8 : 12;
       const padL = Math.ceil(leftW + gap);
       const padR = Math.ceil(rightW + gap);
+      const symCap = Math.max(padL, padR);
       captionBand.style.setProperty('--ag-cap-pad-l', `${padL}px`);
       captionBand.style.setProperty('--ag-cap-pad-r', `${padR}px`);
+      captionBand.style.setProperty('--ag-cap-sym-pad', `${symCap}px`);
     } else {
       captionBand.style.removeProperty('--ag-cap-pad-l');
       captionBand.style.removeProperty('--ag-cap-pad-r');
+      captionBand.style.removeProperty('--ag-cap-sym-pad');
     }
   }
 
@@ -973,6 +976,7 @@ function syncOuterBandClearance() {
     pureToggle?.style.removeProperty('--ag-pure-bottom');
     scriptureBand?.style.removeProperty('--ag-scripture-pad-r');
     scriptureBand?.style.removeProperty('--ag-scripture-pad-l');
+    scriptureBand?.style.removeProperty('--ag-scripture-sym-pad');
     if (document.body.dataset.heart === 'true') {
       const topbarBottom = Math.ceil(
         Math.max(
@@ -1041,6 +1045,7 @@ function syncOuterBandClearance() {
       const etaRight = etaEl && !etaEl.hidden ? Math.ceil(etaEl.getBoundingClientRect().right + sGap) : 16;
       const leftReserve = Math.max(autoRight, etaRight, autoToggle && !autoToggle.hidden ? 100 : 16);
       const sym = Math.max(leftReserve, rightReserve);
+      scriptureBand.style.setProperty('--ag-scripture-sym-pad', `${sym}px`);
       if (!isShortLandscape && vw >= 720 && vw - sym * 2 >= 760) {
         scriptureBand.style.setProperty('--ag-scripture-pad-r', `${sym}px`);
         scriptureBand.style.setProperty('--ag-scripture-pad-l', `${sym}px`);
@@ -1051,6 +1056,7 @@ function syncOuterBandClearance() {
     } else {
       scriptureBand.style.removeProperty('--ag-scripture-pad-r');
       scriptureBand.style.removeProperty('--ag-scripture-pad-l');
+      scriptureBand.style.removeProperty('--ag-scripture-sym-pad');
     }
   }
 }
@@ -1063,20 +1069,37 @@ function collectOuterObstacles() {
   const pure = document.body.dataset.pure === 'true';
 
   if (!pure && captionBand && !captionBand.hidden) {
+    const br = captionBand.getBoundingClientRect();
     const cr = captionContent.getBoundingClientRect();
     if (cr.height > 2) {
-      bands.push({ kind: 'top', left: 0, right: vw, top: 0, bottom: cr.bottom + 8 });
+      const isCompact = br.width > 0 && br.width < vw - 40;
+      bands.push({
+        kind: 'top',
+        left: isCompact ? Math.max(0, br.left - 6) : 0,
+        right: isCompact ? Math.min(vw, br.right + 6) : vw,
+        top: 0,
+        bottom: Math.max(br.bottom, cr.bottom) + 6,
+      });
     }
   }
   if (!pure && scriptureBand && !scriptureBand.hidden) {
+    const br = scriptureBand.getBoundingClientRect();
     const pr = scripturePreview.getBoundingClientRect();
     const cue = scriptureBand.querySelector('.ag-scripture-cue');
     const topEdge = Math.min(
+      br.height > 2 ? br.top : vh,
       pr.height > 2 ? pr.top : vh,
       cue ? cue.getBoundingClientRect().top : vh,
     );
     if (topEdge < vh - 2) {
-      bands.push({ kind: 'bottom', left: 0, right: vw, top: topEdge - 8, bottom: vh });
+      const isCompact = br.width > 0 && br.width < vw - 40;
+      bands.push({
+        kind: 'bottom',
+        left: isCompact ? Math.max(0, br.left - 6) : 0,
+        right: isCompact ? Math.min(vw, br.right + 6) : vw,
+        top: topEdge - 6,
+        bottom: vh,
+      });
     }
   }
 
