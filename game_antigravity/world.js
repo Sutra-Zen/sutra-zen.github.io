@@ -22,7 +22,7 @@ import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
 import { createStorybookTraveller } from './traveller.js?v=webp-sutra-20261216-1';
-import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=portrait-refactor-20261222-1';
+import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ipad-landscape-20261224-1';
 import { createScrollOverview } from './scroll-overview.js?v=portrait-polish-20261224-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';

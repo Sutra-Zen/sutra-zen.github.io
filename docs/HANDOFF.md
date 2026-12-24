@@ -1,3 +1,50 @@
+# 2026-12-24｜iPad 橫式合成層與版面全面修復（單一畫布地圖／過場／結局、閱讀器與書架／立繪）
+
+接續 `main`（PR #248，`36b0036`），回應 Muse iPad 橫式（`2140×1420` 實體像素＝`1070×710 @ DPR 2`，14/14 進度）複測回報之黑屏、白塊、插畫裁切、書架被切與立繪黑框問題（官網 14 本獨立繪本與 `googlee0c995331ec518ae.html` 全數維持原樣）。
+
+## 根因
+1. **地圖白塊與圖磚錯位**：先前 `viewportCanvas` 單一畫布僅在直式手機（`orientation: portrait and max-width: 760px`）啟用，iPad 橫式走回多層大型 DOM 圖塊路徑，超出 iPad Safari CoreAnimation 圖層預算遭丟層；另原有 `fix19` 單一畫布缺少北境雪林且將 `northsea-earth-roads.png` 直接拉扯繪製，且非同步解碼 `Promise.all(...push)` 順序不固定會造成交界地景覆蓋錯層。
+2. **序章／電車／結局近黑屏**：`cutscenes.js` 在橫式與桌機同時疊加 DOM `<img>`、`<canvas>` 與 `.ag-cutscene__scrim`，且僅在直式手機移除 DOM 遮罩，造成雙重暗幕與 3 層全螢幕圖層併存；`ending.js` 的單一畫布僅限定直式手機，iPad 橫式走回原始 DOM `<img>`＋遮罩＋`will-change`。
+3. **閱讀器《五陰》第 4 幕裁切與 WebKit 目錄跳轉不同步**：WebKit 下從純文字幕（第 1 幕「片頭・我是誰？」）點選 `#ag-toc-dialog` 跳至插畫幕時，未即時呼叫 `syncFromIframe()` 導致外層仍停留在 `ag-inner-text-page`；iOS/iPadOS Safari iframe 撐高會使內頁量測高度偏大；非獨立 PWA 瀏覽器模式下仍套用 `58px/62px` 頂部內距，壓低插畫上緣。
+4. **書架古卷裁切與對話立繪黑框**：1024–1070px iPad 橫式視窗下，古卷寬度 `1144px` 超過彈窗寬度且自動捲動至右側智慧王都，切掉左側「道路」主軸與列標題；對話立繪缺少顯式正方形尺寸，且 WebKit 對立繪與五蓋／疑雲套用 `filter: drop-shadow / blur` 易在 iPad Safari 產生黑色濾鏡方框。
+
+## 修改
+1. **早期偵測 Apple Touch WebKit（含 iPadOS 桌面 UA）**：
+   - `game_antigravity/index.html`、`game_antigravity/reader.html`：首繪前即標記 `html[data-ag-ios-webkit="1"]`（涵蓋 `iPhone/iPad/iPod` 與 `Macintosh` + `maxTouchPoints > 1`）。
+2. **全區單一畫布地圖合成（`game25D/continuous/artwork.js`、`game_antigravity/styles.css`）**：
+   - `useViewportCanvas` 擴充為 `isAppleTouchWebKit || isCompactPortrait` 並標記 `html[data-ag-canvas-world="1"]`（`dispose()` 時清除），畫布總像素上限鎖定 `2,400,000 px`（`1070×710` 約 DPR 1.78、~9.6 MB RGBA）。
+   - `drawViewportCanvas()` 依與 DOM 一致的確定性繪圖順序繪製全 7 區：(1) 無縫海面底磚、(2) 9 幅北境雪林海岸（確定性 DOM 順序）、(3) 4 座北境雪峰前景、(4) 主大陸 5 區、(5) 5 座北境五島（依 `northsea/chart-art.js` 遮罩預合成至緊密獨立畫布，取代拉扯原圖）、(6) 過渡／海岸／碼頭／半島地景（嚴格區分 `preTimber` 與 `postTimber` 並保留 `ownerLayerOrder`）。
+   - `game_antigravity/styles.css`：將隱藏重複 DOM 圖層、水波閃光與移除 `backdrop-filter`／小貓畫布濾鏡等規則同步套用至 `html[data-ag-canvas-world="1"]` 與 `html[data-ag-ios-webkit="1"]`；並為 `#wisdom-stage` 加上 `overflow: clip !important;` 防止任何 `focus()`／`scrollIntoView` 造成舞台容器水平誤捲。
+3. **序章、電車過場與結局單一畫布（`game_antigravity/cutscenes.js`、`play/ending/ending.js`、`play/ending/ending.css`）**：
+   - `cutscenes.js`：全平台在 `artCanvas` 繪出後一律隱藏 `<img>` 並移除重複 DOM `.ag-cutscene__scrim`，加上 `2,400,000 px` 像素上限並在繪製後釋放 `ImageBitmap`。
+   - `ending.js`、`ending.css`：擴充 `isIosCompositor()` 涵蓋 iPhone／iPad 直橫式與窄直式、`2,400,000 px` 預算與超寬圖（`>= 17/9`）支援，依段落階段（捲動／停留／片尾經文）重繪單層暗幕，`lockUnderlay()` 全平台隱藏後方圖層；桌機仍維持原生 `<img>`（畫布保持 `hidden`）。
+4. **閱讀器修正（`game_antigravity/reader.js`、`game_antigravity/reader.css`）**：
+   - 目錄按鈕點擊後立即同步 `syncFromIframe()` 並監聽 `#wide-art` 的 `load` 事件修正 WebKit 跳幕不同步；`layoutInnerArtwork()` 以實際外層可見視窗（`visualViewport`／`innerWidth`/`innerHeight`）夾限高度並透過 `--ag-frame-vw`/`--ag-frame-vh` 與橫式 `--ag-art-top` 傳入 iframe，防止 Safari iframe 撐高裁切插畫。
+   - 將 `58px/62px` 頂部安全內距限定於獨立 PWA 模式（`html.ag-standalone` / `display-mode: standalone`），一般瀏覽器橫式改用緊湊 `14px/16px` 釋放插畫上方空間；`html[data-ag-ios-webkit="1"]` 停用 `backdrop-filter`。
+5. **書架與對話立繪修正（`game_antigravity/styles.css`、`play/story/dialogue.css`、`play/story/doubt-stage.css`、`game_antigravity/story-stage.css`）**：
+   - 新增 `@media (min-width: 761px) and (max-width: 1180px)` 非英文古卷緊湊規則，於 `1024×768` 與 `1070×710` 皆完整顯示「道路」主軸、4 列大科、5 欄與雙卷軸且 **0px 水平溢出**（英文維持橫向滑動、手機直式維持平移）。
+   - 為 `.story-dialogue__portrait` 指定明確正方形尺寸（桌機／iPad `145×145`、手機 `82×82`、矮橫式 `105×105`），並在 `html[data-ag-ios-webkit="1"]` 關閉立繪與五蓋／疑雲之 `filter: drop-shadow / blur` 避免黑框。
+6. **快取版號統一**：更新入口與改動模組匯入參數為 `ipad-landscape-20261224-1`（`index.html`、`reader.html`、`shelf.html`、`app.js`、`world.js`、`story-overlay.js`），維持 `store.js`、`eligibility.js`、`i18n.js` 等共用狀態模組單一 ES Module 實例。
+
+## 設計現況確認（非 Bug，維持既有規格）
+- **《五陰》第 1 幕（「片頭・我是誰？」）**：原本即為純文字開場幕，無插畫（與《六處》第 1 幕一致）。
+- **橫式總結幕標題（`#page-title`）**：原設計在橫式為 `sr-only`（不佔用視覺畫面），是否需於橫式顯示待作者決定。
+
+## 驗證
+- 靜態與自動化檢查全數通過：`node --check`（全部 7 支修改 JS）、`python3 -B scripts/build-seo.py --check`、`node play/route/check-route.mjs`（16,384 子集＋14 本連續完成）、`node scripts/check-game25d-display-landmarks.mjs`（9/9 PASS）；`googlee0c995331ec518ae.html` SHA-256 保持 `05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225` 不變。
+- Headless Chromium 與 Playwright WebKitGTK 實測＋人工逐張檢視截圖（0 console / page error）：
+  - iPad 橫式（`1070×710 @ 2x` 與 `1024×768 @ 2x`，模擬 iPadOS Desktop UA＋`maxTouchPoints=5`）：
+    - 序章與電車過場：單一畫布清晰顯示、`imgDisplay: none`、無重複 `.ag-cutscene__scrim`。
+    - 結局：單一畫布＋階段重繪暗幕正常（捲動頁與片尾夕陽電車經文頁皆清晰明亮）。
+    - 地圖全 7 區（智慧王都、禪定竹林、精進平原、正念沙海、淨信峽灣、八正道半島、北境五島、北境雪峰）：單一畫布渲染完整，0 白塊、0 接縫、北境五島遮罩與雪林皆正確。
+    - 書架古卷：`1070×710` 與 `1024×768` 皆 `overflowPx: 0`，雙卷軸與「道路」主軸完整可見。
+    - 閱讀器《五陰》第 1 幕目錄跳至第 4 幕：WebKit 與 Chromium 皆即時同步至 `第 4 / 15 幕`，小貓雙耳與球體 100% 完整不裁切、標籤單組無雙字。
+    - 對話與疑雲舞台：立繪精準 `145×145`、`filter: none`，無黑框。
+  - 回歸檢查：iPhone 直式（`393×793 @ 2x`）地圖與桌機非觸控（`1280×800 @ 1x`）地圖／原生 DOM 結局皆無回歸。
+- **未驗證限制**：WebKitGTK 與 Headless Chromium 測試**不等同實體 iPad Safari 測試**；實體 iPadOS Safari（含 GPU CoreAnimation 圖層預算、觸控與系統工具列行為）須待 PR 合併上線後實機複測。
+
+---
+
 # 2026-12-24｜直式閱讀器與古卷書架六項收尾（統一古卷書架、移除 fix14 殘留、底緣進度條、彈窗外點關閉、固定心經卡片與隱藏心經外部出處）
 
 接續 `main`（PR #247，`98eebe7`），回應作者實機回饋與 Muse 盤點確認，一次收斂六項直式體驗細節（官網 14 本獨立繪本與 `googlee0c995331ec518ae.html` 全數維持原樣）：

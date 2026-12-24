@@ -54,6 +54,14 @@
   z-index: 0;
 }
 
+html[data-ag-ios-webkit="1"] .ag-stage-img,
+html[data-ag-ios-webkit="1"] .ag-stage-aura {
+  filter: none;
+}
+html[data-ag-ios-webkit="1"] .ag-stage-aura {
+  opacity: 0.72;
+}
+
 @media (orientation: portrait) {
   .ag-stage-img {
     filter: none;

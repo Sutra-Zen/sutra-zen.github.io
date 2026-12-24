@@ -33,6 +33,8 @@
 @media(prefers-reduced-motion:reduce){.journey-ending__copy{will-change:auto}.journey-ending__home{transition:none}}
 
 .journey-ending__art-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.journey-ending.is-ios-compositor .journey-ending__viewport{mask-image:none;-webkit-mask-image:none}
+.journey-ending.is-ios-compositor .journey-ending__copy{will-change:auto}
 @media(orientation:portrait) and (max-width:760px){
   .journey-ending__viewport{mask-image:none;-webkit-mask-image:none;bottom:calc(128px + env(safe-area-inset-bottom,0px))}
   .journey-ending:has(.journey-ending__rewatch-btn:not([hidden])) .journey-ending__viewport{bottom:calc(184px + env(safe-area-inset-bottom,0px))}

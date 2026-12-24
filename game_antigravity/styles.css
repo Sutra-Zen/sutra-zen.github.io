@@ -584,6 +584,7 @@ body[data-ag-screen="cutscene"] #wisdom-stage {
   width: 100% !important;
   height: 100% !important;
   overflow: hidden !important;
+  overflow: clip !important;
   isolation: auto !important;
   background-color: #0d5a8a !important;
   touch-action: none;
@@ -621,9 +622,17 @@ body[data-ag-screen="cutscene"] #wisdom-stage {
   filter: drop-shadow(0 2px 3px rgba(10, 16, 22, 0.78)) contrast(1.08) saturate(1.12);
 }
 
-/* On narrow 3x-DPR portrait phones, suppress animated shimmer children inside
-   2455x1001 regional chunks and per-frame canvas CSS filters so CoreAnimation
+/* On iOS/iPadOS canvas-composited viewports and narrow portrait phones, suppress
+   animated shimmer children and per-frame canvas CSS filters so CoreAnimation
    does not promote giant chunks into separate GPU surfaces and evict tiles. */
+html[data-ag-canvas-world="1"] #wisdom-world .sz-water-shimmer,
+html[data-ag-ios-webkit="1"] #wisdom-world .sz-water-shimmer {
+  display: none !important;
+}
+html[data-ag-canvas-world="1"] #ag-actor-scale canvas,
+html[data-ag-ios-webkit="1"] #ag-actor-scale canvas {
+  filter: none;
+}
 @media (orientation: portrait) and (max-width: 760px) {
   #wisdom-world .sz-water-shimmer {
     display: none !important;
@@ -1331,7 +1340,26 @@ body.ag-story-open #ag-hud {
   pointer-events: none;
 }
 
-/* On portrait iOS Safari, avoid backdrop-filter readback over the 2.5D world. */
+/* On iOS/iPadOS Safari (portrait & landscape), avoid backdrop-filter GPU readback over the 2.5D world. */
+html[data-ag-ios-webkit="1"] .ag-chip-btn,
+html[data-ag-ios-webkit="1"] .ag-view-switch,
+html[data-ag-ios-webkit="1"] .ag-icon-btn,
+html[data-ag-ios-webkit="1"] .ag-quest-card,
+html[data-ag-ios-webkit="1"] .ag-toast,
+html[data-ag-ios-webkit="1"] .ag-dock-btn,
+html[data-ag-ios-webkit="1"] .ag-overview::backdrop,
+html[data-ag-ios-webkit="1"] .ag-settings::backdrop,
+html[data-ag-canvas-world="1"] .ag-chip-btn,
+html[data-ag-canvas-world="1"] .ag-view-switch,
+html[data-ag-canvas-world="1"] .ag-icon-btn,
+html[data-ag-canvas-world="1"] .ag-quest-card,
+html[data-ag-canvas-world="1"] .ag-toast,
+html[data-ag-canvas-world="1"] .ag-dock-btn,
+html[data-ag-canvas-world="1"] .ag-overview::backdrop,
+html[data-ag-canvas-world="1"] .ag-settings::backdrop {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
 @media (orientation: portrait) {
   .ag-chip-btn,
   .ag-view-switch,
@@ -3147,8 +3175,89 @@ html[lang="en"] .ag-sm-truths__row .ag-sm-pill > span:last-child {
   overflow-wrap: normal;
 }
 
-/* Portrait phones: mainland, northsea, and scenery plates are rendered onto
-   the single viewport canvas to stay within iOS CoreAnimation layer budgets. */
+/* Tablet & iPad landscape (761px..1180px): fit the complete CJK ancient-scroll
+   bookshelf (left hub, all 4 row headers, 5 virtue columns, both rollers) inside
+   one unclipped viewport without forcing horizontal scrolling. */
+@media (min-width: 761px) and (max-width: 1180px) {
+  html:not([lang="en"]) .ag-scroll-canvas {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: 10px minmax(0, 1fr) 10px;
+  }
+  html:not([lang="en"]) .ag-scroll-body {
+    grid-template-columns: 46px minmax(0, 1fr);
+    padding: 8px 8px 4px 4px;
+  }
+  html:not([lang="en"]) .ag-sm-hub__dot {
+    width: 36px;
+    height: 36px;
+    margin-left: 2px;
+    font-size: 12px;
+  }
+  html:not([lang="en"]) .ag-sm-matrix {
+    grid-template-columns: 72px repeat(4, minmax(0, 1fr)) minmax(186px, 1.48fr);
+    gap: 5px 6px;
+  }
+  html:not([lang="en"]) .ag-sm-colhead {
+    gap: 3px;
+    padding: 3px 4px;
+    font-size: 10.5px;
+  }
+  html:not([lang="en"]) .ag-sm-colhead__reg {
+    font-size: 10.5px;
+  }
+  html:not([lang="en"]) .ag-dharma-here {
+    padding: 1px 4px;
+    font-size: 9.5px;
+  }
+  html:not([lang="en"]) .ag-sm-rowhead {
+    padding: 6px 4px;
+  }
+  html:not([lang="en"]) .ag-sm-rowhead__t {
+    font-size: 12px;
+  }
+  html:not([lang="en"]) .ag-sm-node {
+    min-height: 40px;
+    padding: 4px;
+    font-size: 11px;
+  }
+  html:not([lang="en"]) .ag-sm-pill {
+    min-height: 22px;
+    padding: 2px 5px;
+    font-size: 10.5px;
+  }
+  html:not([lang="en"]) .ag-sm-truths__title {
+    width: 24px;
+    min-width: 24px;
+    font-size: 11px;
+  }
+  html:not([lang="en"]) .ag-sm-truths__row .ag-sm-pill {
+    padding: 1.5px 4px;
+    font-size: 10.2px;
+  }
+}
+
+/* iOS/iPadOS canvas-composited viewports & portrait phones: mainland, northsea,
+   northern coast, peaks, and scenery plates are rendered onto the single viewport
+   canvas to stay within iOS CoreAnimation layer budgets. */
+html[data-ag-canvas-world="1"] #wisdom-world .continuous-art {
+  overflow: visible !important;
+  background-color: transparent !important;
+}
+html[data-ag-canvas-world="1"] #wisdom-world .continuous-piece,
+html[data-ag-canvas-world="1"] #wisdom-world .continuous-seam {
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+  contain: none !important;
+  overflow: visible !important;
+}
+html[data-ag-canvas-world="1"] #wisdom-world .continuous-scenery-plate,
+html[data-ag-canvas-world="1"] #wisdom-world .continuous-occluder,
+html[data-ag-canvas-world="1"] #wisdom-world .continuous-northsea-peaks,
+html[data-ag-canvas-world="1"] #wisdom-world .continuous-northern-scenery,
+html[data-ag-canvas-world="1"] #wisdom-world .ag-effort-bridge-seam {
+  display: none !important;
+}
 @media (orientation: portrait) and (max-width: 760px) {
   #wisdom-world .continuous-art {
     overflow: visible !important;

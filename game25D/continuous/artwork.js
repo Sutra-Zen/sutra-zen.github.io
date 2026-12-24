@@ -58,50 +58,86 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
  // Late complete-object contexts must own the same pixels in the background
  // and in foreground cutouts, including the tree beside the timber landing.
  const scenery=(await prepareScenery(doc)).sort((a,b)=>(a.spec.ownerLayerOrder??0)-(b.spec.ownerLayerOrder??0));
- const pieces=[],foreground=[],patches=[],seams=[],waters=[],copies=[],canvasPieces=[];let viewportCanvas=null,lastCanvasView='';let ambient=null,regionId=null,disposed=false,lastView=null,lastProgress=null;
- // fix21: portrait scenery plates (transition/coast) are hidden DOM layers
- // (fix10) and were never painted into the viewport canvas, leaving piece
- // gaps/feather bands showing stage ocean as seams. Decode them for canvas.
- const portraitPhoneArt=doc.defaultView.matchMedia?.('(orientation: portrait) and (max-width: 760px)').matches;
- const canvasScenery=[],canvasOcean={image:null};
- if(portraitPhoneArt){
-  await Promise.all(scenery.map(async painting=>{
-   try{const image=new Image();image.src=painting.url;await image.decode();if(image.naturalWidth)canvasScenery.push({spec:painting.spec,image});}catch{}
+ const pieces=[],foreground=[],patches=[],seams=[],waters=[],copies=[],canvasPieces=[],canvasNorthseaIslands=[],canvasNorthern=[],canvasScenery=[],canvasOcean={image:null};let viewportCanvas=null,lastCanvasView='';let ambient=null,regionId=null,disposed=false,lastView=null,lastProgress=null;
+ const win=doc.defaultView;
+ const ua=win?.navigator?.userAgent||'';
+ const isAppleTouchWebKit=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/i.test(ua)&&(win?.navigator?.maxTouchPoints||0)>1);
+ const isCompactPortrait=Boolean(win?.matchMedia?.('(orientation: portrait) and (max-width: 760px)').matches);
+ const useViewportCanvas=isAppleTouchWebKit||isCompactPortrait;
+ if(useViewportCanvas){
+  doc.documentElement.dataset.agCanvasWorld='1';
+  const decodedScenery=await Promise.all(scenery.map(async painting=>{
+   try{const image=new Image();image.src=painting.url;await image.decode();if(image.naturalWidth)return{spec:painting.spec,image};}catch{}
+   return null;
   }));
+  for(const item of decodedScenery)if(item)canvasScenery.push(item);
   try{const image=new Image();image.src=ocean.url;await image.decode();if(image.naturalWidth)canvasOcean.image=image;}catch{}
+  // Pre-composite each masked North Sea island onto a tight canvas at exact chart coordinates
+  // so viewportCanvas renders all 5 islands pixel-accurately without CSS masks or stretching.
+  const northMeta=north.inspect();
+  const northSrc=images.get(SPECS.northsea.art);
+  const northScale=northMeta?.logicalScale||1.25;
+  const chartEl=templates[0]?.querySelector('.northsea-chart');
+  if(northSrc&&chartEl&&Array.isArray(northMeta?.components)){
+   const decodedIslands=await Promise.all(northMeta.components.map(async comp=>{
+    const frag=chartEl.querySelector(`.northsea-chart-fragment[data-island-id="${comp.id}"]`);
+    const piece=L.pieces.find(item=>item.regionId==='northsea'&&item.id===comp.id);
+    if(!frag||!piece)return null;
+    const rawMask=frag.style.maskImage||frag.style.webkitMaskImage||'';
+    const match=rawMask.match(/url\(["']?(.*?)["']?\)/);
+    if(!match?.[1])return null;
+    try{
+     const maskImg=new Image();maskImg.src=match[1];await maskImg.decode();
+     const sw=comp.sourceSize.width,sh=comp.sourceSize.height,vb=comp.visualBounds,pad=24;
+     const sx=Math.max(0,Math.floor(vb.left-pad)),sy=Math.max(0,Math.floor(vb.top-pad));
+     const cw=Math.min(sw-sx,Math.ceil(vb.right-vb.left+pad*2)),ch=Math.min(sh-sy,Math.ceil(vb.bottom-vb.top+pad*2));
+     if(cw<=0||ch<=0)return null;
+     const c=doc.createElement('canvas');c.width=cw;c.height=ch;
+     const g=c.getContext('2d');if(!g)return null;
+     g.drawImage(northSrc,sx,sy,cw,ch,0,0,cw,ch);
+     g.globalCompositeOperation='destination-in';
+     g.drawImage(maskImg,sx,sy,cw,ch,0,0,cw,ch);
+     return{
+      canvas:c,
+      left:piece.offset.x+(comp.offset.x+sx)*northScale,
+      top:piece.offset.y+(comp.offset.y+sy)*northScale,
+      width:cw*northScale,
+      height:ch*northScale,
+      clip:piece.atlasRect,
+     };
+    }catch{return null;}
+   }));
+   for(const island of decodedIslands)if(island)canvasNorthseaIslands.push(island);
+  }
  }
  const makeCopy=async(parent,map)=>{
   const root=doc.createElement('div');root.className='continuous-art'+(map?' map-copy':'');root.style.width=C.width+'px';root.style.height=C.height+'px';root.style.backgroundImage='url("'+ocean.url+'")';parent.append(root);copies.push(root);
-  patches.push(await mountNorthernScenery({host:root,space:'atlas'}));
+  const northernLayer=await mountNorthernScenery({host:root,space:'atlas'});patches.push(northernLayer);
+  if(!map&&useViewportCanvas){
+   const frames=northernLayer.inspect?.().frames||[];
+   const imgs=root.querySelectorAll('.continuous-northern-scenery img');
+   const decodedNorthern=await Promise.all([...imgs].map(async img=>{
+    const frame=frames.find(f=>f.id===img.dataset.northernCoast);
+    if(!frame)return null;
+    try{if(!img.complete||!img.naturalWidth)await img.decode();if(img.naturalWidth)return{frame,image:img};}catch{}
+    return null;
+   }));
+   for(const item of decodedNorthern)if(item)canvasNorthern.push(item);
+  }
   patches.push(await mountNorthseaPeaks({host:root,space:'atlas'}));
   for(const p of L.pieces){
    const spec=SPECS[p.regionId],outer=doc.createElement('div'),content=doc.createElement('div');outer.className='continuous-piece';outer.dataset.region=p.regionId;outer.dataset.piece=p.id;rect(outer,p.atlasRect);
    content.className='continuous-piece-content';rect(content,{left:-p.sourceRect.left,top:-p.sourceRect.top,width:spec.scene.width,height:spec.scene.height});
-   const portraitPhonePiece=!map&&doc.defaultView.matchMedia?.('(orientation: portrait) and (max-width: 760px)').matches;
-   if(p.regionId==='northsea'&&portraitPhonePiece&&p.atlasRect.width>700&&images.get(spec.art)){
-    // fix19: northsea chart DOM pieces stayed unpainted (white blocks) on
-    // iOS portrait, same as mainland before fix8. Draw the prepared
-    // northsea painting cropped onto the viewport canvas instead.
-    canvasPieces.push({p,spec,source:images.get(spec.art)});outer.style.visibility='hidden';outer.dataset.canvasDrawn='1';
+   const useCanvasPiece=!map&&useViewportCanvas;
+   if(p.regionId==='northsea'&&useCanvasPiece&&p.atlasRect.width>700){
+    // On iPhone/iPad (portrait & landscape), masked North Sea islands are painted
+    // onto the single viewport canvas (canvasNorthseaIslands) to stay within iOS GPU layer limits.
+    outer.style.visibility='hidden';outer.dataset.canvasDrawn='1';
    }else if(p.regionId==='northsea'){
     const chart=templates[map?1:0].querySelector('.northsea-chart').cloneNode(true);
     for(const node of chart.querySelectorAll('.northsea-chart-water,.northsea-chart-northern-fill,.northsea-chart-coast,.northsea-chart-northern-scenery,.northsea-chart-snow-fragment'))node.remove();chart.style.background='transparent';content.append(chart);
    }else if(p.regionId!=='peninsula'){
-    // Portrait phones: a mainland piece is 2088-2455 atlas px wide; at
-    // scale 0.95 x DPR3 its single background layer rasters ~7000px and iOS
-    // leaves it unpainted (white) even with cull fully disabled. Present the
-    // same painting as 512px background-position tiles (each ~1460 device
-    // px) so tiles rasterize independently. Desktop/landscape/map copy keep
-    // the single-layer path. Cost: ~15 extra divs per mainland piece.
-    const portraitPhone=!map&&doc.defaultView.matchMedia?.('(orientation: portrait) and (max-width: 760px)').matches;
-    if(portraitPhone&&p.atlasRect.width>700){
-     // fix8: visTiles=2 on device was geometrically correct (one 512px tile
-     // column x two rows exactly cover a 393x793 viewport at scale 0.95),
-     // yet the canvas tiles inside the huge transformed world tree stayed
-     // white on iOS. The cutscene fix proved a single viewport-sized DPR1
-     // canvas paints. So portrait mainland pieces are drawn cropped onto
-     // one viewport canvas (see drawViewportCanvas in update) and their DOM
-     // piece is hidden, removing 70 tile layers from the tree entirely.
+    if(useCanvasPiece&&p.atlasRect.width>700){
      const source=images.get(spec.art);
      if(source){canvasPieces.push({p,spec,source});outer.style.visibility='hidden';outer.dataset.canvasDrawn='1';}
      else content.style.backgroundImage='url("'+spec.art+'")';
@@ -162,28 +198,54 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
  }
  const fitMap=()=>{map.style.transform='scale('+(overviewHost.clientWidth/C.width)+')';};
  const observer=new ResizeObserver(fitMap);observer.observe(overviewHost);fitMap();
+ const canvasPeakScenery=canvasScenery.filter(item=>item.spec.peakGroup);
+ const canvasPreTimberScenery=canvasScenery.filter(item=>!item.spec.afterTimber&&!item.spec.peakGroup);
+ const canvasPostTimberScenery=canvasScenery.filter(item=>item.spec.afterTimber&&!item.spec.peakGroup);
 
  function drawViewportCanvas(view){
-  if(disposed||!canvasPieces.length||!view)return;
+  if(disposed||!useViewportCanvas||!view)return;
   const stage=worldHost.parentElement;if(!stage)return;
   if(!viewportCanvas){viewportCanvas=doc.createElement('canvas');viewportCanvas.className='ag-map-viewport-canvas';Object.assign(viewportCanvas.style,{position:'absolute',left:'0',top:'0',width:'100%',height:'100%',pointerEvents:'none',zIndex:'0'});stage.insertBefore(viewportCanvas,worldHost);}
   const w=Math.round(view.width),h=Math.round(view.height);
   if(w<=0||h<=0)return;
-  const dpr=Math.min(doc.defaultView.devicePixelRatio||1,2);
-  const key=[w,h,dpr,view.x.toFixed(2),view.y.toFixed(2),view.scale.toFixed(4)].join('|');
+  const rawDpr=Math.min(win?.devicePixelRatio||1,2);
+  const dpr=Math.max(1,Math.min(rawDpr,Math.sqrt(2400000/Math.max(1,w*h))));
+  const key=[w,h,dpr.toFixed(3),view.x.toFixed(2),view.y.toFixed(2),view.scale.toFixed(4)].join('|');
   if(key===lastCanvasView)return;lastCanvasView=key;
   const cw=Math.round(w*dpr),ch=Math.round(h*dpr);
   if(viewportCanvas.width!==cw||viewportCanvas.height!==ch){viewportCanvas.width=cw;viewportCanvas.height=ch;}
   const ctx=viewportCanvas.getContext('2d');if(!ctx)return;
   ctx.setTransform(dpr,0,0,dpr,0,0);
   ctx.clearRect(0,0,w,h);
-  // Paint atlas-aligned ocean first so coast/feather bands blend seamlessly everywhere.
+  // 1. Atlas-aligned ocean base so coasts & feather bands blend seamlessly everywhere.
   if(canvasOcean.image){
    const tile=1567.5*view.scale,img=canvasOcean.image;
    const ox=((view.x%tile)+tile)%tile-tile,oy=((view.y%tile)+tile)%tile-tile;
    for(let x=ox;x<w;x+=tile)for(let y=oy;y<h;y+=tile)ctx.drawImage(img,x,y,tile,tile);
   }
   const viewAtlas={left:-view.x/view.scale,top:-view.y/view.scale,right:(w-view.x)/view.scale,bottom:(h-view.y)/view.scale};
+  const paintAtlasImage=(img,left,top,width,height,clipRect=null)=>{
+   const cLeft=clipRect?Math.max(left,clipRect.left):left;
+   const cTop=clipRect?Math.max(top,clipRect.top):top;
+   const cRight=clipRect?Math.min(left+width,clipRect.right):left+width;
+   const cBottom=clipRect?Math.min(top+height,clipRect.bottom):top+height;
+   const ix1=Math.max(cLeft,viewAtlas.left),iy1=Math.max(cTop,viewAtlas.top);
+   const ix2=Math.min(cRight,viewAtlas.right),iy2=Math.min(cBottom,viewAtlas.bottom);
+   if(ix2<=ix1||iy2<=iy1)return;
+   const natW=img.naturalWidth||img.width,natH=img.naturalHeight||img.height;
+   if(!natW||!natH)return;
+   const rx=natW/width,ry=natH/height;
+   ctx.drawImage(img,(ix1-left)*rx,(iy1-top)*ry,(ix2-ix1)*rx,(iy2-iy1)*ry,ix1*view.scale+view.x,iy1*view.scale+view.y,(ix2-ix1)*view.scale,(iy2-iy1)*view.scale);
+  };
+  // 2. Northern snow-forest coast & shore junctions
+  for(const {frame,image} of canvasNorthern){
+   paintAtlasImage(image,frame.left,frame.top,frame.width,frame.height);
+  }
+  // 3. Northern peak forelands
+  for(const {spec,image} of canvasPeakScenery){
+   paintAtlasImage(image,spec.left,spec.top,spec.width,spec.height);
+  }
+  // 4. Mainland region pieces
   for(const {p,spec,source} of canvasPieces){
    const ix1=Math.max(p.atlasRect.left,viewAtlas.left),iy1=Math.max(p.atlasRect.top,viewAtlas.top);
    const ix2=Math.min(p.atlasRect.right,viewAtlas.right),iy2=Math.min(p.atlasRect.bottom,viewAtlas.bottom);
@@ -191,13 +253,16 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
    const rx=source.naturalWidth/spec.scene.width,ry=source.naturalHeight/spec.scene.height;
    ctx.drawImage(source,(ix1-p.offset.x)*rx,(iy1-p.offset.y)*ry,(ix2-ix1)*rx,(iy2-iy1)*ry,ix1*view.scale+view.x,iy1*view.scale+view.y,(ix2-ix1)*view.scale,(iy2-iy1)*view.scale);
   }
-  // Paint scenery transition, coast, and peninsula plates in layer order.
-  for(const {spec,image} of canvasScenery){
-   const ix1=Math.max(spec.left,viewAtlas.left),iy1=Math.max(spec.top,viewAtlas.top);
-   const ix2=Math.min(spec.left+spec.width,viewAtlas.right),iy2=Math.min(spec.top+spec.height,viewAtlas.bottom);
-   if(ix2<=ix1||iy2<=iy1)continue;
-   const rx=image.naturalWidth/spec.width,ry=image.naturalHeight/spec.height;
-   ctx.drawImage(image,(ix1-spec.left)*rx,(iy1-spec.top)*ry,(ix2-ix1)*rx,(iy2-iy1)*ry,ix1*view.scale+view.x,iy1*view.scale+view.y,(ix2-ix1)*view.scale,(iy2-iy1)*view.scale);
+  // 5. Properly masked & spaced North Sea 5 islands
+  for(const island of canvasNorthseaIslands){
+   paintAtlasImage(island.canvas,island.left,island.top,island.width,island.height,island.clip);
+  }
+  // 6. Scenery transition, coast, timber landing, and peninsula plates in exact layer order
+  for(const {spec,image} of canvasPreTimberScenery){
+   paintAtlasImage(image,spec.left,spec.top,spec.width,spec.height);
+  }
+  for(const {spec,image} of canvasPostTimberScenery){
+   paintAtlasImage(image,spec.left,spec.top,spec.width,spec.height);
   }
  }
  function update({position,view,actorRect=null,labelBounds=null,labelObstacles=[],modal=false,progress}={}){
@@ -221,14 +286,13 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
   }
   drawViewportCanvas(view);
   const margin=300,bounds={left:-view.x/view.scale-margin,top:-view.y/view.scale-margin,right:(view.width-view.x)/view.scale+margin,bottom:(view.height-view.y)/view.scale+margin};
-  const portraitPhoneCull=doc.defaultView.matchMedia?.('(orientation: portrait) and (max-width: 760px)').matches;
-  if(!portraitPhoneCull)for(const item of pieces)if(!item.map)item.outer.style.visibility=overlaps(item.p.atlasRect,bounds)?'visible':'hidden';
-  for(const item of waters)item.water.setPaused(modal||!overlaps(item.p.atlasRect,bounds));
+  if(!useViewportCanvas)for(const item of pieces)if(!item.map)item.outer.style.visibility=overlaps(item.p.atlasRect,bounds)?'visible':'hidden';
+  for(const item of waters)item.water.setPaused(useViewportCanvas||modal||!overlaps(item.p.atlasRect,bounds));
   const depth=position.z*Math.cos(Math.PI/4)+position.y*Math.sin(Math.PI/4);
   for(const o of foreground){const front=depth<o.depth;o.e.hidden=!front||!overlaps(o.bounds,bounds);if(o.nativeTree)o.e.dataset.depth=front?'front':'back';}
   const next=terrain.locate?.(position)?.regionId||terrain.sample(position.x,position.z,{radius:0}).regionId;
   if(next&&next!==regionId){regionId=next;ambient?.destroy();ambient=createAmbientDrift({host:doc.querySelector('#wisdom-stage'),region:regionId});rememberRegionVisit(regionId,progress);const title=doc.querySelector('.wisdom-task>p:first-child');if(title)title.textContent='繪本山海・'+(SPECS[regionId]?.title||'山海之路');}
   ambient?.setPaused(modal);for(const p of patches)p.update?.({position,view,modal,progress});
  }
- return{update,syncViewport:drawViewportCanvas,inspect:()=>({version:C.version,kind:'single continuous world, rigid native artwork chunks',size:{width:C.width,height:C.height},copies:2,loadedImages:images.size,currentRegion:regionId,visibleChunks:pieces.filter(p=>!p.map&&p.outer.style.visibility!=='hidden').map(p=>p.p.regionId+':'+p.p.id),chunks:L.pieces.length,connections:terrain.connections?.length,sourceScale:L.sourceScale,northsea:north.inspect(),wisdomBridges:SPECS.wisdom.nativeBridges??null,water:waters.map(w=>w.water.inspect()),ambient:ambient?.inspect()??null,bridgePatches:patches.map(p=>p.inspect?.()),nativeForeground:foreground.filter(o=>o.nativeTree).map(o=>({id:o.id,sourceId:o.sourceId,footPixel:o.footPixel,depth:o.depth,visible:!o.e.hidden,layerDepth:o.e.dataset.depth})),rendererOwner:'original single traveller',view:lastView,disposed}),dispose(){if(disposed)return;disposed=true;observer.disconnect();ambient?.destroy();waters.forEach(w=>w.water.destroy());patches.forEach(p=>p.dispose?.());north.dispose();copies.forEach(c=>c.remove());viewportCanvas?.remove();new Set(foreground.map(f=>f.layer)).forEach(e=>e.remove());images.clear();}};
+ return{update,syncViewport:drawViewportCanvas,inspect:()=>({version:C.version,kind:'single continuous world, rigid native artwork chunks',size:{width:C.width,height:C.height},copies:2,loadedImages:images.size,currentRegion:regionId,useViewportCanvas,visibleChunks:pieces.filter(p=>!p.map&&p.outer.style.visibility!=='hidden').map(p=>p.p.regionId+':'+p.p.id),chunks:L.pieces.length,connections:terrain.connections?.length,sourceScale:L.sourceScale,northsea:north.inspect(),wisdomBridges:SPECS.wisdom.nativeBridges??null,water:waters.map(w=>w.water.inspect()),ambient:ambient?.inspect()??null,bridgePatches:patches.map(p=>p.inspect?.()),nativeForeground:foreground.filter(o=>o.nativeTree).map(o=>({id:o.id,sourceId:o.sourceId,footPixel:o.footPixel,depth:o.depth,visible:!o.e.hidden,layerDepth:o.e.dataset.depth})),rendererOwner:'original single traveller',view:lastView,disposed}),dispose(){if(disposed)return;disposed=true;delete doc.documentElement.dataset.agCanvasWorld;observer.disconnect();ambient?.destroy();waters.forEach(w=>w.water.destroy());patches.forEach(p=>p.dispose?.());north.dispose();copies.forEach(c=>c.remove());viewportCanvas?.remove();canvasNorthseaIslands.forEach(i=>{i.canvas.width=1;i.canvas.height=1;});new Set(foreground.map(f=>f.layer)).forEach(e=>e.remove());images.clear();}};
 }
