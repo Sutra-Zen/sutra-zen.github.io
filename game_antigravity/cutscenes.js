@@ -135,8 +135,9 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       if (!sw || !overlay) return false;
       const w = overlay.clientWidth || window.innerWidth;
       const h = overlay.clientHeight || window.innerHeight;
-      const portraitPhone = h > w && w <= 760;
-      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      if (w <= 0 || h <= 0) return false;
+      const rawDpr = Math.min(2, window.devicePixelRatio || 1);
+      const dpr = Math.max(1, Math.min(rawDpr, Math.sqrt(2400000 / Math.max(1, w * h))));
       const cw = Math.round(w * dpr);
       const ch = Math.round(h * dpr);
       // Setting width/height clears the canvas; only resize when changed.
@@ -151,7 +152,9 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       const dx = (cw - dw) * (portrait ? 0.5 : 0.46);
       const dy = (ch - dh) * (portrait ? 0.42 : 0.5);
       ctx.drawImage(source, dx, dy, dw, dh);
-      // Bake the dark vertical scrim into the single art canvas to avoid stacking extra layers on iOS.
+      // Bake the dark vertical scrim into the single art canvas once, then remove
+      // the duplicate DOM <img> and scrim layers on every viewport (fixes double-scrim
+      // darkening and iOS/iPadOS Safari 3-layer GPU eviction).
       const grad = ctx.createLinearGradient(0, 0, 0, ch);
       grad.addColorStop(0, 'rgba(6,12,18,0.56)');
       grad.addColorStop(0.26, 'rgba(9,17,25,0.24)');
@@ -160,26 +163,28 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       ctx.fillStyle = grad;
       ctx.fillRect(0, 0, cw, ch);
       canvasPainted = true;
-      if (portraitPhone) {
-        img.style.display = 'none';
-        scrimEl?.remove();
-      }
+      img.style.display = 'none';
+      scrimEl?.remove();
       return true;
     };
     const schedulePaint = () => {
       if (myToken !== decodeToken || !overlay) return;
       const attempt = async () => {
         if (myToken !== decodeToken || !overlay || !img.naturalWidth) return;
-        let source = img;
+        let bitmap = null;
         try {
-          if (typeof createImageBitmap === 'function') source = await createImageBitmap(img);
+          if (typeof createImageBitmap === 'function') bitmap = await createImageBitmap(img);
         } catch {
-          source = img;
+          bitmap = null;
         }
-        if (myToken !== decodeToken || !overlay) return;
-        paintArtCanvas(source);
-        requestAnimationFrame(() => { if (myToken === decodeToken && overlay) paintArtCanvas(source); });
-        setTimeout(() => { if (myToken === decodeToken && overlay) paintArtCanvas(source); }, 350);
+        if (myToken !== decodeToken || !overlay) {
+          bitmap?.close?.();
+          return;
+        }
+        paintArtCanvas(bitmap || img);
+        bitmap?.close?.();
+        requestAnimationFrame(() => { if (myToken === decodeToken && overlay) paintArtCanvas(img); });
+        setTimeout(() => { if (myToken === decodeToken && overlay) paintArtCanvas(img); }, 350);
       };
       if (typeof img.decode === 'function') {
         Promise.race([

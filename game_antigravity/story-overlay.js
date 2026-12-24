@@ -14,7 +14,7 @@ import { BOOK_FLOWS, ENDING_EVENTS, ENDING_TRIGGER_ID } from '../play/story/hand
 import { STORY_ACTORS, STORY_SCENES, canonicalStoryId } from '../play/story/data.js?v=webp-sutra-20261216-1';
 import { initializeStoryDialogue } from '../play/story/dialogue.js?v=portrait-refactor-20261222-1';
 import { initializeDoubtStage } from '../play/story/doubt-stage.js?v=game-four-languages-20261212-1';
-import { initializeJourneyEnding } from '../play/ending/ending.js?v=portrait-refactor-20261222-1';
+import { initializeJourneyEnding } from '../play/ending/ending.js?v=ipad-landscape-20261224-1';
 import { consumeFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
 import { compactCompletionFeedback } from '../play/worldmap-v4/completion-feedback.js?v=webp-sutra-20261216-1';
 import { createStoryStage, warmStoryStageAssets } from './story-stage.js?v=webp-sutra-20261216-1';

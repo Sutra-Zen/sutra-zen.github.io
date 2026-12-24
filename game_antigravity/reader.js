@@ -458,8 +458,8 @@ const INJECTED_CSS = `
   body.ag-inner-illustrated #image-stage {
     position: fixed !important;
     inset: 0 !important;
-    width: 100vw !important;
-    height: 100dvh !important;
+    width: var(--ag-frame-vw, 100vw) !important;
+    height: var(--ag-frame-vh, 100dvh) !important;
     max-width: none !important;
     max-height: none !important;
     margin: 0 !important;
@@ -1421,8 +1421,14 @@ function layoutInnerArtwork() {
     clearPortraitCohesiveLayout(artFrame, wideArt);
     return;
   }
-  const vw = frameWin.innerWidth || window.innerWidth;
-  const vh = frameWin.innerHeight || window.innerHeight;
+  const vv = window.visualViewport;
+  const useVV = Boolean(vv && Math.abs((vv.scale || 1) - 1) < 0.02);
+  const outerW = useVV ? Math.min(window.innerWidth, vv.width) : window.innerWidth;
+  const outerH = useVV ? Math.min(window.innerHeight, vv.height) : window.innerHeight;
+  const vw = Math.max(1, Math.round(Math.min(outerW, frameWin.innerWidth || outerW)));
+  const vh = Math.max(1, Math.round(Math.min(outerH, frameWin.innerHeight || outerH)));
+  frameDoc.documentElement.style.setProperty('--ag-frame-vw', `${vw}px`);
+  frameDoc.documentElement.style.setProperty('--ag-frame-vh', `${vh}px`);
   const hasNaturalRatio = Boolean(art.complete && art.naturalWidth && art.naturalHeight);
   const measuredRatio = hasNaturalRatio ? art.naturalWidth / art.naturalHeight : 0;
   if (measuredRatio >= 1.2 && measuredRatio <= 2.1) {
@@ -1503,6 +1509,9 @@ function layoutInnerArtwork() {
     scriptureBand?.style.setProperty('--ag-portrait-scr-lines', `${scrLines}`);
   } else {
     clearPortraitCohesiveLayout(artFrame, wideArt);
+    const centerY = `${(vh / 2).toFixed(2)}px`;
+    artFrame.style.setProperty('--ag-art-top', centerY);
+    wideArt?.style.setProperty('--ag-art-top', centerY);
   }
 
   // Soft-blurred ambient edge fill behind the sharp uncropped picture (eliminates stark black pillars/bars).
@@ -2100,6 +2109,7 @@ function openToc() {
       select.dispatchEvent(new Event('change', { bubbles: true }));
       stepAcrossSkippedPages(1);
       tocDialog.close();
+      syncFromIframe();
       queueFrameSync();
     });
     tocList.append(btn);
@@ -2222,7 +2232,9 @@ frameEl.addEventListener('load', () => {
     });
 
     const art = frameDoc.querySelector('#art');
+    const wideArt = frameDoc.getElementById('wide-art');
     art?.addEventListener('load', () => requestAnimationFrame(layoutInnerArtwork));
+    wideArt?.addEventListener('load', () => requestAnimationFrame(layoutInnerArtwork));
     frameWin.addEventListener('resize', () => requestAnimationFrame(() => {
       layoutInnerArtwork();
       alignHeartSutraRightEdge(true);

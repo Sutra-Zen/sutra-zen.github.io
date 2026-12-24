@@ -17,8 +17,12 @@
     if (window.navigator.standalone || window.matchMedia?.('(display-mode: standalone)').matches) {
       document.documentElement.classList.add('ag-standalone');
     }
+    var agUa = navigator.userAgent || '';
+    if (/iPhone|iPad|iPod/i.test(agUa) || (/Macintosh/i.test(agUa) && (navigator.maxTouchPoints || 0) > 1)) {
+      document.documentElement.dataset.agIosWebkit = '1';
+    }
   </script>
-  <link rel="stylesheet" href="./reader.css?v=portrait-polish-20261224-1">
+  <link rel="stylesheet" href="./reader.css?v=ipad-landscape-20261224-1">
 </head>
 <body class="ag-reader-body" data-fit="contain" data-pure="false" data-illustrated="true">
   <!-- Same-origin original picture book iframe (loaded without ?collection=1) -->
@@ -116,6 +120,6 @@
     </div>
   </dialog>
 
-  <script type="module" src="./reader.js?v=portrait-polish-20261224-1"></script>
+  <script type="module" src="./reader.js?v=ipad-landscape-20261224-1"></script>
 </body>
 </html>

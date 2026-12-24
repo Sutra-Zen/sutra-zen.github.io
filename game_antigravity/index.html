@@ -17,14 +17,18 @@
     if (window.navigator.standalone || window.matchMedia?.('(display-mode: standalone)').matches) {
       document.documentElement.classList.add('ag-standalone');
     }
+    var agUa = navigator.userAgent || '';
+    if (/iPhone|iPad|iPod/i.test(agUa) || (/Macintosh/i.test(agUa) && (navigator.maxTouchPoints || 0) > 1)) {
+      document.documentElement.dataset.agIosWebkit = '1';
+    }
   </script>
   <link rel="stylesheet" href="../game25D/region.css?v=continuous-world-1">
   <link rel="stylesheet" href="../game25D/northsea/chart-art.css?v=northern-sea-row-2">
   <link rel="stylesheet" href="../game25D/continuous/continuous.css?v=title-north-books-1">
-  <link rel="stylesheet" href="../play/story/dialogue.css?v=webp-sutra-20261216-1">
-  <link rel="stylesheet" href="../play/story/doubt-stage.css?v=doubt-stage-1">
-  <link rel="stylesheet" href="./styles.css?v=portrait-polish-20261224-1">
-  <link rel="stylesheet" href="./story-stage.css?v=ios-portrait-layer-20261220-3">
+  <link rel="stylesheet" href="../play/story/dialogue.css?v=ipad-landscape-20261224-1">
+  <link rel="stylesheet" href="../play/story/doubt-stage.css?v=ipad-landscape-20261224-1">
+  <link rel="stylesheet" href="./styles.css?v=ipad-landscape-20261224-1">
+  <link rel="stylesheet" href="./story-stage.css?v=ipad-landscape-20261224-1">
   <link rel="stylesheet" href="./ending-presentation.css?v=game-four-languages-20261212-1">
   <link rel="stylesheet" href="./scroll-overview.css?v=webp-sutra-20261216-1">
   <script type="importmap">{"imports":{"three":"../game3D/vendor/three.module.min.js"}}</script>
@@ -303,6 +307,6 @@
   </dialog>
 
   <noscript>此遊戲需要啟用 JavaScript。<a href="../index.html#books">前往繪本書架</a></noscript>
-  <script type="module" src="./app.js?v=portrait-polish-20261224-1"></script>
+  <script type="module" src="./app.js?v=ipad-landscape-20261224-1"></script>
 </body>
 </html>
