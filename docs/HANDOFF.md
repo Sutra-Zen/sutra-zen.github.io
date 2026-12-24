@@ -1,3 +1,33 @@
+# 2026-12-24｜iPad 橫式複測收尾（緊湊字幕膠囊、設定彈窗捲動不殘影、書架不透明版面與分頁對比度）
+
+接續 `main`（PR #249，`a0abed6`），回應 Muse 實體 iPad 橫式複測回報（已確認序章／電車／結局黑屏與地圖白塊／接縫皆已修復），處理剩餘字幕黑條遮邊、設定捲動殘影與書架彈窗異常（官網 14 本獨立繪本與 `googlee0c995331ec518ae.html` 全數維持原樣）：
+
+## 修改
+1. **橫式閱讀器改用緊湊置中半透明字幕／經文膠囊**（`game_antigravity/reader.css`、`game_antigravity/reader.js`）：
+   - 針對橫式平板／桌機插畫頁（`@media (min-width: 720px) and (min-height: 521px) and (orientation: landscape)` 且非 `data-portrait-cohesive="true"`），將原本橫跨全寬的頂部／底部暗幕（如底部含 34px 上內距與兩行堆疊高達 `99px`）改為依實際字數自然收縮的置中半透明圓角膠囊；短經文與「點擊展開完整經文與出處 ▲」同列顯示（`37px` 高、`301px` 寬），長經文自然換行至 2–3 行不裁切。
+   - 在 `1070×710` iPad 橫式《五陰》第 4 幕下，上下膠囊完整落於 16:9 插畫上下留白區內（`cap: y=10..54`、`scr: y=665..702`），小貓雙耳、雙腳與地球下緣 100% 無黑條遮擋。
+   - `syncOuterBandClearance()` 補齊對稱留白 `--ag-cap-sym-pad`／`--ag-scripture-sym-pad` 確保膠囊永不碰觸四角按鈕；`collectOuterObstacles()` 改依膠囊實際外框計算標籤閃避範圍。
+2. **根治設定彈窗 iPad Safari 捲動殘影**（`game_antigravity/index.html`、`game_antigravity/app.js`、`game_antigravity/styles.css`）：
+   - 將 `#ag-settings-dialog`（`.ag-settings--scrollable`）改為 100% 不透明底色 `#121d24` 與非捲動 flex 容器，頂部 `.ag-settings__header` 改為固定非 `sticky` 列，捲動內容統一包入獨立不透明的 `#ag-settings-body`（含背景音樂設定區 `settingsMusicHost`）並於開啟時重置 `scrollTop = 0`，避免 iPadOS Safari 在 Top-Layer `<dialog>` 搭配 `position: sticky` 與半透明底色捲動產生文字殘影。
+3. **書架彈窗與獨立書架頁加固**（`game_antigravity/styles.css`、`game_antigravity/shelf.js`）：
+   - `.ag-overview`、`.ag-overview__shell`、`.ag-scroll-map` 改為全不透明 `#101920` 單層捲動 flex 佈局（`.ag-overview__header` 與 `.ag-overview__selection` 鎖定 `flex: none`、`#15222b` 不透明底色），移除巢狀雙重捲動與半透明透出。
+   - `html[data-ag-ios-webkit="1"]` 開啟 Top-Layer `<dialog open>` 時隱藏後方 `#ag-hud`（避免左下虛擬搖桿與右下按鈕在 iPad Safari 透出／殘影）並移除 `.ag-overview`／`.ag-settings`／`.ag-scroll-canvas` 重型陰影圖磚。
+   - 修正 WebKit 切換至「山海古圖」時未選中「書架地圖」分頁偶發深黑字重繪異常（`.ag-map-tab:not(.is-active)` 顯式設為 `#f4ecd9` 並移除 `color` transition）。
+   - 移除 `game_antigravity/shelf.js` 封面圖 `loading="lazy"` 改為 `decoding="async"`，修復 WebKit 書架頁部分封面未解碼呈現黑框問題。
+4. **快取版號更新**：將 `index.html`、`reader.html`、`shelf.html` 的改動樣式與腳本更新為 `ipad-landscape-20261224-2`（保持 `store.js`、`eligibility.js`、`i18n.js` 單一 ES Module 實例）。
+
+## 設計現況說明（未擅自覆寫先前已核准決議）
+- **《五陰》第 14 幕總結標題**：作者前次已明確要求移除直式硬插標題並與橫式一致保持乾淨（PR #248），本次維持原狀不擅自加回，待作者確認是否維持或調整。
+
+## 驗證
+- 靜態與自動化檢查全數通過：`node --check`（`reader.js`、`app.js`、`shelf.js`）、`python3 -B scripts/build-seo.py --check`、`node play/route/check-route.mjs`、`node scripts/check-game25d-display-landmarks.mjs`；`googlee0c995331ec518ae.html` SHA-256 保持 `05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225` 不變。
+- Headless Chromium 與 Playwright WebKitGTK 實測＋人工逐張檢視截圖（0 console / page error）：
+  - `1070×710 @ 2x` iPad 橫式：《五陰》第 4 幕上下膠囊完全不遮插畫（`capClear: true`、`scrClear: true`）、《四聖諦》三行長經文膠囊清晰不壓四角；書架古卷 `overflowPx: 0`、山海古圖未選中分頁字色明亮、設定捲動至底部（含背景音樂）標題固定不殘影；`shelf.html` 全部 14 張封面即時載入無黑卡。
+  - 回歸測試：iPhone 直式（`393×793`）、iPad 直式（`768×1024`）、短橫式手機（`852×393`）閱讀器版面全數零回歸。
+- **未驗證限制**：WebKitGTK 與 Headless Chromium 測試不等同實體 iPad Safari；實際 iPadOS Safari 捲動與書架合成表現須待 PR 合併上線後實機複測。
+
+---
+
 # 2026-12-24｜iPad 橫式合成層與版面全面修復（單一畫布地圖／過場／結局、閱讀器與書架／立繪）
 
 接續 `main`（PR #248，`36b0036`），回應 Muse iPad 橫式（`2140×1420` 實體像素＝`1070×710 @ DPR 2`，14/14 進度）複測回報之黑屏、白塊、插畫裁切、書架被切與立繪黑框問題（官網 14 本獨立繪本與 `googlee0c995331ec518ae.html` 全數維持原樣）。

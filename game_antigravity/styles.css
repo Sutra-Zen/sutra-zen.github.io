@@ -1372,6 +1372,16 @@ html[data-ag-canvas-world="1"] .ag-settings::backdrop {
   }
 }
 
+html[data-ag-ios-webkit="1"] body:has(> dialog[open]) #ag-hud {
+  visibility: hidden !important;
+}
+
+html[data-ag-ios-webkit="1"] .ag-overview,
+html[data-ag-ios-webkit="1"] .ag-settings,
+html[data-ag-ios-webkit="1"] .ag-scroll-canvas {
+  box-shadow: none !important;
+}
+
 /* ---------- Loading Card ---------- */
 .ag-loading {
   position: absolute;
@@ -1500,10 +1510,15 @@ html[data-ag-canvas-world="1"] .ag-settings::backdrop {
   padding: 0;
   border: 1.5px solid rgba(242, 206, 134, 0.55);
   border-radius: 22px;
-  background: #101920f7;
+  background: #101920;
   color: var(--ag-ink);
   box-shadow: 0 24px 70px rgba(0, 0, 0, 0.7);
   overflow: hidden;
+}
+
+.ag-overview[open] {
+  display: flex;
+  flex-direction: column;
 }
 
 .ag-overview::backdrop {
@@ -1514,13 +1529,16 @@ html[data-ag-canvas-world="1"] .ag-settings::backdrop {
 .ag-overview__shell {
   display: flex;
   flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
   gap: 10px;
-  max-height: calc(100dvh - max(66px, var(--ag-effective-safe-top) + var(--ag-effective-safe-bottom) + 30px));
   padding: 14px 16px 16px;
-  overflow-y: auto;
+  background: #101920;
+  overflow: hidden;
 }
 
 .ag-overview__header {
+  flex: none;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -1668,6 +1686,7 @@ html[data-ag-canvas-world="1"] .ag-settings::backdrop {
 }
 
 .ag-overview__selection {
+  flex: none;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -1676,7 +1695,7 @@ html[data-ag-canvas-world="1"] .ag-settings::backdrop {
   padding: 10px 14px;
   border-radius: 14px;
   border: 1px solid rgba(247, 219, 152, 0.28);
-  background: rgba(20, 31, 38, 0.78);
+  background: #15222b;
 }
 
 .ag-overview__selection-head {
@@ -1856,10 +1875,20 @@ html[data-ag-canvas-world="1"] .ag-settings::backdrop {
   padding: 0 20px 18px;
   border: 1.5px solid rgba(242, 206, 134, 0.5);
   border-radius: 20px;
-  background: #121d24f7;
+  background: #121d24;
   color: var(--ag-ink);
   overflow-y: auto;
   overscroll-behavior: contain;
+}
+
+.ag-settings--scrollable {
+  padding: 0;
+  overflow: hidden;
+}
+
+.ag-settings--scrollable[open] {
+  display: flex;
+  flex-direction: column;
 }
 
 .ag-settings::backdrop {
@@ -1877,8 +1906,25 @@ html[data-ag-canvas-world="1"] .ag-settings::backdrop {
   gap: 12px;
   margin: 0 -20px 4px;
   padding: 14px 20px 10px;
-  background: #121d24fa;
+  background: #121d24;
   border-bottom: 1px solid rgba(255, 240, 202, 0.14);
+}
+
+.ag-settings--scrollable .ag-settings__header {
+  position: relative;
+  top: auto;
+  flex: none;
+  margin: 0;
+}
+
+.ag-settings__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  padding: 6px 20px 18px;
+  background: #121d24;
 }
 
 .ag-settings__header h2 {
@@ -2005,6 +2051,7 @@ html[data-ag-canvas-world="1"] .ag-settings::backdrop {
 }
 
 .ag-settings__header + .ag-settings__group,
+.ag-settings__body > .ag-settings__group:first-child,
 .ag-settings__status[hidden] + .ag-settings__group {
   margin-top: 6px;
   padding-top: 8px;
@@ -2225,7 +2272,11 @@ html[data-ag-canvas-world="1"] .ag-settings::backdrop {
   font: 700 13.5px/1.25 inherit;
   cursor: pointer;
   touch-action: manipulation;
-  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.ag-map-tab:not(.is-active) {
+  color: #f4ecd9;
 }
 
 .ag-map-tab:hover:not(.is-active) {
@@ -2257,9 +2308,13 @@ html[data-ag-canvas-world="1"] .ag-settings::backdrop {
    Unified Ancient-Scroll Bookshelf Mind-Map (書架地圖・三十七道品古卷)
    ===================================================================== */
 .ag-scroll-map {
+  flex: 1 1 auto;
+  min-height: 0;
   overflow: auto;
-  max-height: min(62dvh, 540px);
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
   border-radius: 16px;
+  background: #101920;
 }
 
 .ag-scroll-canvas {
