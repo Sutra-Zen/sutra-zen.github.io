@@ -23,7 +23,7 @@ import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
 import { createStorybookTraveller } from './traveller.js?v=webp-sutra-20261216-1';
 import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=portrait-refactor-20261222-1';
-import { createScrollOverview } from './scroll-overview.js?v=webp-sutra-20261216-1';
+import { createScrollOverview } from './scroll-overview.js?v=portrait-polish-20261224-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
 import { NORTHSEA_CHART } from '../game25D/northsea/layout.js?v=northern-sea-row-2';
@@ -34,7 +34,7 @@ import { getCoveredRegionView } from '../game25D/region-camera.js?v=faith-fjord-
 import { getRegionExitLabelPlacement } from '../game25D/region-wayfinding.js?v=edge-wayfinding-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-refactor-20261222-1';
+import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
 import { formatBookEstimate } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 
 const POSITION_KEY = 'sutrazen.play.continuous-position.v1';
@@ -1417,7 +1417,8 @@ export function createWorldController({
         ? t('依「信・念・勤・定・慧」整合 14 本繪本與地理路線；點選任一節點即可直接閱讀或沿路前往。')
         : t('點擊全覽中的任一地標，即可查看進度、直接閱讀或沿路前往。');
     }
-    if (!isDharma) requestAnimationFrame(fitOverviewArt);
+    if (isDharma) requestAnimationFrame(scrollDharmaToActive);
+    else requestAnimationFrame(fitOverviewArt);
   }
 
   tabDharmaBtn?.addEventListener('click', () => {
@@ -1695,131 +1696,28 @@ export function createWorldController({
     body.append(hub, matrix);
     scroll.append(rollerL, body, rollerR);
 
-    // Mobile-only top strip to switch between spacious vertical list and full 2D ancient scroll
-    const mobileToggleBar = document.createElement('div');
-    mobileToggleBar.className = 'ag-mobile-map-toggle';
-    const isScrollMode = dharmaMapHost.dataset.mobileView === 'scroll';
-    const toggleBtn = document.createElement('button');
-    toggleBtn.type = 'button';
-    toggleBtn.className = 'ag-mobile-map-toggle__btn';
-    toggleBtn.textContent = t(isScrollMode ? '📋 切回直式書架清單' : '📜 改看古卷心智圖（可左右滑動）');
-    toggleBtn.addEventListener('click', () => {
-      audioFx.playSoftUi();
-      dharmaMapHost.dataset.mobileView = dharmaMapHost.dataset.mobileView === 'scroll' ? 'list' : 'scroll';
-      toggleBtn.textContent =
-        t(dharmaMapHost.dataset.mobileView === 'scroll' ? '📋 切回直式書架清單' : '📜 改看古卷心智圖（可左右滑動）');
-    });
-    mobileToggleBar.append(toggleBtn);
+    const swipeHint = document.createElement('p');
+    swipeHint.className = 'ag-scroll-swipe-hint';
+    swipeHint.textContent = '↔ 左右滑動瀏覽完整古卷';
 
-    // Spacious, elder-friendly vertical regional bookshelf map for mobile portrait (<= 760px)
-    const mobileMap = document.createElement('div');
-    mobileMap.className = 'ag-mobile-map';
-    const finalRevealed = isFinalGameBookRevealed(store.get().completed);
-    const mobileGroups = [
-      {
-        virt: '慧',
-        title: '智慧王都・四聖諦',
-        regionId: 'wisdom',
-        tone: 'sky',
-        items: [
-          ['truth_wheel_ruin', '四聖諦'],
-          ['aggregates_lake', '苦諦・五陰'],
-          ['senses_lake', '苦諦・六處'],
-          ['dependent_origination_court', '集諦・十二因緣'],
-        ],
-      },
-      {
-        virt: '道',
-        title: '南境半島・八正道',
-        regionId: 'peninsula',
-        tone: 'gold',
-        items: [['path_station', '八正道']],
-      },
-      {
-        virt: '信',
-        title: '淨信峽灣',
-        regionId: 'fjord',
-        tone: 'rose',
-        items: [['confidence_lagoon', '四不壞淨與六念']],
-      },
-      {
-        virt: '念',
-        title: '正念沙海',
-        regionId: 'sandsea',
-        tone: 'peach',
-        items: [['mindfulness_pavilion', '四念處與四顛倒']],
-      },
-      {
-        virt: '勤',
-        title: '精進平原',
-        regionId: 'effort',
-        tone: 'sun',
-        items: [['effort_garden', '四正勤']],
-      },
-      {
-        virt: '定',
-        title: '禪定竹林',
-        regionId: 'bamboo',
-        tone: 'mint',
-        items: [
-          ['breathing_grove', '安那般那與止觀'],
-          ['endeavor_boathouse', '四如意足'],
-          ['jhana_water_garden', '四禪'],
-        ],
-      },
-      {
-        virt: '北',
-        title: '北境之海・五根五力與七覺支',
-        regionId: 'northsea',
-        tone: 'orange',
-        items: [
-          ['faith-root-power', '五根五力（北境五島）'],
-          ['mindfulness-awakening', '七覺支（北境雪峰）'],
-        ],
-      },
-      {
-        virt: finalRevealed ? '滅' : '終',
-        title: finalRevealed ? '滅諦山花海・四向四果與十結' : '尚未揭曉的旅程',
-        regionId: 'wisdom-final',
-        tone: 'sky',
-        items: [['fruition_valley', '四向四果與十結']],
-      },
-    ];
-
-    const mobileHereRegion = hereRegion === 'wisdom' && nearPoint('fruition_valley') ? 'wisdom-final' : hereRegion;
-    for (const grp of mobileGroups) {
-      const sec = document.createElement('section');
-      sec.className = `ag-mm-group ag-mm-group--${grp.tone}${mobileHereRegion === grp.regionId ? ' is-here' : ''}`;
-      const head = document.createElement('div');
-      head.className = 'ag-mm-group__head';
-      head.innerHTML =
-        `<span class="ag-mm-group__virt">${grp.virt}</span>` +
-        `<span class="ag-mm-group__title">${grp.title}</span>` +
-        (mobileHereRegion === grp.regionId ? '<span class="ag-dharma-here">小貓在此</span>' : '');
-      const list = document.createElement('div');
-      list.className = 'ag-mm-group__list';
-      for (const [id, lbl] of grp.items) {
-        const btn = buildScrollNodeButton(id, lbl, { compact: true });
-        btn.classList.add('ag-mm-btn');
-        const mItem = entity(id);
-        const aItem = mItem ? logicalAccess(id) : null;
-        if (mItem?.bookId && (aItem?.revealed || mItem.alwaysNamed === true)) {
-          const est = formatBookEstimate(mItem.bookId, getLanguage());
-          if (est) {
-            const estEl = document.createElement('span');
-            estEl.className = 'ag-mm-est';
-            estEl.textContent = est;
-            btn.append(estEl);
-          }
-        }
-        list.append(btn);
-      }
-      sec.append(head, list);
-      mobileMap.append(sec);
-    }
-
-    dharmaMapHost.append(mobileToggleBar, mobileMap, scroll);
+    dharmaMapHost.append(swipeHint, scroll);
     translateStatic(dharmaMapHost);
+  }
+
+  function scrollDharmaToActive() {
+    if (!dharmaMapHost || dharmaMapHost.hidden) return;
+    const maxScroll = dharmaMapHost.scrollWidth - dharmaMapHost.clientWidth;
+    if (maxScroll <= 8) return;
+    const target =
+      dharmaMapHost.querySelector('[data-dharma-destination].is-selected') ||
+      dharmaMapHost.querySelector('[data-dharma-destination].is-current') ||
+      dharmaMapHost.querySelector('.ag-sm-colhead.is-here');
+    if (!target) return;
+    const hostRect = dharmaMapHost.getBoundingClientRect();
+    const targetRect = target.getBoundingClientRect();
+    const targetCenterInScroll = dharmaMapHost.scrollLeft + (targetRect.left - hostRect.left) + targetRect.width / 2;
+    const nextLeft = Math.max(0, Math.min(maxScroll, Math.round(targetCenterInScroll - dharmaMapHost.clientWidth / 2)));
+    dharmaMapHost.scrollLeft = nextLeft;
   }
 
   function fitOverviewArt() {
@@ -2050,6 +1948,7 @@ export function createWorldController({
     setOverviewTab(initialTab === 'panorama' ? 'panorama' : 'dharma');
     renderOverview();
     if (!overview.open) overview.showModal();
+    if (overviewTab === 'dharma') requestAnimationFrame(scrollDharmaToActive);
   }
 
   function playLampLightingCeremony(completedBookId, { autoCloseMs = 2600 } = {}) {
@@ -2068,6 +1967,7 @@ export function createWorldController({
     setOverviewTab('dharma');
     renderOverview();
     if (!overview.open) overview.showModal();
+    requestAnimationFrame(scrollDharmaToActive);
 
     const scrollCanvas = dharmaMapHost?.querySelector('.ag-scroll-canvas');
     const shell = overview.querySelector('.ag-overview__shell');

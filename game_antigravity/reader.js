@@ -13,8 +13,8 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=portrait-fixed-art-20261224-1';
-import { t, getLanguage } from './i18n.js?v=portrait-refactor-20261222-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=portrait-polish-20261224-1';
+import { t, getLanguage } from './i18n.js?v=portrait-polish-20261224-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
 
@@ -628,6 +628,7 @@ const INJECTED_CSS = `
   }
   body.ag-inner-text-page .page.heart-scene .story,
   body.ag-inner-text-page .page.heart-scene .story.band,
+  body.ag-inner-text-page .page.heart-scene #source-link,
   .caption-sizer {
     display: none !important;
   }
@@ -776,32 +777,7 @@ const INJECTED_CSS = `
          even where flex container bottom padding is clipped */
       margin: 0 auto 24px !important;
     }
-    /* fix14: scene title visible at top of portrait text pages */
-    body.ag-inner-text-page .page:not(.heart-scene) #page-title,
-    body.ag-inner-text-page .ag-scene-title {
-      display: block !important;
-      position: static !important;
-      visibility: visible !important;
-      clip-path: none !important;
-      width: auto !important;
-      height: auto !important;
-      margin: 0 0 14px !important;
-      font-size: 1.25rem !important;
-      font-weight: 700 !important;
-      line-height: 1.4 !important;
-      text-align: center !important;
-    }
-    /* fix14: bottom fade instead of hard half-line cut = scroll hint */
-    body.ag-inner-text-page::after {
-      content: "" !important;
-      position: fixed !important;
-      left: 0 !important; right: 0 !important; bottom: 0 !important;
-      height: 40px !important;
-      background: linear-gradient(180deg, rgba(20,27,33,0), rgba(20,27,33,0.92)) !important;
-      pointer-events: none !important;
-      z-index: 5 !important;
-    }
-    /* Portrait summary overlays: top-align #art-summary so inserted titles stay
+    /* Portrait summary overlays: top-align #art-summary so text starts cleanly
        at scrollTop 0, and keep #summary-overlay within the viewport height. */
     html body.ag-inner-text-page .page.summary-scene .scene #summary-overlay {
       top: 18px !important;
@@ -812,14 +788,6 @@ const INJECTED_CSS = `
       justify-content: flex-start !important;
       overflow-anchor: none !important;
       padding: 18px 20px 44px !important;
-    }
-    html body.ag-inner-text-page .page.summary-scene #art-summary .ag-scene-title {
-      order: -1 !important;
-      width: 100% !important;
-      max-width: 740px !important;
-      margin-left: auto !important;
-      margin-right: auto !important;
-      position: static !important;
     }
     html body.ag-inner-text-page .page.summary-scene .scene #summary-overlay .summary-row {
       position: static !important;
@@ -842,7 +810,7 @@ const INJECTED_CSS = `
       line-height: 1.72 !important;
     }
   }
-  .ag-scene-title { display: none; }
+  .ag-scene-title { display: none !important; }
   /* English Heart Sutra renders as readable horizontal prose rather than vertical CJK columns */
   html[lang="en"] body.ag-inner-text-page .heart-scene .verse-body {
     display: block !important;
@@ -1005,15 +973,41 @@ function syncOuterBandClearance() {
     pureToggle?.style.removeProperty('--ag-pure-bottom');
     scriptureBand?.style.removeProperty('--ag-scripture-pad-r');
     scriptureBand?.style.removeProperty('--ag-scripture-pad-l');
-    if (document.body.dataset.illustrated === 'false' && captionBand && !captionBand.hidden && captionContent.textContent.trim()) {
-      const capBottom = Math.ceil(captionContent.getBoundingClientRect().bottom + 10);
-      document.documentElement.style.setProperty('--ag-text-frame-top', `${capBottom}px`);
+    if (document.body.dataset.heart === 'true') {
+      const topbarBottom = Math.ceil(
+        Math.max(
+          backLink && !backLink.hidden ? backLink.getBoundingClientRect().bottom : 0,
+          tocBtn && !tocBtn.hidden ? tocBtn.getBoundingClientRect().bottom : 0,
+          68,
+        ) + 8,
+      );
+      const capZoneH = activeLang === 'en' ? Math.min(168, Math.round(vh * 0.24)) : Math.min(144, Math.round(vh * 0.21));
+      const fixedHeartTop = topbarBottom + capZoneH;
+      document.documentElement.style.setProperty('--ag-text-frame-top', `${fixedHeartTop}px`);
+      if (captionBand && !captionBand.hidden && captionContent.textContent.trim()) {
+        captionBand.style.setProperty('--ag-heart-cap-max-h', `${Math.max(52, capZoneH - 20)}px`);
+        const capRectH = Math.ceil(captionBand.getBoundingClientRect().height || 0);
+        const capTop = Math.max(topbarBottom, Math.round(fixedHeartTop - 8 - capRectH));
+        captionBand.style.setProperty('--ag-heart-cap-top', `${capTop}px`);
+      } else {
+        captionBand?.style.removeProperty('--ag-heart-cap-top');
+        captionBand?.style.removeProperty('--ag-heart-cap-max-h');
+      }
     } else {
-      document.documentElement.style.removeProperty('--ag-text-frame-top');
+      captionBand?.style.removeProperty('--ag-heart-cap-top');
+      captionBand?.style.removeProperty('--ag-heart-cap-max-h');
+      if (document.body.dataset.illustrated === 'false' && captionBand && !captionBand.hidden && captionContent.textContent.trim()) {
+        const capBottom = Math.ceil(captionContent.getBoundingClientRect().bottom + 10);
+        document.documentElement.style.setProperty('--ag-text-frame-top', `${capBottom}px`);
+      } else {
+        document.documentElement.style.removeProperty('--ag-text-frame-top');
+      }
     }
     return;
   }
   document.documentElement.style.removeProperty('--ag-text-frame-top');
+  captionBand?.style.removeProperty('--ag-heart-cap-top');
+  captionBand?.style.removeProperty('--ag-heart-cap-max-h');
 
   // 2. Keep 「自動播放」(bottom-left) and 「純賞圖」(bottom-right) tucked in the bottom corners
   // so they cover as little artwork as possible; only lift 「純賞圖」 above 「完成這本 ✓」 on the final page.
@@ -1730,6 +1724,7 @@ function syncFromIframe() {
   frameDoc.body.classList.toggle('ag-inner-illustrated', illustrated);
   frameDoc.body.classList.toggle('ag-inner-text-page', !illustrated);
   document.body.dataset.illustrated = String(illustrated);
+  document.body.dataset.heart = String(isHeartScene);
   const isPortraitPhone = window.matchMedia('(max-width: 719px) and (orientation: portrait)').matches;
   const summaryOverlay = frameDoc.querySelector('.page.summary-scene #summary-overlay');
   if (summaryOverlay) {
@@ -1749,31 +1744,7 @@ function syncFromIframe() {
   }
 
   if (!illustrated && isPortraitPhone) {
-    const scene = frameDoc.querySelector('.page:not(.heart-scene) .scene');
     const summaryEl = frameDoc.querySelector('.page.summary-scene #art-summary');
-    const titleHost = summaryEl || scene;
-    const existingTitle = summaryEl
-      ? summaryEl.querySelector('#page-title')
-      : frameDoc.querySelector('.page:not(.heart-scene) #page-title');
-    if (titleHost && (!existingTitle || !existingTitle.textContent.trim())) {
-      let titleEl2 = titleHost.querySelector('.ag-scene-title')
-        || frameDoc.querySelector('.page.summary-scene .ag-scene-title');
-      const opt = frameDoc.getElementById('page-select')?.selectedOptions?.[0];
-      const rawTitle = (opt?.textContent || '').replace(/^\s*[\d０-９]+\s*[.、:：\-]\s*/, '').trim();
-      if (rawTitle) {
-        const titleMoved = !titleEl2 || titleEl2.parentNode !== titleHost;
-        if (!titleEl2) {
-          titleEl2 = frameDoc.createElement('div');
-          titleEl2.className = 'ag-scene-title';
-        }
-        if (titleEl2.parentNode !== titleHost || titleHost.firstElementChild !== titleEl2) titleHost.prepend(titleEl2);
-        if (titleEl2.textContent !== rawTitle) titleEl2.textContent = rawTitle;
-        if (summaryEl && (titleMoved || summaryEl.dataset.agTopResetFor !== String(pos?.index))) {
-          summaryEl.dataset.agTopResetFor = String(pos?.index);
-          startSummaryTopGuard(summaryEl);
-        }
-      }
-    }
     if (summaryEl && summaryEl.dataset.agTopResetFor !== String(pos?.index)) {
       summaryEl.dataset.agTopResetFor = String(pos?.index);
       startSummaryTopGuard(summaryEl);
@@ -2039,6 +2010,28 @@ function bindTouchSwipe(targetDoc) {
 }
 bindTouchSwipe(document);
 
+function enableBackdropClose(dialog) {
+  if (!dialog) return;
+  let pointerDownOutside = false;
+  const isOutside = event => {
+    const rect = dialog.getBoundingClientRect();
+    return (
+      event.clientX < rect.left ||
+      event.clientX > rect.right ||
+      event.clientY < rect.top ||
+      event.clientY > rect.bottom
+    );
+  };
+  dialog.addEventListener('pointerdown', event => {
+    pointerDownOutside = event.target === dialog && isOutside(event);
+  });
+  dialog.addEventListener('click', event => {
+    const shouldClose = pointerDownOutside && event.detail > 0 && event.target === dialog && isOutside(event);
+    pointerDownOutside = false;
+    if (shouldClose && dialog.open) dialog.close();
+  });
+}
+
 // Clicking the bottom scripture bar expands the complete scripture & canonical source sheet
 scriptureBand.addEventListener('click', () => {
   audioFx.unlock();
@@ -2048,6 +2041,7 @@ scriptureBand.addEventListener('click', () => {
 });
 $('#ag-sheet-close')?.addEventListener('click', () => sheetDialog.close());
 $('#ag-sheet-done')?.addEventListener('click', () => sheetDialog.close());
+enableBackdropClose(sheetDialog);
 sheetSource?.addEventListener('click', event => {
   event.preventDefault();
   audioFx.playSoftUi();
@@ -2115,6 +2109,7 @@ function openToc() {
 
 tocBtn.addEventListener('click', openToc);
 $('#ag-toc-close')?.addEventListener('click', () => tocDialog.close());
+enableBackdropClose(tocDialog);
 tocDialog.addEventListener('close', () => {
   if (autoPlay) scheduleAutoPlay({ force: true });
 });

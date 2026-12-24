@@ -6,8 +6,8 @@ import { STORY_SCENES } from '../play/story/data.js?v=webp-sutra-20261216-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { PROLOGUE_EVENTS } from '../play/story/handoff.js?v=webp-sutra-20261216-1';
-import { t, onLocaleChange } from './i18n.js?v=portrait-refactor-20261222-1';
-import { getStoryText } from './story-i18n.js?v=webp-sutra-20261216-1';
+import { t, onLocaleChange } from './i18n.js?v=portrait-polish-20261224-1';
+import { getStoryText } from './story-i18n.js?v=portrait-polish-20261224-1';
 
 const TITLE_CAT_ART_FALLBACK = new URL('../play/assets/CC1A7C32-0620-4DB2-BCD2-A9457A83C259.jpeg', import.meta.url).href;
 const TITLE_CAT_ART = new URL('./assets/cutscene-prologue.webp', import.meta.url).href;
