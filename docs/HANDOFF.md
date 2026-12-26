@@ -1,3 +1,67 @@
+# 2026-12-25｜平板字幕兩行排版、iPad 書架覆蓋層加固、桌機書架縮圖與跨海尋路修復
+
+接續 `main`（PR #250，`29c1bea`），回應作者平板橫式《四聖諦》第 5 幕上方字幕三行折行回饋，以及 Muse 2026-12-25 晚間平板／桌機實測交接清單（官網 14 本獨立繪本、`docs/` 原始封面與 `googlee0c995331ec518ae.html` 全數維持原樣，且不重開已決議事項）：
+
+## 根因
+1. **平板橫式上方字幕折成 3 行**：PR #250 將橫式膠囊改為 `left: 50%; right: auto; transform: translateX(-50%); width: fit-content;`。依 CSS 尺寸規格，此組合會將 `fit-content` 的可用寬度硬截為 `100vw - 50vw = 50vw`（1024px 平板上僅剩 `512px`，忽略 `max-width: 722px`），導致 28 字台詞被壓成 3 行。
+2. **iPad 橫式地圖內書架覆蓋層（`#ag-overview-dialog`）黑塊／白弧缺口／右上深色字壓黑底**：
+   - 開啟 Top-Layer `<dialog>` 時，後方 `#wisdom-stage`（單一 2D 畫布＋60fps WebGL 小貓畫布 `traveller.render(ts)`）仍持續可見並每幀重繪，與 Top-Layer 合成競爭 CoreAnimation 圖層預算。
+   - `.ag-scroll-canvas` 採多層 `radial-gradient`＋`inset box-shadow`＋巢狀 `border-radius`＋`overflow: hidden`＋`-webkit-overflow-scrolling: touch`，在 iPadOS Safari 易觸發裁切遮罩異常（黑色楔形／白弧缺口）。
+   - `.ag-map-tab` 的 `transition: background 0.14s ease` 在 WebKit Top-Layer 切換分頁時會使底色重繪停滯，造成新選中分頁文字已變深褐（`#241604`）但底色仍留在深色（`#1a2834`），於 WebKitGTK 1:1 重現「右上深色字壓黑底」。
+3. **桌機 `shelf.html` 封面載入 5–10 秒黑卡與重進閃黑**：14 張小型書架卡直接下載 `docs/` 原尺寸高解析封面合計 **13.13 MB**（含 2.85 MB 與 3.17 MB PNG），載入前底色又接近全黑（`rgba(255,245,220,0.06)`）。
+4. **跨海尋路往第 12 站「信根・信力（`faith-root-power`）」回報「找不到路徑」**：
+   - `game_antigravity/terrain-patch.js`：`effort-bridge-east-railing`（原 `x: 5905`）切入精進木橋合法橋面（`px=(5916,3286)`）；八正道半島西路在 `x=2500` 有 `10px` 不可走縫隙，東側 `wisdom-head-wood`（`[10813,4525]`）與 `peninsula:wisdom-approach`（`[10810,4496]`）間距 `1.7` 單位大於 `junctionDistance=1.0`，導致半島中段 6 處地標與主大陸／北境之海斷連。
+   - `game_antigravity/world.js`：`isGateOpen` 僅傳入 `progress.canEnter(accessIdFor(id))` 漏掉 `progress.isGateOpen(id)`，使地理閘門 `'mindfulness-to-concentration'` 恆鎖。
+   - `world.js` `planPathWithRecovery()` 於峽灣水域（9 處港內水點）將 `dock.safeWater` 與 `r=1.2` 螺旋點合併排序並 `.slice(0,4)`，導致 4 次重試全耗在 `r=1.2` 而未嘗試 `dock.safeWater`，且陸地↔北境缺多段碼頭銜接備援。
+
+## 修改與生效範圍（Gate 條件）
+1. **橫式膠囊改為完整中央跨度**（`game_antigravity/reader.css`）：
+   - 將 `.ag-caption-band` 與 `.ag-scripture-band` 改為 `left: var(--ag-cap-pad-l); right: var(--ag-cap-pad-r); transform: none; margin-inline: auto; width: fit-content; max-width: min(860px, calc(100vw - padL - padR))`，徹底解除 `50vw` 上限。
+   - **Gate 條件**：`@media (min-width: 720px) and (min-height: 521px) and (orientation: landscape)` 且 `body[data-illustrated="true"]:not([data-portrait-cohesive="true"])`（涵蓋橫式平板與桌機插畫頁；直式手機與矮橫式手機維持既有規則）。
+2. **地圖內書架覆蓋層加固與 WebKit 分頁重繪修復**（`game_antigravity/world.js`、`game_antigravity/app.js`、`game_antigravity/index.html`、`game_antigravity/styles.css`）：
+   - **全平台生效**：開啟任何 `<dialog open>` 時 `world.js` `tick()` 暫停世界與 WebGL 渲染；同步 `body.ag-dialog-open`；`#ag-overview-dialog` 加上 `tabindex="-1"` 與 `.ag-overview:focus { outline: none }` 避免開啟時將焦點框鎖在分頁鈕；移除 `.ag-map-tab` 的 `transition: background`。
+   - **iOS/iPadOS WebKit 專屬（`html[data-ag-ios-webkit="1"]`）**：開啟 `<dialog open>` 時隱藏後方 `#wisdom-stage` 與 `#ag-hud`、實色 `#070d12` `::backdrop`；`.ag-scroll-canvas` 改為平塗實色 `#f3e6cc`、`overflow: visible`、移除多層漸層與重型陰影；`.ag-scroll-map` 設 `border-radius: 0; -webkit-overflow-scrolling: auto;`；山海古圖外層補上 `#f3e6cc` 實色保底並停用 `isolation`；`.ag-map-tab` 顯式設定不透明底色與文字 `!important`。
+   - **未覆蓋條件**：桌機非觸控瀏覽器維持原本羊皮紙漸層與立體陰影。
+3. **桌機／全平台書架 480px WebP 縮圖與暖色占位**（新增 `game_antigravity/assets/covers/*.webp` 共 14 張，修改 `game_antigravity/shelf.js`、`game_antigravity/shelf.html`）：
+   - 14 張封面壓縮為 480px 寬 WebP（合計 **577 KB**，原 13.13 MB 縮小 **23.9 倍**，單張 20–65 KB），保留 `data-fallback-src` 自動回退至 `catalog.js` 原圖；不改動 `docs/` 原檔與官網繪本。
+   - `.ag-book-cover` 改為暖金玉底色微光占位（`.is-loading` → `.is-loaded`），搭配 `loading="eager" fetchpriority="high"` 與同步 `img.complete` 判定，重進零閃黑。
+   - **Gate 條件**：全平台生效。
+4. **跨海尋路與半島連通修復**（`game_antigravity/terrain-patch.js`、`game_antigravity/world.js`）：
+   - 微調 `effort-bridge-east-railing`（`x >= 5960`）避開橋面；於 `EXTRA_WALKABLE_POLYGONS` 封補 `peninsula-west-road-seam`（`x=2460..2545, y=4445..4575`）；新增半島銜接路與峽灣港內導引航道（全部經過既有實體步行／船體碰撞檢測，不改動公開碼頭連結與碰撞保護區）；修正 `world.js` `isGateOpen`；重構 `planPathWithRecovery()` 優先嘗試 `dock.safeWater`（搭配 `verifiedWaterLead`）並加入陸地↔北境多段碼頭銜接 `planCrossSeaViaDock()`。
+   - **Gate 條件**：全平台生效。
+5. **已破關站點右下角雙鈕堆疊（防新手卡關）**（`game_antigravity/index.html`、`game_antigravity/world.js`、`game_antigravity/styles.css`）：
+   - 將 `#ag-dock-action`（登船／靠岸）、新增 `#ag-secondary-cta`（精簡深色次要膠囊）與 `#ag-primary-cta`（金色主按鈕）收納至右下角單一垂直堆疊 `.ag-cta-stack`，永不互疊且手機直式維持 `max-width: min(260px, calc(100vw - 144px))` 避開左下搖桿。
+   - 站在已破關站點（或心靈城池入口）且尚有下一站（或 14 本剛讀完尚未看結局）時，上方顯示精簡深色次要鈕「`📖 複習《…》`」（或「`🏰 走進心靈城池`」）、下方主按鈕以金色顯示「`🧭 前往下一站`」（或「`✦ 觀看結局`」）；站在未讀完站點或全破且看完結局後，維持單顆按鈕。副鈕共用 `700ms` 對話關閉防誤觸保護並納入地標避讓 `uiBoxes`。
+   - **Gate 條件**：全平台生效（支援四語）。
+6. **快取版號統一**：更新 `index.html`、`shelf.html`、`app.js`、`styles.css`、`world.js` 為 `ipad-polish-20261225-2`，其餘 `reader.html`、`city.html`、`shelf.js`、`city.js`、`reader.js`、`reader-host.js` 為 `ipad-polish-20261225-1`；維持 `store.js?v=singleton-store-20261220-2`、`eligibility.js?v=singleton-store-20261220-2`、`i18n.js?v=portrait-polish-20261224-1` 單一實例。
+
+## 設計現況說明（維持既有決議／操作說明）
+- **桌機出航操作確認**：`調心小舟` 與 `法輪碼頭` 屬於「心靈城池（`city.html`）」建築模組，點擊僅觸發說明對話屬正常設計；大地圖出航位置在「四不壞淨港（淨信峽灣）」，靠近碼頭可點 `#ag-dock-action`（`⚓ 登船出海`），或直接在書架地圖／山海古圖點選任一北境五島／雪峰後點「沿路前往此站」自動步行至碼頭登船跨海。
+- **閱讀器百分比與幕數差異（例：`第 4 / 15 幕` 顯示 `13%`）**：屬既有設計（右上角顯示目前幕數，左下角百分比與底緣進度條以精確台詞步數計算；《五陰》前 3 幕步數較少，第 4 幕起點為第 7 / 53 步 ≈ `13%`）。
+- **WASD／方向鍵速度**：陸地基礎移動速度為 `8.4` 世界單位／秒（約 `201.6` atlas px/秒；乘船／馬車為 `16.8` 世界單位／秒），自動化短按（單次按鍵或極短持續時間）位移小屬正常，真人持續長按為平順步行速度。
+- **未重開已決議項**：《五陰》第 14 幕總結無標題、設定內「重看旅程結局」入口、結尾首看不放略過鈕皆維持不動。
+
+## 驗證
+- **靜態與自動化檢查全數通過**：
+  - `node --check` 全部修改 JS、`python3 -B scripts/build-seo.py --check`、`node play/route/check-route.mjs`（16,384 子集＋14 本連續完成）、`node scripts/check-game25d-display-landmarks.mjs`（9/9 PASS）、`node scripts/check-harbor-approach.mjs`（7/7 PASS、`landPlanExactlyUnchanged: true`、全部保護障礙物與公開碼頭連結零變更）。
+  - `googlee0c995331ec518ae.html` SHA-256 保持 `05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225` 不變。
+  - Node 全圖跨海與馬達步進實測：全 **34 / 34** 顯示地標（含全部 6 處八正道半島地標、主大陸、北境五島與雪峰）往返 `faith-root-power` 全數直接規劃成功（0 失敗）；峽灣港內 **16 / 16** 可航水點往信島與返王都皆 0 失敗；`confidence_lagoon <-> faith-root-power` 與 `path_plaza_right_effort <-> faith-root-power` 四條完整馬達步進模擬皆以 `err = 0.0000` 精準抵達。
+- **Playwright（WebKitGTK ＋ Headless Chromium）實測＋逐張人工檢視截圖（0 console / page / HTTP error）**：
+  - **iPad 橫式（WebKitGTK，`1024×768 @ 2x` 與 `1070×706 @ 2x`，模擬 iPadOS 觸控 UA＋standalone）**：
+    - 《四聖諦》第 5 幕上方字幕收斂為 **2 行**（`bandWidth: 582px`、`lines: 2`，左右不碰按鈕）；《五陰》第 4 幕上下膠囊置中不遮貓耳貓腳、單組 `色` 無雙字。
+    - 地圖內書架覆蓋層：`body.ag-dialog-open` 隱藏 `#wisdom-stage`、`overflowPx: 0`、無黑塊與焦點藍框；來回切換「書架地圖 ↔ 山海古圖」修復後兩側分頁底色與字色對比完全清晰（`rgb(234,182,76)` 配 `#241604` vs `rgb(26,40,52)` 配 `#f7f0df`）。
+    - 地圖內開書架點「信根・信力」→「沿路前往此站」：`autoWalk.active: true`、目標 `信島・信根信力`、無「找不到路徑」提示且小貓順利起步。
+    - 右下角雙鈕四狀態實測：1/14 站於法輪遺跡同時顯示上方「`📖 複習《四聖諦》`」＋下方金色「`🧭 前往下一站／苦諦五陰湖`」，點主鈕即起步並隱藏副鈕；0/14 僅顯示單顆「`✦ 開始《四聖諦》`」；14/14 未看結局時顯示「`📖 複習《四聖諦》`」＋金色「`✦ 觀看結局`」；14/14 看完結局後僅顯示單顆「`📖 複習《四聖諦》`」。
+  - **桌機橫式（Chromium，`1920×959 @ 1x`）**：
+    - `shelf.html` 首次載入 14 張 WebP 縮圖共 `577 KB`、`815ms` 全數 `.is-loaded`、重進 `676ms` 無黑卡；《四聖諦》第 5 幕 2 行（`bandWidth: 641px`）；WASD `KeyD` 長按驗證正常移動。
+  - **iPhone 直式（`393×793 @ 2x`，Chromium ＋ WebKitGTK 雙引擎，對應 Muse 驗證缺口 #3）**：
+    - 第 6 本《四不壞淨與六念》第 1 幕 4 組標籤（`隨法行`、`隨信行`、`須陀洹`、`涅槃`）單組完整可見無雙字。
+    - 《五陰》第 2–4 幕插畫位置固定零跳動（`top: -28, bottom: 821, h: 849`）、第 4 幕單組 `色`、第 14 幕星空總結無 `14 幕・` 前綴、底列單排與末頁金色完成鈕正常、設定彈窗點 `×` 順利關閉。
+    - 1/14 站於法輪遺跡（繁中＋英文含左下搖桿開啟）雙鈕垂直堆疊清楚、與左下搖桿零重疊。
+- **未驗證限制**：WebKitGTK 與 Headless Chromium 測試**不等同實體 iPad / iPhone Safari 測試**；實體 iPadOS Safari 書架覆蓋層、跨海完整航程與 iPhone Safari 直式第 6 本標籤，以及桌機真人長按 WASD 手感，皆須待 PR 合併上線後進行實機複測。
+
+---
+
 # 2026-12-24｜iPad 橫式複測收尾（緊湊字幕膠囊、設定彈窗捲動不殘影、書架不透明版面與分頁對比度）
 
 接續 `main`（PR #249，`a0abed6`），回應 Muse 實體 iPad 橫式複測回報（已確認序章／電車／結局黑屏與地圖白塊／接縫皆已修復），處理剩餘字幕黑條遮邊、設定捲動殘影與書架彈窗異常（官網 14 本獨立繪本與 `googlee0c995331ec518ae.html` 全數維持原樣）：

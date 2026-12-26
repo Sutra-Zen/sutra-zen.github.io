@@ -209,14 +209,17 @@ html.ag-standalone .ag-reader-frame {
 }
 
 /* Landscape tablets & desktops: replace full-width top/bottom black curtains with compact,
-   naturally-sized centered translucent capsules so artwork edges stay unobstructed. */
+   naturally-sized centered translucent capsules so artwork edges stay unobstructed.
+   Use left/right insets + margin-inline: auto (not left: 50% + translateX) so CSS
+   width: fit-content gets the full available center span instead of being capped at 50vw. */
 @media (min-width: 720px) and (min-height: 521px) and (orientation: landscape) {
   body[data-illustrated="true"]:not([data-portrait-cohesive="true"]) .ag-caption-band {
-    left: 50%;
-    right: auto;
-    transform: translateX(-50%);
+    left: var(--ag-cap-pad-l, 156px);
+    right: var(--ag-cap-pad-r, 156px);
+    transform: none;
+    margin-inline: auto;
     width: fit-content;
-    max-width: min(820px, calc(100vw - var(--ag-cap-sym-pad, 176px) * 2));
+    max-width: min(860px, calc(100vw - var(--ag-cap-pad-l, 156px) - var(--ag-cap-pad-r, 156px)));
     top: max(10px, calc(var(--ag-effective-safe-top) + 8px));
     padding: 6px 18px;
     border-radius: 14px;
@@ -230,11 +233,12 @@ html.ag-standalone .ag-reader-frame {
     line-height: 1.5;
   }
   body[data-illustrated="true"]:not([data-portrait-cohesive="true"]) .ag-scripture-band {
-    left: 50%;
-    right: auto;
-    transform: translateX(-50%);
+    left: var(--ag-scripture-pad-l, 148px);
+    right: var(--ag-scripture-pad-r, 148px);
+    transform: none;
+    margin-inline: auto;
     width: fit-content;
-    max-width: min(820px, calc(100vw - var(--ag-scripture-sym-pad, 156px) * 2));
+    max-width: min(860px, calc(100vw - var(--ag-scripture-pad-l, 148px) - var(--ag-scripture-pad-r, 148px)));
     bottom: calc(8px + var(--ag-effective-safe-bottom));
     flex-direction: row;
     flex-wrap: wrap;

@@ -115,9 +115,9 @@ const BLOCKED_POLYGONS = [
   buildPoly('effort-bridge-west-railing', 'effort', [
     [5560, 3125], [5688, 3125], [5692, 3240], [5762, 3330], [5762, 3380], [5560, 3380],
   ]),
-  // Effort: wooden bridge east railing & glowing lantern post south-east of 十善業道街
+  // Effort: wooden bridge east railing & glowing lantern post south-east of 十善業道街 (clear of timber deck at x<=5945)
   buildPoly('effort-bridge-east-railing', 'effort', [
-    [5905, 3145], [6155, 3145], [6155, 3385], [6062, 3385], [5905, 3278],
+    [5980, 3145], [6155, 3145], [6155, 3385], [6065, 3385], [5960, 3278],
   ]),
   // Fjord: bright green pine canopy & rocks south-east of 四不壞淨港 (tightly hugs tree/rocks; leaves yellow dirt road open)
   buildPoly('fjord-port-south-pine', 'fjord', [
@@ -152,12 +152,18 @@ const EXTRA_WALKABLE_POLYGONS = [
     [5640, 4416], [6145, 4416], [6145, 4606], [5640, 4606],
   ]),
 
+  // Peninsula: seal micro-seam at atlas x=2500 on the open west yellow dirt road joining clear-peninsula-harbor-mindfulness
+  buildPoly('peninsula-west-road-seam', 'peninsula', [
+    [2460, 4445], [2545, 4445], [2545, 4575], [2460, 4575],
+  ]),
+
   // Fjord: widened northwest quay earth promenade after removing the docked sailboat
   buildPoly('fjord-nw-quay-widened', 'fjord', [
     [555, 2112], [670, 2080], [780, 2074], [895, 2086],
     [895, 2146], [780, 2138], [670, 2142], [555, 2168],
   ]),
 ];
+const ALL_PATCH_POLYGONS = [...BLOCKED_POLYGONS, ...EXTRA_WALKABLE_POLYGONS];
 
 export function createAntigravityTerrain(base) {
   const waterPointCache=new Map(),waterHullCache=new Map();
@@ -185,8 +191,13 @@ export function createAntigravityTerrain(base) {
   }
   function waterSample(x,z,raw,opts){
     let yaw=Number.isFinite(opts.boatYaw)?opts.boatYaw:null;
-    if(yaw===null)yaw=[0,Math.PI/2,Math.PI,-Math.PI/2,Math.PI/4,-Math.PI/4,3*Math.PI/4,-3*Math.PI/4].find(a=>waterHullFits(x,z,a));
-    const clear=Number.isFinite(yaw)&&waterHullFits(x,z,yaw);
+    let clear;
+    if(yaw===null){
+      yaw=[0,Math.PI/2,Math.PI,-Math.PI/2,Math.PI/4,-Math.PI/4,3*Math.PI/4,-3*Math.PI/4].find(a=>waterHullFits(x,z,a))??null;
+      clear=yaw!==null;
+    }else{
+      clear=waterHullFits(x,z,yaw);
+    }
     return{...raw,x,z,y:0,height:0,normal:{x:0,y:1,z:0},transport:'boat',kind:'sea',regionId:'northsea',pieceId:null,
       surfaceId:'ag-certified-northern-water',pathId:'ag-certified-northern-water',pixel:seaPixel(x,z),
       walkable:clear,blockedReason:clear?null:'oriented-boat-hull-clearance',hullYaw:clear?yaw:null,
@@ -353,8 +364,12 @@ export function createAntigravityTerrain(base) {
       Math.min(pStart.x, pEnd.x) <= hutBounds.maxX + 40 &&
       Math.max(pStart.y, pEnd.y) >= hutBounds.minY - 40 &&
       Math.min(pStart.y, pEnd.y) <= hutBounds.maxY + 40;
-    const touchesPatch = crossesBridge || crossesHut || [...BLOCKED_POLYGONS, ...EXTRA_WALKABLE_POLYGONS].some(
-      poly => pointNearRect(pStart.x, pStart.y, poly.bounds, 40) || pointNearRect(pEnd.x, pEnd.y, poly.bounds, 40),
+    const segMinX = Math.min(pStart.x, pEnd.x) - 40;
+    const segMaxX = Math.max(pStart.x, pEnd.x) + 40;
+    const segMinY = Math.min(pStart.y, pEnd.y) - 40;
+    const segMaxY = Math.max(pStart.y, pEnd.y) + 40;
+    const touchesPatch = crossesBridge || crossesHut || ALL_PATCH_POLYGONS.some(
+      poly => segMaxX >= poly.bounds.minX && segMinX <= poly.bounds.maxX && segMaxY >= poly.bounds.minY && segMinY <= poly.bounds.maxY,
     );
     if (!touchesPatch) {
       return base.solveMotion(start, delta, opts);
@@ -544,6 +559,69 @@ export function createAntigravityTerrain(base) {
       if(best)routes.push({id:'ag-certified-northern-water-join-'+i,kind:'sea',regionId:'northsea',points:[best.a,best.projection,p]});
     }
   }
+  // Connect Eightfold Path Peninsula east/west road gaps and Fjord harbor open-water basin
+  // directly into existing safe-water sea approaches. Every edge still passes navigation's
+  // full physical land/hull motor.
+  const toGround = (x, y) => base.pixelToWorld({ x, y });
+  const toWater = (x, y) => base.pixelToWorld({ x, y }, 0);
+  routes.push(
+    {
+      id: 'ag-peninsula-west-head-to-mindfulness',
+      kind: 'painted-road',
+      regionId: 'peninsula',
+      transit: true,
+      points: [[2450, 4506], [2500, 4508], [2550, 4510], [3000, 4513], [3450, 4520]].map(([x, y]) => toGround(x, y)),
+    },
+    {
+      id: 'ag-peninsula-wisdom-wood-to-approach',
+      kind: 'painted-road',
+      regionId: 'peninsula',
+      transit: true,
+      points: [[10813, 4525], [10810, 4496]].map(([x, y]) => toGround(x, y)),
+    },
+    {
+      id: 'ag-fjord-west-basin-lane',
+      kind: 'sea',
+      regionId: 'fjord',
+      transit: true,
+      points: [[400, 2550], [550, 2400], [700, 2400], [850, 2400], [879, 2272]].map(([x, y]) => toWater(x, y)),
+    },
+    {
+      id: 'ag-fjord-west-basin-south-1',
+      kind: 'sea',
+      regionId: 'fjord',
+      transit: true,
+      points: [[550, 2550], [550, 2400]].map(([x, y]) => toWater(x, y)),
+    },
+    {
+      id: 'ag-fjord-west-basin-south-2',
+      kind: 'sea',
+      regionId: 'fjord',
+      transit: true,
+      points: [[700, 2550], [700, 2400]].map(([x, y]) => toWater(x, y)),
+    },
+    {
+      id: 'ag-fjord-west-basin-south-3',
+      kind: 'sea',
+      regionId: 'fjord',
+      transit: true,
+      points: [[850, 2550], [850, 2400]].map(([x, y]) => toWater(x, y)),
+    },
+    {
+      id: 'ag-fjord-ferry-harbor-join',
+      kind: 'sea',
+      regionId: 'fjord',
+      transit: true,
+      points: [[1364, 2363], [1383, 2219]].map(([x, y]) => toWater(x, y)),
+    },
+    {
+      id: 'ag-fjord-mid-basin-join',
+      kind: 'sea',
+      regionId: 'fjord',
+      transit: true,
+      points: [[1300, 2250], [1383, 2219]].map(([x, y]) => toWater(x, y)),
+    },
+  );
   // The live dock guard accepts a bounded water fan, not only safeWater.
   // Expose physically checked graph-only poses inside that SAME fan, keeping
   // public dock links and the authoritative transition function untouched.

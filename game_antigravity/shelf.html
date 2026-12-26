@@ -13,7 +13,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="apple-mobile-web-app-title" content="解憂之旅">
-  <link rel="stylesheet" href="./styles.css?v=ipad-landscape-20261224-2">
+  <link rel="stylesheet" href="./styles.css?v=ipad-polish-20261225-2">
   <style>
 :root {
   --ag-effective-safe-top: max(env(safe-area-inset-top, 0px), var(--ag-parent-safe-top, 0px));
@@ -85,10 +85,26 @@
     .ag-book-cover {
       position: relative;
       aspect-ratio: 16 / 10;
-      background: rgba(255, 245, 220, 0.06);
+      background: linear-gradient(135deg, #1f393c 0%, #2b4a4a 52%, #233c3d 100%);
       display: grid;
       place-items: center;
       overflow: hidden;
+    }
+    .ag-book-cover.is-loading::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 22%, rgba(252, 226, 149, 0.16) 50%, transparent 78%);
+      background-size: 220% 100%;
+      animation: agCoverShimmer 1.3s ease-in-out infinite;
+      pointer-events: none;
+    }
+    .ag-book-cover.is-loaded::after {
+      display: none;
+    }
+    @keyframes agCoverShimmer {
+      0% { background-position: 120% 0; }
+      100% { background-position: -120% 0; }
     }
     .ag-book-cover img {
       width: 100%;
@@ -199,6 +215,6 @@
     </script>
     <section id="ag-shelf-grid" class="ag-shelf-grid" aria-label="十四本佛法繪本"></section>
   </main>
-  <script type="module" src="./shelf.js?v=ipad-landscape-20261224-2"></script>
+  <script type="module" src="./shelf.js?v=ipad-polish-20261225-1"></script>
 </body>
 </html>
