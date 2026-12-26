@@ -70,6 +70,7 @@ export function createWorldController({
   const overview = $('#ag-overview-dialog');
   const overviewArtHost = $('#wisdom-map-image');
   const ctaButton = $('#ag-primary-cta');
+  const secondaryCtaButton = $('#ag-secondary-cta');
   const stickWrap = $('#ag-stick-wrap');
   const statusToast = $('#wisdom-status');
 
@@ -105,6 +106,7 @@ export function createWorldController({
   let lastSave = 0;
   let lastTransport = 'walk';
   let ctaAction = null;
+  let secondaryCtaAction = null;
   let refreshDockActionPill = () => {};
   let findDockTransferLink = () => null;
   let performDockTransfer = () => false;
@@ -578,7 +580,7 @@ export function createWorldController({
     view.width = width;
     view.height = height;
     const box = stage.getBoundingClientRect();
-    const obstacles = [...document.querySelectorAll('#ag-stick-wrap:not([hidden]),.ag-top-left,.ag-top-right,#ag-primary-cta')]
+    const obstacles = [...document.querySelectorAll('#ag-stick-wrap:not([hidden]),.ag-top-left,.ag-top-right,#ag-primary-cta,#ag-secondary-cta:not([hidden]),#ag-dock-action:not([hidden])')]
       .filter(el => el.getClientRects().length)
       .map(el => {
         const r = el.getBoundingClientRect();
@@ -691,7 +693,7 @@ export function createWorldController({
         top: r.top - origin.top,
         bottom: r.bottom - origin.top,
       });
-      uiBoxes = [...document.querySelectorAll('.ag-top-left,.ag-top-right,#ag-primary-cta,#ag-stick-wrap:not([hidden])')]
+      uiBoxes = [...document.querySelectorAll('.ag-top-left,.ag-top-right,#ag-primary-cta,#ag-secondary-cta:not([hidden]),#ag-dock-action:not([hidden]),#ag-stick-wrap:not([hidden])')]
         .filter(n => n.getClientRects().length)
         .map(n => local(n.getBoundingClientRect()));
       const safe = labelSafeArea.getBoundingClientRect();
@@ -836,6 +838,26 @@ export function createWorldController({
     const iconEl = ctaButton.querySelector('.ag-cta__icon');
     const textEl = ctaButton.querySelector('.ag-cta__text');
     const subEl = ctaButton.querySelector('.ag-cta__sub');
+    const secIconEl = secondaryCtaButton?.querySelector('.ag-cta-secondary__icon');
+    const secTextEl = secondaryCtaButton?.querySelector('.ag-cta-secondary__text');
+
+    const clearSecondaryCta = () => {
+      secondaryCtaAction = null;
+      if (secondaryCtaButton) {
+        secondaryCtaButton.hidden = true;
+        secondaryCtaButton.disabled = true;
+      }
+    };
+
+    const setSecondaryCta = ({ icon, text, action = null, disabled = false }) => {
+      if (!secondaryCtaButton) return;
+      secondaryCtaAction = action;
+      secondaryCtaButton.hidden = false;
+      secondaryCtaButton.disabled = disabled || !ready || navigating || disposed;
+      if (secIconEl) secIconEl.textContent = icon;
+      if (secTextEl) secTextEl.textContent = t(text);
+      secondaryCtaButton.setAttribute('aria-label', t(text));
+    };
 
     const setCta = ({ icon, text, sub = '', mode = 'gold', action = null, disabled = false }) => {
       ctaAction = action;
@@ -849,6 +871,8 @@ export function createWorldController({
       }
       ctaButton.setAttribute('aria-label', sub ? t('{text}（{sub}）', { text: t(text), sub: t(sub) }) : t(text));
     };
+
+    clearSecondaryCta();
 
     if (autoPlanning) {
       setCta({
@@ -879,38 +903,83 @@ export function createWorldController({
       return;
     }
 
+    const onwardCta = endingReady()
+      ? {
+          icon: '✦',
+          text: '觀看結局',
+          sub: '十四本繪本皆已完成',
+          mode: 'enter',
+          action: () => {
+            audioFx.playLandmarkUnlocked();
+            onTriggerEnding?.();
+          },
+        }
+      : questLandmark
+        ? {
+            icon: '🧭',
+            text: '前往下一站',
+            sub: questLandmark.label,
+            mode: 'enter',
+            action: () => {
+              audioFx.playLandmarkUnlocked();
+              walkToLandmark(questLandmark.id);
+            },
+          }
+        : null;
+
     if (nearest) {
       const m = entity(nearest);
       const access = logicalAccess(nearest);
       if (m.kind === 'service' && access.canEnter) {
-        setCta({
-          icon: '🏰',
-          text: '走進心靈城池',
-          sub: '觀察身心城池的變化',
-          mode: 'enter',
-          action: () => {
-            audioFx.playLandmarkUnlocked();
-            savePosition();
-            onOpenCity?.();
-          },
-        });
+        const enterCityAction = () => {
+          audioFx.playLandmarkUnlocked();
+          savePosition();
+          onOpenCity?.();
+        };
+        if (onwardCta) {
+          setSecondaryCta({
+            icon: '🏰',
+            text: '走進心靈城池',
+            action: enterCityAction,
+          });
+          setCta(onwardCta);
+        } else {
+          setCta({
+            icon: '🏰',
+            text: '走進心靈城池',
+            sub: '觀察身心城池的變化',
+            mode: 'enter',
+            action: enterCityAction,
+          });
+        }
         return;
       }
       if (m.bookId && access.canEnter) {
         const book = BOOKS_BY_ID.get(m.bookId);
         const bookAccess = getGameBookAccess(m.bookId, saved.completed, saved.positions);
         const verb = bookAccess.canReview ? '複習' : bookAccess.hasBookmark ? '繼續' : '開始';
-        setCta({
-          icon: bookAccess.canReview ? '📖' : '✦',
-          text: t('{verb}《{title}》', { verb: t(verb), title: t(book?.title || m.label) }),
-          sub: m.label,
-          mode: 'enter',
-          action: () => {
-            audioFx.playLandmarkUnlocked();
-            savePosition();
-            onEnterBook?.(m.bookId);
-          },
-        });
+        const bookLabel = t('{verb}《{title}》', { verb: t(verb), title: t(book?.title || m.label) });
+        const enterBookAction = () => {
+          audioFx.playLandmarkUnlocked();
+          savePosition();
+          onEnterBook?.(m.bookId);
+        };
+        if (bookAccess.canReview && onwardCta) {
+          setSecondaryCta({
+            icon: '📖',
+            text: bookLabel,
+            action: enterBookAction,
+          });
+          setCta(onwardCta);
+        } else {
+          setCta({
+            icon: bookAccess.canReview ? '📖' : '✦',
+            text: bookLabel,
+            sub: m.label,
+            mode: 'enter',
+            action: enterBookAction,
+          });
+        }
         return;
       }
     }
@@ -962,6 +1031,13 @@ export function createWorldController({
     if (!canControl()) return;
     audioFx.unlock();
     ctaAction?.();
+  });
+
+  secondaryCtaButton?.addEventListener('click', () => {
+    if (performance.now() - (window.__agDialogueClosedAt || 0) < 700) return;
+    if (!canControl()) return;
+    audioFx.unlock();
+    secondaryCtaAction?.();
   });
 
   function interpolateWaypoints(from, to, spacing = 0.65) {
@@ -1343,7 +1419,7 @@ export function createWorldController({
   stage.addEventListener('pointerdown', e => {
     if (!canControl()) return;
     if (e.button !== undefined && e.button !== 0 && e.pointerType === 'mouse') return;
-    if (e.target.closest('button,a,.sz-joystick,.ag-top-left,.ag-top-right,#ag-primary-cta,#ag-story-host,dialog')) {
+    if (e.target.closest('button,a,.sz-joystick,.ag-top-left,.ag-top-right,#ag-cta-stack,#ag-primary-cta,#ag-secondary-cta,#ag-story-host,dialog')) {
       pointerDownInfo = null;
       return;
     }
@@ -1364,7 +1440,7 @@ export function createWorldController({
     const maxSlop = pointerDownInfo.pointerType === 'touch' ? 26 : 16;
     pointerDownInfo = null;
     if (!canControl() || Math.hypot(dx, dy) > maxSlop || elapsed > 700) return;
-    if (e.target.closest('button,a,.sz-joystick,.ag-top-left,.ag-top-right,#ag-primary-cta,#ag-story-host,dialog')) return;
+    if (e.target.closest('button,a,.sz-joystick,.ag-top-left,.ag-top-right,#ag-cta-stack,#ag-primary-cta,#ag-secondary-cta,#ag-story-host,dialog')) return;
 
     // 1-Tap boarding/landing when tapping a visible floating dock hint tag.
     let hintEl = e.target.closest('.continuous-boarding-hint:not(.overview-hint)');
@@ -2946,6 +3022,8 @@ export function createWorldController({
         oceanContexts: oceanContexts?.inspect?.() || null,
         dockActionVisible: Boolean(dockBtn && !dockBtn.hidden),
         ctaText: ctaButton?.textContent?.trim() || '',
+        secondaryCtaVisible: Boolean(secondaryCtaButton && !secondaryCtaButton.hidden),
+        secondaryCtaText: secondaryCtaButton && !secondaryCtaButton.hidden ? secondaryCtaButton.textContent.trim() : '',
         autoWalk: {
           active: Boolean(autoWalk),
           planning: autoPlanning,

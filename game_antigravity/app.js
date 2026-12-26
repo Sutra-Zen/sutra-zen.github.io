@@ -274,7 +274,7 @@ function ensureWorld() {
       updateLoadProgressUI(pct, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total: unifiedTotal });
     }
   });
-  worldPromise = import('./world.js?v=ipad-polish-20261225-1').then(({ createWorldController }) => {
+  worldPromise = import('./world.js?v=ipad-polish-20261225-2').then(({ createWorldController }) => {
     world = createWorldController({
       onLoadProgress: (loaded, total, label, vars = {}) => {
         const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;

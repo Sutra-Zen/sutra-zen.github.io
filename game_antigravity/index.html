@@ -27,7 +27,7 @@
   <link rel="stylesheet" href="../game25D/continuous/continuous.css?v=title-north-books-1">
   <link rel="stylesheet" href="../play/story/dialogue.css?v=ipad-landscape-20261224-1">
   <link rel="stylesheet" href="../play/story/doubt-stage.css?v=ipad-landscape-20261224-1">
-  <link rel="stylesheet" href="./styles.css?v=ipad-polish-20261225-1">
+  <link rel="stylesheet" href="./styles.css?v=ipad-polish-20261225-2">
   <link rel="stylesheet" href="./story-stage.css?v=ipad-landscape-20261224-1">
   <link rel="stylesheet" href="./ending-presentation.css?v=game-four-languages-20261212-1">
   <link rel="stylesheet" href="./scroll-overview.css?v=webp-sutra-20261216-1">
@@ -94,20 +94,29 @@
         <div id="wisdom-stick"></div>
       </div>
 
-      <!-- Contextual 1-Tap Dock Transfer Pill (shown when sailing right beside a pier) -->
-      <button type="button" id="ag-dock-action" class="ag-dock-btn" hidden>
-        <span aria-hidden="true">⚓</span>
-        <span id="ag-dock-action-label">靠岸下船</span>
-      </button>
+      <!-- Bottom-Right Contextual Action Stack (dock transfer + optional review pill + primary CTA) -->
+      <div id="ag-cta-stack" class="ag-cta-stack">
+        <!-- Contextual 1-Tap Dock Transfer Pill (shown when sailing right beside a pier) -->
+        <button type="button" id="ag-dock-action" class="ag-dock-btn" hidden>
+          <span aria-hidden="true">⚓</span>
+          <span id="ag-dock-action-label">靠岸下船</span>
+        </button>
 
-      <!-- Single Contextual Primary CTA at Bottom-Right -->
-      <button type="button" id="ag-primary-cta" class="ag-cta" data-cta-mode="guide" disabled>
-        <span class="ag-cta__icon" aria-hidden="true">🧭</span>
-        <span class="ag-cta__labels">
-          <span class="ag-cta__text">前往下一站</span>
-          <span class="ag-cta__sub">法輪遺跡</span>
-        </span>
-      </button>
+        <!-- Secondary Contextual Action (shown when standing on a completed landmark while a next step awaits) -->
+        <button type="button" id="ag-secondary-cta" class="ag-cta-secondary" hidden>
+          <span class="ag-cta-secondary__icon" aria-hidden="true">📖</span>
+          <span class="ag-cta-secondary__text">複習《四聖諦》</span>
+        </button>
+
+        <!-- Primary Contextual CTA at Bottom-Right -->
+        <button type="button" id="ag-primary-cta" class="ag-cta" data-cta-mode="guide" disabled>
+          <span class="ag-cta__icon" aria-hidden="true">🧭</span>
+          <span class="ag-cta__labels">
+            <span class="ag-cta__text">前往下一站</span>
+            <span class="ag-cta__sub">法輪遺跡</span>
+          </span>
+        </button>
+      </div>
 
       <p id="wisdom-status" class="ag-toast" role="status" hidden></p>
     </div>
@@ -309,6 +318,6 @@
   </dialog>
 
   <noscript>此遊戲需要啟用 JavaScript。<a href="../index.html#books">前往繪本書架</a></noscript>
-  <script type="module" src="./app.js?v=ipad-polish-20261225-1"></script>
+  <script type="module" src="./app.js?v=ipad-polish-20261225-2"></script>
 </body>
 </html>

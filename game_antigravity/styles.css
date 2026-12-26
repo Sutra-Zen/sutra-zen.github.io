@@ -1069,17 +1069,70 @@ body[data-ag-world-state="error"] .continuous-boarding-hint {
   height: 100%;
 }
 
-/* Single Bottom-Right Contextual Primary CTA */
-.ag-cta {
+/* Bottom-Right Contextual Action Stack (dock transfer + optional review pill + primary CTA) */
+.ag-cta-stack {
   position: absolute;
-  z-index: 11;
+  z-index: 12;
   right: max(16px, var(--ag-effective-safe-right));
   bottom: calc(20px + var(--ag-effective-safe-bottom));
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  max-width: min(320px, calc(100vw - 32px));
+  pointer-events: none;
+}
+
+.ag-cta-secondary {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 40px;
+  max-width: 100%;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(247, 212, 124, 0.56);
+  background: rgba(16, 29, 36, 0.92);
+  color: #fff3d6;
+  font: 700 13.5px/1.25 inherit;
+  box-shadow: 0 6px 18px rgba(6, 14, 18, 0.44);
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+  pointer-events: auto;
+  transition: transform 0.14s ease, filter 0.14s ease;
+}
+
+.ag-cta-secondary:hover:not(:disabled) {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.ag-cta-secondary:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.ag-cta-secondary__icon {
+  font-size: 15px;
+  line-height: 1;
+  flex: none;
+}
+
+.ag-cta-secondary__text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Primary Contextual CTA */
+.ag-cta {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 11px;
   min-height: 56px;
-  max-width: min(320px, calc(100vw - 32px));
+  max-width: 100%;
   padding: 10px 20px 10px 16px;
   border-radius: 18px;
   border: 1.5px solid #fce39f;
@@ -1092,6 +1145,7 @@ body[data-ag-world-state="error"] .continuous-boarding-hint {
   text-align: left;
   cursor: pointer;
   touch-action: manipulation;
+  pointer-events: auto;
   transition: transform 0.14s ease, filter 0.14s ease;
 }
 
@@ -2263,9 +2317,18 @@ html[data-ag-ios-webkit="1"] .ag-overview__close {
     font-size: 12.5px;
     min-height: 40px;
   }
-  .ag-cta {
+  .ag-cta-stack {
     right: 12px;
     bottom: calc(14px + var(--ag-effective-safe-bottom));
+    gap: 7px;
+    max-width: min(260px, calc(100vw - 144px));
+  }
+  .ag-cta-secondary {
+    min-height: 36px;
+    padding: 6px 12px;
+    font-size: 12.5px;
+  }
+  .ag-cta {
     padding: 9px 15px;
     min-height: 52px;
   }
@@ -2322,14 +2385,12 @@ html[data-ag-ios-webkit="1"] .ag-overview__close {
 
 /* ---------- Contextual 1-Tap Dock Transfer Pill ---------- */
 .ag-dock-btn {
-  position: absolute;
-  right: max(16px, var(--ag-effective-safe-right));
-  bottom: calc(92px + var(--ag-effective-safe-bottom));
-  z-index: 12;
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 8px;
   min-height: 46px;
+  max-width: 100%;
   padding: 9px 18px;
   border: 1.5px solid rgba(154, 234, 216, 0.82);
   border-radius: 999px;
@@ -3025,10 +3086,9 @@ html[data-ag-ios-webkit="1"] .ag-overview__close {
 
 @media (max-width: 650px) {
   .ag-dock-btn {
-    right: 12px;
-    bottom: calc(76px + var(--ag-effective-safe-bottom));
-    padding: 8px 14px;
-    font-size: 14px;
+    min-height: 40px;
+    padding: 7px 14px;
+    font-size: 13.5px;
   }
 }
 
