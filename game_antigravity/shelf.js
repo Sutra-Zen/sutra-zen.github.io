@@ -5,7 +5,7 @@ import { routeStatus } from '../play/route/selectors.js?v=joy-walk-game-1';
 import { canReviewGameBook } from '../play/route/eligibility.js?v=singleton-store-20261220-2';
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=portrait-polish-20261224-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=ipad-polish-20261225-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
 import { formatBookEstimate } from './book-reading-meta.js?v=webp-sutra-20261216-1';
 
@@ -29,6 +29,8 @@ try {
   if (!hostedSession) musicInstance = initializeGameMusic({ scene: 'shelf', translate: t });
 } catch {}
 
+const COVER_THUMB_VERSION = 'shelf-thumbs-20261225-1';
+
 function render() {
   const saved = store.get();
   const route = routeStatus(saved.completed, saved.positions);
@@ -42,13 +44,14 @@ function render() {
       const isCurrent = route.nextBookId === book.id;
       const title = book.revealed ? t(book.title) : t('尚未揭曉');
       const estimate = book.revealed ? formatBookEstimate(book.id, lang) : '';
-      const coverUrl = new URL(book.cover, catalogBase).href;
+      const fallbackCoverUrl = new URL(book.cover, catalogBase).href;
+      const thumbUrl = new URL(`./assets/covers/${book.id}.webp?v=${COVER_THUMB_VERSION}`, import.meta.url).href;
       const coverMarkup = done
-        ? `<img src="${coverUrl}" alt="${escape(t('《{title}》封面', { title }))}" decoding="async">`
+        ? `<img src="${thumbUrl}" data-fallback-src="${escape(fallbackCoverUrl)}" alt="${escape(t('《{title}》封面', { title }))}" width="480" height="270" loading="eager" decoding="async" fetchpriority="high">`
         : `<span class="ag-book-lock" aria-hidden="true">${isCurrent ? '✦' : '🔒'}</span>`;
       const statusText = t(done ? '✓ 已完成・點此複習' : isCurrent ? '★ 目前主線・請在地圖探索' : '尚未開放');
       const inner = `
-        <div class="ag-book-cover">
+        <div class="ag-book-cover${done ? ' is-loading' : ''}">
           ${coverMarkup}
           <span class="ag-book-num">${String(idx + 1).padStart(2, '0')} / 14</span>
         </div>
@@ -64,6 +67,27 @@ function render() {
       return `<article class="ag-book-card ${isCurrent ? 'is-current' : 'is-locked'}">${inner}</article>`;
     })
     .join('');
+
+  for (const img of grid.querySelectorAll('.ag-book-cover img')) {
+    const cover = img.closest('.ag-book-cover');
+    const markReady = () => {
+      cover?.classList.remove('is-loading');
+      cover?.classList.add('is-loaded');
+    };
+    if (img.complete && img.naturalWidth > 0) {
+      markReady();
+      continue;
+    }
+    img.addEventListener('load', markReady, { once: true });
+    img.addEventListener('error', () => {
+      const fb = img.dataset.fallbackSrc;
+      if (fb && img.src !== fb) {
+        img.src = fb;
+      } else {
+        markReady();
+      }
+    }, { once: true });
+  }
 }
 
 grid.addEventListener('click', e => {

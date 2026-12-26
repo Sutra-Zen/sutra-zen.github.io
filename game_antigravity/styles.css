@@ -1372,14 +1372,107 @@ html[data-ag-canvas-world="1"] .ag-settings::backdrop {
   }
 }
 
+html[data-ag-ios-webkit="1"] body.ag-dialog-open #wisdom-stage,
+html[data-ag-ios-webkit="1"] body:has(> dialog[open]) #wisdom-stage,
+html[data-ag-ios-webkit="1"] body.ag-dialog-open #ag-hud,
 html[data-ag-ios-webkit="1"] body:has(> dialog[open]) #ag-hud {
   visibility: hidden !important;
 }
 
+html[data-ag-ios-webkit="1"] .ag-overview::backdrop,
+html[data-ag-ios-webkit="1"] .ag-settings::backdrop {
+  background: #070d12 !important;
+}
+
 html[data-ag-ios-webkit="1"] .ag-overview,
 html[data-ag-ios-webkit="1"] .ag-settings,
-html[data-ag-ios-webkit="1"] .ag-scroll-canvas {
+html[data-ag-ios-webkit="1"] .ag-scroll-canvas,
+html[data-ag-ios-webkit="1"] .ag-sm-hub__dot,
+html[data-ag-ios-webkit="1"] .ag-sm-rowhead,
+html[data-ag-ios-webkit="1"] .ag-sm-node,
+html[data-ag-ios-webkit="1"] .ag-sm-pill,
+html[data-ag-ios-webkit="1"] .ag-map-tab {
   box-shadow: none !important;
+}
+
+/* On iOS/iPadOS Safari Top-Layer dialogs, nested border-radius + overflow:hidden +
+   multi-layer radial-gradient causes CoreAnimation clip-mask corruption (black wedges,
+   notched arcs, and dropped gradient paint leaving dark text on black). Keep flat
+   opaque surfaces and clean single-layer clipping inside #ag-overview-dialog. */
+html[data-ag-ios-webkit="1"] .ag-overview {
+  border-radius: 16px;
+  background: #101920;
+}
+
+html[data-ag-ios-webkit="1"] .ag-scroll-map {
+  border-radius: 0;
+  background: #101920;
+  -webkit-overflow-scrolling: auto;
+}
+
+html[data-ag-ios-webkit="1"] .ag-overview__map-wrap.ag-scroll-overview-wrap {
+  background-color: #f3e6cc;
+  isolation: auto;
+}
+
+html[data-ag-ios-webkit="1"] .ag-scroll-canvas {
+  background: #f3e6cc !important;
+  border-radius: 8px;
+  overflow: visible;
+}
+
+html[data-ag-ios-webkit="1"] .ag-scroll-roller {
+  background: #6c431f;
+}
+
+html[data-ag-ios-webkit="1"] .ag-sm-hub__dot {
+  background: #272b68;
+  border-color: #f3e6cc;
+}
+
+html[data-ag-ios-webkit="1"] .ag-sm-colhead {
+  background: #e8dac0;
+  border-color: #cdb894;
+  color: #4b341b;
+}
+
+html[data-ag-ios-webkit="1"] .ag-sm-colhead.is-here {
+  background: #f5dc9d;
+  border-color: #c48618;
+  color: #3f2204;
+}
+
+html[data-ag-ios-webkit="1"] .ag-sm-pen-note {
+  background: #efe0bc;
+}
+
+html[data-ag-ios-webkit="1"] .ag-map-tabs {
+  background: #0c141b;
+  border-color: rgba(247, 219, 152, 0.5);
+}
+
+html[data-ag-ios-webkit="1"] .ag-map-tab {
+  transition: none !important;
+}
+
+html[data-ag-ios-webkit="1"] .ag-map-tab:not(.is-active) {
+  background-image: none !important;
+  background-color: #1a2834 !important;
+  border-color: rgba(247, 219, 152, 0.32) !important;
+  color: #f7f0df !important;
+}
+
+html[data-ag-ios-webkit="1"] .ag-map-tab.is-active {
+  background-image: none !important;
+  background-color: #eab64c !important;
+  border-color: #ffe8a6 !important;
+  color: #241604 !important;
+}
+
+html[data-ag-ios-webkit="1"] .ag-overview__header-actions .ag-chip-btn,
+html[data-ag-ios-webkit="1"] .ag-overview__close {
+  background: #1a2834;
+  color: #fffaf0 !important;
 }
 
 /* ---------- Loading Card ---------- */
@@ -1519,6 +1612,10 @@ html[data-ag-ios-webkit="1"] .ag-scroll-canvas {
 .ag-overview[open] {
   display: flex;
   flex-direction: column;
+}
+
+.ag-overview:focus {
+  outline: none;
 }
 
 .ag-overview::backdrop {
@@ -2272,7 +2369,6 @@ html[data-ag-ios-webkit="1"] .ag-scroll-canvas {
   font: 700 13.5px/1.25 inherit;
   cursor: pointer;
   touch-action: manipulation;
-  transition: background 0.14s ease, border-color 0.14s ease;
 }
 
 .ag-map-tab:not(.is-active) {

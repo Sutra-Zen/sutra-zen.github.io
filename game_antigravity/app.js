@@ -15,7 +15,7 @@ import { createStoryOverlay } from './story-overlay.js?v=ipad-landscape-20261224
 import { createCutsceneController } from './cutscenes.js?v=ipad-landscape-20261224-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { createReaderHost } from './reader-host.js?v=portrait-polish-20261224-1';
+import { createReaderHost } from './reader-host.js?v=ipad-polish-20261225-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
 import { readerEntryLabel, openSutraReader } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 
@@ -274,7 +274,7 @@ function ensureWorld() {
       updateLoadProgressUI(pct, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total: unifiedTotal });
     }
   });
-  worldPromise = import('./world.js?v=ipad-landscape-20261224-1').then(({ createWorldController }) => {
+  worldPromise = import('./world.js?v=ipad-polish-20261225-1').then(({ createWorldController }) => {
     world = createWorldController({
       onLoadProgress: (loaded, total, label, vars = {}) => {
         const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;
@@ -570,6 +570,10 @@ function syncSettingsUI() {
 
 let settingsClosingByEsc = false;
 
+function syncDialogBodyClass() {
+  document.body.classList.toggle('ag-dialog-open', Boolean(document.querySelector('dialog[open]')));
+}
+
 function openSettings() {
   audioFx.unlock();
   syncSettingsUI();
@@ -581,11 +585,13 @@ function openSettings() {
   if (settingsStatus) settingsStatus.hidden = true;
   if (!settingsDialog.open) {
     settingsDialog.showModal();
+    syncDialogBodyClass();
     if (settingsBody) settingsBody.scrollTop = 0;
     $('#ag-settings-close')?.focus({ preventScroll: true });
   }
 }
 
+settingsDialog?.addEventListener('close', syncDialogBodyClass);
 titleSettingsBtn?.addEventListener('click', openSettings);
 $('#ag-btn-settings')?.addEventListener('click', openSettings);
 $('#ag-settings-close')?.addEventListener('click', () => settingsDialog.close());
