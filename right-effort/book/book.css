@@ -307,5 +307,14 @@ body.ag-inner-text-page .afterword-scene #narration { padding-inline-start:var(-
 
 /* A local CJK/symbol fallback covers the authored circled teaching numbers. */
 .scene-art-label .art-circled-number{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC","Noto Sans Symbols 2","DejaVu Sans",sans-serif;}
+.scene-art-label[data-art-label="book-method"]{
+  padding:.08em .55em;
+  border:1px solid rgb(138 108 72 / 34%);
+  border-radius:999px;
+  background:rgb(248 240 218 / 95%);
+  mix-blend-mode:normal;
+  box-shadow:0 1px 3px rgb(68 48 24 / 12%);
+  white-space:nowrap;
+}
 
 @media(orientation:portrait) and (max-width:600px){html[lang="ja"] [data-art-label="book-breath"] ruby:first-of-type rt{top:.8px;}}

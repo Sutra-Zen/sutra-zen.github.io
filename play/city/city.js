@@ -1,8 +1,8 @@
 import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=game-four-languages-20261212-1';
-import {store} from '../collection/store.js?v=hd-portrait-20261226-1';
+import {store} from '../collection/store.js?v=map-whitelist-20261226-2';
 import {routeMetadata} from '../route/metadata.js?v=joy-walk-game-1';
-import {routeStatus,routeBooks} from '../route/selectors.js?v=hd-portrait-20261226-1';
-import {canStartGameBook,canReviewGameBook} from '../route/eligibility.js?v=hd-portrait-20261226-1';
+import {routeStatus,routeBooks} from '../route/selectors.js?v=map-whitelist-20261226-2';
+import {canStartGameBook,canReviewGameBook} from '../route/eligibility.js?v=map-whitelist-20261226-2';
 import {CANONICAL_EXPLANATIONS,MODULE_EXPLANATIONS} from './explanations.js?v=joy-walk-game-1';
 import {cityStore,CITY_LAYOUT_EVENT} from './modules/store.js?v=joy-walk-game-1';
 import {MODULE_UI as U} from './modules/text.js?v=joy-walk-game-1';

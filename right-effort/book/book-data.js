@@ -49,8 +49,8 @@ const BOOK = {
       "image": "assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
       "alt": "生欲・方便・精勤・心攝受",
       "dimensions": [
-        1672,
-        941
+        2048,
+        847
       ],
       "start": 13,
       "artOverlay": [],

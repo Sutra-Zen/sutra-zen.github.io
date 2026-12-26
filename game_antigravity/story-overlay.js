@@ -1,12 +1,12 @@
 // Live 2.5D overlay story, module completion notice, and ending controller.
 // Reuses the canonical 78-event script, strict 1->14 eligibility, and local saves
 // without redirecting away from the live 2.5D scene.
-import { store } from '../play/collection/store.js?v=hd-portrait-20261226-1';
-import { CATALOG } from '../play/collection/catalog.js?v=hd-portrait-20261226-1';
+import { store } from '../play/collection/store.js?v=map-whitelist-20261226-2';
+import { CATALOG } from '../play/collection/catalog.js?v=map-whitelist-20261226-2';
 import { routeOrder } from '../play/route/data.js?v=joy-walk-game-1';
-import { routeStatus } from '../play/route/selectors.js?v=hd-portrait-20261226-1';
+import { routeStatus } from '../play/route/selectors.js?v=map-whitelist-20261226-2';
 import { routeMetadata } from '../play/route/metadata.js?v=joy-walk-game-1';
-import { getGameBookAccess } from '../play/route/eligibility.js?v=hd-portrait-20261226-1';
+import { getGameBookAccess } from '../play/route/eligibility.js?v=map-whitelist-20261226-2';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
 import { ENDING_FINISHED_ID, entryComplete } from '../play/story/flow.js?v=singleton-store-20261220-2';

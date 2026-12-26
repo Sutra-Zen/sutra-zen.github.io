@@ -11644,19 +11644,19 @@ window.RIGHT_EFFORT_I18N = (() => {
       "id": "effort-desire",
       "scene": "S03",
       "labelKey": "① 生欲\n點燃內心的火花",
-      "left": 6.218982630272954,
-      "top": 30.76923076923077,
-      "width": 11.730798912462749,
-      "size": 2.0,
+      "left": 9.2,
+      "top": 24.8,
+      "width": 13.8,
+      "size": 1.5,
       "sizes": {
-        "en": 1.8,
-        "ja": 1.9
+        "en": 1.25,
+        "ja": 1.38
       },
       "safeBox": [
-        0.35358317404158,
-        20.34739454094293,
-        12.084382086504329,
-        41.19106699751861
+        2.2,
+        6.5,
+        16.2,
+        43.0
       ],
       "kind": "paper"
     },
@@ -11664,19 +11664,19 @@ window.RIGHT_EFFORT_I18N = (() => {
       "id": "effort-method",
       "scene": "S03",
       "labelKey": "② 方便\n尋找智慧的工具",
-      "left": 59.07740392035808,
-      "top": 26.98511166253102,
-      "width": 14.663498640578437,
-      "size": 2.0,
+      "left": 59.0,
+      "top": 16.5,
+      "width": 14.4,
+      "size": 1.5,
       "sizes": {
-        "en": 1.8,
-        "ja": 1.9
+        "en": 1.22,
+        "ja": 1.36
       },
       "safeBox": [
-        51.74565460006886,
-        19.230769230769234,
-        66.4091532406473,
-        34.73945409429281
+        51.8,
+        5.5,
+        66.2,
+        27.5
       ],
       "kind": "paper",
       "text": {
@@ -11684,54 +11684,33 @@ window.RIGHT_EFFORT_I18N = (() => {
           "text": "② 方便\n智慧の道具を\n探す",
           "html": "② <ruby>方便<rt>ほうべん</rt></ruby><br><ruby>智慧<rt>ちえ</rt></ruby>の<ruby>道具<rt>どうぐ</rt></ruby>を<br>探す"
         }
-      },
-      "languages": {
-        "ja": {
-          "portraitNarrow": {
-            "top": 27.435111662531018
-          }
-        }
       }
     },
     {
       "id": "effort-diligence",
       "scene": "S03",
       "labelKey": "③ 精勤\n滴下汗水的\n主動投入",
-      "left": 6.1491564462702,
-      "top": 68.42431761786601,
-      "width": 13.266974960523347,
-      "size": 2.0,
+      "left": 9.3,
+      "top": 74.5,
+      "width": 13.8,
+      "size": 1.5,
       "sizes": {
-        "en": 1.8,
-        "ja": 1.9
+        "en": 1.22,
+        "ja": 1.38
       },
       "safeBox": [
-        -0.48433103399147354,
-        60.297766749379655,
-        12.782643926531874,
-        76.55086848635236
+        2.4,
+        56.5,
+        16.2,
+        92.5
       ],
       "kind": "paper",
       "text": {
-        "en": "③ Make a diligent effort Put your energy into action"
+        "en": "③ Make a diligent effort\nPut your energy into action"
       },
       "languages": {
         "en": {
-          "lineHeight": 1.0,
-          "shortLandscape": {
-            "top": 68.724317617866
-          },
-          "portraitNarrow": {
-            "top": 68.92431761786601
-          },
-          "portrait": {
-            "top": 68.524317617866
-          }
-        },
-        "ja": {
-          "portraitNarrow": {
-            "top": 68.57431761786601
-          }
+          "lineHeight": 1.15
         }
       }
     },
@@ -11739,47 +11718,47 @@ window.RIGHT_EFFORT_I18N = (() => {
       "id": "effort-mind",
       "scene": "S03",
       "labelKey": "④ 心攝受\n收攝身心的\n全然安住",
-      "left": 60.33427523240766,
-      "top": 67.61786600496278,
-      "width": 16.060022320633525,
-      "size": 2.0,
+      "left": 59.1,
+      "top": 74.5,
+      "width": 14.4,
+      "size": 1.5,
       "sizes": {
-        "en": 1.8,
-        "ja": 1.8
+        "en": 1.2,
+        "ja": 1.35
       },
       "safeBox": [
-        52.3042640720909,
-        59.553349875930515,
-        68.36428639272442,
-        75.68238213399503
+        51.9,
+        56.5,
+        66.3,
+        92.5
       ],
       "languages": {
         "en": {
-          "lineHeight": 1.0
+          "lineHeight": 1.15
         }
       },
       "kind": "paper",
       "text": {
-        "en": "④ Gather the mind Gather body and mind and settle completely"
+        "en": "④ Gather the mind\nGather body and mind and settle completely"
       }
     },
     {
       "id": "speech-desire",
       "scene": "S03",
       "labelKey": "我一定要\n讓這裡\n變得清淨！",
-      "left": 36.73302503947665,
-      "top": 26.054590570719604,
-      "width": 14.663498640578437,
-      "size": 2.0,
+      "left": 37.3,
+      "top": 13.2,
+      "width": 10.6,
+      "size": 1.42,
       "sizes": {
-        "en": 1.8,
-        "ja": 1.8
+        "en": 1.12,
+        "ja": 1.28
       },
       "safeBox": [
-        29.401275719187435,
-        17.990074441687344,
-        44.06477435976587,
-        34.11910669975186
+        32.0,
+        4.0,
+        42.6,
+        22.4
       ],
       "kind": "paper"
     },
@@ -11787,23 +11766,23 @@ window.RIGHT_EFFORT_I18N = (() => {
       "id": "speech-method",
       "scene": "S03",
       "labelKey": "啊！\n原來可以\n這樣做！",
-      "left": 58.65844681634156,
-      "top": 45.78163771712159,
-      "width": 10.33427523240766,
-      "size": 2.0,
+      "left": 63.6,
+      "top": 38.2,
+      "width": 9.4,
+      "size": 1.35,
       "sizes": {
-        "en": 1.8,
-        "ja": 2.0
+        "en": 1.08,
+        "ja": 1.25
       },
       "safeBox": [
-        53.49130920013773,
-        38.83374689826303,
-        63.825584432545384,
-        52.72952853598015
+        58.9,
+        30.8,
+        68.3,
+        45.6
       ],
       "languages": {
         "en": {
-          "lineHeight": 1.0
+          "lineHeight": 1.1
         }
       },
       "kind": "paper"
@@ -11812,47 +11791,23 @@ window.RIGHT_EFFORT_I18N = (() => {
       "id": "book-method",
       "scene": "S03",
       "labelKey": "方便實修",
-      "left": 83.16743740130838,
-      "top": 31.699751861042184,
-      "width": 23.740902560936515,
-      "size": 1.8,
+      "left": 83.2,
+      "top": 32.3,
+      "width": 18.0,
+      "size": 1.15,
       "sizes": {
-        "en": 1.6,
-        "ja": 1.6
+        "en": 0.96,
+        "ja": 1.02
       },
       "safeBox": [
-        71.29698612084012,
-        29.528535980148884,
-        95.03788868177664,
-        33.87096774193549
+        73.0,
+        31.1,
+        93.4,
+        33.5
       ],
       "languages": {
         "en": {
-          "lineHeight": 1.0,
-          "portrait": {
-            "top": 31.299751861042186
-          }
-        },
-        "ja": {
-          "left": 83.34200286131527,
-          "top": 31.88585607940447,
-          "width": 9.426534840371852,
-          "safeBox": [
-            78.62873544112934,
-            29.528535980148884,
-            88.0552702815012,
-            34.24317617866005
-          ]
-        },
-        "zh-Hant": {
-          "portraitNarrow": {
-            "top": 31.949751861042184
-          }
-        },
-        "zh-Hans": {
-          "portraitNarrow": {
-            "top": 31.949751861042184
-          }
+          "lineHeight": 1.0
         }
       },
       "kind": "paper"
@@ -11861,34 +11816,23 @@ window.RIGHT_EFFORT_I18N = (() => {
       "id": "book-mindfulness",
       "scene": "S03",
       "labelKey": "四念處",
-      "left": 76.5339499210467,
-      "top": 39.019851116625304,
-      "width": 12.848017856506821,
-      "size": 1.8,
+      "left": 77.1,
+      "top": 26.2,
+      "width": 9.8,
+      "size": 1.32,
       "sizes": {
-        "en": 1.5,
-        "ja": 1.8
+        "en": 1.02,
+        "ja": 1.24
       },
       "safeBox": [
-        70.10994099279328,
-        36.2,
-        82.9579588493001,
-        42.0
+        72.2,
+        21.6,
+        82.0,
+        30.8
       ],
       "languages": {
         "en": {
-          "lineHeight": 0.9,
-          "top": 39.0698511166253,
-          "portraitNarrow": {
-            "top": 39.519851116625304
-          }
-        },
-        "ja": {
-          "top": 39.1698511166253,
-          "portraitNarrow": {
-            "top": 39.28421000041195,
-            "left": 79.20570564623753
-          }
+          "lineHeight": 1.05
         }
       },
       "kind": "paper",
@@ -11900,30 +11844,23 @@ window.RIGHT_EFFORT_I18N = (() => {
       "id": "book-impurity",
       "scene": "S03",
       "labelKey": "不淨觀",
-      "left": 76.11499281703017,
-      "top": 48.511166253101734,
-      "width": 13.266974960523347,
-      "size": 1.8,
+      "left": 76.6,
+      "top": 38.4,
+      "width": 10.6,
+      "size": 1.32,
       "sizes": {
-        "en": 1.5,
-        "ja": 1.8
+        "en": 1.02,
+        "ja": 1.24
       },
       "safeBox": [
-        69.69098388877676,
-        45.90570719602978,
-        82.8183064812946,
-        51.42679900744417
+        71.3,
+        34.0,
+        81.9,
+        42.8
       ],
       "languages": {
         "en": {
-          "lineHeight": 0.9,
-          "top": 48.78116625310174,
-          "portraitNarrow": {
-            "top": 49.03116625310174
-          }
-        },
-        "ja": {
-          "top": 48.761166253101734
+          "lineHeight": 1.05
         }
       },
       "kind": "paper"
@@ -11932,42 +11869,23 @@ window.RIGHT_EFFORT_I18N = (() => {
       "id": "book-breath",
       "scene": "S03",
       "labelKey": "觀息觀",
-      "left": 92.4892329656761,
-      "top": 39.019851116625304,
-      "width": 13.057496408515085,
-      "size": 1.8,
+      "left": 89.4,
+      "top": 26.2,
+      "width": 9.8,
+      "size": 1.32,
       "sizes": {
-        "en": 1.5,
-        "ja": 1.8
+        "en": 1.02,
+        "ja": 1.24
       },
       "safeBox": [
-        85.96048476141856,
-        36.2,
-        99.01798116993365,
-        42.0
+        84.5,
+        21.6,
+        94.3,
+        30.8
       ],
       "languages": {
         "en": {
-          "lineHeight": 0.9,
-          "top": 38.8198511166253,
-          "left": 91.8142329656761,
-          "portraitNarrow": {
-            "top": 39.3198511166253
-          }
-        },
-        "ja": {
-          "top": 38.869851116625306,
-          "left": 91.53923296567609,
-          "portraitNarrow": {
-            "top": 38.53207294636745,
-            "left": 91.15755357636311,
-            "safeBox": [
-              86.5,
-              35.56,
-              97.0,
-              41.5
-            ]
-          }
+          "lineHeight": 1.05
         }
       },
       "kind": "paper"
@@ -11976,27 +11894,23 @@ window.RIGHT_EFFORT_I18N = (() => {
       "id": "book-path",
       "scene": "S03",
       "labelKey": "八正道",
-      "left": 92.59397224168023,
-      "top": 48.511166253101734,
-      "width": 13.266974960523347,
-      "size": 1.8,
+      "left": 90.1,
+      "top": 38.4,
+      "width": 10.6,
+      "size": 1.32,
       "sizes": {
-        "en": 1.5,
-        "ja": 1.8
+        "en": 1.02,
+        "ja": 1.24
       },
       "safeBox": [
-        85.96048476141856,
-        45.78163771712159,
-        99.78606919396394,
-        51.42679900744417
+        84.8,
+        34.0,
+        95.4,
+        42.8
       ],
       "languages": {
         "en": {
-          "lineHeight": 0.9,
-          "top": 48.78116625310174
-        },
-        "ja": {
-          "top": 48.761166253101734
+          "lineHeight": 1.05
         }
       },
       "kind": "paper",
@@ -12100,21 +12014,21 @@ window.RIGHT_EFFORT_I18N = (() => {
             0
           ],
           [
-            50,
+            49.6,
             0
           ],
           [
-            50,
-            55.4
+            49.6,
+            50
           ],
           [
             0,
-            55.4
+            50
           ]
         ],
         "tr": [
           [
-            50,
+            49.6,
             0
           ],
           [
@@ -12123,24 +12037,24 @@ window.RIGHT_EFFORT_I18N = (() => {
           ],
           [
             100,
-            55.4
+            50
           ],
           [
-            50,
-            55.4
+            49.6,
+            50
           ]
         ],
         "bl": [
           [
             0,
-            55.4
+            50
           ],
           [
-            50,
-            55.4
+            49.6,
+            50
           ],
           [
-            50,
+            49.6,
             100
           ],
           [
@@ -12150,19 +12064,19 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "br": [
           [
-            50,
-            55.4
+            49.6,
+            50
           ],
           [
             100,
-            55.4
+            50
           ],
           [
             100,
             100
           ],
           [
-            50,
+            49.6,
             100
           ]
         ]
@@ -12299,8 +12213,8 @@ window.RIGHT_EFFORT_I18N = (() => {
   {
     "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
     "key": "S03",
-    "ratio": 1.7768331562167907,
-    "wide": "images/wide/S03-upper-left-pose-v2.webp?v=reader-corrections-20261212-1"
+    "ratio": 2.4179456906729634,
+    "wide": "images/wide/S03-upper-left-pose-v2.webp?v=right-effort-s03-20261226-1"
   },
   {
     "image": "../../docs/right-effort/assets/513C06B8-9B79-42CD-B9AB-AA14483E665E.png",

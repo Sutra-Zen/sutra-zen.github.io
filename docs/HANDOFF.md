@@ -1,3 +1,38 @@
+# 2026-12-26｜世界地圖第一／二階段補圖與全圖可行走白名單遮罩、三冊繪本換圖、電子書架淺色化與《四念處》四段標題頁
+
+接續 `main`（PR #252，`1288188`），完成世界地圖接縫／路障／白名單遮罩重構、《十二因緣》《四念處》《四正勤》插畫更新與氣泡精修、純粹讀經電子書架改淺色調，以及《四念處》「觀身／觀受／觀心／觀法」四段標題頁（`googlee0c995331ec518ae.html` 維持原樣不動）：
+
+## 修改內容
+1. **世界地圖第一階段：全圖 7 處接縫與視覺瓶頸補繪（已獲作者逐項確認）**
+   - 更新並新增 `game_antigravity/assets/{sandsea-seam,bamboo-lower-wood-bridge,fjord-west-round-corner,fjord-lighthouse-west-notree,effort-teahouse-compact-roof,wisdom-east-coast-seam,wisdom-aggregates-curve}-patch.webp` 與 `game_antigravity/world.js` 對應貼片座標，修復四念沙海色差接縫（含上方岩地）、竹林木橋銜接破圖、峽灣西岸圓角拓寬 2 倍並修補圍牆、峽灣燈塔縮小且四面暗礁圍繞不突入航道、精進平原茶屋屋簷收斂、智慧王都東岸接縫與五陰彎道。
+2. **世界地圖第二階段：全圖可行走白名單遮罩＋八正道驛站階梯止步＋燈塔暗礁禁航區**
+   - 依最終補圖後之全圖生成 RLE 壓縮位元遮罩 `game_antigravity/walkable-mask-data.js`（`2980×1275`、僅 `26.5 KB`、O(1) 同步查詢），掛接至 `game_antigravity/terrain-patch.js`（`sample`、`solveMotion`、`nearestWalkable`、`routes`、`recover`），所有陸地步行與尋路一律受黃土道路／合法石木棧道白名單約束，根治小貓走入屋頂、樹冠、草叢或圍牆破圖。
+   - **八正道驛站（`path_station`）**：將互動點與尋路終點設於正面石階前 `(10845, 3060)`，封鎖走廊與柱子（保留舊存檔由走廊自動恢復至合法道路）。
+   - **峽灣燈塔與暗礁水域阻擋**：於 `BLOCKED_WATER_POLYGONS` 封鎖燈塔塔體與四面暗礁區，開放 2 倍拓寬之 `fjord-west-curve-widened` 道路並調整港內西側航道。
+3. **《十二因緣》三張重繪插畫更新（專頁＋遊戲同步）**
+   - 更新 `scene-01`（生老病死）、`scene-15`（鎖鍊斷開取代紅 X）、`scene-16`（無明觸／明觸）至 `twelve-links/book/images/wide/` 與 `twelve-links/assets/`，同步更新 `twelve-links/book/{book-data.js,i18n.js,index.html}` 與 `twelve-links/index.html` 快取版號。
+4. **純粹讀經電子書架（`sutra-reader/`）淺亞麻青灰底色**
+   - 將 `.sutra-shelf` 預設暖色主題由深綠改為貼近參考圖之溫潤淺亞麻灰綠漸層（`#c8c4ac -> #bbb79f`）搭配深橄欖炭字色，維持 `[data-theme="white"]` 清爽白底與 `[data-theme="night"]` 深色夜間模式對比清晰；同步更新 `RELEASE` 為 `sutra-reader-20261226-1`（`index.html`、`reader.js`、`offline.js`、`sw.js`）。
+5. **《四念處與四顛倒》S03 新圖與四段標題頁（「觀身」「觀受」「觀心」「觀法」）**
+   - 替換 `mindfulness/book/images/wide/S03-wide-remote-{v2,case-v3}.webp` 為新版車站倒轉遙控器插畫（`2048×847` WebP，`606 KB`）。
+   - 於前言（`S01–S05`）之後四個段落起點前（`S06`、`S12`、`S17`、`S19` 前）插入四張獨立標題頁 `D01`（觀身）、`D02`（觀受）、`D03`（觀心）、`D04`（觀法），保留原有 `S01–S25` 場景 ID 與所有 `?scene=` 外部連結相容；同步更新四語 `mindfulness/book/{book-data.js,i18n.js,book.js,book.css,index.html}`、`game_antigravity/reader.js`（`.section-divider-scene` 置中卡片與純文字頁分類）、`play/collection/catalog.js`（`mindfulness.totalSteps: 111 -> 115`）與重建 `game_antigravity/book-reading-meta.js`。
+6. **《四正勤》第 3 幕（`S03`）新圖、氣泡多餘尖突修正與四語疊字對位**
+   - 以作者選定版本精修移除右上格對話框底部多餘尖突，保留指向小貓之單一尖突，輸出 `2048×847` WebP（`366 KB`）至 `right-effort/book/images/wide/S03-upper-left-pose-v2.webp`。
+   - 同步更新 `right-effort/book/{book-data.js,panel-focus-data.js,i18n.js,book.css,index.html}` 全 11 處四語疊字座標與四格對焦多邊形，並為書頁中縫「方便實修／Practice Methods／方便の実践」加上柔和羊皮紙底牌，避免與中縫摺線及日文振假名重疊。
+7. **快取版號與單例模組同步**
+   - 統一更新全專案 `catalog.js`、`store.js`、`eligibility.js`、`selectors.js`、`book-reading-meta.js`、`reader-host.js` 與 `game_antigravity` 入口版本號為 `?v=map-whitelist-20261226-2`（並重建 `guide-book-assets.json`），杜絕雙重 ES Module 實例與舊頁數快取。
+
+## 驗證
+- **全圖尋路與遮罩驗證（Node.js）**：主大陸／半島／北境全地標去程 `35/35` 通行、北境跨海回程 `7/7` 通行、`15/15` 禁止踏入／禁航測項（沙海灌木、茶屋／茅屋屋簷、竹林樹冠、峽灣圍牆、八正道驛站走廊與柱子、燈塔塔體與四面暗礁）全數阻擋，舊存檔自驛站走廊自動復位通過。
+- **靜態與自動化檢查全數通過**：`node play/route/check-route.mjs`（16,384 子集＋14 冊連貫完成）、`node scripts/check-game25d-display-landmarks.mjs`（9/9 PASS）、`python3 -B scripts/build-book-reading-meta.py --check`、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-seo.py --check`，`googlee0c995331ec518ae.html` SHA-256 維持 `05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225` 不變。
+- **Playwright（Linux Headless Chromium）實機截圖與互動檢查（0 console / page / HTTP 錯誤）**：
+  - 《四正勤》S03 繁／簡／英／日四語（桌機橫式＋分格對焦＋手機直式）皆單一尖突、零溢框或重疊。
+  - 《四念處》S03 新圖與四段標題頁（`D01–D04`）於專頁與遊戲內閱讀器（桌機橫式＋手機直式＋英／日語）皆置中清晰，目錄正確顯示 `— 觀身 —` 等 4 段，翻至 `S25`（第 114/115 步）正確觸發「完成這本 ✓」。
+  - 《十二因緣》第 1、15、16 幕新圖與疊字渲染正常；`sutra-reader/` 暖色淺書架、白底與夜間模式三主題皆清晰可讀；世界地圖於桌機（`1280×800`）、手機直式（`390×844`）與 iPad 橫式（`1180×820`）正常展開且零錯誤。
+- **未驗證限制**：本次瀏覽器驗證為 Linux Headless Chromium 模擬，非實體 iPhone／iPad Safari 觸控實測。
+
+---
+
 # 2026-12-26｜《四聖諦》第 2–8 幕高清重繪、《五陰／六處》移除「片頭・我是誰？」、《六處》蒙太奇平板滿版與全裝置直式控制列統一
 
 接續 `main`（PR #251，`394f268`），依作者最新四項回饋完成專頁繪本與遊戲內閱讀器同步更新（`four-truths` 第 1 幕 `footprints.jpg` 原圖與 `googlee0c995331ec518ae.html` 全數維持原樣）：

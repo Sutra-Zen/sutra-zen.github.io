@@ -1,7 +1,7 @@
 // Read the original eligibility/state; the preview never awards or advances a book.
-import {store} from '../play/collection/store.js?v=hd-portrait-20261226-1';
-import {CATALOG} from '../play/collection/catalog.js?v=hd-portrait-20261226-1';
-import {getGameBookAccess,currentGameBookId} from '../play/route/eligibility.js?v=hd-portrait-20261226-1';
+import {store} from '../play/collection/store.js?v=map-whitelist-20261226-2';
+import {CATALOG} from '../play/collection/catalog.js?v=map-whitelist-20261226-2';
+import {getGameBookAccess,currentGameBookId} from '../play/route/eligibility.js?v=map-whitelist-20261226-2';
 import {storyStore} from '../play/story/store.js?v=joy-walk-game-1';
 import {pendingStory} from '../play/story/pending.js?v=joy-walk-game-1';
 import {getRequiredStoryEvent} from '../play/story/flow.js?v=singleton-store-20261220-2';

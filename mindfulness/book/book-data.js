@@ -225,6 +225,25 @@ const BOOK = {
       "start": 13
     },
     {
+      "id": "D01",
+      "title": "觀身",
+      "sectionDivider": true,
+      "image": "",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alt": "觀身",
+      "paragraphs": [],
+      "quotes": [],
+      "artOverlay": [],
+      "bakedText": "",
+      "summaryRows": [],
+      "scrimOpacity": 0,
+      "reference": "",
+      "start": 16
+    },
+    {
       "id": "S06",
       "title": "身念處：日常姿勢",
       "image": "assets/IMG_0527.jpeg",
@@ -264,7 +283,7 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/a016.jpg",
-      "start": 16
+      "start": 17
     },
     {
       "id": "S07",
@@ -311,7 +330,7 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/a017.jpg",
-      "start": 18
+      "start": 19
     },
     {
       "id": "S08",
@@ -373,7 +392,7 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/a020.jpg",
-      "start": 20
+      "start": 21
     },
     {
       "id": "S09",
@@ -447,7 +466,7 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/a023.jpg",
-      "start": 24
+      "start": 25
     },
     {
       "id": "S10",
@@ -531,7 +550,7 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/a028.jpg",
-      "start": 30
+      "start": 31
     },
     {
       "id": "S11",
@@ -588,7 +607,26 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/a035.jpg",
-      "start": 38
+      "start": 39
+    },
+    {
+      "id": "D02",
+      "title": "觀受",
+      "sectionDivider": true,
+      "image": "",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alt": "觀受",
+      "paragraphs": [],
+      "quotes": [],
+      "artOverlay": [],
+      "bakedText": "",
+      "summaryRows": [],
+      "scrimOpacity": 0,
+      "reference": "",
+      "start": 44
     },
     {
       "id": "S12",
@@ -647,7 +685,7 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/a041.jpg",
-      "start": 43
+      "start": 45
     },
     {
       "id": "S13",
@@ -710,7 +748,7 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/a046.jpg",
-      "start": 49
+      "start": 51
     },
     {
       "id": "S14",
@@ -773,7 +811,7 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/b002.jpg",
-      "start": 54
+      "start": 56
     },
     {
       "id": "S15",
@@ -845,7 +883,7 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/b006.jpg",
-      "start": 59
+      "start": 61
     },
     {
       "id": "S16",
@@ -917,7 +955,26 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/b011.jpg",
-      "start": 64
+      "start": 66
+    },
+    {
+      "id": "D03",
+      "title": "觀心",
+      "sectionDivider": true,
+      "image": "",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alt": "觀心",
+      "paragraphs": [],
+      "quotes": [],
+      "artOverlay": [],
+      "bakedText": "",
+      "summaryRows": [],
+      "scrimOpacity": 0,
+      "reference": "",
+      "start": 72
     },
     {
       "id": "S17",
@@ -964,7 +1021,7 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/b015.jpg",
-      "start": 70
+      "start": 73
     },
     {
       "id": "S18",
@@ -1061,7 +1118,26 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/b020.jpg",
-      "start": 72
+      "start": 75
+    },
+    {
+      "id": "D04",
+      "title": "觀法",
+      "sectionDivider": true,
+      "image": "",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alt": "觀法",
+      "paragraphs": [],
+      "quotes": [],
+      "artOverlay": [],
+      "bakedText": "",
+      "summaryRows": [],
+      "scrimOpacity": 0,
+      "reference": "",
+      "start": 83
     },
     {
       "id": "S19",
@@ -1169,7 +1245,7 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/b025.jpg",
-      "start": 80
+      "start": 84
     },
     {
       "id": "S20",
@@ -1248,7 +1324,7 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/b030.jpg",
-      "start": 86
+      "start": 90
     },
     {
       "id": "S21",
@@ -1300,7 +1376,7 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/b034.jpg",
-      "start": 91
+      "start": 95
     },
     {
       "id": "S22",
@@ -1372,7 +1448,7 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/b037.jpg",
-      "start": 95
+      "start": 99
     },
     {
       "id": "S23",
@@ -1419,7 +1495,7 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/b041.jpg",
-      "start": 100
+      "start": 104
     },
     {
       "id": "S24",
@@ -1481,7 +1557,7 @@ const BOOK = {
       "summaryRows": [],
       "scrimOpacity": 0,
       "reference": "references/b045.jpg",
-      "start": 103
+      "start": 107
     },
     {
       "id": "S25",
@@ -1504,7 +1580,7 @@ const BOOK = {
       ],
       "scrimOpacity": 0.65,
       "reference": "references/b048.jpg",
-      "start": 109
+      "start": 113
     }
   ],
   "pages": [
@@ -1822,6 +1898,21 @@ const BOOK = {
         }
       ],
       "image": "../../docs/mindfulness/assets/8ACD7BAD-64C1-476B-A4AD-7A63F5A2048E.png",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "scene": "D01",
+      "title": "觀身",
+      "sectionDivider": true,
+      "lines": [
+        "四念處 · 第一段",
+        "回到身體與呼吸，看見真實的四大組合"
+      ],
+      "quotes": [],
+      "image": "",
       "dimensions": [
         1672,
         941
@@ -2797,6 +2888,21 @@ const BOOK = {
       "dimensions": [
         1376,
         768
+      ]
+    },
+    {
+      "scene": "D02",
+      "title": "觀受",
+      "sectionDivider": true,
+      "lines": [
+        "四念處 · 第二段",
+        "覺察樂受、苦受與不苦不樂受的來去"
+      ],
+      "quotes": [],
+      "image": "",
+      "dimensions": [
+        1672,
+        941
       ]
     },
     {
@@ -3833,6 +3939,21 @@ const BOOK = {
       ]
     },
     {
+      "scene": "D03",
+      "title": "觀心",
+      "sectionDivider": true,
+      "lines": [
+        "四念處 · 第三段",
+        "靜看念頭與情緒如天氣般生起、消散"
+      ],
+      "quotes": [],
+      "image": "",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
       "scene": "S17",
       "title": "心念處觀測站",
       "paragraphId": "S17-P01",
@@ -4299,6 +4420,21 @@ const BOOK = {
         }
       ],
       "image": "../../docs/mindfulness/assets/B8B53DDC-3F80-45AF-A76C-09EBC836A630.jpeg",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "scene": "D04",
+      "title": "觀法",
+      "sectionDivider": true,
+      "lines": [
+        "四念處 · 第四段",
+        "辨認五蓋障礙，長養七覺支，照見無我"
+      ],
+      "quotes": [],
+      "image": "",
       "dimensions": [
         1672,
         941

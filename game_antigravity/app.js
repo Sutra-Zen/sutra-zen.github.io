@@ -2,8 +2,8 @@
 // Warm storybook title screen + optional standalone scripture reader + cutscenes +
 // live 2.5D continuous world + live overlay 78-event mainline story & ending.
 import { prewarmPreparedWebpCache } from './webp-accel.js?v=ios-safari-webp-cull-20261220-4';
-import { store } from '../play/collection/store.js?v=hd-portrait-20261226-1';
-import { CATALOG } from '../play/collection/catalog.js?v=hd-portrait-20261226-1';
+import { store } from '../play/collection/store.js?v=map-whitelist-20261226-2';
+import { CATALOG } from '../play/collection/catalog.js?v=map-whitelist-20261226-2';
 import { routeOrder } from '../play/route/data.js?v=joy-walk-game-1';
 import { TRAIN_SCENE_IDS } from '../play/opening/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
@@ -15,7 +15,7 @@ import { createStoryOverlay } from './story-overlay.js?v=ipad-landscape-20261224
 import { createCutsceneController } from './cutscenes.js?v=ipad-landscape-20261224-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { createReaderHost } from './reader-host.js?v=hd-portrait-20261226-1';
+import { createReaderHost } from './reader-host.js?v=map-whitelist-20261226-2';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
 import { readerEntryLabel, openSutraReader } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 
@@ -274,7 +274,7 @@ function ensureWorld() {
       updateLoadProgressUI(pct, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total: unifiedTotal });
     }
   });
-  worldPromise = import('./world.js?v=hd-portrait-20261226-1').then(({ createWorldController }) => {
+  worldPromise = import('./world.js?v=map-whitelist-20261226-1').then(({ createWorldController }) => {
     world = createWorldController({
       onLoadProgress: (loaded, total, label, vars = {}) => {
         const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;

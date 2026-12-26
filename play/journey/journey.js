@@ -1,10 +1,10 @@
 // Presentation-only handoff for the single painted game. No old map renderer,
 // background atlas or alternative-mode selector is loaded by this document.
-import {store} from '../collection/store.js?v=hd-portrait-20261226-1';
-import {CATALOG} from '../collection/catalog.js?v=hd-portrait-20261226-1';
-import {routeStatus} from '../route/selectors.js?v=hd-portrait-20261226-1';
+import {store} from '../collection/store.js?v=map-whitelist-20261226-2';
+import {CATALOG} from '../collection/catalog.js?v=map-whitelist-20261226-2';
+import {routeStatus} from '../route/selectors.js?v=map-whitelist-20261226-2';
 import {routeMetadata} from '../route/metadata.js?v=joy-walk-game-1';
-import {getGameBookAccess} from '../route/eligibility.js?v=hd-portrait-20261226-1';
+import {getGameBookAccess} from '../route/eligibility.js?v=map-whitelist-20261226-2';
 import {storyStore} from '../story/store.js?v=joy-walk-game-1';
 import {pendingStory} from '../story/pending.js?v=joy-walk-game-1';
 import {getRequiredStoryEvent,ENDING_FINISHED_ID} from '../story/flow.js?v=singleton-store-20261220-2';

@@ -34,7 +34,7 @@ const BOOK = {
           "text": "世間難入，所謂若生，若老，若病，若死；若遷，若受生，然諸眾生生、老、死，上及所依，不如實知。」"
         }
       ],
-      "image": "../assets/scene-01.webp",
+      "image": "../assets/scene-01.webp?v=twelve-art-20261226-1",
       "labels": []
     },
     {
@@ -1002,7 +1002,7 @@ const BOOK = {
           "text": "若不思量、無妄想，無使、無攀緣識住；無攀緣識住故，不入名色，不入名色故，生、老、病、死、憂、悲、惱、苦滅，如是純大苦聚滅。"
         }
       ],
-      "image": "../assets/scene-15.webp",
+      "image": "../assets/scene-15.webp?v=twelve-art-20261226-1",
       "labels": [
         [
           "斷「無明」",
@@ -1077,7 +1077,7 @@ const BOOK = {
           "text": "多聞聖弟子於此六觸入處，捨離無明而生明，不生有覺、無覺、有無覺、勝覺、等覺、卑覺、我知我見覺。如是知、如是見已，先所起無明觸滅，後明觸覺起。"
         }
       ],
-      "image": "../assets/scene-16-corrected.webp",
+      "image": "../assets/scene-16-corrected.webp?v=twelve-art-20261226-1",
       "labels": [
         [
           "無明觸",
@@ -1209,7 +1209,7 @@ const BOOK = {
     {
       "scene": 1,
       "title": "生老病死總覽",
-      "image": "../assets/scene-01.webp",
+      "image": "../assets/scene-01.webp?v=twelve-art-20261226-1",
       "mask": "",
       "labels": [],
       "lines": [
@@ -1224,7 +1224,7 @@ const BOOK = {
     {
       "scene": 1,
       "title": "生老病死總覽",
-      "image": "../assets/scene-01.webp",
+      "image": "../assets/scene-01.webp?v=twelve-art-20261226-1",
       "mask": "",
       "labels": [],
       "lines": [
@@ -2482,7 +2482,7 @@ const BOOK = {
     {
       "scene": 15,
       "title": "斷無明",
-      "image": "../assets/scene-15.webp",
+      "image": "../assets/scene-15.webp?v=twelve-art-20261226-1",
       "mask": "",
       "labels": [
         [
@@ -2504,7 +2504,7 @@ const BOOK = {
     {
       "scene": 15,
       "title": "斷無明",
-      "image": "../assets/scene-15.webp",
+      "image": "../assets/scene-15.webp?v=twelve-art-20261226-1",
       "mask": "",
       "labels": [
         [
@@ -2526,7 +2526,7 @@ const BOOK = {
     {
       "scene": 15,
       "title": "斷無明",
-      "image": "../assets/scene-15.webp",
+      "image": "../assets/scene-15.webp?v=twelve-art-20261226-1",
       "mask": "",
       "labels": [
         [
@@ -2547,7 +2547,7 @@ const BOOK = {
     {
       "scene": 15,
       "title": "斷無明",
-      "image": "../assets/scene-15.webp",
+      "image": "../assets/scene-15.webp?v=twelve-art-20261226-1",
       "mask": "",
       "labels": [
         [
@@ -2569,7 +2569,7 @@ const BOOK = {
     {
       "scene": 15,
       "title": "斷無明",
-      "image": "../assets/scene-15.webp",
+      "image": "../assets/scene-15.webp?v=twelve-art-20261226-1",
       "mask": "",
       "labels": [
         [
@@ -2590,7 +2590,7 @@ const BOOK = {
     {
       "scene": 16,
       "title": "無明觸／明觸",
-      "image": "../assets/scene-16-corrected.webp",
+      "image": "../assets/scene-16-corrected.webp?v=twelve-art-20261226-1",
       "mask": "",
       "labels": [
         [
@@ -2618,7 +2618,7 @@ const BOOK = {
     {
       "scene": 16,
       "title": "無明觸／明觸",
-      "image": "../assets/scene-16-corrected.webp",
+      "image": "../assets/scene-16-corrected.webp?v=twelve-art-20261226-1",
       "mask": "",
       "labels": [
         [
@@ -2646,7 +2646,7 @@ const BOOK = {
     {
       "scene": 16,
       "title": "無明觸／明觸",
-      "image": "../assets/scene-16-corrected.webp",
+      "image": "../assets/scene-16-corrected.webp?v=twelve-art-20261226-1",
       "mask": "",
       "labels": [
         [
@@ -2674,7 +2674,7 @@ const BOOK = {
     {
       "scene": 16,
       "title": "無明觸／明觸",
-      "image": "../assets/scene-16-corrected.webp",
+      "image": "../assets/scene-16-corrected.webp?v=twelve-art-20261226-1",
       "mask": "",
       "labels": [
         [
@@ -2702,7 +2702,7 @@ const BOOK = {
     {
       "scene": 16,
       "title": "無明觸／明觸",
-      "image": "../assets/scene-16-corrected.webp",
+      "image": "../assets/scene-16-corrected.webp?v=twelve-art-20261226-1",
       "mask": "",
       "labels": [
         [

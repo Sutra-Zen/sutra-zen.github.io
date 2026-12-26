@@ -1,7 +1,7 @@
 import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=game-four-languages-20261212-1';
-import {store} from '../collection/store.js?v=hd-portrait-20261226-1';
-import {routeStatus} from '../route/selectors.js?v=hd-portrait-20261226-1';
-import {canReviewGameBook} from '../route/eligibility.js?v=hd-portrait-20261226-1';
+import {store} from '../collection/store.js?v=map-whitelist-20261226-2';
+import {routeStatus} from '../route/selectors.js?v=map-whitelist-20261226-2';
+import {canReviewGameBook} from '../route/eligibility.js?v=map-whitelist-20261226-2';
 import {T} from './shelf-copy.js?v=joy-walk-game-1';
 const moduleURL=new URL('../collection/catalog.js',import.meta.url);
 const books=document.querySelector('#collection-books'),count=document.querySelector('#collection-count'),bar=document.querySelector('#collection-progress'),empty=document.querySelector('#collection-empty'),notice=document.querySelector('#collection-notice');

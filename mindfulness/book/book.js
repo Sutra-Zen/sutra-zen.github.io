@@ -4,7 +4,7 @@ const i18n=window.MINDFULNESS_I18N;
 const activeLang=i18n?i18n.resolveLang():'zh-Hant';
 const uiText=i18n?i18n.getUI(activeLang):null;
 const pages=i18n?i18n.getLocalizedPages(BOOK.pages,activeLang):BOOK.pages;
-if(pages.length!==111)throw new Error('Authored page count changed.');
+if(pages.length!==115)throw new Error('Authored page count changed.');
 document.documentElement.lang=activeLang==='zh-Hant'?'zh-Hant-TW':activeLang;
 const storageKey = 'sutrazen-mindfulness-caption-page';
 const sceneStarts = new Map(BOOK.scenes.map(scene => [scene.id, scene.start]));
@@ -111,14 +111,17 @@ function showPage(index) {
   url.searchParams.set('scene', item.scene); url.searchParams.set('page', String(index + 1));
   history.replaceState(null, '', url);
   const plan = BOOK.scenes.find(s => s.id === item.scene);
+  const isDivider = Boolean(item.sectionDivider);
   const page = $('.page'); page.dataset.scene = item.scene; page.dataset.paragraph = item.paragraphId || '';
   page.classList.toggle('afterword-scene', Boolean(item.afterword));
   page.classList.toggle('summary-scene', Boolean(item.summary));
+  page.classList.toggle('text-scene', isDivider);
+  page.classList.toggle('section-divider-scene', isDivider);
   $('#page-title').textContent = item.title;
   $('#narration').replaceChildren(...item.lines.map(paragraph));
   linkEditorialProviders();
   $('#caption').hidden = Boolean(item.summary);
-  $('#caption-sizer').hidden = Boolean(item.afterword || item.summary);
+  $('#caption-sizer').hidden = Boolean(item.afterword || item.summary || isDivider);
   if (measuredScene !== item.scene) {
     measuredScene = item.scene;
     $('#caption-sizer').replaceChildren(...pages.filter(p => p.scene === item.scene).map(p => {
@@ -623,7 +626,7 @@ window.addEventListener('pageshow',()=>{s10ReadingConnected=true;queueDocumentCo
   wide.addEventListener('error',schedule);window.addEventListener('resize',schedule);window.visualViewport?.addEventListener('resize',schedule);window.addEventListener('pagehide',cleanup);window.addEventListener('pageshow',reconnect);document.fonts.ready.then(schedule);reconnect();
 })();
 
-for(const scene of BOOK.scenes)$('#page-select').add(new Option(`${scene.id.slice(1)} · ${i18n.getSceneTitle(scene.id,activeLang,scene.title)}`,scene.id));
+for(const scene of BOOK.scenes){const label=i18n.getSceneTitle(scene.id,activeLang,scene.title);$('#page-select').add(new Option(scene.sectionDivider?`— ${label} —`:`${scene.id.slice(1)} · ${label}`,scene.id));}
 $('#page-select').add(new Option(i18n.getSceneTitle('afterword',activeLang,'製作說明｜走入經藏的起點'),'afterword'));
 $('.controls').hidden = false; $('#hint').hidden = false;
 $('#previous').onclick = () => showPage(current - 1); $('#next').onclick = () => showPage(current + 1);
