@@ -2,7 +2,7 @@
 // Reading eligibility and durable story checkpoints remain owned by the game.
 import {LANDMARKS, PRIMARY_BOOK_LANDMARK} from '../../play/worldmap-v4/data.js?v=joy-walk-game-1';
 import {routeOrder} from '../../play/route/data.js?v=joy-walk-game-1';
-import {completedGameBookIds, currentGameBookId, getGameBookAccess, isFinalGameBookRevealed} from '../../play/route/eligibility.js?v=singleton-store-20261220-2';
+import {completedGameBookIds, currentGameBookId, getGameBookAccess, isFinalGameBookRevealed} from '../../play/route/eligibility.js?v=hd-portrait-20261226-1';
 import {getRequiredStoryEvent} from '../../play/story/flow.js?v=singleton-store-20261220-2';
 import {store, requiredJourneyEvent} from '../../game3D/journey.js?v=singleton-store-20261220-2';
 import {storyStore} from '../../play/story/store.js?v=joy-walk-game-1';

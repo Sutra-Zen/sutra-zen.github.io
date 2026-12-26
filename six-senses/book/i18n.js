@@ -1,4 +1,4 @@
-// Six Senses: all four editions preserve the original 16 scenes / 115 pages.
+// Six Senses: all four editions preserve the original 15 scenes / 114 pages.
 // Narrative translations are distinct from the verbatim canonical excerpts.
 // English: Bhikkhu Sujato / SuttaCentral, CC0. Japanese: 関西パーリ語実習会 /
 // SuttaCentral, CC BY-NC-ND 3.0. Sources and parallel distinctions: sources.json.
@@ -15,8 +15,8 @@ window.SIX_SENSES_I18N = (() => {
   "tongue": 1.4906303236797274,
   "body": 1.490538573508006,
   "mind": 1.490538573508006,
-  "happy": 1.7777777777777777,
-  "collage": 1.7777777777777777,
+  "happy": 1.5,
+  "collage": 1.5,
   "fish_bind": 1.5,
   "fish_free": 1.5,
   "tree": 1.5,
@@ -118,16 +118,6 @@ window.SIX_SENSES_I18N = (() => {
 };
   const SCENES_I18N = {
   "zh-Hans": [
-    {
-      "title": "片头・我是谁？",
-      "pages": [
-        {
-          "caption": "你是否也曾问过自己：\n「我是谁？」\n「为什么有时快乐、有时痛苦？」\n「为什么我的心总是那么复杂、难以掌握？」\n在这个世界上，我们经历无数情绪、变化与烦恼。\n忧伤、焦虑、失望等情绪，让我们想逃离。\n佛陀早就看见这一切，\n他教导我们，痛苦其实来自于对「我」的误解。\n这本小小的绘本，\n将用日常生活的故事、佛陀的经文，\n带你慢慢看清，\n这个「我」，是怎么组成的；\n又该如何放下，走向真正的自由。",
-          "verse": "",
-          "source": ""
-        }
-      ]
-    },
     {
       "title": "六根、六境与六识",
       "alt": "六根、六境与六识",
@@ -791,16 +781,6 @@ window.SIX_SENSES_I18N = (() => {
   ],
   "en": [
     {
-      "title": "Opening · Who Am I?",
-      "pages": [
-        {
-          "caption": "Have you ever wondered:\n“Who am I?”\n“Why am I happy sometimes, and hurting at other times?”\n“Why is my mind so complicated and hard to understand?”\nWe go through so many feelings, changes, and troubles in this world.\nSadness, worry, and disappointment can make us want to run away.\nThe Buddha saw all of this long ago.\nHe taught that suffering comes from misunderstanding this “I.”\nThrough everyday stories and passages from the Buddha’s teachings,\nthis little picture book will help you look more clearly\nat how this “I” is put together,\nand how letting go can lead toward real freedom.",
-          "verse": "",
-          "source": ""
-        }
-      ]
-    },
-    {
       "title": "Six Faculties, Six Objects, and Six Kinds of Consciousness",
       "alt": "Six Faculties, Six Objects, and Six Kinds of Consciousness",
       "pages": [
@@ -1462,16 +1442,6 @@ window.SIX_SENSES_I18N = (() => {
     }
   ],
   "ja": [
-    {
-      "title": "はじめに・私はだれ？",
-      "pages": [
-        {
-          "caption": "あなたも、自分に問いかけたことはありませんか。\n「私はだれなのだろう？」\n「どうして楽しいときも、苦しいときもあるのだろう？」\n「どうして私の心はこんなに複雑で、つかまえにくいのだろう？」\nこの世界で、私たちはさまざまな感情や変化、悩みを経験します。\n悲しみや不安、失望から、逃げ出したくなることもあります。\nお釈迦さまは、このことをすでに見抜いていました。\nそして、苦しみは「私」についての思い違いから生まれると教えてくださいました。\nこの小さな絵本では、\n身近なお話と、お釈迦さまの経文を通して、\n少しずつ見つめていきます。\nこの「私」は、何から成り立っているのでしょう。\nどうすれば手放して、ほんとうの自由へと歩めるのでしょう。",
-          "verse": "",
-          "source": ""
-        }
-      ]
-    },
     {
       "title": "六根・六境・六識",
       "alt": "六根・六境・六識",
@@ -2945,14 +2915,14 @@ window.SIX_SENSES_I18N = (() => {
     {
       "id": "happy-best-friend",
       "left": 20.795833333333334,
-      "top": 24.598518518518517,
+      "top": 28.54986,
       "width": 10.182760416666667,
       "kind": "sign",
       "safeBox": [
         15.704479166666665,
-        22.043796296296296,
+        26.392539,
         25.887239583333333,
-        27.153240740740742
+        30.707181
       ],
       "sizes": {
         "zh-Hant": 1.25,
@@ -2964,14 +2934,14 @@ window.SIX_SENSES_I18N = (() => {
     {
       "id": "happy-cartoon",
       "left": 54.96916666666666,
-      "top": 22.846759259259258,
+      "top": 25.67,
       "width": 6.191093749999996,
       "kind": "sign",
       "safeBox": [
         51.87364583333333,
-        17.226296296296297,
+        20.92,
         58.06473958333333,
-        28.46712962962963
+        30.42
       ],
       "sizes": {
         "zh-Hant": 1.8,
@@ -2985,14 +2955,14 @@ window.SIX_SENSES_I18N = (() => {
     {
       "id": "collage-remember",
       "left": 38.68354166666666,
-      "top": 29.19703703703703,
+      "top": 32.433053,
       "width": 21.248854166666664,
       "kind": "glow",
       "safeBox": [
         28.059114583333333,
-        26.569351851851852,
+        30.214119,
         49.30796875,
-        31.824814814814818
+        34.652066
       ],
       "sizes": {
         "zh-Hant": 1.95,
@@ -3004,14 +2974,14 @@ window.SIX_SENSES_I18N = (() => {
     {
       "id": "collage-disappear",
       "left": 63.02614583333334,
-      "top": 23.576666666666664,
+      "top": 24.6,
       "width": 13.107552083333331,
       "kind": "sign",
       "safeBox": [
         56.47234375,
-        17.956203703703704,
+        19.85,
         69.57989583333332,
-        29.19703703703703
+        29.35
       ],
       "sizes": {
         "zh-Hant": 1.9,
@@ -3023,14 +2993,14 @@ window.SIX_SENSES_I18N = (() => {
     {
       "id": "collage-teacher",
       "left": 12.061406249999997,
-      "top": 65.5474074074074,
+      "top": 63.128922,
       "width": 17.50385416666667,
       "kind": "sign",
       "safeBox": [
         3.309479166666665,
-        57.81018518518519,
+        56.595267,
         20.813333333333333,
-        73.28462962962963
+        69.662576
       ],
       "sizes": {
         "zh-Hant": 1.9,
@@ -3042,14 +3012,14 @@ window.SIX_SENSES_I18N = (() => {
     {
       "id": "collage-episode",
       "left": 62.74119791666667,
-      "top": 47.591203703703705,
+      "top": 47.965905,
       "width": 11.56067708333333,
       "kind": "sign",
       "safeBox": [
         56.960833333333326,
-        41.60583333333334,
+        42.911593,
         68.52151041666666,
-        53.576666666666675
+        53.020296
       ],
       "sizes": {
         "zh-Hant": 1.9,
@@ -3453,6 +3423,7 @@ window.SIX_SENSES_I18N = (() => {
       tree: 'tree-wide.webp',
     };
     if (revisions[key]) return 'images/wide/' + revisions[key] + '?v=reader-corrections-20261212-1';
+    if (key === 'happy' || key === 'collage') return 'images/wide/' + key + '-wide.jpg?v=tablet-fill-20261226-1';
     return WIDE_IMAGES.has(key) ? 'images/wide/' + key + '-wide.jpg?v=six-wide-1' : '';
   }
   function getWideScale(name, ratio) { return 2612 / (1080 * (Number.isFinite(ratio) && ratio > 0 ? ratio : ART_RATIOS[artKey(name)] || 1.5)); }

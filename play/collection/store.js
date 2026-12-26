@@ -1,5 +1,5 @@
-import { CATALOG_IDS, CATALOG } from './catalog.js?v=joy-walk-game-1';
-import { canReadGameBook, canReviewGameBook, canCompleteGameBook, currentGameBookId, getEffectiveLastIndex } from '../route/eligibility.js?v=singleton-store-20261220-2';
+import { CATALOG_IDS, CATALOG } from './catalog.js?v=hd-portrait-20261226-1';
+import { canReadGameBook, canReviewGameBook, canCompleteGameBook, currentGameBookId, getEffectiveLastIndex } from '../route/eligibility.js?v=hd-portrait-20261226-1';
 import {CURRENT_POSITIONS_REVISION,validateCollectionState} from './migrations.js?v=joy-walk-game-1';
 
 // Collection achievement never controls access to the public readers.

@@ -1,8 +1,8 @@
 // Keep the audible document alive across the existing same-origin game views.
 // This owns presentation/history only; the canonical stores and story callbacks
 // still decide eligibility, completion and required chapter dialogue.
-import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
-import { canReadGameBook, canReviewGameBook } from '../play/route/eligibility.js?v=singleton-store-20261220-2';
+import { CATALOG } from '../play/collection/catalog.js?v=hd-portrait-20261226-1';
+import { canReadGameBook, canReviewGameBook } from '../play/route/eligibility.js?v=hd-portrait-20261226-1';
 import { entryComplete, getRequiredStoryEvent } from '../play/story/flow.js?v=singleton-store-20261220-2';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
 import { readerEntryLabel } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
@@ -15,7 +15,7 @@ const SUTRA_READER_BASE = new URL('../sutra-reader/', import.meta.url);
 const SUTRA_READER_PATHS = new Set([SUTRA_READER_BASE.pathname, new URL('index.html', SUTRA_READER_BASE).pathname]);
 const MAP_PATH = new URL('index.html', BASE).pathname;
 const OWNER_KEY = 'sutrazenAGView';
-const READER_CACHE_VERSION = 'ipad-polish-20261225-1';
+const READER_CACHE_VERSION = 'hd-portrait-20261226-1';
 
 export function connectReaderHost() {
   try {

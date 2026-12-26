@@ -1,7 +1,7 @@
 const PANEL_FOCUS = {
   "coordinateBasis": "displayed-image-percent",
   "scenes": {
-    "3": {
+    "2": {
       "image": "a07.webp",
       "panels": [
         {

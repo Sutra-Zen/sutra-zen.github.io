@@ -1,3 +1,37 @@
+# 2026-12-26｜《四聖諦》第 2–8 幕高清重繪、《五陰／六處》移除「片頭・我是誰？」、《六處》蒙太奇平板滿版與全裝置直式控制列統一
+
+接續 `main`（PR #251，`394f268`），依作者最新四項回饋完成專頁繪本與遊戲內閱讀器同步更新（`four-truths` 第 1 幕 `footprints.jpg` 原圖與 `googlee0c995331ec518ae.html` 全數維持原樣）：
+
+## 修改內容
+1. **《四聖諦》第 2–8 幕升級真高清寬版插畫（專頁＋遊戲同步）**
+   - 將作者分批提供之 7 張無縮圖原始母檔（`2612 × 1080`，`2.42:1`）以 progressive JPEG（`quality=86`、4:2:0、單張約 `868 KB–1.13 MB`）覆寫更新至 `four-truths/book/images/wide/{rain,burden,chase,chains,insight,peace,path}.jpg`；第 1 幕 `footprints.jpg` 依指示維持原版不動。
+   - 於 `four-truths/book/book.js` 加上 `WIDE_ART_VERSION = 'hd-20261226-1'`（第 2–8 幕寬版圖與預熱路徑同步附帶 `?v=hd-20261226-1`，保留 `footprints.jpg` 原路徑），並於 `four-truths/book/index.html` 更新 `book.js?v=hd-20261226-1`。
+2. **全 14 冊盤點並移除純文字「片頭・我是誰？」前言（專頁＋遊戲同步）**
+   - 完整盤點 14 本繪本，確認僅《五陰》（`five-aggregates`）與《六處》（`six-senses`）第 0 幕為純文字「片頭・我是誰？」前言頁（其餘 12 冊皆直接以插畫正篇開場，保留不動）。
+   - **《五陰》**：移除 `five-aggregates/book/index.html` 與 `five-aggregates/book/i18n.js`（繁中／簡中／英／日四語）之第 0 幕（改為 15 幕／53 頁，直接從「樹下說法・五受陰」開場）；同步將 `five-aggregates/book/panel-focus-data.js` 三格導覽鍵由 `"3"` 移至 `"2"`，並將 `relatedSourceActions` 之 `SN 22.56` 檢查由 `entry.sceneIndex === 1` 改為 `0`。
+   - **《六處》**：移除 `six-senses/book/index.html`（含 `scenes` 陣列、靜態標題與 `<noscript>` 離線備援）與 `six-senses/book/i18n.js`（四語）之第 0 幕（改為 15 幕／114 頁，直接從「六根、六境與六識」開場）；同步更新 `six-senses/book/book.js` 頁數斷言（`115 -> 114`）與日文後記索引（`15 -> 14`），以及 `six-senses/book/panel-focus-data.js` 鍵值（`"3".."8" -> "2".."7"`）。
+   - **遊戲共用中繼資料與快取一致性**：更新 `play/collection/catalog.js`（`five-aggregates: 53`、`six-senses: 114`）、`game_antigravity/reader.js`（`GAME_SKIP_SCENE_VALUES` 片尾索引 `15 -> 14`，iframe 載入網址附帶 `?v=hd-portrait-20261226-1`）、重建 `game_antigravity/book-reading-meta.js` 與 `guide-book-assets.json`（並於 `scripts/build-guide-book-assets.cjs` 補齊 WebP 尺寸解析與《四聖諦》`.webp -> .jpg` 對應）；統一更新全專案現行 `catalog.js`、`store.js`、`eligibility.js`、`selectors.js`、`book-reading-meta.js`、`reader-host.js` 與 `game_antigravity` 入口版本號為 `?v=hd-portrait-20261226-1`，確保舊快取立即失效且維持單一 ES Module 實例。
+3. **《六處》蒙太奇兩幕（`happy`、`collage`）平板橫式上下滿版**
+   - 根因：`six-senses` 其餘 11 幕皆為 `3:2`（`1.5`）中心構圖，在平板橫式（約 `1.44`）幾乎上下滿版（`96%`），唯獨第 8／9 幕蒙太奇（`happy`、`collage`）原為 `16:9`（`1.778`）中心構圖，僅佔 `81%` 高度並露出上下黑條。
+   - 解法：以原始 `happy-wide.jpg`／`collage-wide.jpg` 為中心，保留原始角色、表情與對話框像素不變、無縫延伸上下與左右手繪水彩背景與分格白線，重組為與其餘 11 幕一致的 `3:2` 中心＋`2.42:1` 寬版（`2612 × 1080`），同步更新 `six-senses/book/index.html` 與 `six-senses/book/i18n.js` 的 `ratio: 1.5`、精準垂直線性座標映射（並置中微調 `happy-cartoon` 與 `collage-disappear` 氣泡字）及 `?v=tablet-fill-20261226-1`。
+   - 另於 `game_antigravity/reader.js` 為橫式高度不足滿版之場景（如 `16:9` 繪本於 `4:3`／`1.44` 平板）開啟 `body.ag-landscape-letterbox` 柔和色調光暈底（`#ag-ambient-bg`），消除生硬純黑邊。
+4. **全裝置直式閱讀器統一為手機直式底部單排控制列**
+   - 根因：`game_antigravity/reader.css`（`@media (max-width: 719px) and (orientation: portrait)`）與 `game_antigravity/reader.js`（`vw < 720`、`vw <= 900`）將直式單排控制列與固定光學置中限制在寬度門檻內，導致 iPad（`768–834px`）與 iPad Pro 13"（`1024px`）直式退回左右側箭頭疊圖。
+   - 解法：將 `reader.css` 與 `reader.js` 全部直式控制列與 `portraitCohesive` 規則改為純方向條件（`@media (orientation: portrait)`／`vh > vw`），並為寬螢幕直式平板加上 `max-width: 680px; margin-inline: auto;` 與 `48px` 觸控高度，讓手機、iPad、iPad Pro 與任何大尺寸直式平板皆一致採用無遮圖底部單排 `[ ▶ ] [ ‹ 上一頁 ] [ 下一頁 › ] [ 純賞圖 ]`＋置中進度膠囊。
+
+## 驗證
+- **靜態與自動化檢查全數通過**：
+  - `node scripts/build-guide-book-assets.cjs --check`、`python3 scripts/build-book-reading-meta.py --check`、`python3 -B scripts/build-seo.py --check`、`node play/route/check-route.mjs`（16,384 子集＋14 本依序完成）、`node scripts/check-game25d-display-landmarks.mjs`、`node --check` 全部修改檔案，以及 `collection/{catalog,store}`／`route/{eligibility,selectors}`／`book-reading-meta`／`reader-host` 版本號全專案單一化檢核。
+  - `googlee0c995331ec518ae.html` SHA-256 維持 `05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225` 不變。
+- **Playwright（Headless Chromium ＋ WebKitGTK）實機截圖與互動檢查（0 console / page / HTTP 錯誤）**：
+  - 《四聖諦》專頁與遊戲內閱讀器（繁中／英文）：第 1 幕維持原版 `footprints.jpg`，第 2–8 幕全數載入 `2612 × 1080` `?v=hd-20261226-1`，石頭／鎖鏈／八正道蓮花標籤對位清晰。
+  - 《五陰》（15 幕／53 頁）與《六處》（15 幕／114 頁）四語專頁皆直接從第 1 幕插畫開場、零「我是誰？」殘留；遊戲內主線翻至有效末頁（`51`／`112`）皆顯示金色「完成這本 ✓」並成功寫入 `completed`。
+  - 《六處》蒙太奇 `happy`／`collage` 於 iPad 橫式（`1180×820`，Chromium ＋ WebKitGTK）上下填充達 `95.9%`（與 `mind` 一致）、繁／英氣泡文字置中且無 `limited` 裁切。
+  - 直式統一控制列於 iPhone（`393×852`）、iPad Air（`820×1180`，Chromium ＋ WebKitGTK）與 iPad Pro 13"（`1024×1366`）皆以 `flex` 單排對齊底部、插畫區零側邊箭頭遮擋，iPad 直式《心經》卷軸亦置中無裁切。
+- **未驗證限制**：本次視覺驗證係於 Linux Headless Chromium 與 WebKitGTK 執行，非實體 iPad／iPhone Safari 實機手勢測試。
+
+---
+
 # 2026-12-25｜平板字幕兩行排版、iPad 書架覆蓋層加固、桌機書架縮圖與跨海尋路修復
 
 接續 `main`（PR #250，`29c1bea`），回應作者平板橫式《四聖諦》第 5 幕上方字幕三行折行回饋，以及 Muse 2026-12-25 晚間平板／桌機實測交接清單（官網 14 本獨立繪本、`docs/` 原始封面與 `googlee0c995331ec518ae.html` 全數維持原樣，且不重開已決議事項）：

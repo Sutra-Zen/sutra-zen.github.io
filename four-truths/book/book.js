@@ -139,13 +139,20 @@ function syncWideArtGeometry() {
   wideArt.style.setProperty('--wide-art-h', `${fr.height.toFixed(2)}px`);
 }
 
+const WIDE_ART_VERSION = 'hd-20261226-1';
+function getWideArtSrc(wideName) {
+  if (!wideName) return '';
+  return 'images/wide/' + wideName + (wideName === 'footprints.jpg' ? '' : '?v=' + WIDE_ART_VERSION);
+}
+
 function syncWideArtForCurrentImage() {
   if (!wideArt || !i18n) return;
   const imgName = getEffectiveImageName();
   const wideName = imgName.replace(/\.webp$/i, '.jpg');
   const hasArt = !artFrame.hidden && Boolean(imgName);
   const hasWide = hasArt && i18n.WIDE_IMAGES.has(wideName);
-  window.SutraZenWideArtwork.expect(wideArt,hasWide?'images/wide/'+wideName:'',{scene:scenePanel,lang:activeLang,retry:syncWideArtForCurrentImage});
+  const wideSrc = hasWide ? getWideArtSrc(wideName) : '';
+  window.SutraZenWideArtwork.expect(wideArt, wideSrc, { scene: scenePanel, lang: activeLang, retry: syncWideArtForCurrentImage });
   const sceneKey = imgName.split('.')[0] || '';
   if (artFrame.dataset.scene !== sceneKey && sceneKey) {
     artFrame.dataset.scene = sceneKey;
@@ -160,7 +167,6 @@ function syncWideArtForCurrentImage() {
     return;
   }
 
-  const wideSrc = 'images/wide/' + wideName;
   currentWideKey = wideSrc;
   wideArt.hidden = false;
   syncWideArtGeometry();
@@ -398,7 +404,7 @@ function showPage(index) {
   if (upcomingWide && !warmed.has(upcomingWide)) {
     warmed.add(upcomingWide);
     if (i18n?.WIDE_IMAGES?.has(upcomingWide)) {
-      new Image().src = 'images/wide/' + upcomingWide;
+      new Image().src = getWideArtSrc(upcomingWide);
     }
   }
   requestAnimationFrame(syncWideArtGeometry);

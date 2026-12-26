@@ -221,20 +221,9 @@ window.FIVE_AGGREGATES_I18N = (() => {
     '照見五蘊皆空。度一切苦厄。\n' +
     '舎利子。色不異空。空不異色。色即是空。空即是色。受想行識。亦復如是。';
 
-  // Exact 16-scene / 54-page localized script matching the canonical zh-Hant structure 1:1.
+  // Exact 15-scene / 53-page localized script matching the canonical zh-Hant structure 1:1.
   const SCENES_I18N = {
     'zh-Hans': [
-      {
-        title: '片头・我是谁？',
-        pages: [
-          {
-            caption:
-              '你是否也曾问过自己：\n「我是谁？」\n「为什么有时快乐、有时痛苦？」\n「为什么我的心总是那么复杂、难以掌握？」\n在这个世界上，我们经历无数情绪、变化与烦恼。\n忧伤、焦虑、失望等情绪，让我们想逃离。\n佛陀早就看见这一切，\n他教导我们，痛苦其实来自于对「我」的误解。\n这本小小的绘本，\n将用日常生活的故事、佛陀的经文，\n带你慢慢看清，\n这个「我」，是怎么组成的；\n又该如何放下，走向真正的自由。',
-            verse: '',
-            source: '',
-          },
-        ],
-      },
       {
         title: '树下说法・五受阴',
         alt: '穿袈裟的小猫在月夜树下说法',
@@ -568,17 +557,6 @@ window.FIVE_AGGREGATES_I18N = (() => {
     ],
     en: [
       {
-        title: 'Prologue · Who Am I?',
-        pages: [
-          {
-            caption:
-              'Have you ever asked yourself:\n“Who am I?”\n“Why am I sometimes happy, and sometimes in pain?”\n“Why is my mind so tangled and hard to hold steady?”\nIn this world we ride endless waves of emotion, change, and worry.\nSorrow, anxiety, and disappointment often make us want to run away.\nThe Buddha saw all of this long ago.\nHe taught that suffering actually springs from misunderstanding what “I” is.\nThrough everyday stories and the Buddha’s own words,\nthis little picture book will gently help you see\nhow this “I” is put together—\nand how letting go opens the way to true freedom.',
-            verse: '',
-            source: '',
-          },
-        ],
-      },
-      {
         title: 'Under the Moonlit Tree · The Five Grasping Aggregates',
         alt: 'A monk kitten in robes teaching four kittens beneath a moonlit tree.',
         pages: [
@@ -910,17 +888,6 @@ window.FIVE_AGGREGATES_I18N = (() => {
       },
     ],
     ja: [
-      {
-        title: 'はじめに・わたしは誰？',
-        pages: [
-          {
-            caption:
-              'あなたはこんな問いを心に浮かべたことがありますか？\n「わたしはいったい誰なのだろう？」\n「どうして楽しいときもあれば、苦しいときもあるのだろう？」\n「なぜ自分の心なのに、こんなに複雑で思いどおりにならないのだろう？」\nこの世界で私たちは、たくさんの感情や変化、悩みに揺れ動きます。\n悲しみや不安、がっかりする気持ちから逃げ出したくなることもあります。\nお釈迦さまは、ずっと昔からそのすべてを見抜いておられました。\n苦しみは、じつは「わたし」というものへの誤解から生まれるのだと教えてくれたのです。\nこの小さな絵本は、\n日常の物語とお釈迦さまの経典のことばを通して、\n「わたし」がどう成り立っているのか、\nそしてどう手放せばほんとうの自由へ歩めるのかを、ゆっくりたどっていきます。',
-            verse: '',
-            source: '',
-          },
-        ],
-      },
       {
         title: '月夜の樹下・五取蘊の教え',
         alt: '月夜の大きな木の下で、袈裟を着た子猫が四匹の子猫に法を説いている',
