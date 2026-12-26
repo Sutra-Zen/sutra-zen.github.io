@@ -1,5 +1,5 @@
 // Coordinate game-only reading and city layout without changing reader policy.
-import {store,SESSION_FALLBACK_KEY} from './collection/store.js?v=singleton-store-20261220-2';
+import {store,SESSION_FALLBACK_KEY} from './collection/store.js?v=hd-portrait-20261226-1';
 import {validateCollectionState} from './collection/migrations.js?v=joy-walk-game-1';
 import {cityStore,validateCityBackup} from './city/modules/store.js?v=joy-walk-game-1';
 import {routeMetadata} from './route/metadata.js?v=joy-walk-game-1';

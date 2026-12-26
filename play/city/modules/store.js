@@ -1,5 +1,5 @@
 import {routeOrder} from '../../route/data.js?v=joy-walk-game-1';
-import {isFinalGameBookRevealed} from '../../route/eligibility.js?v=singleton-store-20261220-2';
+import {isFinalGameBookRevealed} from '../../route/eligibility.js?v=hd-portrait-20261226-1';
 import {MODULES,MODULE_IDS,MODULE_BY_ID,THOUGHT_IDS,BASE_PLINTH} from './catalog.js?v=joy-walk-game-1';
 import {MODULE_UI} from './text.js?v=joy-walk-game-1';
 

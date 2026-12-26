@@ -3,9 +3,9 @@
 // strict 1->14 eligibility, saves bookmarks to the canonical store, renders
 // full-bleed cover/contain artwork + gradient subtitles, removes duplicate
 // controls, and expands full scripture & source on tapping the bottom band.
-import { store as localStore } from '../play/collection/store.js?v=singleton-store-20261220-2';
-import { CATALOG } from '../play/collection/catalog.js?v=joy-walk-game-1';
-import { canReadGameBook, canReviewGameBook, canCompleteGameBook, getGameBookAccess, getEffectiveLastIndex as getSharedEffectiveLastIndex } from '../play/route/eligibility.js?v=singleton-store-20261220-2';
+import { store as localStore } from '../play/collection/store.js?v=hd-portrait-20261226-1';
+import { CATALOG } from '../play/collection/catalog.js?v=hd-portrait-20261226-1';
+import { canReadGameBook, canReviewGameBook, canCompleteGameBook, getGameBookAccess, getEffectiveLastIndex as getSharedEffectiveLastIndex } from '../play/route/eligibility.js?v=hd-portrait-20261226-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { entryComplete } from '../play/story/flow.js?v=singleton-store-20261220-2';
 import { issueFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
@@ -13,9 +13,9 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ipad-polish-20261225-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=hd-portrait-20261226-1';
 import { t, getLanguage } from './i18n.js?v=portrait-polish-20261224-1';
-import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=webp-sutra-20261216-1';
+import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=hd-portrait-20261226-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
 
 const hostedSession = connectReaderHost();
@@ -513,8 +513,12 @@ const INJECTED_CSS = `
     user-select: none !important;
   }
   body:not(.ag-inner-illustrated) #ag-ambient-bg,
-  body.ag-has-wide-art #ag-ambient-bg {
+  body.ag-has-wide-art:not(.ag-landscape-letterbox) #ag-ambient-bg {
     display: none !important;
+  }
+  body.ag-inner-illustrated.ag-landscape-letterbox #ag-ambient-bg {
+    display: block !important;
+    filter: blur(34px) brightness(0.46) saturate(1.18) !important;
   }
   @media (orientation: portrait) {
     body.ag-inner-illustrated.ag-has-wide-art #ag-ambient-bg,
@@ -755,7 +759,7 @@ const INJECTED_CSS = `
       letter-spacing: 0.03em !important;
     }
   }
-  @media (max-width: 719px) and (orientation: portrait) {
+  @media (orientation: portrait) {
     /* fix12: the outer frame already sits in the safe band between the
        topbar and bottom controls (reader.css), so inner padding only needs
        breathing room. Large top/bottom padding inside a full-height iframe
@@ -947,11 +951,11 @@ function syncOuterBandClearance() {
   const vw = window.innerWidth;
   const vh = window.innerHeight;
   const isShortLandscape = vw > vh && vh <= 520;
-  const isPortraitPhoneBar = vw < 720 && vh > vw;
+  const isPortraitBar = vh > vw;
   // 1. Reserve tight per-side horizontal padding so top caption NEVER touches corner buttons
   //    without wasting space on the shorter left side (keeps CJK captions cleanly in 2 lines on phones).
   if (captionBand) {
-    if (vw >= 720) {
+    if (vw >= 720 && !isPortraitBar) {
       const leftW = backLink && !backLink.hidden ? backLink.getBoundingClientRect().right : 110;
       const rightW = tocBtn && !tocBtn.hidden ? vw - tocBtn.getBoundingClientRect().left : 140;
       const gap = isShortLandscape ? 8 : 12;
@@ -968,9 +972,9 @@ function syncOuterBandClearance() {
     }
   }
 
-  // On portrait phones, Option B places all controls cleanly in the single-row bottom bar
-  // with the centered progress pill directly above it; clear landscape inline offsets.
-  if (isPortraitPhoneBar) {
+  // On all portrait devices (phones, iPads, tablets), Option B places all controls cleanly
+  // in the single-row bottom bar with the centered progress pill directly above it.
+  if (isPortraitBar) {
     autoToggle?.style.removeProperty('--ag-auto-bottom');
     etaEl?.style.removeProperty('--ag-eta-bottom');
     pureToggle?.style.removeProperty('--ag-pure-bottom');
@@ -1192,8 +1196,8 @@ function avoidOverlayLabelCollisions() {
     .filter(r => r.width >= 4 && r.height >= 4 && !(r.width > vw * 0.72 && r.height > vh * 0.55));
   const boxHits = (a, b, gap = 4) =>
     a.left < b.right + gap && a.right > b.left - gap && a.top < b.bottom + gap && a.bottom > b.top - gap;
-  const isPortraitPhoneBar = vw < 720 && vh > vw;
-  if (!isPortraitPhoneBar && document.body.dataset.pure !== 'true' && frameDoc.body.dataset.readerFixedNavigation !== 'true' && visibleLabelBoxes.length) {
+  const isPortraitBar = vh > vw;
+  if (!isPortraitBar && document.body.dataset.pure !== 'true' && frameDoc.body.dataset.readerFixedNavigation !== 'true' && visibleLabelBoxes.length) {
     const dodgeArrow = (btn, varName) => {
       if (!btn || btn.hidden || btn.disabled || btn.classList.contains('is-finish')) return;
       const r = btn.getBoundingClientRect();
@@ -1476,10 +1480,11 @@ function layoutInnerArtwork() {
     wideArt.style.setProperty('--ag-wide-h', `${h.toFixed(2)}px`);
   }
 
-  // On portrait phones/tablets, lock the uncropped illustration to a fixed optical center
-  // between the top bar and bottom controls so artwork stays stationary across short/long
-  // captions, scripture/no-scripture pages, and Pure Art toggles.
-  const isPortraitCohesive = vw < vh && vw <= 900;
+  // On all portrait devices (phones, iPads, tablets), lock the uncropped illustration to a fixed
+  // optical center between the top bar and bottom controls so artwork stays stationary across
+  // short/long captions, scripture/no-scripture pages, and Pure Art toggles.
+  const isPortraitCohesive = vw < vh;
+  frameDoc.body.classList.toggle('ag-landscape-letterbox', !isPortraitCohesive && h < vh - 4);
   if (isPortraitCohesive) {
     document.body.dataset.portraitCohesive = 'true';
     const topbarBottom = Math.ceil(
@@ -1489,14 +1494,11 @@ function layoutInnerArtwork() {
         68,
       ) + 10,
     );
-    const isPortraitPhoneBar = vw < 720;
     const safeBottom =
       parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--ag-effective-safe-bottom')) || 0;
-    // Stable bottom reservation matching bottom bar + progress pill so controlsTop stays invariant.
-    let controlsTop = Math.floor(vh - (isPortraitPhoneBar ? 92 : 96) - safeBottom);
-    const bottomButtons = isPortraitPhoneBar
-      ? [etaEl, autoToggle, pureToggle, prevBtn, nextBtn]
-      : [etaEl, autoToggle, pureToggle, nextBtn?.classList.contains('is-finish') ? nextBtn : null];
+    // Stable bottom reservation matching Option B bottom bar + progress pill across all portrait sizes.
+    let controlsTop = Math.floor(vh - (vw >= 720 ? 104 : 92) - safeBottom);
+    const bottomButtons = [etaEl, autoToggle, pureToggle, prevBtn, nextBtn];
     for (const btn of bottomButtons) {
       if (!btn || btn.hidden) continue;
       const r = btn.getBoundingClientRect();
@@ -1639,11 +1641,11 @@ function extractScriptureData() {
 // Runtime-only game immersion filter (standalone web books stay untouched).
 // Skips four-truths Scene 9 (related.jpg series promo) and trailing editorial/afterword
 // pages so players flow directly from the Dharma closing into game outro dialogue.
-// Keeps six-senses & five-aggregates "Who Am I?" opening intact.
+// five-aggregates & six-senses canonical books now start directly on Scene 1 (no "Who Am I?" intro).
 const GAME_SKIP_SCENE_VALUES = Object.freeze({
   'four-truths': new Set(['8', '10']),
-  'five-aggregates': new Set(['15']),
-  'six-senses': new Set(['15']),
+  'five-aggregates': new Set(['14']),
+  'six-senses': new Set(['14']),
   'twelve-links': new Set(['19']),
   'eightfold-path': new Set(['14']),
   'four-purities-six-recollections': new Set(['afterword']),
@@ -1757,11 +1759,11 @@ function syncFromIframe() {
   frameDoc.body.classList.toggle('ag-inner-text-page', !illustrated);
   document.body.dataset.illustrated = String(illustrated);
   document.body.dataset.heart = String(isHeartScene);
-  const isPortraitPhone = window.matchMedia('(max-width: 719px) and (orientation: portrait)').matches;
+  const isPortraitView = window.matchMedia('(orientation: portrait)').matches;
   const summaryOverlay = frameDoc.querySelector('.page.summary-scene #summary-overlay');
   if (summaryOverlay) {
-    if (isPortraitPhone) {
-      // Offset relative to parent (#closing-shade) so the summary card spans symmetrically across the phone viewport.
+    if (isPortraitView) {
+      // Offset relative to parent (#closing-shade) so the summary card spans symmetrically across the portrait viewport.
       const parentRect = summaryOverlay.parentElement?.getBoundingClientRect();
       summaryOverlay.style.setProperty('left', `${Math.round(14 - (parentRect?.left || 0))}px`, 'important');
       summaryOverlay.style.setProperty('right', 'auto', 'important');
@@ -1775,7 +1777,7 @@ function syncFromIframe() {
     }
   }
 
-  if (!illustrated && isPortraitPhone) {
+  if (!illustrated && isPortraitView) {
     const summaryEl = frameDoc.querySelector('.page.summary-scene #art-summary');
     if (summaryEl && summaryEl.dataset.agTopResetFor !== String(pos?.index)) {
       summaryEl.dataset.agTopResetFor = String(pos?.index);
@@ -2200,6 +2202,7 @@ rawBookUrl.searchParams.delete('collectionReview');
 if (MULTILINGUAL_BOOKS.has(book.id) && activeLang !== 'zh-Hant') {
   rawBookUrl.searchParams.set('lang', activeLang);
 }
+rawBookUrl.searchParams.set('v', 'hd-portrait-20261226-1');
 
 frameEl.addEventListener('load', () => {
   try {

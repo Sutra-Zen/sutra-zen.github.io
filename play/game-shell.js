@@ -1,7 +1,7 @@
 import {exportJourneyBackup,restoreJourneyBackup,resetJourney} from './journey-save.js?v=joy-walk-game-1';
 import {cityStore} from './city/modules/store.js?v=joy-walk-game-1';
-import {store} from './collection/store.js?v=singleton-store-20261220-2';
-import {CATALOG_IDS} from './collection/catalog.js?v=joy-walk-game-1';
+import {store} from './collection/store.js?v=hd-portrait-20261226-1';
+import {CATALOG_IDS} from './collection/catalog.js?v=hd-portrait-20261226-1';
 import {GAME_UI as T} from './game-ui-text.js?v=title-north-books-1';
 import {renderGameNavigation,GAME_URLS} from './navigation.js?v=title-north-books-1';
 import {getMapMode,getMapURL} from './map-mode.js?v=title-north-books-1';

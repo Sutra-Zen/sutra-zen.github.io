@@ -471,8 +471,8 @@ html[lang="en"] .heart-scene #verse {
 }
 </style><link rel="stylesheet" href="../../picture-panel-focus.css">
 <script src="../../picture-panel-focus.js"></script>
-<script src="panel-focus-data.js"></script>
-<script src="i18n.js?v=reader-corrections-20261212-1"></script>
+<script src="panel-focus-data.js?v=no-intro-20261226-1"></script>
+<script src="i18n.js?v=no-intro-20261226-1"></script>
 <link rel="stylesheet" href="../../reader-controls.css?v=polish-ux-20261215-1">
 <script src="../../reader-restart.js?v=20261115" defer></script>
 <script src="../../reader-layout.js?v=guide-locale-20261212-1" data-art-ratio="1.5" defer></script>
@@ -486,7 +486,7 @@ html[lang="en"] .heart-scene #verse {
   <h1 class="sr-only">五陰篇翻頁繪本</h1>
   <article class="page" aria-labelledby="page-title">
     <div class="scene">
-      <h2 id="page-title" class="sr-only">片頭・我是誰？</h2>
+      <h2 id="page-title" class="sr-only">樹下說法・五受陰</h2>
       <div class="story band" id="caption" aria-live="polite" aria-atomic="true">
 
       </div>
@@ -539,16 +539,6 @@ html[lang="en"] .heart-scene #verse {
 </dialog>
 <script>const previewImages={"a04.webp":"images/a04.webp","a09.webp":"images/a09.webp","a10.webp":"images/a10.webp","a02.webp":"images/a02.webp","a03.webp":"images/a03.webp","a01.webp":"images/a01.webp","a06.webp":"images/a06.webp","a08.webp":"images/a08.webp","a13.webp":"images/a13.webp","a12.webp":"images/a12.webp","a11.webp":"images/a11.webp","a07.webp":"images/a07.webp","a05.webp":"images/a05.webp"};
 const scenes = [
-  {
-    "title": "片頭・我是誰？",
-    "pages": [
-      {
-        "caption": "你是否也曾問過自己：\n「我是誰？」\n「為什麼有時快樂、有時痛苦？」\n「為什麼我的心總是那麼複雜、難以掌握？」\n在這個世界上，我們經歷無數情緒、變化與煩惱。\n憂傷、焦慮、失望等情緒，讓我們想逃離。\n佛陀早就看見這一切，\n他教導我們，痛苦其實來自於對「我」的誤解。\n這本小小的繪本，\n將用日常生活的故事、佛陀的經文，\n帶你慢慢看清，\n這個「我」，是怎麼組成的；\n又該如何放下，走向真正的自由。",
-        "verse": "",
-        "source": ""
-      }
-    ]
-  },
   {
     "title": "樹下說法・五受陰",
     "pages": [
@@ -1234,7 +1224,7 @@ const relatedSourceActions = createRelatedPaliSourceActions('five-aggregates', (
   const href = entry.source || '';
   const prefix = String(entry.verse || '').split(String.fromCharCode(10))[0];
   const expected = 'https://suttacentral.net/sn22.56/' + (activeLang === 'en' ? 'en/sujato' : 'jpn/kansai');
-  const related = ['en', 'ja'].includes(activeLang) && entry.sceneIndex === 1 && /^(?:SN 22\.56|相応部22\.56)/.test(prefix) && href === expected;
+  const related = ['en', 'ja'].includes(activeLang) && entry.sceneIndex === 0 && /^(?:SN 22\.56|相応部22\.56)/.test(prefix) && href === expected;
   return { related, href: expected, label: activeLang === 'en' ? 'Related Pāli text · SN 22.56' : '関連パーリ経文 · SN 22.56' };
 });
 

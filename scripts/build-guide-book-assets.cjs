@@ -31,6 +31,15 @@ function declaration(source, variable) {
 function dimensions(file) {
   const b = fs.readFileSync(file);
   if (b.subarray(1, 4).toString() === 'PNG') return [b.readUInt32BE(16), b.readUInt32BE(20)];
+  if (b.subarray(0, 4).toString() === 'RIFF' && b.subarray(8, 12).toString() === 'WEBP') {
+    const chunk = b.subarray(12, 16).toString();
+    if (chunk === 'VP8X') return [1 + (b[24] | (b[25] << 8) | (b[26] << 16)), 1 + (b[27] | (b[28] << 8) | (b[29] << 16))];
+    if (chunk === 'VP8 ') return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+    if (chunk === 'VP8L') {
+      const bits = b.readUInt32LE(21);
+      return [(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1];
+    }
+  }
   if (b[0] === 0xff && b[1] === 0xd8) {
     let offset = 2;
     while (offset < b.length) {
@@ -68,8 +77,9 @@ for (const book of catalog) {
   const i18n = context.window[i18nGlobal];
   let resolved;
   if (id === 'four-truths') {
-    if (!i18n.WIDE_IMAGES.has(page.image)) throw Error('Four Truths renderer has no panorama for ' + page.image);
-    resolved = 'images/wide/' + page.image; // Exact current book.js resolver.
+    const wideName = page.image.replace(/\.webp$/i, '.jpg');
+    if (!i18n.WIDE_IMAGES.has(wideName)) throw Error('Four Truths renderer has no panorama for ' + wideName);
+    resolved = 'images/wide/' + wideName; // Exact current book.js resolver.
   } else {
     resolved = i18n.getWideSrc(page.image);
   }

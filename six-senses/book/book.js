@@ -45,7 +45,7 @@ const sceneStarts = scenes.map((baseScene, sceneIndex) => {
   });
   return start;
 });
-if (pages.length !== 115) throw new Error('Six Senses requires its original 115 reading steps.');
+if (pages.length !== 114) throw new Error('Six Senses requires its canonical 114 reading steps.');
 
 const page = document.querySelector('.page');
 const title = document.getElementById('page-title');
@@ -121,7 +121,7 @@ function makePageCaptionLine(line, entry) {
   const paragraph = makeCaptionLine(line);
   const provider = '東京大学 SAT 大正新脩大蔵経';
   const offset = line.indexOf(provider);
-  if (activeLang === 'ja' && entry.sceneIndex === 15 &&
+  if (activeLang === 'ja' && entry.sceneIndex === 14 &&
       entry.source === 'https://21dzk.l.u-tokyo.ac.jp/SAT/' && offset >= 0) {
     const link = document.createElement('a');
     link.id = 'editorial-source-link';
@@ -459,7 +459,7 @@ function showPage(index) {
     }
   }
   const sourceHasVerse = activeLang === 'zh-Hant' ? Boolean(entry.verse) : Boolean(verseText);
-  const hasEditorialReference = activeLang === 'ja' && entry.sceneIndex === 15 &&
+  const hasEditorialReference = activeLang === 'ja' && entry.sceneIndex === 14 &&
     entry.source === 'https://21dzk.l.u-tokyo.ac.jp/SAT/';
   sourceLink.hidden = !entry.source || !(sourceHasVerse || hasEditorialReference);
   setSourceURL(sourceLink, entry.source);

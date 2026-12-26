@@ -1,5 +1,5 @@
-import { CATALOG } from '../collection/catalog.js?v=joy-walk-game-1';
-import { getGameBookAccess, isFinalGameBookRevealed } from './eligibility.js?v=singleton-store-20261220-2';
+import { CATALOG } from '../collection/catalog.js?v=hd-portrait-20261226-1';
+import { getGameBookAccess, isFinalGameBookRevealed } from './eligibility.js?v=hd-portrait-20261226-1';
 import {
   routeOrder, FINAL_BOOK_ID, FIRST_THIRTEEN, rewardDefinitions,
   combinationScenes, facultiesSources, landmarkBooks, endingDefinition,

@@ -889,15 +889,17 @@ body[data-portrait-cohesive="true"] .ag-scripture-cue {
   }
 }
 
-/* Portrait phones (Option B): compact single-row bottom control bar
+/* All portrait devices (phones, iPads, tablets): compact single-row bottom control bar
    [ ▶ ] [ ‹ 上一頁 ] [ 下一頁 › ] [ 純賞圖 ] with centered progress pill above.
    Keeps illustrations 100% unobstructed and frees full width for scripture/text pages. */
-@media (max-width: 719px) and (orientation: portrait) {
+@media (orientation: portrait) {
   .ag-bottom-bar {
     position: fixed;
     z-index: 28;
     left: max(10px, var(--ag-effective-safe-left));
     right: max(10px, var(--ag-effective-safe-right));
+    max-width: 680px;
+    margin-inline: auto;
     bottom: calc(10px + var(--ag-effective-safe-bottom));
     display: flex;
     align-items: center;
@@ -1028,6 +1030,41 @@ body[data-portrait-cohesive="true"] .ag-scripture-cue {
   }
   body[data-heart="true"] .ag-caption-content {
     max-height: var(--ag-heart-cap-max-h, 112px);
+  }
+}
+
+@media (min-width: 720px) and (orientation: portrait) {
+  .ag-bottom-bar {
+    gap: 10px;
+    bottom: calc(14px + var(--ag-effective-safe-bottom));
+  }
+  .ag-bottom-bar .ag-auto-toggle,
+  .ag-bottom-bar .ag-nav-arrow,
+  .ag-bottom-bar .ag-pure-toggle,
+  .ag-bottom-bar .ag-nav-arrow--next.is-finish {
+    min-height: 48px;
+    border-radius: 14px;
+  }
+  .ag-bottom-bar .ag-auto-toggle {
+    flex: 0 0 48px;
+    width: 48px;
+    min-width: 48px;
+  }
+  .ag-bottom-bar .ag-nav-arrow {
+    font-size: 15.5px;
+    padding: 10px 14px;
+  }
+  .ag-bottom-bar .ag-pure-toggle {
+    padding: 10px 16px;
+    font-size: 14.5px;
+  }
+  .ag-reader-eta {
+    bottom: calc(68px + var(--ag-effective-safe-bottom)) !important;
+    font-size: 12px;
+    padding: 3px 10px;
+  }
+  body[data-illustrated="false"] .ag-reader-frame {
+    height: calc(100dvh - var(--ag-text-frame-top, calc(max(22px, var(--ag-effective-safe-top)) + 68px)) - 96px - var(--ag-effective-safe-bottom)) !important;
   }
 }
 

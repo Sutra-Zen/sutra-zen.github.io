@@ -1,7 +1,7 @@
 const PANEL_FOCUS = {
   "coordinateBasis": "displayed-image-percent",
   "scenes": {
-    "3": {
+    "2": {
       "image": "eye",
       "panels": [
         {
@@ -48,7 +48,7 @@ const PANEL_FOCUS = {
       ],
       "note": "依原圖與既有字幕／疊字：接觸左上、受右上、想左下、行與過患右下。"
     },
-    "4": {
+    "3": {
       "image": "ear",
       "panels": [
         {
@@ -98,7 +98,7 @@ const PANEL_FOCUS = {
       ],
       "note": "依原圖與既有字幕／疊字：接觸左上、受右上、想左下、行與過患右下。"
     },
-    "5": {
+    "4": {
       "image": "nose",
       "panels": [
         {
@@ -145,7 +145,7 @@ const PANEL_FOCUS = {
       ],
       "note": "依原圖與既有字幕／疊字：接觸左上、受右上、想左下、行與過患右下。"
     },
-    "6": {
+    "5": {
       "image": "tongue",
       "panels": [
         {
@@ -192,7 +192,7 @@ const PANEL_FOCUS = {
       ],
       "note": "依原圖與既有字幕／疊字：接觸左上、受右上、想左下、行與過患右下。"
     },
-    "7": {
+    "6": {
       "image": "body",
       "panels": [
         {
@@ -241,7 +241,7 @@ const PANEL_FOCUS = {
       ],
       "note": "依原圖與既有字幕／疊字：接觸左上、受右上、想左下、行與過患右下。"
     },
-    "8": {
+    "7": {
       "image": "mind",
       "panels": [
         {
