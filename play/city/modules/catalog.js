@@ -1,4 +1,4 @@
-import {CATALOG} from '../../collection/catalog.js?v=hd-portrait-20261226-1';
+import {CATALOG} from '../../collection/catalog.js?v=map-whitelist-20261226-2';
 import {routeOrder,rewardDefinitions} from '../../route/data.js?v=joy-walk-game-1';
 import {MODULE_COPY,MODULE_SLOT_LABELS} from './text.js?v=joy-walk-game-1';
 

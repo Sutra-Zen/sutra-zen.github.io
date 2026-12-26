@@ -379,3 +379,107 @@ html[lang="ja"] .scene-art-label[data-art-label="S17-inscription-2"] {line-heigh
  [data-art-label="S17-inscription-4"]
  ) rt {display:inline;position:static !important;top:auto !important;line-height:1;}
 }
+
+/* Four-foundation chapter divider pages (觀身 / 觀受 / 觀心 / 觀法). */
+.section-divider-scene .scene,
+html body.reader-unified-controls .page.section-divider-scene .scene {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  width:min(100%,44rem);
+  min-height:clamp(260px,58dvh,460px);
+  margin:22px auto;
+  padding:clamp(34px,6vw,64px) clamp(24px,5vw,56px);
+  border:1px solid rgb(244 207 148 / 26%);
+  border-radius:16px;
+  background:radial-gradient(ellipse at 50% 35%,rgb(46 40 32 / 94%),rgb(24 21 18 / 98%));
+  box-shadow:0 16px 42px rgb(0 0 0 / 42%);
+}
+.section-divider-scene #caption-sizer,
+.section-divider-scene #image-stage,
+.section-divider-scene #summary-text { display:none; }
+.section-divider-scene #page-title {
+  position:static;
+  width:auto;
+  height:auto;
+  clip-path:none;
+  white-space:normal;
+  margin:0;
+  color:var(--accent);
+  font-family:"Noto Serif TC","Songti TC","PingFang TC","Yu Mincho",serif;
+  font-size:clamp(2.5rem,7.2vw,4.35rem);
+  font-weight:700;
+  line-height:1.22;
+  letter-spacing:.22em;
+  text-indent:.22em;
+}
+html[lang="en"] .section-divider-scene #page-title {
+  font-size:clamp(1.75rem,4.2vw,2.75rem);
+  letter-spacing:.03em;
+  text-indent:0;
+  text-wrap:balance;
+}
+.section-divider-scene #page-title::after {
+  content:"";
+  display:block;
+  width:64px;
+  height:2px;
+  margin:clamp(16px,2.8vh,26px) auto clamp(14px,2.4vh,22px);
+  border-radius:999px;
+  background:linear-gradient(90deg,transparent,rgb(244 207 148 / 78%),transparent);
+}
+.section-divider-scene #caption,
+html body.reader-unified-controls .page.section-divider-scene .scene #caption {
+  position:static;
+  min-height:0;
+  margin:0;
+  padding:0;
+  background:transparent;
+  text-align:center;
+}
+.section-divider-scene #narration {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+.section-divider-scene #narration p:first-child {
+  margin:0 auto 10px;
+  color:rgb(244 207 148 / 84%);
+  font-size:clamp(.9rem,1.8vw,1.04rem);
+  font-weight:600;
+  letter-spacing:.18em;
+}
+html[lang="en"] .section-divider-scene #narration p:first-child {
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  font-size:clamp(.82rem,1.5vw,.94rem);
+}
+.section-divider-scene #narration p:nth-child(2) {
+  margin:0 auto;
+  max-width:34ch;
+  color:#f5ede0;
+  font-size:clamp(1.06rem,2.2vw,1.32rem);
+  line-height:1.68;
+  text-align:center;
+  text-wrap:balance;
+}
+@media(orientation:landscape) {
+  .section-divider-scene,
+  html body.reader-unified-controls .page.section-divider-scene {
+    display:grid;
+    place-items:center;
+    height:100dvh;
+    background:#151310;
+  }
+  .section-divider-scene .scene,
+  html body.reader-unified-controls .page.section-divider-scene .scene {
+    width:min(calc(100% - 140px),44rem);
+    min-height:clamp(240px,54dvh,420px);
+    height:auto;
+    margin:0 auto;
+    padding:clamp(34px,5.5vw,60px) clamp(24px,5vw,56px);
+  }
+}
+

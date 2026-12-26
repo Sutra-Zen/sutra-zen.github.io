@@ -1,7 +1,7 @@
 // Four-language presentation of the unchanged authored picture book.
 window.MINDFULNESS_I18N = (() => {
   const BOOK_ID = "mindfulness";
-  const PAGE_COUNT = 111;
+  const PAGE_COUNT = 115;
   const SUPPORTED = [
   "zh-Hant",
   "zh-Hans",
@@ -130,7 +130,7 @@ window.MINDFULNESS_I18N = (() => {
   "zh-Hans": {
     "lang": "zh-Hans",
     "bookTitle": "四念处与四颠倒",
-    "totalPages": 111,
+    "totalPages": 115,
     "pages": [
       {
         "scene": "S01",
@@ -449,6 +449,21 @@ window.MINDFULNESS_I18N = (() => {
           }
         ],
         "image": "../../docs/mindfulness/assets/8ACD7BAD-64C1-476B-A4AD-7A63F5A2048E.png",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      {
+        "scene": "D01",
+        "title": "观身",
+        "sectionDivider": true,
+        "lines": [
+          "四念处 · 第一段",
+          "回到身体与呼吸，看见真实的四大组合"
+        ],
+        "quotes": [],
+        "image": "",
         "dimensions": [
           1672,
           941
@@ -1449,6 +1464,21 @@ window.MINDFULNESS_I18N = (() => {
         "dimensions": [
           1376,
           768
+        ]
+      },
+      {
+        "scene": "D02",
+        "title": "观受",
+        "sectionDivider": true,
+        "lines": [
+          "四念处 · 第二段",
+          "觉察乐受、苦受与不苦不乐受的来去"
+        ],
+        "quotes": [],
+        "image": "",
+        "dimensions": [
+          1672,
+          941
         ]
       },
       {
@@ -2512,6 +2542,21 @@ window.MINDFULNESS_I18N = (() => {
         ]
       },
       {
+        "scene": "D03",
+        "title": "观心",
+        "sectionDivider": true,
+        "lines": [
+          "四念处 · 第三段",
+          "静看念头与情绪如天气般生起、消散"
+        ],
+        "quotes": [],
+        "image": "",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      {
         "scene": "S17",
         "title": "心念处观测站",
         "paragraphId": "S17-P01",
@@ -2992,6 +3037,21 @@ window.MINDFULNESS_I18N = (() => {
           }
         ],
         "image": "../../docs/mindfulness/assets/B8B53DDC-3F80-45AF-A76C-09EBC836A630.jpeg",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      {
+        "scene": "D04",
+        "title": "观法",
+        "sectionDivider": true,
+        "lines": [
+          "四念处 · 第四段",
+          "辨认五盖障碍，长养七觉支，照见无我"
+        ],
+        "quotes": [],
+        "image": "",
         "dimensions": [
           1672,
           941
@@ -4293,7 +4353,11 @@ window.MINDFULNESS_I18N = (() => {
       "S23": "牧牛守田",
       "S24": "收成后安住",
       "S25": "四念处总结",
-      "afterword": "制作说明｜走入经藏的起点"
+      "afterword": "制作说明｜走入经藏的起点",
+      "D01": "观身",
+      "D02": "观受",
+      "D03": "观心",
+      "D04": "观法"
     },
     "artworkDescriptions": {
       "S01": "走神与幸福感的研究",
@@ -4320,13 +4384,17 @@ window.MINDFULNESS_I18N = (() => {
       "S22": "小猫移开面具，露出内部星空",
       "S23": "稻田尚未收成，牧牛者阻止牛冲入",
       "S24": "收割后牛群安稳，小猫树下休息",
-      "S25": "沿用牧牛安稳图，加深色遮罩与四行总结"
+      "S25": "沿用牧牛安稳图，加深色遮罩与四行总结",
+      "D01": "观身",
+      "D02": "观受",
+      "D03": "观心",
+      "D04": "观法"
     }
   },
   "en": {
     "lang": "en",
     "bookTitle": "Four Kinds of Mindfulness Meditation and Four Distortions",
-    "totalPages": 111,
+    "totalPages": 115,
     "pages": [
       {
         "scene": "S01",
@@ -4677,6 +4745,21 @@ window.MINDFULNESS_I18N = (() => {
           941
         ],
         "index": 15
+      },
+      {
+        "scene": "D01",
+        "title": "Contemplation of the Body",
+        "sectionDivider": true,
+        "lines": [
+          "Four Foundations of Mindfulness · Part 1",
+          "Returning to posture, breath, and the body as it really is"
+        ],
+        "quotes": [],
+        "image": "",
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
         "scene": "S06",
@@ -5801,6 +5884,21 @@ window.MINDFULNESS_I18N = (() => {
           768
         ],
         "index": 42
+      },
+      {
+        "scene": "D02",
+        "title": "Contemplation of Feelings",
+        "sectionDivider": true,
+        "lines": [
+          "Four Foundations of Mindfulness · Part 2",
+          "Knowing pleasant, painful, and neutral feelings as they arise and pass"
+        ],
+        "quotes": [],
+        "image": "",
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
         "scene": "S12",
@@ -6998,6 +7096,21 @@ window.MINDFULNESS_I18N = (() => {
         "index": 69
       },
       {
+        "scene": "D03",
+        "title": "Contemplation of the Mind",
+        "sectionDivider": true,
+        "lines": [
+          "Four Foundations of Mindfulness · Part 3",
+          "Watching thoughts and moods shift like passing weather"
+        ],
+        "quotes": [],
+        "image": "",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      {
         "scene": "S17",
         "title": "A Mind-Observation Station",
         "paragraphId": "S17-P01",
@@ -7548,6 +7661,21 @@ window.MINDFULNESS_I18N = (() => {
           941
         ],
         "index": 79
+      },
+      {
+        "scene": "D04",
+        "title": "Contemplation of Dhammas",
+        "sectionDivider": true,
+        "lines": [
+          "Four Foundations of Mindfulness · Part 4",
+          "Recognizing the five hindrances, cultivating the seven factors, and seeing non-self"
+        ],
+        "quotes": [],
+        "image": "",
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
         "scene": "S19",
@@ -9449,7 +9577,11 @@ window.MINDFULNESS_I18N = (() => {
       "S23": "The Cowherd Guards the Crops",
       "S24": "Resting After the Harvest",
       "S25": "The Four Mindfulness Practices: A Summary",
-      "afterword": "Editorial Note | A Starting Point in the Scriptures"
+      "afterword": "Editorial Note | A Starting Point in the Scriptures",
+      "D01": "Contemplation of the Body",
+      "D02": "Contemplation of Feelings",
+      "D03": "Contemplation of the Mind",
+      "D04": "Contemplation of Dhammas"
     },
     "artworkDescriptions": {
       "S01": "A kitten explores research about mind-wandering and happiness.",
@@ -9476,7 +9608,11 @@ window.MINDFULNESS_I18N = (() => {
       "S22": "The kitten sees a play of conditions without a fixed self directing it.",
       "S23": "A watchful cowherd keeps cattle from trampling unharvested crops.",
       "S24": "After the harvest, the cowherd rests while the cattle remain peacefully in an open field.",
-      "S25": "The peaceful cowherd illustration supports a four-part summary."
+      "S25": "The peaceful cowherd illustration supports a four-part summary.",
+      "D01": "Contemplation of the Body",
+      "D02": "Contemplation of Feelings",
+      "D03": "Contemplation of the Mind",
+      "D04": "Contemplation of Dhammas"
     },
     "ui": {
       "docTitle": "Four Kinds of Mindfulness Meditation and Four Distortions | SutraZen Picture Book",
@@ -10199,7 +10335,7 @@ window.MINDFULNESS_I18N = (() => {
   "ja": {
     "lang": "ja",
     "bookTitle": "四念処と四顛倒",
-    "totalPages": 111,
+    "totalPages": 115,
     "sceneTitles": {
       "S01": "研究のはじまり",
       "S02": "早送りしたいお父さん",
@@ -10226,7 +10362,11 @@ window.MINDFULNESS_I18N = (() => {
       "S23": "牛を見守り、田を守る",
       "S24": "収穫後の安らぎ",
       "S25": "四念処のまとめ",
-      "afterword": "制作について｜経蔵への入り口"
+      "afterword": "制作について｜経蔵への入り口",
+      "D01": "観身",
+      "D02": "観受",
+      "D03": "観心",
+      "D04": "観法"
     },
     "scenes": [
       {
@@ -12206,6 +12346,21 @@ window.MINDFULNESS_I18N = (() => {
         ]
       },
       {
+        "scene": "D01",
+        "title": "観身",
+        "sectionDivider": true,
+        "lines": [
+          "四念処・第一段",
+          "身体と呼吸に立ち返り、ありのままの身体を観る"
+        ],
+        "quotes": [],
+        "image": "",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      {
         "scene": "S06",
         "title": "身念処：日々の姿勢",
         "paragraphId": "S06-P01",
@@ -13317,6 +13472,21 @@ window.MINDFULNESS_I18N = (() => {
         "dimensions": [
           1376,
           768
+        ]
+      },
+      {
+        "scene": "D02",
+        "title": "観受",
+        "sectionDivider": true,
+        "lines": [
+          "四念処・第二段",
+          "楽受・苦受・不苦不楽受の移ろいに気づく"
+        ],
+        "quotes": [],
+        "image": "",
+        "dimensions": [
+          1672,
+          941
         ]
       },
       {
@@ -14509,6 +14679,21 @@ window.MINDFULNESS_I18N = (() => {
         ]
       },
       {
+        "scene": "D03",
+        "title": "観心",
+        "sectionDivider": true,
+        "lines": [
+          "四念処・第三段",
+          "思いや感情が天気のように移ろうさまを静かに観る"
+        ],
+        "quotes": [],
+        "image": "",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      {
         "scene": "S17",
         "title": "心念処の観測所",
         "paragraphId": "S17-P01",
@@ -15059,6 +15244,21 @@ window.MINDFULNESS_I18N = (() => {
           }
         ],
         "image": "../../docs/mindfulness/assets/B8B53DDC-3F80-45AF-A76C-09EBC836A630.jpeg",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      {
+        "scene": "D04",
+        "title": "観法",
+        "sectionDivider": true,
+        "lines": [
+          "四念処・第四段",
+          "五蓋を見分け、七覚支を育て、無我を観る"
+        ],
+        "quotes": [],
+        "image": "",
         "dimensions": [
           1672,
           941
@@ -17140,7 +17340,11 @@ window.MINDFULNESS_I18N = (() => {
       "S22": "小猫が仮面を外すと、内側に星空が広がる",
       "S23": "収穫前の田へ牛が入らないよう、牛飼いが守る",
       "S24": "収穫後、牛たちが落ち着き、小猫が木陰で休む",
-      "S25": "落ち着いた牛の絵に、暗い幕と四行のまとめを重ねる"
+      "S25": "落ち着いた牛の絵に、暗い幕と四行のまとめを重ねる",
+      "D01": "観身",
+      "D02": "観受",
+      "D03": "観心",
+      "D04": "観法"
     },
     "sceneDescriptions": {
       "S01": "心のさまよいと幸福についての研究",
@@ -23122,7 +23326,7 @@ window.MINDFULNESS_I18N = (() => {
     "image": "../../docs/mindfulness/assets/BD74B990-D46B-4DB8-9D64-049D9A0B2118.png",
     "key": "S03",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S03-wide-remote-v2.webp?v=mindfulness-props-20261212-ba40d72fea1e"
+    "wide": "images/wide/S03-wide-remote-v2.webp?v=mindfulness-props-20261226-1"
   },
   {
     "image": "../../docs/mindfulness/assets/00250A9F-F6B8-41BB-AE01-FB2A85DCE5AD.jpeg",
@@ -23276,7 +23480,11 @@ window.MINDFULNESS_I18N = (() => {
   "S22": "小貓移開面具，露出內部星空",
   "S23": "稻田尚未收成，牧牛者阻止牛衝入",
   "S24": "收割後牛群安穩，小貓樹下休息",
-  "S25": "沿用牧牛安穩圖，加深色遮罩與四行總結"
+  "S25": "沿用牧牛安穩圖，加深色遮罩與四行總結",
+  "D01": "觀身",
+  "D02": "觀受",
+  "D03": "觀心",
+  "D04": "觀法"
 };
   const WIDE_SCALE=2612/(1080*(16/9));
   const WIDE_IMAGES=new Set(ART.filter(item=>item.wide).map(item=>item.key));

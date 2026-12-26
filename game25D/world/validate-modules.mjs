@@ -10,7 +10,7 @@ import {WORLD25D_MANIFEST as manifest} from './manifest.js?v=painted-world-1';
 import {createWorldTerrain} from './terrain.js?v=painted-world-1';
 import {LANDMARKS, WORLD} from '../../play/worldmap-v4/data.js?v=joy-walk-game-1';
 import {routeOrder} from '../../play/route/data.js?v=joy-walk-game-1';
-import {getGameBookAccess} from '../../play/route/eligibility.js?v=hd-portrait-20261226-1';
+import {getGameBookAccess} from '../../play/route/eligibility.js?v=map-whitelist-20261226-2';
 
 const repository = fileURLToPath(new URL('../../', import.meta.url));
 const browserBase = new URL('https://sutrazen.invalid/game25D/world/');

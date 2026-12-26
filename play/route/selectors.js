@@ -1,5 +1,5 @@
-import { CATALOG } from '../collection/catalog.js?v=hd-portrait-20261226-1';
-import { getGameBookAccess, isFinalGameBookRevealed } from './eligibility.js?v=hd-portrait-20261226-1';
+import { CATALOG } from '../collection/catalog.js?v=map-whitelist-20261226-2';
+import { getGameBookAccess, isFinalGameBookRevealed } from './eligibility.js?v=map-whitelist-20261226-2';
 import {
   routeOrder, FINAL_BOOK_ID, FIRST_THIRTEEN, rewardDefinitions,
   combinationScenes, facultiesSources, landmarkBooks, endingDefinition,

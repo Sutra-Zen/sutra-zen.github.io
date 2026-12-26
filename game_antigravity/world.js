@@ -2,10 +2,10 @@
 // Reuses the canonical continuous terrain, artwork, navigation, boat/kitten
 // renderer, and local saves without modifying game25D/ or play/.
 import * as THREE from 'three';
-import { store } from '../play/collection/store.js?v=hd-portrait-20261226-1';
-import { CATALOG } from '../play/collection/catalog.js?v=hd-portrait-20261226-1';
+import { store } from '../play/collection/store.js?v=map-whitelist-20261226-2';
+import { CATALOG } from '../play/collection/catalog.js?v=map-whitelist-20261226-2';
 import { routeOrder, FINAL_BOOK_ID } from '../play/route/data.js?v=joy-walk-game-1';
-import { getGameBookAccess, isFinalGameBookRevealed } from '../play/route/eligibility.js?v=hd-portrait-20261226-1';
+import { getGameBookAccess, isFinalGameBookRevealed } from '../play/route/eligibility.js?v=map-whitelist-20261226-2';
 import { PRIMARY_BOOK_LANDMARK } from '../play/worldmap-v4/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
@@ -17,7 +17,7 @@ import { getLiveWorldProgress } from '../game25D/world/progression.js?v=singleto
 import { REGIONAL_LANDMARKS } from '../game25D/regions.js?v=title-north-books-1';
 import { CONTINUOUS_LAYOUT as L, CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
-import { createAntigravityTerrain } from './terrain-patch.js?v=ipad-polish-20261225-1';
+import { createAntigravityTerrain } from './terrain-patch.js?v=map-whitelist-20261226-1';
 import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js?v=ios-safari-webp-cull-20261220-4';
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
@@ -35,7 +35,7 @@ import { getRegionExitLabelPlacement } from '../game25D/region-wayfinding.js?v=e
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs } from './prefs.js?v=game-four-languages-20261212-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
-import { formatBookEstimate } from './book-reading-meta.js?v=hd-portrait-20261226-1';
+import { formatBookEstimate } from './book-reading-meta.js?v=map-whitelist-20261226-2';
 
 const POSITION_KEY = 'sutrazen.play.continuous-position.v1';
 const BOOKS_BY_ID = new Map(CATALOG.map(b => [b.id, b]));
@@ -2524,11 +2524,11 @@ export function createWorldController({
       },
       {
         cls: 'ag-bamboo-lower-wood-bridge',
-        url: new URL('./assets/bamboo-lower-wood-bridge-patch.webp', import.meta.url).href,
-        left: '7925px',
-        top: '3041px',
-        width: '631px',
-        height: '268px',
+        url: new URL('./assets/bamboo-lower-wood-bridge-patch.webp?v=map-phase1-20261226-2', import.meta.url).href,
+        left: '7810px',
+        top: '2995px',
+        width: '765px',
+        height: '370px',
       },
       {
         cls: 'ag-fjord-nw-quay-clean',
@@ -2540,11 +2540,11 @@ export function createWorldController({
       },
       {
         cls: 'ag-fjord-west-round-corner',
-        url: new URL('./assets/fjord-west-round-corner-patch.webp', import.meta.url).href,
+        url: new URL('./assets/fjord-west-round-corner-patch.webp?v=map-phase1-20261226-3', import.meta.url).href,
         left: '6px',
-        top: '2111px',
-        width: '365px',
-        height: '401px',
+        top: '2006px',
+        width: '630px',
+        height: '512px',
       },
       {
         cls: 'ag-effort-bridge-seam',
@@ -2555,12 +2555,20 @@ export function createWorldController({
         height: '546px',
       },
       {
+        cls: 'ag-effort-teahouse-compact-roof',
+        url: new URL('./assets/effort-teahouse-compact-roof-patch.webp?v=map-phase1-20261226-4', import.meta.url).href,
+        left: '6110px',
+        top: '2780px',
+        width: '440px',
+        height: '340px',
+      },
+      {
         cls: 'ag-sandsea-seam',
-        url: new URL('./assets/sandsea-seam-patch.webp', import.meta.url).href,
-        left: '3005px',
-        top: '2262px',
-        width: '331px',
-        height: '697px',
+        url: new URL('./assets/sandsea-seam-patch.webp?v=map-phase1-20261226-2', import.meta.url).href,
+        left: '2660px',
+        top: '1900px',
+        width: '1040px',
+        height: '1080px',
       },
       {
         cls: 'ag-wisdom-stairs-seam',
@@ -2572,11 +2580,19 @@ export function createWorldController({
       },
       {
         cls: 'ag-wisdom-aggregates-curve',
-        url: new URL('./assets/wisdom-aggregates-curve-patch.webp', import.meta.url).href,
-        left: '9480px',
-        top: '2502px',
-        width: '170px',
-        height: '143px',
+        url: new URL('./assets/wisdom-aggregates-curve-patch.webp?v=map-phase1-20261226-1', import.meta.url).href,
+        left: '9420px',
+        top: '2460px',
+        width: '280px',
+        height: '240px',
+      },
+      {
+        cls: 'ag-wisdom-east-coast-seam',
+        url: new URL('./assets/wisdom-east-coast-seam-patch.webp?v=map-phase1-20261226-1', import.meta.url).href,
+        left: '11500px',
+        top: '2240px',
+        width: '420px',
+        height: '1030px',
       },
       {
         cls: 'ag-fjord-pavilion-notrees',
@@ -2596,11 +2612,11 @@ export function createWorldController({
       },
       {
         cls: 'ag-fjord-lighthouse-west-notree',
-        url: new URL('./assets/fjord-lighthouse-west-notree-patch.webp', import.meta.url).href,
-        left: '682.5px',
-        top: '2331.25px',
-        width: '368.75px',
-        height: '287.5px',
+        url: new URL('./assets/fjord-lighthouse-west-notree-patch.webp?v=map-phase1-20261226-4', import.meta.url).href,
+        left: '526px',
+        top: '2180px',
+        width: '776px',
+        height: '590px',
       },
       {
         cls: 'ag-coast-wisdom-north-upright',
@@ -2685,6 +2701,13 @@ export function createWorldController({
         });
         artRoot.append(patch);
       }
+      // Keep the 4 crisp original Sand Sea bronze mirror cutouts layered cleanly
+      // above the full-height seamless sandsea-seam patch (still beneath actor & foreground occluders).
+      const mirrorLayer = artRoot.querySelector('.sandsea-half-mirrors');
+      if (mirrorLayer?.parentElement) {
+        mirrorLayer.parentElement.style.zIndex = '3';
+        mirrorLayer.style.zIndex = '3';
+      }
       // Trim only the two unused sky-cloud corners at the top edge of sandsea
       // mainland (atlas x=2588..2748 and x=4529..4679, y=1901..1956) so retired
       // ocean-context windows never expose sky slivers above the coastal rocks.
@@ -2729,7 +2752,8 @@ export function createWorldController({
       }
     }
 
-    // Mount pixel-exact depth-sorted foreground occluders so kitten & boat pass naturally BEHIND roadside trees, bollards, dock posts, quay seawall, lighthouse & pavilion roof
+    // Mount pixel-exact depth-sorted foreground occluders so kitten & boat pass naturally BEHIND roadside trees, bollards, dock posts, quay seawall & pavilion roof.
+    // Note: Fjord lighthouse was compacted below the coastal reef line (y >= 2335) with zero land behind it, so no tall tower occluder is needed over navigable water.
     const foregroundOccluders = [
       {
         id: 'ag-occ-bamboo-dock-posts',
@@ -2775,16 +2799,6 @@ export function createWorldController({
         width: 516,
         height: 97,
         footPixel: { x: 760, y: 2158 },
-      },
-      {
-        id: 'ag-occ-fjord-lighthouse-tower',
-        url: new URL('./assets/occ-fjord-lighthouse-tower.webp', import.meta.url).href,
-        left: 980,
-        top: 2250,
-        width: 215,
-        height: 402.5,
-        footPixel: { x: 1097.5, y: 2620 },
-        baseHeight: 0.3775,
       },
       {
         id: 'ag-occ-fjord-pavilion-roof',

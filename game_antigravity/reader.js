@@ -3,9 +3,9 @@
 // strict 1->14 eligibility, saves bookmarks to the canonical store, renders
 // full-bleed cover/contain artwork + gradient subtitles, removes duplicate
 // controls, and expands full scripture & source on tapping the bottom band.
-import { store as localStore } from '../play/collection/store.js?v=hd-portrait-20261226-1';
-import { CATALOG } from '../play/collection/catalog.js?v=hd-portrait-20261226-1';
-import { canReadGameBook, canReviewGameBook, canCompleteGameBook, getGameBookAccess, getEffectiveLastIndex as getSharedEffectiveLastIndex } from '../play/route/eligibility.js?v=hd-portrait-20261226-1';
+import { store as localStore } from '../play/collection/store.js?v=map-whitelist-20261226-2';
+import { CATALOG } from '../play/collection/catalog.js?v=map-whitelist-20261226-2';
+import { canReadGameBook, canReviewGameBook, canCompleteGameBook, getGameBookAccess, getEffectiveLastIndex as getSharedEffectiveLastIndex } from '../play/route/eligibility.js?v=map-whitelist-20261226-2';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { entryComplete } from '../play/story/flow.js?v=singleton-store-20261220-2';
 import { issueFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
@@ -13,9 +13,9 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=hd-portrait-20261226-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=map-whitelist-20261226-2';
 import { t, getLanguage } from './i18n.js?v=portrait-polish-20261224-1';
-import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=hd-portrait-20261226-1';
+import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=map-whitelist-20261226-2';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
 
 const hostedSession = connectReaderHost();
@@ -630,6 +630,31 @@ const INJECTED_CSS = `
     border-radius: 0 !important;
     text-align: start !important;
   }
+  body.ag-inner-text-page .page.section-divider-scene {
+    max-width: 680px !important;
+    margin: auto !important;
+  }
+  body.ag-inner-text-page .page.section-divider-scene .scene {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    min-height: clamp(230px, 50dvh, 410px) !important;
+    padding: clamp(32px, 5.5vw, 60px) clamp(24px, 5vw, 52px) !important;
+    border: 1px solid rgba(248, 224, 166, 0.3) !important;
+    background: radial-gradient(ellipse at 50% 35%, rgba(44, 39, 32, 0.94), rgba(21, 24, 29, 0.97)) !important;
+  }
+  body.ag-inner-text-page .page.section-divider-scene .story,
+  body.ag-inner-text-page .page.section-divider-scene .story.band {
+    margin: 0 !important;
+    text-align: center !important;
+  }
+  body.ag-inner-text-page .page.section-divider-scene #narration {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
   body.ag-inner-text-page .page.heart-scene .story,
   body.ag-inner-text-page .page.heart-scene .story.band,
   body.ag-inner-text-page .page.heart-scene #source-link,
@@ -780,6 +805,9 @@ const INJECTED_CSS = `
       /* margin (not container padding) guarantees end-of-scroll clearance
          even where flex container bottom padding is clipped */
       margin: 0 auto 24px !important;
+    }
+    body.ag-inner-text-page .page.section-divider-scene {
+      margin: auto !important;
     }
     /* Portrait summary overlays: top-align #art-summary so text starts cleanly
        at scrollTop 0, and keep #summary-overlay within the viewport height. */
@@ -1580,7 +1608,7 @@ function isIllustratedPage() {
   if (artFrame.hidden || !art.getAttribute('src')) return false;
   // Note: some books (e.g. twelve-links p.1-2, four-truths p.22-23) mark illustrated pages with .document-scene;
   // only treat a page as text-only when it actually uses a text/heart/afterword/summary layout!
-  if (page.matches('.text-scene,.afterword-scene,.heart-scene,.text-summary-scene,.summary-scene')) return false;
+  if (page.matches('.text-scene,.afterword-scene,.heart-scene,.text-summary-scene,.summary-scene,.section-divider-scene')) return false;
   return true;
 }
 
@@ -2202,7 +2230,7 @@ rawBookUrl.searchParams.delete('collectionReview');
 if (MULTILINGUAL_BOOKS.has(book.id) && activeLang !== 'zh-Hant') {
   rawBookUrl.searchParams.set('lang', activeLang);
 }
-rawBookUrl.searchParams.set('v', 'hd-portrait-20261226-1');
+rawBookUrl.searchParams.set('v', 'map-whitelist-20261226-2');
 
 frameEl.addEventListener('load', () => {
   try {

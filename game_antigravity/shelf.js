@@ -1,13 +1,13 @@
 // 14-book shelf for game_antigravity: enforces strict 1->14 progress and opens
 // completed books inside ./reader.html?book=...&review=1&from=shelf.
-import { store as localStore } from '../play/collection/store.js?v=hd-portrait-20261226-1';
-import { routeStatus } from '../play/route/selectors.js?v=hd-portrait-20261226-1';
-import { canReviewGameBook } from '../play/route/eligibility.js?v=hd-portrait-20261226-1';
+import { store as localStore } from '../play/collection/store.js?v=map-whitelist-20261226-2';
+import { routeStatus } from '../play/route/selectors.js?v=map-whitelist-20261226-2';
+import { canReviewGameBook } from '../play/route/eligibility.js?v=map-whitelist-20261226-2';
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=hd-portrait-20261226-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=map-whitelist-20261226-2';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
-import { formatBookEstimate } from './book-reading-meta.js?v=hd-portrait-20261226-1';
+import { formatBookEstimate } from './book-reading-meta.js?v=map-whitelist-20261226-2';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;

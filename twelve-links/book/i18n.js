@@ -5241,7 +5241,7 @@ window.TWELVE_LINKS_I18N = (() => {
     return ART_RATIOS[sourceKey] || ART_RATIOS[artKey(name)] || 1920 / 1072;
   }
   const WIDE_WEBP = new Set(['scene-02', 'scene-05', 'scene-06', 'scene-08', 'scene-10', 'scene-11', 'scene-12', 'scene-13', 'scene-14', 'scene-16', 'scene-17']);
-  function getWideSrc(name) { const key = artKey(name); return WIDE_IMAGES.has(key) ? 'images/wide/' + key + (WIDE_WEBP.has(key) ? '-wide.webp?v=twelve-wide-2' : '-wide.jpg?v=twelve-wide-1') : ''; }
+  function getWideSrc(name) { const key = artKey(name); return WIDE_IMAGES.has(key) ? 'images/wide/' + key + (WIDE_WEBP.has(key) ? '-wide.webp?v=twelve-wide-20261226-1' : '-wide.jpg?v=twelve-wide-20261226-1') : ''; }
   function getWideScale(name) { return 2612 / (1080 * getArtRatio(name)); }
   function getUI(lang) {
     const value = UI[normalizeLang(lang)];

@@ -1,4 +1,4 @@
-import {store} from '../collection/store.js?v=hd-portrait-20261226-1';
+import {store} from '../collection/store.js?v=map-whitelist-20261226-2';
 import {storyStore} from '../story/store.js?v=joy-walk-game-1';
 import {STORY_SCENES} from '../story/data.js?v=joy-walk-game-1';
 import {OPENING_VERSION as V,TRAIN_ART,TRAIN_SCENE_IDS,TRAIN_UI as T,TRAIN_TIMING as C} from './data.js?v=joy-walk-game-1';

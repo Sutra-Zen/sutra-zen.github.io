@@ -7,7 +7,7 @@ if (collectionParams.get('collection') === '1' && collectionParams.has('journey'
   location.replace(clean.href);
 } else if (collectionParams.get('collection') === '1') {
   initializeCollection().catch(async () => {
-    const { COLLECTION_TEXT: text } = await import('./catalog.js?v=hd-portrait-20261226-1');
+    const { COLLECTION_TEXT: text } = await import('./catalog.js?v=map-whitelist-20261226-2');
     const notice = document.createElement('p');
     notice.textContent = text.integrationUnavailable;
     notice.setAttribute('role', 'status');
@@ -17,7 +17,7 @@ if (collectionParams.get('collection') === '1' && collectionParams.has('journey'
 
 async function initializeCollection() {
   const [{ store }, { CATALOG, COLLECTION_TEXT: text }, policy, {issueFirstCompletionReceipt}, pagination, {storyStore}, {pendingStory}, {getRequiredStoryEvent}, {getMapURL}] = await Promise.all([
-    import('./store.js?v=hd-portrait-20261226-1'), import('./catalog.js?v=hd-portrait-20261226-1'), import('../route/eligibility.js?v=hd-portrait-20261226-1'), import('../story/completion-receipt.js?v=joy-walk-game-1').catch(() => ({issueFirstCompletionReceipt: () => false})), import('./migrations.js?v=joy-walk-game-1'),
+    import('./store.js?v=map-whitelist-20261226-2'), import('./catalog.js?v=map-whitelist-20261226-2'), import('../route/eligibility.js?v=map-whitelist-20261226-2'), import('../story/completion-receipt.js?v=joy-walk-game-1').catch(() => ({issueFirstCompletionReceipt: () => false})), import('./migrations.js?v=joy-walk-game-1'),
     import('../story/store.js?v=joy-walk-game-1'), import('../story/pending.js?v=joy-walk-game-1'), import('../story/flow.js?v=singleton-store-20261220-2'), import('../map-mode.js?v=title-north-books-1'),
   ]);
   const parts = location.pathname.split('/').filter(Boolean);

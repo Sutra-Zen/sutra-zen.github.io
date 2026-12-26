@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "book-covers-54037181a4f2da0f",
+  "version": "book-covers-c69cdb1b90c71694",
   "books": {
     "four-truths": {
       "topicId": "four-truths",
@@ -91,14 +91,14 @@
         "en": "Dependent Origination",
         "ja": "十二縁起"
       },
-      "image": "/twelve-links/book/images/wide/scene-01-wide.jpg?v=twelve-wide-1",
+      "image": "/twelve-links/book/images/wide/scene-01-wide.jpg?v=twelve-wide-20261226-1",
       "width": 2612,
       "height": 1080,
       "reader": "/twelve-links/book/",
       "guide": "/twelve-links/",
       "sceneId": "1",
       "sceneTitle": "生老病死總覽",
-      "originalImage": "../assets/scene-01.webp",
+      "originalImage": "../assets/scene-01.webp?v=twelve-art-20261226-1",
       "i18nGlobal": "TWELVE_LINKS_I18N",
       "provenance": {
         "selection": "first illustrated reading scene",
@@ -107,7 +107,7 @@
         "rendererPath": "twelve-links/book/book.js",
         "resolver": "current i18n.getWideSrc(originalImage)",
         "imagePath": "twelve-links/book/images/wide/scene-01-wide.jpg",
-        "imageSha256": "8c4d659e466e0377e3b26e419bab6347f82a5fdcd1d79f9a9c60d6614ce8fe46"
+        "imageSha256": "8adcdb4345411a1668c1d9858c048d85a75a74f02fb24bc518581bc75d5ffd20"
       }
     },
     "eightfold-path": {
@@ -382,7 +382,7 @@
     }
   },
   "sourceManifest": {
-    "play/collection/catalog.js": "6a4b225249edd1a95834917e047ba1cb136cb605e263c1a790876c07b2d1766b",
+    "play/collection/catalog.js": "1f8bd47ae9a23b9a5d8f5ed3e0881c78c1a64ff34ffe2fd9b97dedaf5afbdcf0",
     "game_antigravity/ui-translations.js": "b58d77df584186868d601a16da87a33cad2a0f5191333f55285f53847d9953a0",
     "four-truths/book/scenes.js": "46d01e9ade1d953fa18eb43e84bbfa5f9cfa4f008bd39008f821e732457dabdc",
     "four-truths/book/i18n.js": "6ad10a19c0838aae2428ac9f2ae87103499e9a2c7485bc612a01e0fc36f3e1e4",
@@ -392,8 +392,8 @@
     "six-senses/book/index.html": "56133d8a1b3278c568538e2ea4a5fe4c2797b340f24addb589674e3d517d7ca4",
     "six-senses/book/i18n.js": "8f6b253f4f564434d2dd9432ade2985e6f1b9bf7530476d7938f7ff306c1613d",
     "six-senses/book/book.js": "4d39baec3270b155024cd14a11c456f864ccb4b2fa065423e0b9334175547368",
-    "twelve-links/book/book-data.js": "193a57d667b6b83cd93835b09029aa2e50596b5b503bb18ec8b7d84424bc632e",
-    "twelve-links/book/i18n.js": "5d6c1cf5a5d9a2facae2f8c68c7360b92d6809aba5eade680413989ca09d2dbc",
+    "twelve-links/book/book-data.js": "ec49d0ed0325f5ff687a6cbcc30a01148c91b7b408ced308a60056574a74412f",
+    "twelve-links/book/i18n.js": "bd9a32861a9313b30c4dbc44e0cc5e303efce6b79dd33a5e1eff615906afc81c",
     "twelve-links/book/book.js": "51a77ad600bc4a1c976e4a5133947e25d9324b9ffeb042b891d89893f445d234",
     "eightfold-path/book/book-data.js": "1d734f344ad31b38be9da7e53f340ee2f8c26cb0e0b3ca1bf5ea1c72948ea3c8",
     "eightfold-path/book/i18n.js": "079d7ca890e0784ab4a44f07f5fa114db742f01a8841bfef81ce67c677592c4c",
@@ -404,11 +404,11 @@
     "four-purities-six-recollections/book/book-data.js": "950a158f0ac2c67697a8aace531399ac64d0637551bf5f1feb3c0753a35c16ce",
     "four-purities-six-recollections/book/i18n.js": "49d6acae3d869d9b952eff593cdaf9169ed21563d88e525bf69f92fe88bb375d",
     "four-purities-six-recollections/book/book.js": "2481fc3e26b060b1d0cd5fc3f297912d67c7a2f898ec172e1240acc927cf5a2f",
-    "mindfulness/book/book-data.js": "fb5da07846899eb0825958accf6569c1be2efcc6415dd601f65a010692d24c01",
-    "mindfulness/book/i18n.js": "77169a09b46e25f35330831cefdbcfc1442c520d9c8e239dd9da358f5cfa26db",
-    "mindfulness/book/book.js": "8f5f892ad11c0cd2d359da102f2ae0c8d9d11b11346e42726b9a95e6bc5d6111",
-    "right-effort/book/book-data.js": "7913fc95eba497b2ac36bbbea45ed5bac577d51325890b0728d72c18df5feec6",
-    "right-effort/book/i18n.js": "5b2fc240c79dc0043f55d104e568d27f6ff174ba4fb1a371ff55b9f6c8e161e6",
+    "mindfulness/book/book-data.js": "8c8ea007cf36b533cb42cc35bd914549ea27820f92d8b95e62040c820acaffc1",
+    "mindfulness/book/i18n.js": "f0ad3f608fdb281b30a2a30aaf0085381b56ada92a233d53518308769deef658",
+    "mindfulness/book/book.js": "fd96add0ce983a9d68ea4e85382ba0d10e3e011dff2aac3d48d03ddc9f7377d7",
+    "right-effort/book/book-data.js": "8106fac70a567bddfbfb0f5f2162ff67defac494b5d9e364cc09a8d63cc6faf3",
+    "right-effort/book/i18n.js": "0b3d796ba643c1c985af91cb3b3357ef936ffea6b62aca24a5374fbab8d37b37",
     "right-effort/book/book.js": "2030fd036f6bdb1381b88f7d1490ba463f42597a4de7028e77256b8785786994",
     "anapana/book/book-data.js": "d3ad8fc7dfb35683ae5e64f1df3767da807d96d1d882d4ea5f4aa9c4f1aca941",
     "anapana/book/i18n.js": "019ce031d168cf615e4ae4c43aa180e16d1226be974dfc455cea0e0c98a6b88f",

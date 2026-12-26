@@ -77,7 +77,7 @@ export const CATALOG = [
     "id": "mindfulness",
     "title": "四念處與四顛倒",
     "number": 8,
-    "totalSteps": 111,
+    "totalSteps": 115,
     "reader": "../../mindfulness/book/",
     "guide": "../../mindfulness/",
     "unreadIcon": "../visual-v2/assets/shelf-08.svg",
