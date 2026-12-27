@@ -419,43 +419,24 @@ function clearEndArrowAvoidance() {
   endArrowStyle = null; endArrowHost = null;
 }
 function syncEndArrowAvoidance() {
-  const host = authorizedEndArrowHost(), ending = pages[current]?.scene === 'END';
-  const shortS02 = ['zh-Hant','zh-Hans','ja'].includes(activeLang) && pages[current]?.scene === 'S02' &&
+  const host = authorizedEndArrowHost();
+  const shortS02 = ['zh-Hant','zh-Hans'].includes(activeLang) && pages[current]?.scene === 'S02' &&
     scenePanel.classList.contains('has-wide-art') && !wideArt.hidden &&
     matchMedia('(orientation:landscape) and (max-height:380px)').matches;
-  if (!host || (!ending && !shortS02)) { clearEndArrowAvoidance(); return; }
+  if (!host || !shortS02) { clearEndArrowAvoidance(); return; }
   if (endArrowHost && endArrowHost !== host) clearEndArrowAvoidance();
   endArrowHost = host;
   if (!endArrowStyle?.isConnected) {
     endArrowStyle = host.createElement('style');
     endArrowStyle.id = 'four-purities-end-arrows-' + endArrowOwner;
     endArrowStyle.dataset.fourPuritiesEndArrows = endArrowOwner;
-    endArrowStyle.textContent = `@media (orientation:portrait) {
-      html[${endArrowMarker}="${endArrowOwner}"] #ag-prev { --ag-prev-shift-y:-64px !important; }
-      html[${endArrowMarker}="${endArrowOwner}"] #ag-next { --ag-next-shift-y:-64px !important; }
-    }` + (['en','ja'].includes(activeLang) ? `
-    @media (orientation:landscape) {
-      html[${endArrowMarker}="${endArrowOwner}"] #ag-prev { --ag-prev-shift-y:64px !important; }
-      html[${endArrowMarker}="${endArrowOwner}"] #ag-next { --ag-next-shift-y:64px !important; }
-    }` : '') + (activeLang === 'en' ? `
-    @media (orientation:landscape) and (max-height:380px) {
-      html[${endArrowMarker}="${endArrowOwner}"] #ag-prev { --ag-prev-shift-y:-64px !important; }
-      html[${endArrowMarker}="${endArrowOwner}"] #ag-next { --ag-next-shift-y:-64px !important; }
-    }
-    @media (orientation:landscape) and (min-width:900px) and (min-height:381px) {
-      html[${endArrowMarker}="${endArrowOwner}"] #ag-prev { margin-left:-4px !important; --ag-prev-shift-y:60px !important; }
-    }` : '') + (activeLang === 'ja' ? `
-    @media (orientation:landscape) and (max-height:380px) {
-      html[${shortS02ArrowMarker}="${endArrowOwner}"] #ag-next { --ag-next-shift-y:-28px !important; }
-    }` : '') + (['zh-Hant','zh-Hans'].includes(activeLang) ? `
-    @media (orientation:landscape) and (max-height:380px) {
+    endArrowStyle.textContent = `@media (orientation:landscape) and (max-height:380px) {
       html[${shortS02ArrowMarker}="${endArrowOwner}"] #ag-reader-toc-btn { margin-top:-4px !important; }
-    }` : '');
+    }`;
     host.head.append(endArrowStyle);
   }
-  for (const [marker,active] of [[endArrowMarker,ending],[shortS02ArrowMarker,shortS02]]) {
-    if (active && host.documentElement.getAttribute(marker) !== endArrowOwner) host.documentElement.setAttribute(marker,endArrowOwner);
-    else if (!active && host.documentElement.getAttribute(marker) === endArrowOwner) host.documentElement.removeAttribute(marker);
+  if (host.documentElement.getAttribute(shortS02ArrowMarker) !== endArrowOwner) {
+    host.documentElement.setAttribute(shortS02ArrowMarker,endArrowOwner);
   }
 }
 window.addEventListener('pagehide',clearEndArrowAvoidance);

@@ -253,10 +253,9 @@
         edge === 'bottom' || edge === 'stack' ? innerHeight - Math.max(8, safeBottom) - half -
           (edge === 'stack' && shown(openVerse) ? openVerse.getBoundingClientRect().height + 6 : 0) : innerHeight / 2;
       let center = preferred;
-      // Bottom actions stay at the bottom on every page. Other controls may
-      // make a small local adjustment, never travel to another part of a rail.
-      if (edge !== 'bottom' && edge !== 'stack' &&
-          !(edge === 'middle' && document.body.dataset.readerFixedNavigation === 'true') &&
+      // Bottom and middle previous/next actions stay fixed on every page. Top
+      // controls may still make a small local adjustment if needed.
+      if (edge !== 'bottom' && edge !== 'stack' && edge !== 'middle' &&
           landscape.matches && (labels.length || placed.length)) {
         const obstacles = [...labels, ...placed].filter(rect => rect.right + 6 > box.left && rect.left - 6 < box.right);
         const fits = value => Math.abs(value - preferred) <= 64 &&

@@ -29,6 +29,8 @@ body {
   background: #0f1418;
   color: var(--agr-ink);
   font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  touch-action: manipulation;
+  -webkit-text-size-adjust: 100%;
 }
 
 [hidden] {
@@ -396,14 +398,14 @@ html[data-ag-ios-webkit="1"] .ag-sheet::backdrop {
 .ag-nav-arrow {
   position: fixed;
   z-index: 18;
-  top: var(--ag-art-center-y, 50%);
+  top: 50%;
   transform: translateY(-50%);
   min-width: 48px;
   min-height: 64px;
   padding: 10px 12px;
-  border: 1px solid rgba(255, 240, 202, 0.34);
+  border: 1px solid rgba(255, 240, 202, 0.36);
   border-radius: 16px;
-  background: rgba(14, 20, 26, 0.62);
+  background: rgba(14, 20, 26, 0.64);
   color: #fff9eb;
   font-size: 30px;
   line-height: 1;
@@ -420,7 +422,7 @@ html[data-ag-ios-webkit="1"] .ag-sheet::backdrop {
 }
 
 .ag-nav-arrow:hover:not(:disabled):not(.is-finish) {
-  background: rgba(24, 34, 42, 0.88);
+  background: rgba(24, 34, 42, 0.86);
   border-color: rgba(247, 212, 124, 0.72);
 }
 
@@ -431,12 +433,21 @@ html[data-ag-ios-webkit="1"] .ag-sheet::backdrop {
 
 .ag-nav-arrow--prev {
   left: calc(10px + var(--ag-effective-safe-left));
-  transform: translateY(calc(-50% + var(--ag-prev-shift-y, 0px)));
+  transform: translateY(-50%);
 }
 
 .ag-nav-arrow--next {
   right: calc(10px + var(--ag-effective-safe-right));
-  transform: translateY(calc(-50% + var(--ag-next-shift-y, 0px)));
+  transform: translateY(-50%);
+}
+
+@media (orientation: landscape) {
+  .ag-nav-arrow:not(.is-finish) {
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    translate: none !important;
+    margin: 0 !important;
+  }
 }
 
 .ag-nav-arrow--next.is-finish,
@@ -911,11 +922,11 @@ body[data-portrait-cohesive="true"] .ag-scripture-cue {
   .ag-bottom-bar .ag-auto-toggle,
   .ag-bottom-bar .ag-nav-arrow,
   .ag-bottom-bar .ag-pure-toggle {
-    position: relative;
-    top: auto;
-    right: auto;
-    bottom: auto;
-    left: auto;
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    left: auto !important;
     transform: none !important;
     translate: none !important;
     margin: 0 !important;

@@ -23231,7 +23231,7 @@ window.ANAPANA_I18N = (() => {
       "scene": "S02",
       "labelKey": "3 飲食知量",
       "left": 8.49,
-      "top": 93.43,
+      "top": 58.15,
       "width": 11.4,
       "size": 1.92,
       "sizes": {
@@ -23241,18 +23241,18 @@ window.ANAPANA_I18N = (() => {
       "lineHeight": 1.08,
       "kind": "paper",
       "safeBox": [
-        2.8,
-        90.4,
-        14.2,
-        96.5
+        2.6,
+        55.0,
+        14.37,
+        61.3
       ]
     },
     {
       "id": "S02-inscription-4",
       "scene": "S02",
       "labelKey": "4 警策清醒",
-      "left": 91.46,
-      "top": 93.43,
+      "left": 91.43,
+      "top": 63.52,
       "width": 11.4,
       "size": 1.92,
       "sizes": {
@@ -23262,10 +23262,10 @@ window.ANAPANA_I18N = (() => {
       "lineHeight": 1.08,
       "kind": "paper",
       "safeBox": [
-        85.8,
-        90.4,
-        97.1,
-        96.5
+        85.57,
+        60.19,
+        97.29,
+        66.85
       ]
     },
     {
@@ -24596,7 +24596,7 @@ window.ANAPANA_I18N = (() => {
     "image": "../assets/S02.webp",
     "key": "S02",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S02-wide-v2.webp?v=anapana-art-20261227-1"
+    "wide": "images/wide/S02-wide-v3.webp?v=anapana-s02-v3-20261227"
   },
   {
     "image": "../assets/S03.webp",

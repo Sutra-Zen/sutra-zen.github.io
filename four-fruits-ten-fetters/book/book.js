@@ -306,26 +306,9 @@ function syncFruitsResponsiveControls(){
   const pure=host?.body.dataset.pure==='true',portrait=innerHeight>innerWidth,short=!portrait&&innerHeight<=380;
   const decodedScene=!!host&&pages[current]?.scene==='S02'&&!wideArt.hidden&&wideArt.complete&&wideArt.naturalWidth>0&&!pure;
   const active=decodedScene&&(portrait||short);
-  if(active){
-    const shifts=portrait?(innerWidth<600?[[64,0],[-64,0]]:activeLang==='en'?[[-10,0],[10,0]]:[[0,0],[0,0]]):[[0,0],[0,0]];
-    if(short&&activeLang==='ja'){const menu=host.getElementById('ag-reader-toc-btn');if(menu){fruitsRememberStyles(fruitsArrowStyles,menu,['translate']);menu.style.translate='0px -5px';}}
-    ['ag-prev','ag-next'].forEach((id,i)=>{
-      const control=host.getElementById(id);if(!control||control.hidden||control.disabled||control.classList.contains('is-finish'))return;
-      const[dx,dy]=shifts[i];if(!dx&&!dy)return;if(Math.hypot(dx,dy)>64.001)throw new Error('Responsive arrow exceeded its local 64px bound.');
-      fruitsRememberStyles(fruitsArrowStyles,control,['translate']);control.style.setProperty('translate',dx+'px '+dy+'px');control.dataset.fruitsResponsiveShift=dx+','+dy;
-    });
-  }
-  if(active&&short){
-    const control=host.getElementById('ag-next');
-    if(control&&!control.hidden&&!control.disabled){
-      const rect=control.getBoundingClientRect(),style=host.defaultView.getComputedStyle(control);
-      const values={'width':'44px','min-width':'44px','max-width':'44px','height':'44px','min-height':'44px','max-height':'44px','padding':'0px','box-sizing':'border-box','font-size':style.fontSize,'line-height':style.lineHeight,'font-weight':style.fontWeight,'font-family':style.fontFamily};
-      fruitsRememberStyles(fruitsArrowStyles,control,['translate',...Object.keys(values)]);
-      for(const[name,value]of Object.entries(values))control.style.setProperty(name,value,'important');
-      const resized=control.getBoundingClientRect(),dx=(rect.left+rect.right-resized.left-resized.right)/2,dy=(rect.top+rect.bottom-resized.top-resized.bottom)/2;
-      control.style.translate=dx+'px '+dy+'px';
-      control.dataset.bookResponsiveControl=JSON.stringify({scene:'S02',profile:'short-landscape',mode:'opaque-44',nativeSize:[rect.width,rect.height],nativeRailCenter:[(rect.left+rect.right)/2,parent.innerHeight/2],dx,dy,totalDx:0,totalDy:(rect.top+rect.bottom)/2-parent.innerHeight/2,reason:'actual-ten-fetter-glyph-clearance'});
-    }
+  if(active&&short&&activeLang==='ja'){
+    const menu=host.getElementById('ag-reader-toc-btn');
+    if(menu){fruitsRememberStyles(fruitsArrowStyles,menu,['translate']);menu.style.translate='0px -5px';}
   }
   // One original long English caption cannot share the first physical gold bay
   // in phone landscape. Cap its visible viewport at two measured lines, preserving

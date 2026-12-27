@@ -7,6 +7,7 @@ import { entryComplete, getRequiredStoryEvent } from '../play/story/flow.js?v=si
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
 import { readerEntryLabel } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 import { t, getLanguage, onLocaleChange } from './i18n.js?v=portrait-polish-20261224-1';
+import { installNoZoomGuard } from './no-zoom.js?v=fixed-nav-20261227-1';
 
 const BOOK_IDS = new Set(CATALOG.map(book => book.id));
 const BASE = new URL('./', import.meta.url);
@@ -15,7 +16,7 @@ const SUTRA_READER_BASE = new URL('../sutra-reader/', import.meta.url);
 const SUTRA_READER_PATHS = new Set([SUTRA_READER_BASE.pathname, new URL('index.html', SUTRA_READER_BASE).pathname]);
 const MAP_PATH = new URL('index.html', BASE).pathname;
 const OWNER_KEY = 'sutrazenAGView';
-const READER_CACHE_VERSION = 'anapana-art-20261227-1';
+const READER_CACHE_VERSION = 'fixed-nav-20261227-1';
 
 export function connectReaderHost() {
   try {
@@ -149,6 +150,11 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
     });
     if (CSS.supports('height', '100dvh')) frame.style.height = '100dvh';
     active = { ...next, frame, record };
+    frame.addEventListener('load', () => {
+      try {
+        if (frame.contentDocument) installNoZoomGuard(frame.contentDocument);
+      } catch {}
+    });
     document.body.append(frame);
     mark(next.kind);
     onOpen?.({ kind: next.kind, bookId: next.bookId });

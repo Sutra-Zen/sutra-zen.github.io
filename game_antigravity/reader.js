@@ -13,7 +13,8 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20261227-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=anapana-art-20261227-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=fixed-nav-20261227-1';
+import { installNoZoomGuard } from './no-zoom.js?v=fixed-nav-20261227-1';
 import { t, getLanguage } from './i18n.js?v=portrait-polish-20261224-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=anapana-art-20261227-1';
 import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-ref-20261219-1';
@@ -430,6 +431,11 @@ const INJECTED_CSS = `
     height: 100% !important;
     background: #0f1418 !important;
     overflow: hidden !important;
+    touch-action: manipulation !important;
+    -webkit-text-size-adjust: 100% !important;
+  }
+  .page, .scene, #image-stage, #art-frame, #art, #wide-art {
+    touch-action: manipulation !important;
   }
   .top,
   .reading-links,
@@ -712,7 +718,7 @@ const INJECTED_CSS = `
     white-space: nowrap !important;
     text-align: center !important;
     padding: 8px 16px 12px !important;
-    touch-action: pan-x pan-y pinch-zoom !important;
+    touch-action: pan-x pan-y !important;
   }
   body.ag-inner-text-page .heart-scene #page-title {
     position: static !important;
@@ -1222,36 +1228,8 @@ function avoidOverlayLabelCollisions() {
   if (book.id === 'right-effort' && page?.dataset.scene === 'S10') return;
   if (!art.complete || !art.naturalWidth || !art.naturalHeight) return;
 
-  // Let side arrows dodge labels within ±64px of their usual middle position before nudging labels
-  const visibleLabelBoxes = labels
-    .filter(label => shown(label) && (label.textContent || '').trim())
-    .map(label => label.getBoundingClientRect())
-    .filter(r => r.width >= 4 && r.height >= 4 && !(r.width > vw * 0.72 && r.height > vh * 0.55));
-  const boxHits = (a, b, gap = 4) =>
-    a.left < b.right + gap && a.right > b.left - gap && a.top < b.bottom + gap && a.bottom > b.top - gap;
-  const isPortraitBar = vh > vw;
-  if (!isPortraitBar && document.body.dataset.pure !== 'true' && frameDoc.body.dataset.readerFixedNavigation !== 'true' && visibleLabelBoxes.length) {
-    const dodgeArrow = (btn, varName) => {
-      if (!btn || btn.hidden || btn.disabled || btn.classList.contains('is-finish')) return;
-      const r = btn.getBoundingClientRect();
-      if (!visibleLabelBoxes.some(lb => boxHits(r, lb, 6))) return;
-      const candidates = [];
-      for (const delta of [-36, 36, -52, 52, -64, 64, -84, 84]) {
-        const shifted = { left: r.left, right: r.right, top: r.top + delta, bottom: r.bottom + delta };
-        if (shifted.top < 64 || shifted.bottom > vh - 80) continue;
-        if (!visibleLabelBoxes.some(lb => boxHits(shifted, lb, 6))) {
-          candidates.push(delta);
-        }
-      }
-      if (candidates.length) {
-        candidates.sort((a, b) => Math.abs(a) - Math.abs(b));
-        btn.style.setProperty(varName, `${candidates[0]}px`);
-      }
-    };
-    dodgeArrow(prevBtn, '--ag-prev-shift-y');
-    dodgeArrow(nextBtn, '--ag-next-shift-y');
-  }
-
+  // Side navigation arrows stay fixed at the left/right vertical centers in
+  // landscape across all 14 books; teaching labels still avoid them via controls.
   const { bands, controls } = collectOuterObstacles();
   if (!bands.length && !controls.length) return;
 
@@ -2236,7 +2214,7 @@ rawBookUrl.searchParams.delete('collectionReview');
 if (MULTILINGUAL_BOOKS.has(book.id) && activeLang !== 'zh-Hant') {
   rawBookUrl.searchParams.set('lang', activeLang);
 }
-rawBookUrl.searchParams.set('v', 'anapana-art-20261227-1');
+rawBookUrl.searchParams.set('v', 'fixed-nav-20261227-1');
 
 frameEl.addEventListener('load', () => {
   try {
@@ -2245,6 +2223,7 @@ frameEl.addEventListener('load', () => {
     // Ignore the initial about:blank load; treating it as the book caused a false failure overlay.
     if (!frameDoc || frameDoc.URL === 'about:blank' || !frameDoc.querySelector('.reader, #art, #wide-art')) return;
     bindHostedGestures(hostedSession, frameDoc);
+    installNoZoomGuard(frameDoc);
 
     // Inject our full-bleed styling & chrome cleanup inside the same-origin book
     const style = frameDoc.createElement('style');

@@ -1,3 +1,29 @@
+# 2026-12-27｜《安那般那》S02 下排疊字框上移、14 本繪本橫式翻頁鍵全面固定與遊戲停用連點／雙指縮放
+
+接續 `main`（PR #256，`aa304ec`），依作者實測回饋與發佈授權，於分支 `fix/anapana-s02-lower-plaques` 完成以下三項更新並合併上線：
+
+## 修改內容
+1. **《安那般那與止觀》S02 下排兩塊疊字框上移精修（`anapana/book/images/wide/S02-wide-v3.webp`，`2612×1080`、`602.9 KB`）**
+   - 僅於左下第 3 格與右下第 4 格內局部修補（上排兩格、中央圓框、五隻小貓與左右無縫擴圖維持原像素）：清除底緣兩塊舊空牌並還原木桌與苔石水盆，將第 3 格牌上移至 `16:9 (8.49%, 58.15%)`、第 4 格牌上移至 `16:9 (91.43%, 63.52%)`（各自與上方第 1／2 格牌垂直對齊），竹筒水流自然下移至第 4 格牌下方；更新 `anapana/book/i18n.js` 座標與圖檔路徑。
+2. **全 14 本繪本橫式「上一頁／下一頁」固定位置＋半透明深黑底＋直式底部列防覆寫**
+   - **遊戲內閱讀器**：移除 `game_antigravity/reader.js` `dodgeArrow` 上下偏移邏輯；於 `game_antigravity/reader.css` 將橫式 `.ag-nav-arrow:not(.is-finish)` 鎖定在左右垂直中央（`top: 50% !important; transform: translateY(-50%) !important; translate: none !important;`），統一半透明深黑底（`rgba(14, 20, 26, 0.64)`），並以 `!important` 加固直式 `.ag-bottom-bar .ag-nav-arrow` 防止任何單書腳本覆寫位置。
+   - **獨立網頁閱讀器**：於 `reader-layout.js` 讓 `edge === 'middle'`（`#previous`／`#next`）在全 14 本書永遠固定於左右垂直中央；於 `reader-controls.css` 將獨立版橫式 `#previous`／`#next` 底色改為半透明深黑（`rgb(14 20 26 / 66%)`）；全 14 本 `*/book/index.html` 統一標記 `<body data-reader-fixed-navigation="true">`。
+   - **清除各書覆寫腳本**：移除 `mindfulness`、`right-effort`、`iddhipada`、`four-purities-six-recollections`、`four-fruits-ten-fetters`、`anapana`、`four-jhanas`、`five-roots-powers`、`seven-factors` 之 `book.js` 中對 `#ag-prev`／`#ag-next` 的位移、縮小（`opaque-44`）或直式強制覆寫（順修第 13／14 本直式 `syncPortraitClearance` 覆蓋底部列問題）；同步調整 `eightfold-path/book/book.js` 以固定箭頭為真實避讓邊界。
+3. **遊戲全面停用雙擊連點放大與雙指捏合縮放（僅限 `game_antigravity/`，公開網站／獨立繪本維持可縮放）**
+   - 新增 `game_antigravity/no-zoom.js`（攔截 WebKit `gesturestart/change/end`、多指 `touchstart/touchmove`、非互動區快速雙擊 `touchend` 與 `dblclick`，並排除按鈕／連結／地圖／城池互動節點確保連點翻頁或操作絕不漏點）。
+   - 於 `game_antigravity/{index.html,reader.html,shelf.html,city.html}` 更新 `<meta name="viewport">` 鎖定 `maximum-scale=1,minimum-scale=1,user-scalable=no`，並於 `styles.css`、`reader.css`、`shelf.html`、`city.html` 與 `reader.js` 注入 iframe CSS 套用 `touch-action: manipulation`（心經捲動區改 `pan-x pan-y`），`reader-host.js` 與 `reader.js` 亦自動於同源內嵌 iframe 掛載 `installNoZoomGuard`。
+   - 統一升級 `game_antigravity/` 與 14 本閱讀器快取版號至 `fixed-nav-20261227-1`（維持單例 `store.js`／`eligibility.js` 版號不分裂），重建 `guide-book-assets.json`。
+
+## 驗證
+- **自動化與靜態檢查**：全部修改 JS 檔 `node --check`、`build-guide-book-assets.cjs --check`、`build-seo.py --check`（`googlee0c995331ec518ae.html` SHA-256 不變）、`build-book-reading-meta.py --check`、`play/route/check-route.mjs`（16,384 子集＋14 冊連貫完成）皆通過。
+- **Playwright（Linux Headless Chromium，0 錯誤）全量實測**：
+  - 逐頁掃描全 14 本書共 **2,336 頁／分鏡**（iPhone 橫式 `932×430` ＋ iPad 橫式 `1024×768`）：`arrowDrifts: 0`、`limitedLabels: 0`，並實圖檢視所有臨界畫面（含 `anapana` S02/S03/S08、`mindfulness` S19、`right-effort` S03、`iddhipada` S02/S03/S06、`four-fruits-ten-fetters` S02、`four-purities-six-recollections` S08、`twelve-links` 第 8／10 幕、`seven-factors` S11），確認無實際文字遭固定按鍵遮擋。
+  - 直式底部列驗證（`390×844` 與 `768×1024` 含第 12–14 本）：10/10 正常且未被覆寫；獨立網頁閱讀器（`1280×800`）：4/4 置中半透明深底且保留瀏覽器雙指縮放。
+  - 遊戲縮放防護驗證（`index.html`、`shelf.html`、`city.html`、`reader.html` 及內嵌繪本 iframe）：`gesturestart`、雙指 `touchstart`、非按鈕快速連點 `touchend`、`dblclick` 皆攔截，且快速連點兩次 `#ag-next` 確實推進兩頁（`1 / 119 頁` → `3 / 119 頁`）不吞點擊。
+- **尚未實機驗證**：實體 iPhone／iPad Safari 與 PWA 觸控與手勢行為需待上線後由實機確認。
+
+---
+
 # 2026-12-27｜《安那般那與止觀》S07／S08 新圖更新、S02 方案 B 重製、遊戲結尾跳過 S12 與 S03／S19 上一頁底色修復
 
 接續 `main`（PR #255，`ab764e8`），依作者確認之方案 B 與發佈授權，於分支 `feat/anapana-art-s02-ending-fix` 完成專頁繪本與遊戲內閱讀器同步更新（`game25D/` 原始模組與 `googlee0c995331ec518ae.html` 維持原樣）：

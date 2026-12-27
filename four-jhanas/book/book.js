@@ -524,25 +524,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)restoreOwne
   owned.clear();
  }
  function apply(){
-  if(suspended)return;
-  let doc,view;try{if(parent===window||parent.location.origin!==location.origin)return;doc=parent.document;view=parent;}catch{return;}
-  const active=!wideLifecycleHidden&&!document.hidden&&innerHeight>innerWidth&&pages[current]?.image&&!wideArt.hidden&&wideArt.complete&&wideArt.naturalWidth&&doc.body.dataset.pure!=='true';
-  if(!active){restore();return;}
-  const offset=window.frameElement.getBoundingClientRect(),plate=wideArt.getBoundingClientRect(),top=offset.top+plate.bottom+8;
-  const probe=doc.createElement('span');probe.setAttribute('aria-hidden','true');probe.style.cssText='position:fixed;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)';let safe;
-  try{doc.body.append(probe);const style=view.getComputedStyle(probe);safe={top:parseFloat(style.paddingTop)||0,right:parseFloat(style.paddingRight)||0,bottom:parseFloat(style.paddingBottom)||0,left:parseFloat(style.paddingLeft)||0};}finally{probe.remove();}
-  for(const side of['prev','next']){
-   const element=doc.getElementById('ag-'+side);
-   if(!element||element.hidden||!element.getClientRects().length||view.getComputedStyle(element).visibility==='hidden'||element.classList.contains('is-finish'))continue;
-   const rect=element.getBoundingClientRect();
-   if(top<safe.top||top+rect.height>view.innerHeight-safe.bottom||rect.left<safe.left||rect.right>view.innerWidth-safe.right)continue;
-   if(!owned.has(element))owned.set(element,{hadStyle:element.hasAttribute('style'),translate:element.style.getPropertyValue('translate'),priority:element.style.getPropertyPriority('translate'),marker:element.getAttribute('data-book-responsive-control')});
-   const currentTranslate=view.getComputedStyle(element).translate,parts=currentTranslate==='none'?[0,0]:currentTranslate.split(/\s+/).map(parseFloat),oldY=Number.isFinite(parts[1])?parts[1]:0;
-   const dy=top-rect.top+oldY,value='0px '+dy.toFixed(3)+'px';
-   if(element.style.getPropertyValue('translate')!==value)element.style.setProperty('translate',value);
-   const marker=JSON.stringify({scene:pages[current].scene,profile:'portrait-native-flow',dx:0,dy,imageBottom:top-8,actualSafe:safe,reason:'portrait-below-complete-artwork'});
-   if(element.getAttribute('data-book-responsive-control')!==marker)element.setAttribute('data-book-responsive-control',marker);
-  }
+  restore();
  }
  function schedule(){if(queued||suspended)return;queued=true;requestAnimationFrame(()=>{queued=false;apply();});}
  function cleanup(){suspended=true;for(const observer of observers)observer.disconnect();observers.length=0;restore();}
