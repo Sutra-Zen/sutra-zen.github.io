@@ -3,7 +3,7 @@
 import { store as localStore } from '../play/collection/store.js?v=map-whitelist-20261226-2';
 import { routeStatus } from '../play/route/selectors.js?v=map-whitelist-20261226-2';
 import { canReviewGameBook } from '../play/route/eligibility.js?v=map-whitelist-20261226-2';
-import { initializeGameMusic } from '../play/audio/music.js?v=seamless-65bpm-phone-20261220-1';
+import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20261227-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=map-whitelist-20261226-2';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';

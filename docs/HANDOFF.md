@@ -1,3 +1,43 @@
+# 2026-12-27｜世界地圖第二批 12 項微調、iOS PWA 背景切回音樂自動恢復與《四正勤》S03 寬螢幕滿版修復
+
+接續 `main`（PR #253，`731c1c6`），依作者實測回饋完成世界地圖 6 處地形／白名單／航道精修、5 組已核可地圖補繪貼片（含跨海木橋海色統一與 iPad 岸石接縫修復）、iOS PWA 背景切換恢復音樂，以及《四正勤》第 3 幕（`S03`）寬螢幕手機左右滿版修復（`game25D/` 原始模組與 `googlee0c995331ec518ae.html` 全數維持原樣）：
+
+## 修改內容
+1. **世界地圖地形／白名單遮罩／燈塔水域 6 項精修（`game_antigravity/terrain-patch.js`、`walkable-mask-data.js`）**
+   - **淨信峽灣西岸石牆防破圖**：新增 `fjord-west-seawall-parapet` 禁行區並將 `fjord:far-peninsula-road` 與 `fjord-peninsula` 路徑點置中於拓寬後之黃土彎道北側，消除小貓貼著石牆邊緣破圖。
+   - **峽灣燈塔縮小後開放北側海灣水域**：新增 `EXTRA_NAVIGABLE_WATER_POLYGONS`（`fjord-lighthouse-open-bay`）開放原高塔拆除後清出之藍海水域，並將 `fjord-lighthouse-reef-shoal` 收斂緊貼新燈塔屋頂（`y = 2340`）與外圍暗礁，船隻可順暢南下並在觸碰塔頂前平順止步。
+   - **峽灣東南紫色草叢防覆蓋**：擴張 `fjord-port-south-pine` 阻擋範圍與白名單後處理，防止小貓踩上或遮蓋紫色草叢。
+   - **正念沙海右下古鏡與石叢通道打通**：新增 `sandsea-lower-mirror-south-pass`（`x = 3030..3315, y = 2784..2852`）於 `EXTRA_WALKABLE_POLYGONS` 與白名單遮罩，打通左右往返黃沙通行縫隙。
+   - **十善業道街東側橋頭木燈柱與粉紅花叢防覆蓋**：調整 `effort-bridge-east-railing`（涵蓋東側發光燈柱與粉紅花叢）並納入白名單後處理，杜絕蓋過燈柱與走入花叢。
+   - 重建全圖白名單遮罩 `game_antigravity/walkable-mask-data.js`（`WALKABLE_MASK_VERSION = 'whitelist-20261227-1'`，`26.1 KB`、`9,795` RLE runs）。
+2. **世界地圖 5 組已核可補繪與視覺精修（`game_antigravity/world.js`、`styles.css`、`webp-accel.js`、`assets/`）**
+   - **禪定竹林上坡窄道向上拓寬**：掛載 `bamboo-upper-road-widened-patch.webp`（向上拓寬約 55px，保留下方屋頂不干涉）並新增 `bamboo-upper-road-widened` 可行走區。
+   - **竹林船塢左側木橋去柱**：掛載 `bamboo-pier-noposts-patch.webp` 移除木橋立柱與後欄杆，並將 `occ-bamboo-dock-posts.webp` 裁切為 `70×174`（僅保留最左船屋兩根立柱，徹底消除幽靈前景遮擋）。
+   - **智慧王都瀑布轉角去孤柱**：掛載 `wisdom-waterfall-nopost-patch.webp` 移除黃土彎道旁單獨石柱。
+   - **集諦十二因緣輪庭重繪為標準 12 輻平嵌石盤**：掛載 `wisdom-twelve-court-12spokes-patch.webp`（精確 12 條石輻＋12 枚平嵌石徽、移除 11 支立碑），於 `world.js` `ghostOccluderSelectors` 隱藏退役 `wisdom:court-stela-*` 前景遮罩（`stelaVisible: 0`），並新增 `wisdom-twelve-court-flat-terrace` 開放圓庭平坦通行。
+   - **精進跨海木橋海色統一＋iPad／iPhone 北岸石塊接縫修復**：
+     - 將實際負責木橋與南北岸水域的 4 張加速圖塊（`game_antigravity/assets/webp/prepared/scenery-{effort-timber-short-span,effort-bridge-cap,coast-effort-south,peninsula-head-ethics}.*.webp`）與 `effort-bridge-seam-patch.webp` 外緣深海平滑去背柔化至透明（保留木樁水紋與近岸淺藍浪花），讓統一深鈷藍海磚（`uniform-ocean-tile.webp`）於橋左右與遠海完全一致，並於 `webp-accel.js` 加入 `PER_ASSET_VERSION` 精準更新快取（其餘 65 張未變動圖塊維持快取不重抓）。
+     - 於 `game_antigravity/styles.css` 解除 `html[data-ag-canvas-world="1"]` 與直式條件對 `#wisdom-world .ag-effort-bridge-seam` 的 `display: none !important`，確保 iPad／iPhone 畫布模式下北岸石塊接縫修補正常顯示。
+3. **iOS Standalone PWA 背景切換後背景音樂自動恢復（`play/audio/music.js`）**
+   - 根因：iOS 主畫面 PWA 切換 App 時會觸發 `pagehide`（設 `leaving = true`），返回前景時經常僅觸發 `visibilitychange`／`focus` 而未再觸發 `pageshow`，導致後續播放與點擊全遭 `if (leaving) return;` 擋掉；另 WebKit 亦可能回報 `AudioContext.state === 'running'` 但 `currentTime` 凍結。
+   - 修法：於 `recoverForeground()`、`visibilitychange`、`focus`、`gesture`、`startFromGesture()`、`setEnabled()` 在 `!document.hidden` 時清除殘留 `leaving = false`；於進背景／`pagehide`／`pageshow(persisted)` 標記 `needsCtxRecreate = true` 使回前景時重建乾淨 `AudioContext`；新增 500ms `waWatchdogTimer` 偵測凍結音訊時鐘並自動切換 `<audio>` 備援；全專案 9 處匯入統一升級為 `music.js?v=pwa-audio-resume-20261227-1`（未來封裝為 iOS WKWebView App 同樣受惠）。
+4. **《四正勤》第 3 幕（`S03`）寬螢幕手機左右滿版修復（專頁＋遊戲同步）**
+   - 根因：`S03-upper-left-pose-v2.webp` 本身已是 `2048×847`（`2.418:1`），與前後幕一致，但 `right-effort/book/book-data.js`（8 處）與 `right-effort/book/i18n.js`（4 語共 26 處）仍殘留舊尺寸 `dimensions: [1672, 941]`（`1.777:1`），導致寬螢幕手機畫幅被鎖在 `16:9` 並露出左右黑邊。
+   - 修法：全數改為 `[2048, 847]`，更新 `right-effort/book/index.html`（`?v=right-effort-s03-20261226-2`）並重建 `guide-book-assets.json`。
+
+## 驗證
+- **全圖地形、遮罩與尋路驗證（Node.js）**：
+  - 12 項陸地禁行／通行斷言（峽灣西岸石牆、紫草叢、沙海下排古鏡通道左右往返 `L->R`／`R->L`、十善業道街東側燈柱與花叢、竹林拓寬上路、十二因緣平嵌圓庭）與 8 項燈塔海灣水域斷言（船隻可南下新開海灣並於 `y = 2305` 平順止步於新塔頂 `y = 2334` 前）全數通過。
+  - 全圖地標尋路：主大陸／半島／北境去程 `34/34` 非起點地標（起點 `truth_wheel_ruin` 距離為 0）通行、北境全數 `11/11` 回程通行、峽灣西北彎道 `400 -> 750` 通行（`26` 節點）。
+- **靜態與自動化檢查全數通過**：`node play/route/check-route.mjs`（16,384 子集＋14 冊連貫完成）、`node scripts/check-game25d-display-landmarks.mjs`（9/9 PASS）、`python3 -B scripts/build-book-reading-meta.py --check`、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-seo.py --check`、全修改 JS 檔 `node --check` 通過，`googlee0c995331ec518ae.html` SHA-256 維持 `05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225` 不變。
+- **Playwright（Linux Headless Chromium）實機截圖與互動檢查（0 console / page 錯誤）**：
+  - 《四正勤》`S03` 於寬螢幕手機（`932×430` 繁中／英文，`wideRect` `932×385` `2.419:1` 左右零黑邊）、iPad 橫式（`1180×820`）、桌機（`1280×720`）與手機直式（`390×844`）皆比例正確、11 處疊字精準置中。
+  - 世界地圖桌機與模擬 iPad 畫布模式（`canvasWorld: "1"`）：5 組補繪貼片與 3 張木橋海色圖塊全數以 `?v=map-batch2-20261227-1` 載入、`seamDisplay: "block"`、`stelaVisible: 0`、`dockOccWidth: "70px"`；1:1 截圖確認木橋左右海色與遠海完全一致、北岸石塊無接縫、竹林上路與無柱碼頭自然銜接、十二因緣輪庭 12 輻平嵌完整、瀑布轉角孤柱已清除。
+  - 模擬 iOS PWA 音訊生命週期：`pagehide` 後僅觸發 `visibilitychange` + `focus`（無 `pageshow`）即恢復播放（`playing: true`），點擊後自動切回無縫 WebAudio。
+- **未驗證限制**：本次瀏覽器驗證為 Linux Headless Chromium 模擬，非實體 iPhone／iPad Safari 獨立 PWA 實機背景切換與觸控測試，待作者上線後以實體裝置複測。
+
+---
+
 # 2026-12-26｜世界地圖第一／二階段補圖與全圖可行走白名單遮罩、三冊繪本換圖、電子書架淺色化與《四念處》四段標題頁
 
 接續 `main`（PR #252，`1288188`），完成世界地圖接縫／路障／白名單遮罩重構、《十二因緣》《四念處》《四正勤》插畫更新與氣泡精修、純粹讀經電子書架改淺色調，以及《四念處》「觀身／觀受／觀心／觀法」四段標題頁（`googlee0c995331ec518ae.html` 維持原樣不動）：

@@ -520,8 +520,8 @@ const BOOK = {
       ],
       "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
       "dimensions": [
-        1672,
-        941
+        2048,
+        847
       ]
     },
     {
@@ -542,8 +542,8 @@ const BOOK = {
       ],
       "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
       "dimensions": [
-        1672,
-        941
+        2048,
+        847
       ]
     },
     {
@@ -564,8 +564,8 @@ const BOOK = {
       ],
       "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
       "dimensions": [
-        1672,
-        941
+        2048,
+        847
       ]
     },
     {
@@ -586,8 +586,8 @@ const BOOK = {
       ],
       "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
       "dimensions": [
-        1672,
-        941
+        2048,
+        847
       ]
     },
     {
@@ -608,8 +608,8 @@ const BOOK = {
       ],
       "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
       "dimensions": [
-        1672,
-        941
+        2048,
+        847
       ]
     },
     {
@@ -630,8 +630,8 @@ const BOOK = {
       ],
       "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
       "dimensions": [
-        1672,
-        941
+        2048,
+        847
       ]
     },
     {
@@ -652,8 +652,8 @@ const BOOK = {
       ],
       "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
       "dimensions": [
-        1672,
-        941
+        2048,
+        847
       ]
     },
     {
@@ -674,8 +674,8 @@ const BOOK = {
       ],
       "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
       "dimensions": [
-        1672,
-        941
+        2048,
+        847
       ]
     },
     {

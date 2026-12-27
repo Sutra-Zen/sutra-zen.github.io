@@ -52,7 +52,7 @@ export function initializeGameMusic({scene='explore',settingsHost=null,translate
  document.body.append(media);
  let mode=null,reason=null,blocked=false,failed=false,leaving=false,destroyed=false;
  let pendingSeek=null,requestId=0,pendingPlay=false,pendingGesture=false,playPromise=null,fadeFrame=0,lastSaved=0,syncQueued=false;
- let audioCtx=null,gainNode=null,sourceNode=null,waPlaying=false,waStartCtxTime=0,waStartOffset=0,waSaveTimer=0,needsCtxRecreate=false;
+ let audioCtx=null,gainNode=null,sourceNode=null,waPlaying=false,waStartCtxTime=0,waStartOffset=0,waStartWallMs=0,waSaveTimer=0,waWatchdogTimer=0,needsCtxRecreate=false;
  const rawBuffers=Object.create(null),decodedBuffers=Object.create(null),decodingPromises=Object.create(null);
  let translateText=typeof translate==='function'?translate:value=>value;
  const localized=value=>{try{return String(translateText(value));}catch{return value;}};
@@ -110,9 +110,13 @@ export function initializeGameMusic({scene='explore',settingsHost=null,translate
   return audioCtx;
  }
 
+ function isAudioClockFrozen(){
+  return Boolean(waPlaying&&audioCtx&&waStartWallMs>0&&(Date.now()-waStartWallMs)>450&&(audioCtx.currentTime-waStartCtxTime)<.05);
+ }
+
  function unlockAudioContext(){
   setAudioSessionPlayback();
-  const shouldRecreate=Boolean(audioCtx&&(needsCtxRecreate||audioCtx.state==='interrupted'||audioCtx.state==='closed'));
+  const shouldRecreate=Boolean(audioCtx&&(needsCtxRecreate||audioCtx.state==='interrupted'||audioCtx.state==='closed'||isAudioClockFrozen()));
   const ctx=ensureAudioContext({recreate:shouldRecreate});
   if(ctx&&ctx.state!=='running'){
    try{ctx.resume().catch(()=>{});}catch{}
@@ -131,11 +135,12 @@ export function initializeGameMusic({scene='explore',settingsHost=null,translate
 
  function stopWebAudio(){
   clearInterval(waSaveTimer);waSaveTimer=0;
+  clearTimeout(waWatchdogTimer);waWatchdogTimer=0;
   if(sourceNode){
    try{sourceNode.stop();sourceNode.disconnect();}catch{}
    sourceNode=null;
   }
-  waPlaying=false;
+  waPlaying=false;waStartWallMs=0;
  }
 
  function startWebAudio(entry,offsetSec,{fadeMs=250}={}){
@@ -153,6 +158,7 @@ export function initializeGameMusic({scene='explore',settingsHost=null,translate
   const d=entry.loopDuration;
   const normOffset=(((offsetSec%d)+d)%d);
   const now=audioCtx.currentTime;
+  const activeCtx=audioCtx;
   gainNode.gain.cancelScheduledValues(now);
   if(fadeMs>0){
    gainNode.gain.setValueAtTime(0,now);
@@ -161,10 +167,21 @@ export function initializeGameMusic({scene='explore',settingsHost=null,translate
    gainNode.gain.setValueAtTime(VOLUME,now);
   }
   src.start(now,entry.loopStart+normOffset);
-  sourceNode=src;waPlaying=true;waStartCtxTime=now;waStartOffset=normOffset;
+  sourceNode=src;waPlaying=true;waStartCtxTime=now;waStartOffset=normOffset;waStartWallMs=Date.now();
   blocked=false;failed=false;
   clearInterval(waSaveTimer);
   waSaveTimer=setInterval(()=>{if(waPlaying&&Date.now()-lastSaved>2000)save();},2200);
+  // iOS Standalone PWA can report AudioContext.state === 'running' with a frozen hardware clock
+  // after backgrounding. Detect a stalled clock within 500ms and fall back cleanly to <audio>.
+  clearTimeout(waWatchdogTimer);
+  waWatchdogTimer=window.setTimeout(()=>{
+   waWatchdogTimer=0;
+   if(destroyed||!waPlaying||audioCtx!==activeCtx||!canPlay())return;
+   if(audioCtx.currentTime-now<.05){
+    save();stopWebAudio();needsCtxRecreate=true;
+    playMedia();
+   }
+  },500);
   updateControls();
   return true;
  }
@@ -332,25 +349,36 @@ export function initializeGameMusic({scene='explore',settingsHost=null,translate
   return play({gesture});
  }
  function recoverForeground(){
-  if(destroyed||leaving||document.hidden||!canPlay())return;
+  if(destroyed||document.hidden)return;
+  // iOS Standalone PWA often fires pagehide when switching apps, then returns via
+  // visibilitychange/focus WITHOUT firing pageshow. Clear stale leaving state whenever visible.
+  leaving=false;
+  if(!canPlay())return;
   setAudioSessionPlayback();
+  if(mode&&media.readyState<2&&media.src){
+   pendingSeek={mode,time:positions[mode]};
+   try{media.preload=enabled?'auto':'none';media.load();}catch{}
+  }
   if(SEAMLESS_MODES[mode]&&canUseWebAudio()){
-   if(waPlaying&&audioCtx&&audioCtx.state!=='running'){save();stopWebAudio();}
-   const ctx=ensureAudioContext();
+   if(waPlaying&&audioCtx&&(audioCtx.state!=='running'||isAudioClockFrozen())){save();stopWebAudio();}
+   const shouldRecreate=Boolean(audioCtx&&(needsCtxRecreate||audioCtx.state==='interrupted'||audioCtx.state==='closed'||isAudioClockFrozen()));
+   const ctx=ensureAudioContext({recreate:shouldRecreate});
+   if(shouldRecreate&&enabled)loadSeamlessBuffer(mode);
    if(ctx&&ctx.state!=='running'){
     ctx.resume().then(()=>{
      if(!destroyed&&canPlay()&&ctx===audioCtx&&ctx.state==='running')sync();
     }).catch(()=>{});
-    // Also immediately attempt <audio> resume so iOS PWA restores sound right away even if AudioContext stays interrupted until next tap.
+    // Also attempt <audio> resume so iOS PWA restores sound right away if allowed before next tap.
     window.setTimeout(()=>{
      if(!destroyed&&canPlay()&&!waPlaying&&media.paused)playMedia();
-    },160);
+    },120);
     return;
    }
   }
   sync();
  }
  function startFromGesture({retry=false}={}){
+  if(!document.hidden)leaving=false;
   if(canUseWebAudio())unlockAudioContext();
   if(enabled&&(retry||failed)){
    save();pause();failed=false;blocked=false;pendingSeek={mode,time:positions[mode]};media.preload='auto';media.load();
@@ -369,6 +397,7 @@ export function initializeGameMusic({scene='explore',settingsHost=null,translate
  function setEnabled(value){
   enabled=Boolean(value);write('localStorage',MUSIC_SETTINGS_KEY,{version:1,enabled});
   if(enabled){
+   if(!document.hidden)leaving=false;
    blocked=false;
    if(failed){failed=false;media.preload='auto';media.load();}
    play({gesture:true});
@@ -401,14 +430,22 @@ export function initializeGameMusic({scene='explore',settingsHost=null,translate
  listen(media,'timeupdate',()=>{if(!waPlaying&&Date.now()-lastSaved>2000)save();});
  listen(media,'error',()=>{if(!destroyed&&!waPlaying&&media.error){pendingPlay=false;failed=true;blocked=false;updateControls();}});
  // Calling play within the trusted interaction also unlocks iPad/iOS PWA Safari audio after app switching.
- const gesture=event=>{if(!event.isTrusted||event.target.closest?.('[data-game-music-toggle]'))return;sync({gesture:true});};
+ const gesture=event=>{
+  if(!event.isTrusted||event.target.closest?.('[data-game-music-toggle]'))return;
+  if(!document.hidden)leaving=false;
+  sync({gesture:true});
+ };
  listen(document,'pointerdown',gesture,true);listen(document,'touchend',gesture,true);listen(document,'click',gesture,true);listen(document,'keydown',gesture,true);
- listen(document,'visibilitychange',()=>{if(document.hidden){save();pause();}else recoverForeground();});
- listen(window,'focus',()=>recoverForeground());
- listen(window,'pagehide',()=>{leaving=true;save();pause();});
+ listen(document,'visibilitychange',()=>{
+  if(document.hidden){needsCtxRecreate=true;save();pause();}
+  else{leaving=false;recoverForeground();}
+ });
+ listen(window,'focus',()=>{if(!document.hidden)leaving=false;recoverForeground();});
+ listen(window,'pagehide',()=>{leaving=true;needsCtxRecreate=true;save();pause();});
  listen(window,'pageshow',event=>{
   leaving=false;
   if(event.persisted){
+   needsCtxRecreate=true;
    // A restored document can retain its JS owner while resetting media time.
    // Other journey pages may also have advanced the song or changed mute.
    const saved=read('sessionStorage',MUSIC_POSITION_KEY),preference=read('localStorage',MUSIC_SETTINGS_KEY);

@@ -86,6 +86,12 @@ const WEBP_MAP = Object.freeze({
 
 const WEBP_BASE = new URL('./assets/webp/', import.meta.url);
 const QUERY_VERSION = 'v15-webp-1';
+const PER_ASSET_VERSION = Object.freeze({
+  'prepared/scenery-effort-timber-short-span.4d641c273943c85f.webp': 'map-batch2-20261227-1',
+  'prepared/scenery-effort-bridge-cap.1e7b2ec3c8ff2b23.webp': 'map-batch2-20261227-1',
+  'prepared/scenery-coast-effort-south.535a214ab7af07ec.webp': 'map-batch2-20261227-1',
+  'prepared/scenery-peninsula-head-ethics.eb86803dcbba6461.webp': 'map-batch2-20261227-1',
+});
 
 function supportsWebPAlpha() {
   try {
@@ -119,7 +125,7 @@ function rewriteSingleUrl(raw) {
     for (const [suffix, webpRel] of Object.entries(WEBP_MAP)) {
       if (pathname.endsWith(suffix)) {
         const target = new URL(webpRel, WEBP_BASE);
-        target.searchParams.set('v', parsed.searchParams.get('v') || QUERY_VERSION);
+        target.searchParams.set('v', PER_ASSET_VERSION[webpRel] || parsed.searchParams.get('v') || QUERY_VERSION);
         return target.href;
       }
     }
@@ -236,7 +242,7 @@ export function prewarmPreparedWebpCache(onProgress) {
       if (!webpRel.startsWith('prepared/')) continue;
       if (useWebp) {
         const target = new URL(webpRel, WEBP_BASE);
-        target.searchParams.set('v', QUERY_VERSION);
+        target.searchParams.set('v', PER_ASSET_VERSION[webpRel] || QUERY_VERSION);
         urls.push(target.href);
       } else {
         urls.push(new URL(`..${pngPath}`, import.meta.url).href);

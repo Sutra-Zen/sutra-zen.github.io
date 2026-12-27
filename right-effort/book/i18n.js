@@ -450,8 +450,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ]
       },
       {
@@ -473,8 +473,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ]
       },
       {
@@ -496,8 +496,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ]
       },
       {
@@ -519,8 +519,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ]
       },
       {
@@ -542,8 +542,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ]
       },
       {
@@ -565,8 +565,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ]
       },
       {
@@ -588,8 +588,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ]
       },
       {
@@ -611,8 +611,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ]
       },
       {
@@ -2098,8 +2098,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         "image": "assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "alt": "生欲・方便・精勤・心攝受",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ],
         "start": 13,
         "artOverlay": [],
@@ -2750,8 +2750,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ],
         "index": 13
       },
@@ -2785,8 +2785,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ],
         "index": 14
       },
@@ -2820,8 +2820,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ],
         "index": 15
       },
@@ -2855,8 +2855,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ],
         "index": 16
       },
@@ -2890,8 +2890,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ],
         "index": 17
       },
@@ -2925,8 +2925,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ],
         "index": 18
       },
@@ -2960,8 +2960,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ],
         "index": 19
       },
@@ -2995,8 +2995,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ],
         "index": 20
       },
@@ -5993,8 +5993,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         "image": "assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "alt": "小猫が、意欲・方法・努力・心の集中を用いて庭を整える四コマ",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ],
         "start": 13,
         "artOverlay": [],
@@ -6602,8 +6602,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ]
       },
       {
@@ -6636,8 +6636,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ]
       },
       {
@@ -6670,8 +6670,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ]
       },
       {
@@ -6704,8 +6704,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ]
       },
       {
@@ -6738,8 +6738,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ]
       },
       {
@@ -6772,8 +6772,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ]
       },
       {
@@ -6806,8 +6806,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ]
       },
       {
@@ -6840,8 +6840,8 @@ window.RIGHT_EFFORT_I18N = (() => {
         ],
         "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
         "dimensions": [
-          1672,
-          941
+          2048,
+          847
         ]
       },
       {
