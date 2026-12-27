@@ -1,3 +1,26 @@
+# 2026-12-27｜《安那般那與止觀》S07／S08 新圖更新、S02 方案 B 重製、遊戲結尾跳過 S12 與 S03／S19 上一頁底色修復
+
+接續 `main`（PR #255，`ab764e8`），依作者確認之方案 B 與發佈授權，於分支 `feat/anapana-art-s02-ending-fix` 完成專頁繪本與遊戲內閱讀器同步更新（`game25D/` 原始模組與 `googlee0c995331ec518ae.html` 維持原樣）：
+
+## 修改內容
+1. **《安那般那與止觀》S07／S08 高品質新圖更新（專頁繪本＋遊戲同步）**
+   - 將作者上傳的兩份 `2612×1080` 母檔壓縮為高畫質 WebP 並更新至 `anapana/book/images/wide/S07-wide-v3.webp`（`625.8 KB`，法隨觀四格）與 `S08-wide-v4.webp`（`735.2 KB`，止觀雙修四格統一羊皮紙膠囊）。
+   - 於 `anapana/book/i18n.js` 更新 `ART` 路徑（`?v=anapana-art-20261227-1`）並依新圖實際白色隔線重測更新 `S07`（`30.054 / 49.77 / 69.717`）與 `S08`（`29.786 / 49.502 / 69.602`）`panelPolygons`；同步修正 `anapana/book/book.js` `ipad.S08.next` 偏移（`+28px`）避免英文版壓到右側 `Discernment`。
+2. **《安那般那與止觀》S02 方案 B 正式定稿（統一全書水彩畫風＋滿版五格構圖，專頁＋遊戲同步）**
+   - 依作者選定之方案 B（保留滿版五格大隻小貓構圖，全面對齊全書 `S01／S03–S11` 明亮暖黃綠水彩、純色暖黃僧袍、紅黑雙色莓果與圓潤小貓造型），左右各無縫擴繪 `346px`（100% 放大接縫誤差僅 `3.5 / 255`）輸出為 `anapana/book/images/wide/S02-wide-v2.webp`（`2612×1080`、`614.6 KB`）。
+   - 於 `anapana/book/i18n.js` 依方案 B 實測五塊羊皮紙牌座標重對繁／簡／英／日四語疊字與字級（其中第 5 塊「空閑寂靜」位於圓框下緣 `y = 79.54%`，避開底部經文條），並於 `anapana/book/book.js` 補上 `S02` 左右箭頭避讓與英／日文／短螢幕單行可捲動經文清隙。
+3. **遊戲內移除《安那般那與止觀》結尾「片尾修行總覽」與「閱讀說明」（`S12`）；獨立網頁版維持保留**
+   - 於 `play/route/eligibility.js` `GAME_TRAILING_SKIP_STEPS` 新增 `'anapana': 1`，並於 `game_antigravity/reader.js` `GAME_SKIP_SCENE_VALUES` 新增 `'anapana': new Set(['S12'])`，使遊戲內閱讀器由 12 幕精簡為 11 幕，翻至 `S11-P12` 直接顯示完成／複習完畢鈕；獨立網頁版 `anapana/book/` 依作者確認保留 `S12` 原文不動；同步更新 `play/route/check-route.mjs` 斷言（12 → 13 冊）通過。
+4. **根治 S03「上一頁」底色快取問題＋順修《四念處》S19 殘留去背**
+   - 查出先前 iPad PWA 仍見 `S03` 上一頁無底色係因 `game_antigravity/reader-host.js` 之 `READER_CACHE_VERSION` 未隨 PR #255 更新而載入舊快取；同步清除 `anapana/book/book.js` 殘留 `transparent-44` 字樣與 `mindfulness/book/book.js` `S19` 同款五蓋圖之 `transparent-44` 去背規則，並將全專案 `eligibility.js`／`store.js`／`reader-host.js`／`reader.js`／入口頁版號統一升為 `anapana-art-20261227-1`，重建 `guide-book-assets.json`。
+
+## 驗證
+- **自動化與靜態檢查**：`node play/route/check-route.mjs`（16,384 子集＋14 冊連貫完成）、`node scripts/check-game25d-display-landmarks.mjs`（9/9 PASS）、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-seo.py --check`、`python3 -B scripts/build-book-reading-meta.py --check` 與修改 JS 檔 `node --check` 通過；`googlee0c995331ec518ae.html` SHA-256 維持 `05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225` 不變。
+- **Playwright（Linux Headless Chromium，0 錯誤）實測截圖**：驗證方案 B `S02` 於遊戲內 iPad 橫式（繁／簡／英／日四語）、iPhone 橫式（`844×390`，左右滿版且中央「5 空閑寂靜」清晰露出）、iPhone 直式（`390×844`）與獨立網頁閱讀器（`1280×800`）全數正確載入 `2612×1080` 新圖且五塊底牌文字精準置中；另驗證 `S03` 左右深色底色、`S07`（含第 4 格對焦）、`S08`（繁／英／日 12 膠囊）與 `S11` 末頁直接完成（目錄 11/11 幕，無 S12）。
+- **未驗證限制**：本次瀏覽器驗證為 Linux Headless Chromium 模擬，非實體 iPhone／iPad Safari 實機測試，待上線後以實體裝置複測。
+
+---
+
 # 2026-12-27｜峽灣防誤觸登船、結局山路僧袍背面修正、綠洲灌木／竹林窄道與閱讀器兩處 UI 修復
 
 接續 `main`（PR #254，`2036f6b`），依作者實測回饋完成 6 項體驗與視覺修正（`game25D/` 原始模組與 `googlee0c995331ec518ae.html` 維持原樣不動）：

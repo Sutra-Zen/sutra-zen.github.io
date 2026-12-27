@@ -1,7 +1,7 @@
 // Shared game-only access rules. Public readers without collection=1 remain free.
 // This module has no persistence and does not import selectors or a store.
 import { routeOrder, FINAL_BOOK_ID, FIRST_THIRTEEN } from './data.js?v=joy-walk-game-1';
-import { CATALOG } from '../collection/catalog.js?v=map-whitelist-20261226-2';
+import { CATALOG } from '../collection/catalog.js?v=anapana-art-20261227-1';
 const catalog = new Map(CATALOG.map(book => [book.id, book]));
 // Trailing editorial/afterword steps skipped by the in-game picture-book reader
 // so players flow directly from the Dharma closing into chapter outro dialogue.
@@ -14,6 +14,7 @@ export const GAME_TRAILING_SKIP_STEPS = Object.freeze({
   'four-purities-six-recollections': 1,
   'mindfulness': 1,
   'right-effort': 1,
+  'anapana': 1,
   'iddhipada': 1,
   'four-jhanas': 1,
   'five-roots-powers': 1,
