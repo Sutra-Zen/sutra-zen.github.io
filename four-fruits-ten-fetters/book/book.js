@@ -319,12 +319,12 @@ function syncFruitsResponsiveControls(){
     const control=host.getElementById('ag-next');
     if(control&&!control.hidden&&!control.disabled){
       const rect=control.getBoundingClientRect(),style=host.defaultView.getComputedStyle(control);
-      const values={'width':'44px','min-width':'44px','max-width':'44px','height':'44px','min-height':'44px','max-height':'44px','padding':'0px','box-sizing':'border-box','font-size':style.fontSize,'line-height':style.lineHeight,'font-weight':style.fontWeight,'font-family':style.fontFamily,'border':'0px none transparent','background':'transparent','box-shadow':'none','backdrop-filter':'none','-webkit-backdrop-filter':'none'};
+      const values={'width':'44px','min-width':'44px','max-width':'44px','height':'44px','min-height':'44px','max-height':'44px','padding':'0px','box-sizing':'border-box','font-size':style.fontSize,'line-height':style.lineHeight,'font-weight':style.fontWeight,'font-family':style.fontFamily};
       fruitsRememberStyles(fruitsArrowStyles,control,['translate',...Object.keys(values)]);
       for(const[name,value]of Object.entries(values))control.style.setProperty(name,value,'important');
       const resized=control.getBoundingClientRect(),dx=(rect.left+rect.right-resized.left-resized.right)/2,dy=(rect.top+rect.bottom-resized.top-resized.bottom)/2;
-      control.style.translate=dx+'px '+dy+'px';control.dataset.fruitsTransparent44='true';
-      control.dataset.bookResponsiveControl=JSON.stringify({scene:'S02',profile:'short-landscape',mode:'transparent-44',nativeSize:[rect.width,rect.height],nativeRailCenter:[(rect.left+rect.right)/2,parent.innerHeight/2],dx,dy,totalDx:0,totalDy:(rect.top+rect.bottom)/2-parent.innerHeight/2,reason:'actual-ten-fetter-glyph-clearance'});
+      control.style.translate=dx+'px '+dy+'px';
+      control.dataset.bookResponsiveControl=JSON.stringify({scene:'S02',profile:'short-landscape',mode:'opaque-44',nativeSize:[rect.width,rect.height],nativeRailCenter:[(rect.left+rect.right)/2,parent.innerHeight/2],dx,dy,totalDx:0,totalDy:(rect.top+rect.bottom)/2-parent.innerHeight/2,reason:'actual-ten-fetter-glyph-clearance'});
     }
   }
   // One original long English caption cannot share the first physical gold bay

@@ -17,7 +17,7 @@ import { getLiveWorldProgress } from '../game25D/world/progression.js?v=singleto
 import { REGIONAL_LANDMARKS } from '../game25D/regions.js?v=title-north-books-1';
 import { CONTINUOUS_LAYOUT as L, CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
-import { createAntigravityTerrain } from './terrain-patch.js?v=map-batch2-20261227-1';
+import { createAntigravityTerrain } from './terrain-patch.js?v=map-batch3-20261227-2';
 import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js?v=map-batch2-20261227-1';
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
@@ -3113,6 +3113,9 @@ export function createWorldController({
           dt > 0 ? terrain.transportTransition?.(position, intended, { yaw: traveller.getYaw?.() }) ?? null : null;
         // When sailing manually, require deliberate straight-in intent toward the quay (dot >= 0.86 & close to pier)
         // so sailing horizontally through the narrow 淨信峽灣 harbor channel past 六念燈塔 never accidentally yanks ashore.
+        // Likewise, when walking manually along a quay road (e.g. heading west from 三十七道品海陸港 toward 八正道半島),
+        // require pushing straight toward the water (dot >= 0.92 against pier normal) at the shore edge so walking left/right
+        // never accidentally boards the boat. (1-tap 登船出海 button & click-to-sail autoWalk remain instant.)
         if (candidateTransition && candidateTransition.modeFrom === 'boat' && candidateTransition.modeTo === 'walk') {
           const lx = candidateTransition.to.x - position.x;
           const lz = candidateTransition.to.z - position.z;
@@ -3121,6 +3124,19 @@ export function createWorldController({
           const align = ldist > 1e-6 ? (delta.x * lx + delta.z * lz) / (dlen * ldist) : 0;
           if (align >= 0.86 && ldist <= 5.4) {
             transportTransition = candidateTransition;
+          }
+        } else if (candidateTransition && candidateTransition.modeFrom === 'walk' && candidateTransition.modeTo === 'boat') {
+          const dlen = Math.hypot(delta.x, delta.z) || 1;
+          const nx = candidateTransition.normal?.x ?? 0;
+          const nz = candidateTransition.normal?.z ?? 1;
+          const nlen = Math.hypot(nx, nz) || 1;
+          const align = (delta.x * nx + delta.z * nz) / (dlen * nlen);
+          if (align >= 0.92) {
+            const landProbe = solveBoatAssistedMotion(position, delta, dt);
+            const movedDist = Math.hypot(landProbe.step.x - position.x, landProbe.step.z - position.z);
+            if (landProbe.step.blocked || movedDist < dlen * 0.25) {
+              transportTransition = candidateTransition;
+            }
           }
         } else {
           transportTransition = candidateTransition;

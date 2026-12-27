@@ -1,6 +1,6 @@
 import {NORTHSEA_HULL_OUTLINE} from '../game25D/northsea/boat-footprint.js?v=title-north-books-1';
 import {NORTHERN_WATER_VERSION,NORTHERN_WATER_BOUNDS,certifiedNorthernWaterPixel} from './northern-water-gates.js?v=harbor-water-continuity-20261213-2';
-import {WALKABLE_MASK_VERSION,isWalkableMaskPixel} from './walkable-mask-data.js?v=whitelist-20261227-1';
+import {WALKABLE_MASK_VERSION,isWalkableMaskPixel} from './walkable-mask-data.js?v=whitelist-20261227-2';
 const WATER_PPU=24,WATER_SIN=Math.SQRT1_2;
 const WATER_HULL_PROBES=[...NORTHSEA_HULL_OUTLINE];
 for(let i=0;i<NORTHSEA_HULL_OUTLINE.length;i++){
@@ -156,6 +156,11 @@ const BLOCKED_POLYGONS = [
   buildPoly('peninsula-ethics-south-grass', 'peninsula', [
     [6000, 4590], [6480, 4590], [6480, 4680], [6000, 4680],
   ]),
+  // Sand Sea: yellow-flowering bush & pink flowers along south rim of 四念處綠洲 plaza
+  buildPoly('sandsea-oasis-south-bush', 'sandsea', [
+    [3492, 2775], [3555, 2740], [3640, 2728], [3705, 2732],
+    [3748, 2762], [3765, 2815], [3755, 2868], [3500, 2872], [3485, 2820],
+  ]),
 ];
 
 // Blocked water polygons in atlas pixel coordinates (never navigable by boat)
@@ -212,6 +217,12 @@ const EXTRA_WALKABLE_POLYGONS = [
     [7655, 2855], [7500, 2848], [7350, 2845], [7160, 2835],
   ], { fixedHeight: 0.85 }),
 
+  // Bamboo: full-width lower wooden bridge & yellow dirt corridor approaching 止觀雙溪 from the west
+  buildPoly('bamboo-calm-streams-sw-pass', 'bamboo', [
+    [7960, 3106], [8060, 3090], [8140, 3082], [8210, 3098], [8275, 3126], [8350, 3134], [8445, 3132],
+    [8445, 3180], [8350, 3180], [8275, 3174], [8205, 3154], [8140, 3138], [8060, 3144], [7960, 3156],
+  ], { fixedHeight: 0.2 }),
+
   // Sand Sea: clean yellow sand corridor between the lower-right bronze mirror base and lower rocks/flowers
   buildPoly('sandsea-lower-mirror-south-pass', 'sandsea', [
     [3030, 2788], [3125, 2804], [3225, 2804], [3315, 2784],
@@ -226,6 +237,11 @@ const EXTRA_WALKABLE_POLYGONS = [
   // Peninsula: seal micro-seam at atlas x=2500 on the open west yellow dirt road joining clear-peninsula-harbor-mindfulness
   buildPoly('peninsula-west-road-seam', 'peninsula', [
     [2460, 4445], [2545, 4445], [2545, 4575], [2460, 4575],
+  ]),
+
+  // Fjord: seal invisible 2px seam at atlas x=1100 between harbor promenade & fjord-peninsula road
+  buildPoly('fjord-harbor-x1100-seam', 'fjord', [
+    [1080, 2064], [1120, 2064], [1120, 2144], [1080, 2144],
   ]),
 
   // Fjord: widened northwest quay earth promenade (trimmed north of the stone seawall parapet)

@@ -479,6 +479,11 @@ const INJECTED_CSS = `
     z-index: 2 !important;
     background: transparent !important;
   }
+  /* Keep panel-focus dimming above #image-stage so inactive panels dim both artwork and
+     opaque pill labels (e.g. Right Effort S03 方便實修), while active panels stay transparent. */
+  html body.ag-inner-illustrated .page .scene #wide-panel-focus {
+    z-index: 3 !important;
+  }
   html body.ag-inner-illustrated .page .scene #art-frame,
   html body.ag-inner-illustrated.reader-unified-controls .page.reader-stable-artwork .scene #art-frame {
     position: fixed !important;
@@ -2230,7 +2235,7 @@ rawBookUrl.searchParams.delete('collectionReview');
 if (MULTILINGUAL_BOOKS.has(book.id) && activeLang !== 'zh-Hant') {
   rawBookUrl.searchParams.set('lang', activeLang);
 }
-rawBookUrl.searchParams.set('v', 'map-whitelist-20261226-2');
+rawBookUrl.searchParams.set('v', 'map-batch3-20261227-2');
 
 frameEl.addEventListener('load', () => {
   try {
