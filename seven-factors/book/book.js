@@ -293,20 +293,7 @@ function restoreStyleRecord(element,saved){for(const[name,value]of saved.values)
 const portraitControls=new Map();
 function restorePortraitClearance(){for(const[e,saved]of portraitControls){restoreStyleRecord(e,saved.styles);if(saved.marker===null)e.removeAttribute('data-book-portrait-clearance');else e.setAttribute('data-book-portrait-clearance',saved.marker);}portraitControls.clear();}
 function syncPortraitClearance(){
- if(parent===window||innerWidth>innerHeight||!derivedArtworkVisible()||pureArt()){restorePortraitClearance();return;}
- let doc,view,off;try{doc=parent.document;view=parent;off=window.frameElement.getBoundingClientRect();}catch{return;}
- const art=wideArt.getBoundingClientRect(),image={left:art.left+off.left,right:art.right+off.left,top:art.top+off.top,bottom:art.bottom+off.top};
- const rect=e=>{const r=e.getBoundingClientRect();return{left:r.left,top:r.top,right:r.right,bottom:r.bottom};},overlap=(a,b)=>a.left<b.right+4&&a.right>b.left-4&&a.top<b.bottom+4&&a.bottom>b.top-4;
- const blockers=['#ag-reader-back','#ag-reader-toc-btn','#ag-auto-toggle','#ag-pure-toggle','.ag-scripture-cue','#ag-caption-content','#ag-scripture-preview'].flatMap(selector=>{const e=doc.querySelector(selector);return visible(e,view)?[rect(e)]:[];});
- const probe=doc.createElement('div');probe.style.cssText='position:fixed;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)';doc.body.append(probe);const ps=view.getComputedStyle(probe),safe={top:parseFloat(ps.paddingTop)||0,right:parseFloat(ps.paddingRight)||0,bottom:parseFloat(ps.paddingBottom)||0,left:parseFloat(ps.paddingLeft)||0};probe.remove();
- const key=JSON.stringify([current,view.innerWidth,view.innerHeight,image,blockers,safe,fontRevision]);if([...portraitControls.values()].length===2&&[...portraitControls.values()].every(s=>s.key===key))return;restorePortraitClearance();
- for(const id of['ag-prev','ag-next']){
-  const e=doc.getElementById(id);if(!visible(e,view))continue;const r=rect(e),s=view.getComputedStyle(e),height=r.bottom-r.top,previous=id==='ag-prev';let plan=null;
-  for(let y=Math.max(image.bottom+8,safe.top);y+height<=view.innerHeight-safe.bottom-4;y+=2){const b={...r,top:y,bottom:y+height};if(b.left>=safe.left&&b.right<=view.innerWidth-safe.right&&(previous?b.right<=view.innerWidth/2:b.left>=view.innerWidth/2)&&!blockers.some(q=>overlap(b,q))){plan=b;break;}}
-  const saved={styles:styleRecord(e,['position','top','bottom','transform','translate']),marker:e.getAttribute('data-book-portrait-clearance'),key};portraitControls.set(e,saved);
-  if(plan)for(const[name,value]of Object.entries({position:'fixed',top:plan.top+'px',bottom:'auto',transform:'none',translate:'none'}))setStyle(e,name,value,'important');
-  e.dataset.bookPortraitClearance=JSON.stringify({schema:1,scene:currentItem().scene,lang:activeLang,baselineRect:[r.left,r.top,r.right,r.bottom],baselineFont:{family:s.fontFamily,size:s.fontSize,weight:s.fontWeight,lineHeight:s.lineHeight,style:s.fontStyle,stretch:s.fontStretch,variant:s.fontVariant,features:s.fontFeatureSettings,kerning:s.fontKerning,spacing:s.letterSpacing},baselinePadding:[s.paddingTop,s.paddingRight,s.paddingBottom,s.paddingLeft],rect:plan?[plan.left,plan.top,plan.right,plan.bottom]:[r.left,r.top,r.right,r.bottom],...(!plan?{unresolved:true}:{})});
- }
+ restorePortraitClearance();
 }
 function visible(element,view=window){return element&&!element.hidden&&element.getClientRects().length&&view.getComputedStyle(element).visibility!=='hidden'&&view.getComputedStyle(element).display!=='none';}
 let summaryCardOwner=null;

@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=no,viewport-fit=cover">
   <meta name="robots" content="noindex,nofollow">
   <meta name="theme-color" content="#0d161e">
   <title>繪本書架｜佛陀的解憂之旅</title>
@@ -13,7 +13,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="apple-mobile-web-app-title" content="解憂之旅">
-  <link rel="stylesheet" href="./styles.css?v=map-batch2-20261227-1">
+  <link rel="stylesheet" href="./styles.css?v=fixed-nav-20261227-1">
   <style>
 :root {
   --ag-effective-safe-top: max(env(safe-area-inset-top, 0px), var(--ag-parent-safe-top, 0px));
@@ -22,6 +22,11 @@
   --ag-effective-safe-left: max(env(safe-area-inset-left, 0px), var(--ag-parent-safe-left, 0px));
 }
 
+    html,
+    body.ag-shelf-page {
+      touch-action: manipulation;
+      -webkit-text-size-adjust: 100%;
+    }
     body.ag-shelf-page {
       margin: 0;
       min-height: 100dvh;
@@ -77,6 +82,7 @@
       flex-direction: column;
       height: 100%;
       cursor: pointer;
+      touch-action: manipulation;
     }
     .ag-book-card.is-earned:hover {
       transform: translateY(-2px);
@@ -215,6 +221,6 @@
     </script>
     <section id="ag-shelf-grid" class="ag-shelf-grid" aria-label="十四本佛法繪本"></section>
   </main>
-  <script type="module" src="./shelf.js?v=anapana-art-20261227-1"></script>
+  <script type="module" src="./shelf.js?v=fixed-nav-20261227-1"></script>
 </body>
 </html>

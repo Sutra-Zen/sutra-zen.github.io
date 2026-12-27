@@ -560,52 +560,15 @@ window.addEventListener('pageshow',()=>{s10ReadingConnected=true;queueDocumentCo
     for(const[name,value]of Object.entries(properties))element.style.setProperty(name,value);
     element.dataset.mindfulnessResponsiveControl=JSON.stringify({scene:page.dataset.scene,dx,dy});
   }
-  const S19_CONTROL_PLANS={"phone":{"prev":{"v":[-5.9,-7.2]},"next":{"v":[6,30.5]}},"ipad":{"prev":{"v":[0,0],"mode":"opaque-44"},"next":{"v":[12,50.2],"mode":"opaque-44"}},"short-landscape":{"prev":{"v":[0.7,55.9],"mode":"opaque-44"},"next":{"v":[4,34.6],"mode":"opaque-44"}}};
-  function rememberS19(element,names){
-    let record=owned.get(element);
-    if(!record){record={hadStyle:element.hasAttribute('style'),properties:{},bookResponsive:{present:element.hasAttribute('data-book-responsive-control'),value:element.getAttribute('data-book-responsive-control')}};owned.set(element,record);}
-    for(const name of names)if(!Object.hasOwn(record.properties,name))record.properties[name]=[element.style.getPropertyValue(name),element.style.getPropertyPriority(name)];
-  }
-  function applyS19Controls(host){
-    if(innerHeight>innerWidth){
-      const offset=window.frameElement.getBoundingClientRect(),art=wide.getBoundingClientRect(),top=offset.top+art.bottom+8;
-      for(const side of['prev','next']){const e=host.getElementById('ag-'+side);if(!e||e.hidden||e.classList.contains('is-finish')||!e.getClientRects().length)continue;const r=e.getBoundingClientRect(),dy=top-r.top;if(top<0||top+r.height>parent.innerHeight)continue;const baseTotalY=(r.top+r.bottom)/2-parent.innerHeight/2;rememberS19(e,['translate']);e.style.setProperty('translate','0px '+dy.toFixed(3)+'px');e.dataset.bookResponsiveControl=JSON.stringify({scene:'S19',profile:'portrait-native-flow',dx:0,dy,baseTotalY,totalDy:baseTotalY+dy,imageBottom:top-8,reason:'portrait-below-complete-image'});}return;
-    }
-    const profile=innerHeight<=380?'short-landscape':innerHeight<=520?'phone':'ipad';
-    const plans=S19_CONTROL_PLANS,plan=plans[profile];
-    const offset=window.frameElement.getBoundingClientRect(),plate=wide.getBoundingClientRect(),guards={prev:[14.9,29.5,16.2,34.1],next:[68.8,30,15.3,32]};
-    const intersects=(a,b)=>Math.min(a.right,b.right)-Math.max(a.left,b.left)>.2&&Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top)>.2;
-    for(const[side,spec]of Object.entries(plan)){
-      const e=host.getElementById('ag-'+side);if(!e||e.hidden||e.classList.contains('is-finish')||!e.getClientRects().length)continue;
-      const r=e.getBoundingClientRect(),sharedName='--ag-'+side+'-shift-y',sharedY=parseFloat(e.style.getPropertyValue(sharedName))||0,b=guards[side],a={left:offset.left+plate.left+b[0]/100*plate.width,top:offset.top+plate.top+b[1]/100*plate.height};a.right=a.left+b[2]/100*plate.width;a.bottom=a.top+b[3]/100*plate.height;
-      if(!intersects(a,r))continue;
-      const[dx,dy]=spec.v,mode=spec.mode||'native',cs=parent.getComputedStyle(e),nativeRailX=cs.left!=='auto'?parseFloat(cs.left)+r.width/2:parent.innerWidth-parseFloat(cs.right)-r.width/2,nativeSize=[r.width,r.height],baseTotalY=(r.top+r.bottom)/2-parent.innerHeight/2;
-      if(Math.hypot(dx,dy)>64)throw Error('Mindfulness S19 arrow exceeded landscape64px.');rememberS19(e,['translate']);
-      if(mode!=='native'){
-        const properties={'width':'44px','min-width':'44px','max-width':'44px','height':'44px','min-height':'44px','max-height':'44px','padding':'0px','box-sizing':'border-box','font-size':cs.fontSize,'line-height':cs.lineHeight,'font-weight':cs.fontWeight,'font-family':cs.fontFamily};
-        rememberS19(e,Object.keys(properties));for(const[name,value]of Object.entries(properties))e.style.setProperty(name,value,'important');
-      }
-      const sized=e.getBoundingClientRect(),resizeDx=(sized.left+sized.right-r.left-r.right)/2,ownX=dx-((sized.left+sized.right)/2-nativeRailX),ownY=dy-((sized.top+sized.bottom)/2-parent.innerHeight/2);
-      const liveY='calc('+(dy-((sized.top+sized.bottom)/2-parent.innerHeight/2-sharedY))+'px - var('+sharedName+', 0px))';e.style.setProperty('translate',ownX+'px '+liveY);e.dataset.bookResponsiveControl=JSON.stringify({scene:'S19',profile,mode:mode!=='native'?'opaque-44':'native',nativeRailCenter:[nativeRailX,parent.innerHeight/2],nativeSize,dx:ownX,dy:ownY,baseTotalY,resizeDx,totalDx:dx,totalDy:dy,liveY,reason:'measured-complete-monsters-and-glyph-clearance'});
-    }
-  }
-
   function apply(){
     restore();let host=null;
     try{const url=new URL(parent.location.href);if(parent!==window&&url.origin===location.origin&&url.pathname.endsWith('/game_antigravity/reader.html')&&url.searchParams.get('book')==='mindfulness')host=parent.document;}catch{}
     if(!host||host.body.dataset.pure==='true'||wide.hidden||!wide.complete||!wide.naturalWidth)return;
-    if(page.dataset.scene==='S19'){if(document.querySelector('.scene').classList.contains('has-wide-art'))applyS19Controls(host);return;}
-    const scene=page.dataset.scene,portrait=innerHeight>innerWidth&&innerWidth<600,short=innerWidth>=720&&innerWidth>innerHeight&&innerHeight<=380;
-    const lang=window.MINDFULNESS_I18N?.resolveLang?.()||document.documentElement.lang;
+    // Landscape previous/next arrows remain fixed at the side centers, and
+    // portrait arrows live in the shared bottom bar. Keep only the narrow S03
+    // auto-play padding compaction when needed.
+    const scene=page.dataset.scene,short=innerWidth>=720&&innerWidth>innerHeight&&innerHeight<=380;
     const shift=(id,x,y,extra={})=>write(host.getElementById(id),{translate:x+'px '+y+'px',...extra},[x,y]);
-    if(portrait){
-      if(scene==='S01')shift('ag-prev',0,-24);
-      if(scene==='S03')shift('ag-prev',-6,-63.7);
-      if(scene==='S11'){shift('ag-prev',-10,-12);shift('ag-next',10,-12);}
-      if(['S13','S14'].includes(scene)&&lang==='ja')shift('ag-next',0,-64,{'height':'44px','min-height':'44px','max-height':'44px'});
-    }
-    // Keep the complete autoplay label and icon at the bottom safe boundary;
-    // only its redundant inline padding is compacted on this narrow scene.
     if(short&&scene==='S03')shift('ag-auto-toggle',-6,8,{'padding-left':'2px','padding-right':'2px'});
   }
   function schedule(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;apply();});}

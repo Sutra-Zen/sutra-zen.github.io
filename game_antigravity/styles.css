@@ -33,6 +33,8 @@ body.ag-app {
   background: #0d161e !important;
   color: var(--ag-ink);
   font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  touch-action: manipulation;
+  -webkit-text-size-adjust: 100%;
 }
 
 /* iPadOS/iOS standalone PWA with black-translucent status bar: 100% / 100dvh stops 24px short of the bottom;

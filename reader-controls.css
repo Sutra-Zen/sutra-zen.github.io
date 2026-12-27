@@ -363,9 +363,13 @@ body.reader-unified-controls .page.reader-immersive #art-frame [data-reader-labe
     display:flex;flex-direction:column;align-items:center;justify-content:center;
     width:var(--reader-control-width,48px);height:auto;min-height:max(60px,8dvh);
     padding:7px 3px;pointer-events:auto;font-size:1.5rem;
+    background:rgb(14 20 26 / 66%);
   }
-  body.reader-side-controls .controls #previous {top:var(--reader-previous-top,50%);left:var(--reader-control-left,6px);right:auto}
-  body.reader-side-controls .controls #next {top:var(--reader-next-top,50%);right:var(--reader-control-right,6px);left:auto}
+  body.reader-side-controls .controls :is(#previous,#next):hover:not(:disabled) {
+    background:rgb(24 34 42 / 86%);
+  }
+  body.reader-side-controls .controls #previous {top:50%;left:var(--reader-control-left,6px);right:auto}
+  body.reader-side-controls .controls #next {top:50%;right:var(--reader-control-right,6px);left:auto}
   body.reader-side-controls .controls :is(#previous,#next) .portrait-label {
     display:block;order:2;font-size:.78rem;
   }

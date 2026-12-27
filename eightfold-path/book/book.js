@@ -409,7 +409,7 @@ function syncPortraitShoreCard() {
       a.top < b.bottom + gap && a.bottom > b.top - gap;
     const fits = authored.left >= safe.left - .5 && authored.right <= safe.right + .5 &&
       authored.top >= safe.top - .5 && authored.bottom <= safe.bottom &&
-      obstacles.filter(obstacle => !obstacle.movableArrow).every(obstacle => !overlap(authored,obstacle,8));
+      obstacles.every(obstacle => !overlap(authored,obstacle,8));
     if (fits) { hidePortraitShoreCard(); return; }
   }
   const native = getComputedStyle(source);
