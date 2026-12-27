@@ -17,8 +17,8 @@ import { getLiveWorldProgress } from '../game25D/world/progression.js?v=singleto
 import { REGIONAL_LANDMARKS } from '../game25D/regions.js?v=title-north-books-1';
 import { CONTINUOUS_LAYOUT as L, CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
-import { createAntigravityTerrain } from './terrain-patch.js?v=map-whitelist-20261226-1';
-import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js?v=ios-safari-webp-cull-20261220-4';
+import { createAntigravityTerrain } from './terrain-patch.js?v=map-batch2-20261227-1';
+import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js?v=map-batch2-20261227-1';
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
 import { createStorybookTraveller } from './traveller.js?v=webp-sutra-20261216-1';
@@ -2548,7 +2548,7 @@ export function createWorldController({
       },
       {
         cls: 'ag-effort-bridge-seam',
-        url: new URL('./assets/effort-bridge-seam-patch.webp?v=v20-curb', import.meta.url).href,
+        url: new URL('./assets/effort-bridge-seam-patch.webp?v=map-batch2-20261227-1', import.meta.url).href,
         left: '5250px',
         top: '3384px',
         width: '1411px',
@@ -2674,6 +2674,38 @@ export function createWorldController({
         width: '926px',
         height: '362px',
       },
+      {
+        cls: 'ag-bamboo-upper-road-widened',
+        url: new URL('./assets/bamboo-upper-road-widened-patch.webp?v=map-batch2-20261227-1', import.meta.url).href,
+        left: '7160px',
+        top: '2620px',
+        width: '640px',
+        height: '360px',
+      },
+      {
+        cls: 'ag-bamboo-pier-noposts',
+        url: new URL('./assets/bamboo-pier-noposts-patch.webp?v=map-batch2-20261227-1', import.meta.url).href,
+        left: '7520px',
+        top: '2950px',
+        width: '640px',
+        height: '360px',
+      },
+      {
+        cls: 'ag-wisdom-waterfall-nopost',
+        url: new URL('./assets/wisdom-waterfall-nopost-patch.webp?v=map-batch2-20261227-1', import.meta.url).href,
+        left: '10360px',
+        top: '2500px',
+        width: '360px',
+        height: '270px',
+      },
+      {
+        cls: 'ag-wisdom-twelve-court-12spokes',
+        url: new URL('./assets/wisdom-twelve-court-12spokes-patch.webp?v=map-batch2-20261227-1', import.meta.url).href,
+        left: '9440px',
+        top: '2720px',
+        width: '540px',
+        height: '360px',
+      },
     ];
     stage.style.backgroundImage = `url("${uniformOceanUrl}")`;
     stage.style.backgroundRepeat = 'repeat';
@@ -2745,6 +2777,7 @@ export function createWorldController({
       '[data-occluder="fjord:far-quay-open-rail-1"]',
       '[data-occluder="fjord:far-quay-open-rail-2"]',
       '[data-occluder^="fjord:far-coastal-wall-"]',
+      '[data-occluder^="wisdom:court-stela-"]',
     ];
     for (const sel of ghostOccluderSelectors) {
       for (const el of world.querySelectorAll(sel)) {
@@ -2757,12 +2790,12 @@ export function createWorldController({
     const foregroundOccluders = [
       {
         id: 'ag-occ-bamboo-dock-posts',
-        url: new URL('./assets/occ-bamboo-dock-posts.webp', import.meta.url).href,
+        url: new URL('./assets/occ-bamboo-dock-posts.webp?v=map-batch2-20261227-1', import.meta.url).href,
         left: 7428,
         top: 3070,
-        width: 412,
+        width: 70,
         height: 174,
-        footPixel: { x: 7697, y: 3255 },
+        footPixel: { x: 7460, y: 3255 },
       },
       {
         id: 'ag-occ-wisdom-wheel-bollard',

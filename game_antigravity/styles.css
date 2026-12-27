@@ -3465,8 +3465,7 @@ html[data-ag-canvas-world="1"] #wisdom-world .continuous-seam {
 html[data-ag-canvas-world="1"] #wisdom-world .continuous-scenery-plate,
 html[data-ag-canvas-world="1"] #wisdom-world .continuous-occluder,
 html[data-ag-canvas-world="1"] #wisdom-world .continuous-northsea-peaks,
-html[data-ag-canvas-world="1"] #wisdom-world .continuous-northern-scenery,
-html[data-ag-canvas-world="1"] #wisdom-world .ag-effort-bridge-seam {
+html[data-ag-canvas-world="1"] #wisdom-world .continuous-northern-scenery {
   display: none !important;
 }
 @media (orientation: portrait) and (max-width: 760px) {
@@ -3484,8 +3483,7 @@ html[data-ag-canvas-world="1"] #wisdom-world .ag-effort-bridge-seam {
   #wisdom-world .continuous-scenery-plate,
   #wisdom-world .continuous-occluder,
   #wisdom-world .continuous-northsea-peaks,
-  #wisdom-world .continuous-northern-scenery,
-  #wisdom-world .ag-effort-bridge-seam {
+  #wisdom-world .continuous-northern-scenery {
     display: none !important;
   }
 }

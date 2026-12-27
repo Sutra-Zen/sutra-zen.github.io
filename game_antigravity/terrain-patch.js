@@ -1,6 +1,6 @@
 import {NORTHSEA_HULL_OUTLINE} from '../game25D/northsea/boat-footprint.js?v=title-north-books-1';
 import {NORTHERN_WATER_VERSION,NORTHERN_WATER_BOUNDS,certifiedNorthernWaterPixel} from './northern-water-gates.js?v=harbor-water-continuity-20261213-2';
-import {WALKABLE_MASK_VERSION,isWalkableMaskPixel} from './walkable-mask-data.js?v=whitelist-20261226-1';
+import {WALKABLE_MASK_VERSION,isWalkableMaskPixel} from './walkable-mask-data.js?v=whitelist-20261227-1';
 const WATER_PPU=24,WATER_SIN=Math.SQRT1_2;
 const WATER_HULL_PROBES=[...NORTHSEA_HULL_OUTLINE];
 for(let i=0;i<NORTHSEA_HULL_OUTLINE.length;i++){
@@ -126,15 +126,22 @@ const BLOCKED_POLYGONS = [
   buildPoly('effort-bridge-west-railing', 'effort', [
     [5560, 3125], [5688, 3125], [5692, 3240], [5762, 3330], [5762, 3380], [5560, 3380],
   ]),
-  // Effort: wooden bridge east railing & glowing lantern post south-east of 十善業道街 (clear of timber deck at x<=5945)
+  // Effort: wooden bridge east railing, glowing lantern post & pink flower bush south-east of 十善業道街
   buildPoly('effort-bridge-east-railing', 'effort', [
-    [5980, 3145], [6155, 3145], [6155, 3385], [6065, 3385], [5960, 3278],
+    [5925, 3115], [5965, 3062], [6105, 3055], [6160, 3085],
+    [6160, 3385], [6035, 3385], [5925, 3260], [5915, 3185],
   ]),
-  // Fjord: bright green pine canopy & rocks south-east of 四不壞淨港 (tightly hugs tree/rocks; leaves yellow dirt road open)
+  // Fjord: bright green pine canopy, rocks & SE purple lavender grass south-east of 四不壞淨港
   buildPoly('fjord-port-south-pine', 'fjord', [
     [2035, 2520], [2120, 2484], [2195, 2486], [2255, 2525],
-    [2325, 2565], [2362, 2605], [2340, 2645], [2390, 2660],
-    [2440, 2760], [1810, 2760], [1835, 2655], [1925, 2595],
+    [2315, 2548], [2390, 2588], [2462, 2612], [2505, 2675],
+    [2540, 2760], [1810, 2760], [1835, 2655], [1925, 2595],
+  ]),
+  // Fjord: west curve stone seawall parapet & rocks (keep kitten strictly on sunlit yellow dirt road north of parapet)
+  buildPoly('fjord-west-seawall-parapet', 'fjord', [
+    [210, 2225], [270, 2202], [355, 2190], [415, 2178], [472, 2154],
+    [528, 2132], [588, 2116], [650, 2114], [770, 2114], [875, 2124],
+    [895, 2134], [895, 2260], [210, 2320],
   ]),
   // Peninsula: red maple tree & grass mound inside the curve north-east of 正見・正志橋 (keep kitten on dirt road)
   buildPoly('peninsula-view-bridge-maple', 'peninsula', [
@@ -153,11 +160,19 @@ const BLOCKED_POLYGONS = [
 
 // Blocked water polygons in atlas pixel coordinates (never navigable by boat)
 const BLOCKED_WATER_POLYGONS = [
-  // Fjord: compact lighthouse roof peak & full-perimeter coastal reef shoals.
-  // Keeps northern shipping channel (y=2160..2325), harbor (879,2272), and faith-ferry (1345,2413) completely open.
+  // Fjord: compact lighthouse roof peak (y~2334) & full-perimeter coastal reef shoals.
+  // Keeps open bay above compact lighthouse (y<=2335), harbor (879,2272), and faith-ferry (1345,2413) navigable.
   buildPoly('fjord-lighthouse-reef-shoal', 'fjord', [
-    [585, 2500], [660, 2450], [760, 2365], [930, 2325], [1215, 2325],
-    [1285, 2390], [1295, 2540], [1150, 2680], [585, 2680],
+    [570, 2505], [660, 2425], [820, 2375], [960, 2358], [1015, 2340],
+    [1130, 2340], [1190, 2365], [1270, 2415], [1285, 2520], [1150, 2680], [570, 2680],
+  ]),
+];
+
+// Newly opened navigable sea where the retired tall lighthouse spire used to block base.isSailing().
+// Always evaluated AFTER BLOCKED_WATER_POLYGONS so the compact lighthouse peak & reefs stay protected.
+const EXTRA_NAVIGABLE_WATER_POLYGONS = [
+  buildPoly('fjord-lighthouse-open-bay', 'fjord', [
+    [860, 2200], [1240, 2200], [1240, 2370], [860, 2370],
   ]),
 ];
 
@@ -168,12 +183,40 @@ function isBlockedWaterPixel(ax, ay) {
   return null;
 }
 
+function isExtraNavigableWaterPixel(ax, ay) {
+  for (const poly of EXTRA_NAVIGABLE_WATER_POLYGONS) {
+    if (pointNearRect(ax, ay, poly.bounds, 0) && pointInPolygon(ax, ay, poly.points)) return poly;
+  }
+  return null;
+}
+
+// 16-vertex ellipse inside the raised rim of the repainted flat 12-spoke Twelve Links court
+const TWELVE_COURT_FLAT_POINTS = Array.from({ length: 16 }, (_, k) => [
+  Math.round(9684 + 152 * Math.cos((2 * Math.PI * k) / 16)),
+  Math.round(2896 + 63 * Math.sin((2 * Math.PI * k) / 16)),
+]);
+
 // Extra walkable dry-earth support polygons in atlas pixel coordinates
 const EXTRA_WALKABLE_POLYGONS = [
   // Wisdom: Six-Senses Waterfall east bridgehead connecting bridge (y~2551) cleanly to earth slope (y~2615)
   buildPoly('wisdom-waterfall-east-bridgehead', 'wisdom', [
     [10475, 2530], [10625, 2530], [10635, 2635], [10485, 2635],
   ], { fixedHeight: 0.95 }),
+
+  // Wisdom: flat 12-spoke Twelve Links court terrace (replaces the 11 retired upright stela holes)
+  buildPoly('wisdom-twelve-court-flat-terrace', 'wisdom', TWELVE_COURT_FLAT_POINTS, { fixedHeight: 0.9 }),
+
+  // Bamboo: upward-widened yellow dirt road above the thatched bamboo roof
+  buildPoly('bamboo-upper-road-widened', 'bamboo', [
+    [7160, 2762], [7280, 2776], [7410, 2782], [7550, 2782], [7655, 2795],
+    [7655, 2855], [7500, 2848], [7350, 2845], [7160, 2835],
+  ], { fixedHeight: 0.85 }),
+
+  // Sand Sea: clean yellow sand corridor between the lower-right bronze mirror base and lower rocks/flowers
+  buildPoly('sandsea-lower-mirror-south-pass', 'sandsea', [
+    [3030, 2788], [3125, 2804], [3225, 2804], [3315, 2784],
+    [3315, 2828], [3225, 2848], [3135, 2852], [3045, 2834],
+  ]),
 
   // Peninsula: Ethics Plaza wide open earth & grassy flowerbeds (kitten walks naturally across all 4 beds)
   buildPoly('peninsula-ethics-plaza-clear', 'peninsula', [
@@ -185,16 +228,16 @@ const EXTRA_WALKABLE_POLYGONS = [
     [2460, 4445], [2545, 4445], [2545, 4575], [2460, 4575],
   ]),
 
-  // Fjord: widened northwest quay earth promenade after removing the docked sailboat
+  // Fjord: widened northwest quay earth promenade (trimmed north of the stone seawall parapet)
   buildPoly('fjord-nw-quay-widened', 'fjord', [
-    [555, 2112], [670, 2080], [780, 2074], [895, 2086],
-    [895, 2146], [780, 2138], [670, 2142], [555, 2168],
+    [555, 2070], [670, 2068], [780, 2070], [895, 2082],
+    [895, 2124], [780, 2114], [670, 2114], [555, 2124],
   ]),
 
-  // Fjord: 2x-widened west curve inland yellow dirt road (trimmed strictly to painted dirt by the whitelist mask)
+  // Fjord: 2x-widened west curve inland yellow dirt road (trimmed strictly north of stone seawall parapet)
   buildPoly('fjord-west-curve-widened', 'fjord', [
     [120, 2145], [260, 2132], [385, 2116], [468, 2070], [585, 2068],
-    [585, 2122], [465, 2170], [340, 2195], [210, 2215], [120, 2242],
+    [585, 2116], [528, 2132], [472, 2154], [415, 2178], [355, 2190], [270, 2202], [200, 2218], [120, 2242],
   ]),
 ];
 const ALL_PATCH_POLYGONS = [...BLOCKED_POLYGONS, ...EXTRA_WALKABLE_POLYGONS];
@@ -210,7 +253,7 @@ export function createAntigravityTerrain(base) {
     if(isBlockedWaterPixel(pixel.x,pixel.y)){
       if(waterPointCache.size>60000)waterPointCache.clear();waterPointCache.set(k,false);return false;
     }
-    if(base.isSailing({x,z})){
+    if(isExtraNavigableWaterPixel(pixel.x,pixel.y)||base.isSailing({x,z})){
       if(waterPointCache.size>60000)waterPointCache.clear();waterPointCache.set(k,true);return true;
     }
     if(!certifiedNorthernWaterPixel(pixel.x,pixel.y))return false;
@@ -249,7 +292,7 @@ export function createAntigravityTerrain(base) {
     const a=seaPixel(start.x,start.z),b=seaPixel(start.x+delta.x,start.z+delta.z),r=NORTHERN_WATER_BOUNDS;
     const minX=Math.min(a.x,b.x),maxX=Math.max(a.x,b.x),minY=Math.min(a.y,b.y),maxY=Math.max(a.y,b.y);
     if(maxX>=r.left&&minX<=r.right&&maxY>=r.top&&minY<=r.bottom)return true;
-    for(const poly of BLOCKED_WATER_POLYGONS){
+    for(const poly of [...BLOCKED_WATER_POLYGONS,...EXTRA_NAVIGABLE_WATER_POLYGONS]){
       if(maxX>=poly.bounds.minX-80&&minX<=poly.bounds.maxX+80&&maxY>=poly.bounds.minY-80&&minY<=poly.bounds.maxY+80)return true;
     }
     return false;
@@ -509,13 +552,19 @@ export function createAntigravityTerrain(base) {
     return sample(center.x, center.z, { radius: .2 }).walkable ? { ...point, ...center } : nearestWalkable(point, { radius: .2 });
   }
 
+  const SNAPPABLE_BLOCK_REASONS = new Set([
+    'ag-whitelist-offroad',
+    'fjord-west-seawall-parapet',
+    'fjord-port-south-pine',
+    'effort-bridge-east-railing',
+  ]);
   function sanitizeLandRoutePoint(point) {
     const bp = bridgePoint(point);
     if (!bp || !Number.isFinite(bp.x) || !Number.isFinite(bp.z)) return bp;
     const cur = sample(bp.x, bp.z, { radius: 0.2, ignoreLocks: true });
     if (cur.walkable || cur.transport === 'boat' || cur.lockedLandmark) return bp;
-    if (cur.blockedReason === 'ag-whitelist-offroad') {
-      const snapped = nearestWalkable(bp, { radius: 0.2, ignoreLocks: true, maxRadius: 2.2 });
+    if (SNAPPABLE_BLOCK_REASONS.has(cur.blockedReason)) {
+      const snapped = nearestWalkable(bp, { radius: 0.2, ignoreLocks: true, maxRadius: 3.5 });
       if (snapped && sample(snapped.x, snapped.z, { radius: 0.2, ignoreLocks: true }).walkable) {
         return { ...bp, x: snapped.x, z: snapped.z, y: snapped.height ?? bp.y ?? 0 };
       }
@@ -525,12 +574,24 @@ export function createAntigravityTerrain(base) {
 
   const pathStationStepsApproach = base.pixelToWorld({ x: 10815, y: 3072 });
   const pathStationStepsPoint = base.pixelToWorld(PATH_STATION_STEPS_PIXEL);
+  const fjordWestCurvePoints = [
+    [355, 2172], [450, 2124], [550, 2104], [590, 2104], [625, 2098], [685, 2095],
+  ].map(([x, y]) => base.pixelToWorld({ x, y }));
+  const fjordPeninsulaJoin0 = fjordWestCurvePoints[0];
+  const fjordPeninsulaJoin1 = base.pixelToWorld({ x: 307, y: 2176 });
 
-  // Re-register obsolete water-side/off-road guide points and shorten wisdom:station-veranda
-  // so the Eightfold Waystation route stops cleanly on the front stone steps before the pillars.
+  // Re-register obsolete water-side/off-road guide points, shorten wisdom:station-veranda
+  // to the front stone steps, and guide fjord:far-peninsula-road along the widened yellow dirt curve.
   const routes = base.routes.map(route => {
     if (route.id === 'wisdom:station-veranda' && route.points?.length >= 2) {
       return { ...route, points: [route.points[0], pathStationStepsApproach, pathStationStepsPoint] };
+    }
+    if (route.id === 'fjord:far-peninsula-road') {
+      return { ...route, points: [...fjordWestCurvePoints.slice(0, -1), sanitizeLandRoutePoint(route.points[route.points.length - 1])] };
+    }
+    if (route.id === 'fjord-peninsula' && route.points?.length >= 3) {
+      const rest = route.points.slice(2).map(sanitizeLandRoutePoint);
+      return { ...route, points: [fjordPeninsulaJoin0, fjordPeninsulaJoin1, ...rest] };
     }
     if (route.kind === 'sea') return route;
     const points = route.points.map(sanitizeLandRoutePoint);
@@ -616,7 +677,7 @@ export function createAntigravityTerrain(base) {
     return isChariot(point) ? CHARIOT_SPEED : speedAt(point);
   }
   function heightAt(x, z) {
-    if (Number.isFinite(x)&&Number.isFinite(z)) {const p=seaPixel(x,z),b=NORTHERN_WATER_BOUNDS;if(p.x>=b.left&&p.x<=b.right&&p.y>=b.top&&p.y<=b.bottom&&pointWater(x,z))return 0;}
+    if (Number.isFinite(x)&&Number.isFinite(z)) {const p=seaPixel(x,z),b=NORTHERN_WATER_BOUNDS;if(((p.x>=b.left&&p.x<=b.right&&p.y>=b.top&&p.y<=b.bottom)||isExtraNavigableWaterPixel(p.x,p.y))&&pointWater(x,z))return 0;}
     if (!Number.isFinite(x) || !Number.isFinite(z)) return base.heightAt(x, z);
     const k = spatialKey(x, z, 4);
     if (heightCache.has(k)) return heightCache.get(k);
