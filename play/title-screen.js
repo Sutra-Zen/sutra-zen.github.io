@@ -1,4 +1,4 @@
-import {store} from './collection/store.js?v=map-whitelist-20261226-2';
+import {store} from './collection/store.js?v=anapana-art-20261227-1';
 import {GAME_UI as T} from './game-ui-text.js?v=painted-world-game-1';
 import {initializePrologue} from './prologue/prologue.js?v=game-four-languages-20261212-1';
 import {authorReviewEnabled,resetAuthorJourney} from './title-review.js?v=joy-walk-game-1';

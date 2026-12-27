@@ -1,5 +1,5 @@
-import { CATALOG } from '../collection/catalog.js?v=map-whitelist-20261226-2';
-import { getGameBookAccess, isFinalGameBookRevealed } from './eligibility.js?v=map-whitelist-20261226-2';
+import { CATALOG } from '../collection/catalog.js?v=anapana-art-20261227-1';
+import { getGameBookAccess, isFinalGameBookRevealed } from './eligibility.js?v=anapana-art-20261227-1';
 import {
   routeOrder, FINAL_BOOK_ID, FIRST_THIRTEEN, rewardDefinitions,
   combinationScenes, facultiesSources, landmarkBooks, endingDefinition,

@@ -2,10 +2,10 @@
 // Reuses the canonical continuous terrain, artwork, navigation, boat/kitten
 // renderer, and local saves without modifying game25D/ or play/.
 import * as THREE from 'three';
-import { store } from '../play/collection/store.js?v=map-whitelist-20261226-2';
-import { CATALOG } from '../play/collection/catalog.js?v=map-whitelist-20261226-2';
+import { store } from '../play/collection/store.js?v=anapana-art-20261227-1';
+import { CATALOG } from '../play/collection/catalog.js?v=anapana-art-20261227-1';
 import { routeOrder, FINAL_BOOK_ID } from '../play/route/data.js?v=joy-walk-game-1';
-import { getGameBookAccess, isFinalGameBookRevealed } from '../play/route/eligibility.js?v=map-whitelist-20261226-2';
+import { getGameBookAccess, isFinalGameBookRevealed } from '../play/route/eligibility.js?v=anapana-art-20261227-1';
 import { PRIMARY_BOOK_LANDMARK } from '../play/worldmap-v4/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
@@ -17,7 +17,7 @@ import { getLiveWorldProgress } from '../game25D/world/progression.js?v=singleto
 import { REGIONAL_LANDMARKS } from '../game25D/regions.js?v=title-north-books-1';
 import { CONTINUOUS_LAYOUT as L, CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
-import { createAntigravityTerrain } from './terrain-patch.js?v=map-batch3-20261227-2';
+import { createAntigravityTerrain } from './terrain-patch.js?v=anapana-art-20261227-1';
 import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js?v=map-batch2-20261227-1';
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
@@ -35,7 +35,7 @@ import { getRegionExitLabelPlacement } from '../game25D/region-wayfinding.js?v=e
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs } from './prefs.js?v=game-four-languages-20261212-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
-import { formatBookEstimate } from './book-reading-meta.js?v=map-whitelist-20261226-2';
+import { formatBookEstimate } from './book-reading-meta.js?v=anapana-art-20261227-1';
 
 const POSITION_KEY = 'sutrazen.play.continuous-position.v1';
 const BOOKS_BY_ID = new Map(CATALOG.map(b => [b.id, b]));

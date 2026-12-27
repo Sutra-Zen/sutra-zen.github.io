@@ -23188,100 +23188,105 @@ window.ANAPANA_I18N = (() => {
       "id": "S02-inscription-1",
       "scene": "S02",
       "labelKey": "1 持戒無悔",
-      "left": 19.76227694710261,
-      "top": 38.835,
-      "width": 26.88251318004607,
-      "size": 2.9,
+      "left": 8.52,
+      "top": 43.38,
+      "width": 11.4,
+      "size": 1.92,
       "sizes": {
-        "en": 2,
-        "ja": 2.1
+        "en": 1.18,
+        "ja": 1.24
       },
+      "lineHeight": 1.08,
       "kind": "paper",
       "safeBox": [
-        6.321020357079573,
-        35.36,
-        33.20353353712564,
-        42.31
+        2.8,
+        40.3,
+        14.2,
+        46.5
       ]
     },
     {
       "id": "S02-inscription-2",
       "scene": "S02",
       "labelKey": "2 少欲少務",
-      "left": 80.47592253677122,
-      "top": 38.835,
-      "width": 27.086684166223634,
-      "size": 2.9,
+      "left": 91.43,
+      "top": 43.38,
+      "width": 11.3,
+      "size": 1.92,
       "sizes": {
-        "en": 2,
-        "ja": 2.1
+        "en": 1.18,
+        "ja": 1.24
       },
+      "lineHeight": 1.08,
       "kind": "paper",
       "safeBox": [
-        66.9325804536594,
-        35.36,
-        94.01926461988305,
-        42.31
+        85.8,
+        40.3,
+        97.1,
+        46.5
       ]
     },
     {
       "id": "S02-inscription-3",
       "scene": "S02",
       "labelKey": "3 飲食知量",
-      "left": 21.27994794435584,
-      "top": 66.15,
-      "width": 21.778238525606945,
-      "size": 2.9,
+      "left": 8.49,
+      "top": 93.43,
+      "width": 11.4,
+      "size": 1.92,
       "sizes": {
-        "en": 2,
-        "ja": 2.1
+        "en": 1.2,
+        "ja": 1.28
       },
+      "lineHeight": 1.08,
       "kind": "paper",
       "safeBox": [
-        10.39082868155237,
-        62.4,
-        32.16906720715931,
-        69.9
+        2.8,
+        90.4,
+        14.2,
+        96.5
       ]
     },
     {
       "id": "S02-inscription-4",
       "scene": "S02",
       "labelKey": "4 警策清醒",
-      "left": 79.26450801878433,
-      "top": 66.45,
-      "width": 23.411606415027464,
-      "size": 2.9,
+      "left": 91.46,
+      "top": 93.43,
+      "width": 11.4,
+      "size": 1.92,
       "sizes": {
-        "en": 2,
-        "ja": 2.1
+        "en": 1.2,
+        "ja": 1.28
       },
+      "lineHeight": 1.08,
       "kind": "paper",
       "safeBox": [
-        67.5587048112706,
-        62.9,
-        90.97031122629807,
-        70.0
+        85.8,
+        90.4,
+        97.1,
+        96.5
       ]
     },
     {
       "id": "S02-inscription-5",
       "scene": "S02",
       "labelKey": "5 空閑寂靜",
-      "left": 50.0,
-      "top": 66.35,
-      "width": 22.322694488747118,
-      "size": 2.9,
+      "left": 49.97,
+      "top": 79.54,
+      "width": 11.4,
+      "size": 1.92,
       "sizes": {
-        "en": 2,
-        "ja": 2.1
+        "en": 1.2,
+        "ja": 1.28
       },
+      "lineHeight": 1.08,
       "kind": "paper",
       "safeBox": [
-        38.838652755626434,
-        62.8,
-        61.16134724437355,
-        69.89999999999999
+        44.3,
+        76.5,
+        55.7,
+        82.6
       ]
     },
     {
@@ -24399,11 +24404,11 @@ window.ANAPANA_I18N = (() => {
             0
           ],
           [
-            30.169317598768597,
+            30.054,
             0
           ],
           [
-            30.169317598768597,
+            30.054,
             100
           ],
           [
@@ -24413,43 +24418,43 @@ window.ANAPANA_I18N = (() => {
         ],
         "p2": [
           [
-            30.169317598768597,
+            30.054,
             0
           ],
           [
-            49.97434581836839,
+            49.77,
             0
           ],
           [
-            49.97434581836839,
+            49.77,
             100
           ],
           [
-            30.169317598768597,
+            30.054,
             100
           ]
         ],
         "p3": [
           [
-            49.97434581836839,
+            49.77,
             0
           ],
           [
-            69.62544894817854,
+            69.717,
             0
           ],
           [
-            69.62544894817854,
+            69.717,
             100
           ],
           [
-            49.97434581836839,
+            49.77,
             100
           ]
         ],
         "p4": [
           [
-            69.62544894817854,
+            69.717,
             0
           ],
           [
@@ -24461,25 +24466,25 @@ window.ANAPANA_I18N = (() => {
             100
           ],
           [
-            69.62544894817854,
+            69.717,
             100
           ]
         ]
       },
       "measurement": {
-        "image": "images/wide/S07-wide-v2.jpg",
+        "image": "images/wide/S07-wide-v3.webp",
         "dividerNativeX": [
-          589,
-          975,
-          1358
+          785,
+          1300,
+          1821
         ],
         "integerCropXYXY": [
-          1,
           0,
-          1950,
-          806
+          0,
+          2612,
+          1080
         ],
-        "method": "Actual new cream divider centerlines, normalized after integer crop; original panel-focus-data.js remains byte-identical."
+        "method": "Measured cream divider centerlines on 2612x1080 S07-wide-v3.webp; original panel-focus-data.js remains byte-identical."
       }
     },
     "S08": {
@@ -24491,11 +24496,11 @@ window.ANAPANA_I18N = (() => {
             0
           ],
           [
-            30.153846153846153,
+            29.786,
             0
           ],
           [
-            30.153846153846153,
+            29.786,
             100
           ],
           [
@@ -24505,43 +24510,43 @@ window.ANAPANA_I18N = (() => {
         ],
         "p2": [
           [
-            30.153846153846153,
+            29.786,
             0
           ],
           [
-            49.94871794871795,
+            49.502,
             0
           ],
           [
-            49.94871794871795,
+            49.502,
             100
           ],
           [
-            30.153846153846153,
+            29.786,
             100
           ]
         ],
         "p3": [
           [
-            49.94871794871795,
+            49.502,
             0
           ],
           [
-            69.84615384615384,
+            69.602,
             0
           ],
           [
-            69.84615384615384,
+            69.602,
             100
           ],
           [
-            49.94871794871795,
+            49.502,
             100
           ]
         ],
         "p4": [
           [
-            69.84615384615384,
+            69.602,
             0
           ],
           [
@@ -24553,29 +24558,29 @@ window.ANAPANA_I18N = (() => {
             100
           ],
           [
-            69.84615384615384,
+            69.602,
             100
           ]
         ]
       },
       "measurement": {
-        "image": "images/wide/S08-wide-v3.webp",
+        "image": "images/wide/S08-wide-v4.webp",
         "nativeDimensions": [
-          1950,
-          807
+          2612,
+          1080
         ],
         "integerCropXYXY": [
           0,
           0,
-          1950,
-          806
+          2612,
+          1080
         ],
         "dividerNativeX": [
-          588,
-          974,
-          1362
+          778,
+          1293,
+          1818
         ],
-        "method": "Centerlines of the three actual continuous cream separators on accepted r4 native; normalized to cropped delivery."
+        "method": "Measured cream divider centerlines on 2612x1080 S08-wide-v4.webp."
       }
     }
   }
@@ -24591,7 +24596,7 @@ window.ANAPANA_I18N = (() => {
     "image": "../assets/S02.webp",
     "key": "S02",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S02-wide.webp?v=anapana-wide-20261208-1-517a1962c271"
+    "wide": "images/wide/S02-wide-v2.webp?v=anapana-art-20261227-1"
   },
   {
     "image": "../assets/S03.webp",
@@ -24621,13 +24626,13 @@ window.ANAPANA_I18N = (() => {
     "image": "../assets/S07.webp",
     "key": "S07",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S07-wide-v2.jpg?v=targeted-corrections-2"
+    "wide": "images/wide/S07-wide-v3.webp?v=anapana-art-20261227-1"
   },
   {
     "image": "../assets/S08.webp",
     "key": "S08",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S08-wide-v3.webp?v=targeted-corrections-3"
+    "wide": "images/wide/S08-wide-v4.webp?v=anapana-art-20261227-1"
   },
   {
     "image": "../assets/S09.webp",

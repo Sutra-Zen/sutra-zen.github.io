@@ -560,7 +560,7 @@ window.addEventListener('pageshow',()=>{s10ReadingConnected=true;queueDocumentCo
     for(const[name,value]of Object.entries(properties))element.style.setProperty(name,value);
     element.dataset.mindfulnessResponsiveControl=JSON.stringify({scene:page.dataset.scene,dx,dy});
   }
-  const S19_CONTROL_PLANS={"phone":{"prev":{"v":[-5.9,-7.2]},"next":{"v":[6,30.5]}},"ipad":{"prev":{"v":[0,0],"mode":"transparent-44"},"next":{"v":[12,50.2],"mode":"opaque-44"}},"short-landscape":{"prev":{"v":[0.7,55.9],"mode":"transparent-44"},"next":{"v":[4,34.6],"mode":"transparent-44"}}};
+  const S19_CONTROL_PLANS={"phone":{"prev":{"v":[-5.9,-7.2]},"next":{"v":[6,30.5]}},"ipad":{"prev":{"v":[0,0],"mode":"opaque-44"},"next":{"v":[12,50.2],"mode":"opaque-44"}},"short-landscape":{"prev":{"v":[0.7,55.9],"mode":"opaque-44"},"next":{"v":[4,34.6],"mode":"opaque-44"}}};
   function rememberS19(element,names){
     let record=owned.get(element);
     if(!record){record={hadStyle:element.hasAttribute('style'),properties:{},bookResponsive:{present:element.hasAttribute('data-book-responsive-control'),value:element.getAttribute('data-book-responsive-control')}};owned.set(element,record);}
@@ -583,11 +583,10 @@ window.addEventListener('pageshow',()=>{s10ReadingConnected=true;queueDocumentCo
       if(Math.hypot(dx,dy)>64)throw Error('Mindfulness S19 arrow exceeded landscape64px.');rememberS19(e,['translate']);
       if(mode!=='native'){
         const properties={'width':'44px','min-width':'44px','max-width':'44px','height':'44px','min-height':'44px','max-height':'44px','padding':'0px','box-sizing':'border-box','font-size':cs.fontSize,'line-height':cs.lineHeight,'font-weight':cs.fontWeight,'font-family':cs.fontFamily};
-        if(mode==='transparent-44')Object.assign(properties,{'border':'0px none transparent','background':'transparent','box-shadow':'none','backdrop-filter':'none','-webkit-backdrop-filter':'none'});
         rememberS19(e,Object.keys(properties));for(const[name,value]of Object.entries(properties))e.style.setProperty(name,value,'important');
       }
       const sized=e.getBoundingClientRect(),resizeDx=(sized.left+sized.right-r.left-r.right)/2,ownX=dx-((sized.left+sized.right)/2-nativeRailX),ownY=dy-((sized.top+sized.bottom)/2-parent.innerHeight/2);
-      const liveY='calc('+(dy-((sized.top+sized.bottom)/2-parent.innerHeight/2-sharedY))+'px - var('+sharedName+', 0px))';e.style.setProperty('translate',ownX+'px '+liveY);e.dataset.bookResponsiveControl=JSON.stringify({scene:'S19',profile,mode,nativeRailCenter:[nativeRailX,parent.innerHeight/2],nativeSize,dx:ownX,dy:ownY,baseTotalY,resizeDx,totalDx:dx,totalDy:dy,liveY,reason:'measured-complete-monsters-and-glyph-clearance'});
+      const liveY='calc('+(dy-((sized.top+sized.bottom)/2-parent.innerHeight/2-sharedY))+'px - var('+sharedName+', 0px))';e.style.setProperty('translate',ownX+'px '+liveY);e.dataset.bookResponsiveControl=JSON.stringify({scene:'S19',profile,mode:mode!=='native'?'opaque-44':'native',nativeRailCenter:[nativeRailX,parent.innerHeight/2],nativeSize,dx:ownX,dy:ownY,baseTotalY,resizeDx,totalDx:dx,totalDy:dy,liveY,reason:'measured-complete-monsters-and-glyph-clearance'});
     }
   }
 
