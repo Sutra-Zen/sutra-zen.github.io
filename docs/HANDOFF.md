@@ -1,3 +1,33 @@
+# 2026-12-27｜峽灣防誤觸登船、結局山路僧袍背面修正、綠洲灌木／竹林窄道與閱讀器兩處 UI 修復
+
+接續 `main`（PR #254，`2036f6b`），依作者實測回饋完成 6 項體驗與視覺修正（`game25D/` 原始模組與 `googlee0c995331ec518ae.html` 維持原樣不動）：
+
+## 修改內容
+1. **淨信峽灣西岸碼頭防誤觸登船＋封補 `x = 1100` 隱形細縫牆（`game_antigravity/world.js`、`terrain-patch.js`）**
+   - 根因：(a) 淨信峽灣與半島銜接處 `x = 1100` 存在 2px 隱形阻擋細縫（`current-painting-coast-or-verge`），使小貓從海陸港屋前往左走時恰好在碼頭邊緣被擋住；(b) 手動步行 `tick()` 對 `walk -> boat` 未加嚴格方向與岸緣門檻，略微偏下（`dot >= 0.3`）即觸發自動變船。
+   - 修法：於 `terrain-patch.js` 新增 `fjord-harbor-x1100-seam`（`x = 1080..1120, y = 2064..2144`）打通海陸港往西走廊；並於 `world.js` 要求手動步行經過碼頭時必須**筆直朝海面推進**（`dot(delta, normal) >= 0.92`）且**抵達水岸阻擋邊緣**才自動登船（點擊浮動「登船出海」膠囊、右下角按鈕與點海面自動尋路仍維持一鍵登船）。
+2. **結局山路插畫小貓僧袍背面修正（`play/ending/assets/ending-path.webp`、`play/ending/ending.js`、`game_antigravity/story-overlay.js`）**
+   - 原圖小貓為背影卻於背部誤繪正面交領（V 領）；重新精修並僅於小貓僧袍區域無縫融合為正確的圓弧後領、平整背部褶皺與整齊腰帶（其餘 95% 背景、山景、花草、貓頭、耳朵、尾巴與肉球像素完全保留原圖），於 `play/ending/ending.js` 加入 `?v=ending-robe-20261227-1` 快取更新。
+3. **正念沙海「四念處綠洲」南緣黃花灌木防破圖（`game_antigravity/terrain-patch.js`、`walkable-mask-data.js`）**
+   - 新增 `sandsea-oasis-south-bush`（`x = 3485..3765, y = 2728..2872`）阻擋多邊形並同步更新白名單遮罩（`whitelist-20261227-2`），防止小貓站入或蓋過綠洲南緣黃花灌木叢，同時維持上方大片黃沙廣場寬敞通行。
+4. **禪定竹林下橋通往「止觀雙溪」窄道拓寬（`game_antigravity/terrain-patch.js`、`walkable-mask-data.js`）**
+   - 原下側木橋與進「止觀雙溪」彎道（`x = 8000..8350`）在原始地形與遮罩僅剩 `16–20px` 寬導致步行易卡住；新增 `bamboo-calm-streams-sw-pass` 貼齊實際繪製橋面與黃土路面（避開上方粉紅花坡與下方大石蕨草），將全程通行寬度提升至 `40–58px`。
+5. **《四正勤》S03 分格對焦遮黑層級修復（`game_antigravity/reader.js`）**
+   - 根因：`reader.js` 將 `#image-stage` 升至 `z-index: 2`，使 DOM 順序較後的 `#art-scene-labels` 繪製在同為 `z-index: 2` 的 `#wide-panel-focus` 上方，造成具備不透明米白底牌的「方便實修」在未聚焦時未被遮暗。
+   - 修法：新增 `html body.ag-inner-illustrated .page .scene #wide-panel-focus { z-index: 3 !important; }`，讓所有分格對焦黑罩正確覆蓋非作用格內的圖片與所有不透明疊字底牌（作用格維持透明清晰）。
+6. **《安那般那與止觀》第 8 幕（及《四如意足》《四向四果與十結》）保留「上一頁／下一頁」深色底色（`anapana/book/book.js`、`iddhipada/book/book.js`、`four-fruits-ten-fetters/book/book.js` 及對應 `index.html`）**
+   - 移除 `transparent-44` 對 `#ag-prev`／`#ag-next` 強制清空 `background`／`border` 的舊規則（改採 `opaque-44` 保留統一深色半透明底色與邊框），並在直式閱讀器已啟用底部單排控制列（`data-portrait-cohesive`）時跳過舊版直式位移。
+
+## 驗證
+- **全圖地形與尋路（Node.js）**：綠洲南緣灌木 5 項斷言全過；竹林木橋至止觀雙溪走廊最小寬度 `40px`（`40–58px`）；從峽灣碼頭 `(1051, 2095)` 純往西步行流暢通過至 `(592, 2095)` 且不誤觸變船；主要地標與跨海／半島尋路全數通過。
+- **靜態與自動化檢查**：`check-route.mjs`、`check-game25d-display-landmarks.mjs`、`build-book-reading-meta.py --check`、`build-guide-book-assets.cjs --check`、`build-seo.py --check` 與全部修改 JS 檔 `node --check` 通過；`googlee0c995331ec518ae.html` SHA-256 維持 `05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225` 不變。
+- **Playwright（Linux Headless Chromium，0 console／page 錯誤）**：
+  - 《四正勤》S03 第 1 格聚焦時 `#wide-panel-focus`（`z-index: 3`）正確遮暗第 2 格「方便實修」，切至第 2 格時明亮清晰。
+  - 《安那般那與止觀》S08 於 iPad 橫式（`1180×820`）右側「下一頁」保有深色底色 `rgba(14, 20, 26, 0.62)` 與邊框；手機直式（`390×844`）底部單排按鈕不被覆寫位移。
+- **未驗證限制**：本次瀏覽器驗證為 Linux Headless Chromium 模擬，非實體 iPhone／iPad Safari 實機觸控測試。
+
+---
+
 # 2026-12-27｜世界地圖第二批 12 項微調、iOS PWA 背景切回音樂自動恢復與《四正勤》S03 寬螢幕滿版修復
 
 接續 `main`（PR #253，`731c1c6`），依作者實測回饋完成世界地圖 6 處地形／白名單／航道精修、5 組已核可地圖補繪貼片（含跨海木橋海色統一與 iPad 岸石接縫修復）、iOS PWA 背景切換恢復音樂，以及《四正勤》第 3 幕（`S03`）寬螢幕手機左右滿版修復（`game25D/` 原始模組與 `googlee0c995331ec518ae.html` 全數維持原樣）：
