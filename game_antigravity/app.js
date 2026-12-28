@@ -2,7 +2,7 @@
 // Warm storybook title screen + optional standalone scripture reader + cutscenes +
 // live 2.5D continuous world + live overlay 78-event mainline story & ending.
 import { prewarmPreparedWebpCache } from './webp-accel.js?v=map-batch2-20261227-1';
-import { store } from '../play/collection/store.js?v=anapana-art-20261227-1';
+import { store } from '../play/collection/store.js?v=anapana-s12-20261228-1';
 import { CATALOG } from '../play/collection/catalog.js?v=anapana-art-20261227-1';
 import { routeOrder } from '../play/route/data.js?v=joy-walk-game-1';
 import { TRAIN_SCENE_IDS } from '../play/opening/data.js?v=joy-walk-game-1';
@@ -11,11 +11,11 @@ import { BOOK_FLOWS } from '../play/story/handoff.js?v=webp-sutra-20261216-1';
 import { ENDING_FINISHED_ID } from '../play/story/flow.js?v=singleton-store-20261220-2';
 import { exportJourneyBackup, restoreJourneyBackup, resetJourney } from '../play/journey-save.js?v=singleton-store-20261220-2';
 import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20261227-1';
-import { createStoryOverlay } from './story-overlay.js?v=anapana-art-20261227-1';
+import { createStoryOverlay } from './story-overlay.js?v=anapana-s12-20261228-1';
 import { createCutsceneController } from './cutscenes.js?v=ipad-landscape-20261224-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { createReaderHost } from './reader-host.js?v=fixed-nav-20261227-1';
+import { createReaderHost } from './reader-host.js?v=anapana-s12-20261228-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
 import { readerEntryLabel, openSutraReader } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 
@@ -274,7 +274,7 @@ function ensureWorld() {
       updateLoadProgressUI(pct, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total: unifiedTotal });
     }
   });
-  worldPromise = import('./world.js?v=anapana-art-20261227-1').then(({ createWorldController }) => {
+  worldPromise = import('./world.js?v=anapana-s12-20261228-1').then(({ createWorldController }) => {
     world = createWorldController({
       onLoadProgress: (loaded, total, label, vars = {}) => {
         const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;

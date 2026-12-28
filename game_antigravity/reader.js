@@ -3,9 +3,9 @@
 // strict 1->14 eligibility, saves bookmarks to the canonical store, renders
 // full-bleed cover/contain artwork + gradient subtitles, removes duplicate
 // controls, and expands full scripture & source on tapping the bottom band.
-import { store as localStore } from '../play/collection/store.js?v=anapana-art-20261227-1';
+import { store as localStore } from '../play/collection/store.js?v=anapana-s12-20261228-1';
 import { CATALOG } from '../play/collection/catalog.js?v=anapana-art-20261227-1';
-import { canReadGameBook, canReviewGameBook, canCompleteGameBook, getGameBookAccess, getEffectiveLastIndex as getSharedEffectiveLastIndex } from '../play/route/eligibility.js?v=anapana-art-20261227-1';
+import { canReadGameBook, canReviewGameBook, canCompleteGameBook, getGameBookAccess, getEffectiveLastIndex as getSharedEffectiveLastIndex } from '../play/route/eligibility.js?v=anapana-s12-20261228-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { entryComplete } from '../play/story/flow.js?v=singleton-store-20261220-2';
 import { issueFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20261227-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=fixed-nav-20261227-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=anapana-s12-20261228-1';
 import { installNoZoomGuard } from './no-zoom.js?v=fixed-nav-20261227-1';
 import { t, getLanguage } from './i18n.js?v=portrait-polish-20261224-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=anapana-art-20261227-1';
@@ -1662,7 +1662,6 @@ const GAME_SKIP_SCENE_VALUES = Object.freeze({
   'four-purities-six-recollections': new Set(['afterword']),
   'mindfulness': new Set(['afterword']),
   'right-effort': new Set(['S11']),
-  'anapana': new Set(['S12']),
   'four-fruits-ten-fetters': new Set(['afterword']),
 });
 
@@ -2138,9 +2137,13 @@ function openToc() {
     btn.className = 'ag-toc-item' + (opt.selected ? ' is-current' : '');
     const rawLabel = opt.textContent.trim();
     // Keep clean sequential scene numbering when a middle scene (e.g. four-truths #9) is omitted
-    btn.textContent = book.id === 'four-truths'
+    let label = book.id === 'four-truths'
       ? rawLabel.replace(/^\d+\s*(幕|Scene)/i, (_, unit) => `${idx + 1} ${unit}`).replace(/^Scene\s+\d+/i, `Scene ${idx + 1}`)
       : rawLabel;
+    if (book.id === 'anapana' && opt.value === 'S12') {
+      label = label.replace('片尾修行總覽', '修行總結').replace('片尾修行总览', '修行总结');
+    }
+    btn.textContent = label;
     btn.addEventListener('click', () => {
       select.value = opt.value;
       select.dispatchEvent(new Event('change', { bubbles: true }));
@@ -2214,7 +2217,7 @@ rawBookUrl.searchParams.delete('collectionReview');
 if (MULTILINGUAL_BOOKS.has(book.id) && activeLang !== 'zh-Hant') {
   rawBookUrl.searchParams.set('lang', activeLang);
 }
-rawBookUrl.searchParams.set('v', 'fixed-nav-20261227-1');
+rawBookUrl.searchParams.set('v', 'anapana-s12-20261228-1');
 
 frameEl.addEventListener('load', () => {
   try {
