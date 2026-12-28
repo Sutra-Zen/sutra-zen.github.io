@@ -1,7 +1,7 @@
 import { CITY_SPOTS } from './data.js?v=joy-walk-game-1';
 import { CATALOG } from '../collection/catalog.js?v=anapana-art-20261227-1';
-import { store } from '../collection/store.js?v=anapana-art-20261227-1';
-import { deriveCityState, routeOrder } from '../route/selectors.js?v=anapana-art-20261227-1';
+import { store } from '../collection/store.js?v=anapana-s12-20261228-1';
+import { deriveCityState, routeOrder } from '../route/selectors.js?v=anapana-s12-20261228-1';
 import {renderCityRewards,renderRewardSourcePreview} from './city-rewards.js?v=joy-walk-game-1';
 
 // Image-relative display positions; actual artwork anchors remain separate.

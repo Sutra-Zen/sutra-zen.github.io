@@ -357,3 +357,14 @@ html body.ag-inner-text-page .page.text-summary-scene .scene[data-summary-readin
 html body.ag-inner-text-page .page.text-summary-scene .scene[data-summary-reading-card] #summary-text{
  padding-inline:0;
 }
+/* In-game reader keeps the 5-part practice summary directly, without the
+   "片尾修行總覽" page heading or trailing "閱讀說明" editorial block
+   (standalone web reader retains both intact). */
+html body.ag-inner-text-page .page.text-summary-scene[data-scene="S12"] #page-title,
+html body.ag-inner-text-page .page.text-summary-scene[data-scene="S12"] #summary-text .editorial-note-section{
+ display:none !important;
+}
+html body.ag-inner-text-page .page.text-summary-scene[data-scene="S12"] #summary-text > section:not(.editorial-note-section):last-of-type,
+html body.ag-inner-text-page .page.text-summary-scene[data-scene="S12"] #summary-text > section:has(+ .editorial-note-section){
+ margin-bottom:0;
+}

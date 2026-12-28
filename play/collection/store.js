@@ -1,5 +1,5 @@
 import { CATALOG_IDS, CATALOG } from './catalog.js?v=anapana-art-20261227-1';
-import { canReadGameBook, canReviewGameBook, canCompleteGameBook, currentGameBookId, getEffectiveLastIndex } from '../route/eligibility.js?v=anapana-art-20261227-1';
+import { canReadGameBook, canReviewGameBook, canCompleteGameBook, currentGameBookId, getEffectiveLastIndex } from '../route/eligibility.js?v=anapana-s12-20261228-1';
 import {CURRENT_POSITIONS_REVISION,validateCollectionState} from './migrations.js?v=joy-walk-game-1';
 
 // Collection achievement never controls access to the public readers.

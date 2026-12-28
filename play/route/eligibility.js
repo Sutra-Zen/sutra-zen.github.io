@@ -14,7 +14,6 @@ export const GAME_TRAILING_SKIP_STEPS = Object.freeze({
   'four-purities-six-recollections': 1,
   'mindfulness': 1,
   'right-effort': 1,
-  'anapana': 1,
   'iddhipada': 1,
   'four-jhanas': 1,
   'five-roots-powers': 1,

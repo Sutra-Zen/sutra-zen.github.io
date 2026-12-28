@@ -145,7 +145,7 @@ const { store } = await import('../collection/store.js');
 
 check('all 14 books complete sequentially with trailing skips and backward flip protection straight to ending', () => {
   store.reset();
-  assert.equal(Object.keys(GAME_TRAILING_SKIP_STEPS).length, 13);
+  assert.equal(Object.keys(GAME_TRAILING_SKIP_STEPS).length, 12);
   for (let i = 0; i < expected.length; i += 1) {
     const id = expected[i];
     const book = routeBooks.find(b => b.id === id);

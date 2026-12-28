@@ -1,3 +1,21 @@
+# 2026-12-28｜《安那般那與止觀》遊戲內保留 S12 五段總結、僅移除「片尾修行總覽」大標題與「閱讀說明」
+
+接續 `main`（PR #257，`f00c5d9`），依作者截圖澄清與發佈授權，於分支 `fix/anapana-s12-keep-summary` 修正《安那般那與止觀》第 12 幕結尾呈現並合併上線：
+
+## 修改內容
+1. **遊戲內恢復 S12 總結頁（`play/route/eligibility.js`、`game_antigravity/reader.js`、`play/route/check-route.mjs`）**
+   - 自 `GAME_TRAILING_SKIP_STEPS` 移除 `'anapana': 1`（`check-route.mjs` 對應斷言回到 `12`），並自 `GAME_SKIP_SCENE_VALUES` 移除 `'anapana': new Set(['S12'])`，使遊戲內閱讀器恢復 12/12 幕，翻完 S11 後正常進入 S12 總結卡並顯示完成／複習完畢按鈕；遊戲目錄中 S12 標籤亦將「片尾修行總覽」整理為「修行總結」（簡體「修行总结」）。
+2. **遊戲內僅隱藏「片尾修行總覽」大標題與底部「閱讀說明」，完整保留中間五段總結（`anapana/book/book.js`、`anapana/book/book.css`）**
+   - 於 `anapana/book/book.js` 為 `item.editorialNote` 區塊加上 `.editorial-note-section` 類別，並於 `anapana/book/book.css` 以 `html body.ag-inner-text-page .page.text-summary-scene[data-scene="S12"]` 僅在遊戲內閱讀器隱藏 `#page-title` 與 `.editorial-note-section`，同時移除末段多餘底部留白；完整保留「一、禪定準備」至「五、十六勝行（止觀雙運）」對照表（四語同步）。獨立網頁版 `anapana/book/` 未帶 `ag-inner-text-page`，故完整保留大標題與閱讀說明。
+3. **快取鏈同步（`anapana-s12-20261228-1`）**
+   - 統一升級 `eligibility.js`／`store.js`／`selectors.js` 全呼叫端、`game_antigravity/{index,reader,shelf,city}.html`、`game_antigravity/{app,reader,reader-host,shelf,city,world,story-overlay}.js` 與 `anapana/book/index.html` 快取版號至 `anapana-s12-20261228-1`（確保單例模組不分裂），重建 `guide-book-assets.json`。
+
+## 驗證
+- **自動化與靜態檢查**：`build-guide-book-assets.cjs --check`、`build-seo.py --check`、`build-book-reading-meta.py --check`、`node play/route/check-route.mjs`（16,384 子集＋14 冊連貫完成）與修改 JS `node --check` 皆通過。
+- **Playwright（Linux Headless Chromium）實測截圖**：於 iPad 橫式（`1024×768`，繁中／英／日）、iPhone 橫式（`932×430`）與 iPhone 直式（`390×844`）驗證由 S11 末頁翻入 S12 顯示 12/12 幕與完成鈕、頂部直接從「一、禪定準備」起頭、底部停在「五、十六勝行」表格結束（無大標題、無「閱讀說明」），目錄最後一項為 `12 · 修行總結`；另驗證獨立網頁版 `anapana/book/index.html?scene=S12` 仍保留「片尾修行總覽」與「閱讀說明」（實體 iPhone／iPad Safari 仍待上線後確認）。
+
+---
+
 # 2026-12-27｜《安那般那》S02 下排疊字框上移、14 本繪本橫式翻頁鍵全面固定與遊戲停用連點／雙指縮放
 
 接續 `main`（PR #256，`aa304ec`），依作者實測回饋與發佈授權，於分支 `fix/anapana-s02-lower-plaques` 完成以下三項更新並合併上線：

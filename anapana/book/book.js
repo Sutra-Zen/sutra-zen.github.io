@@ -76,7 +76,7 @@ function renderSummary(item) {
     summary.append(section);
   }
   if (item.editorialNote) {
-    const footer = document.createElement('section'); const heading = document.createElement('h3'); heading.textContent=i18n.getLabel('閱讀說明',activeLang).text; footer.append(heading, ...item.editorialNote.map(paragraph)); summary.append(footer);
+    const footer = document.createElement('section'); footer.className = 'editorial-note-section'; const heading = document.createElement('h3'); heading.textContent=i18n.getLabel('閱讀說明',activeLang).text; footer.append(heading, ...item.editorialNote.map(paragraph)); summary.append(footer);
   }
 }
 
