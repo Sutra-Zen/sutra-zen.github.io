@@ -35193,19 +35193,64 @@ window.IDDHIPADA_I18N=(()=>{
     {
       "scene": "S07",
       "overlayId": "S07-0",
-      "x": 2,
-      "y": 17,
-      "width": 35,
+      "x": 4,
+      "y": 13.5,
+      "width": 92,
+      "align": "center",
+      "portrait": {
+        "x": 3,
+        "y": 9.5,
+        "width": 94,
+        "align": "center"
+      },
+      "shortLandscape": {
+        "x": 4,
+        "y": 15,
+        "width": 92,
+        "align": "center"
+      },
       "languages": {
         "en": {
-          "fontSizeCqw": 2.8,
+          "x": 4,
+          "y": 11.5,
+          "width": 92,
+          "align": "center",
+          "fontSizeCqw": 3.0,
+          "portrait": {
+            "x": 3,
+            "y": 8.5,
+            "width": 94,
+            "align": "center",
+            "fontSizeCqw": 3.0
+          },
           "shortLandscape": {
-            "x": 7.7,
-            "y": 19.3
+            "x": 4,
+            "y": 14,
+            "width": 92,
+            "align": "center",
+            "fontSizeCqw": 2.7
           }
         },
         "ja": {
-          "fontSizeCqw": 3.2
+          "x": 3,
+          "y": 13,
+          "width": 94,
+          "align": "center",
+          "fontSizeCqw": 3.6,
+          "portrait": {
+            "x": 2,
+            "y": 9.5,
+            "width": 96,
+            "align": "center",
+            "fontSizeCqw": 3.4
+          },
+          "shortLandscape": {
+            "x": 3,
+            "y": 14.5,
+            "width": 94,
+            "align": "center",
+            "fontSizeCqw": 3.2
+          }
         }
       }
     },
@@ -40622,7 +40667,7 @@ window.IDDHIPADA_I18N=(()=>{
     "image": "../assets/S06.webp",
     "key": "S06",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S06-wide-v2.webp?v=iddhipada-20261229-7047be84fca1"
+    "wide": "images/wide/S06-wide-v2.webp?v=iddhipada-20261229-ebb3bdee7f00"
   },
   {
     "image": "../assets/S07.webp",

@@ -1,14 +1,47 @@
-// Prevent accidental browser double-tap zoom and pinch-to-zoom inside the game
-// (iOS/iPadOS Safari, iOS PWA, Android Chrome) while preserving rapid button taps,
-// single-finger scrolling, and horizontal reader swipes.
+// Prevent accidental browser double-tap zoom, pinch-to-zoom, and iOS/iPadOS
+// text selection / callout popovers inside the game while preserving rapid
+// button taps, single-finger scrolling, and horizontal reader swipes.
 
 const INTERACTIVE_SELECTOR =
   'button, a, input, select, textarea, label, summary, [role="button"], .sz-joystick, #wisdom-stage, .mod-city__viewport';
+
+const EDITABLE_SELECTOR = 'input, textarea, [contenteditable="true"]';
+
+const NO_SELECT_CSS = `
+html, body, body * {
+  -webkit-user-select: none !important;
+  user-select: none !important;
+  -webkit-touch-callout: none !important;
+}
+input, textarea, [contenteditable="true"] {
+  -webkit-user-select: text !important;
+  user-select: text !important;
+}
+`;
+
+function clearSelectionIfNotEditable(doc) {
+  try {
+    const active = doc.activeElement;
+    if (active instanceof Element && active.matches(EDITABLE_SELECTOR)) return;
+    const sel = doc.defaultView?.getSelection?.();
+    if (sel && sel.rangeCount > 0 && !sel.isCollapsed) {
+      sel.removeAllRanges();
+    }
+  } catch {}
+}
 
 export function installNoZoomGuard(doc = document) {
   if (!doc || !doc.documentElement) return;
   if (doc.documentElement.dataset.agNoZoom === '1') return;
   doc.documentElement.dataset.agNoZoom = '1';
+
+  // 0. Disable text selection & iOS long-press/double-tap callout menu across the document.
+  if (!doc.getElementById('ag-no-select-style')) {
+    const style = doc.createElement('style');
+    style.id = 'ag-no-select-style';
+    style.textContent = NO_SELECT_CSS;
+    (doc.head || doc.documentElement).appendChild(style);
+  }
 
   const preventIfCancelable = event => {
     if (event.cancelable) event.preventDefault();
@@ -47,6 +80,7 @@ export function installNoZoomGuard(doc = document) {
       lastTapX = touch.clientX;
       lastTapY = touch.clientY;
       if (dt >= 0 && dt < 350 && dist < 44) {
+        clearSelectionIfNotEditable(doc);
         const target = event.target instanceof Element ? event.target : null;
         if (target && target.closest(INTERACTIVE_SELECTOR)) return;
         if (event.cancelable) event.preventDefault();
@@ -60,11 +94,26 @@ export function installNoZoomGuard(doc = document) {
     'dblclick',
     event => {
       const target = event.target instanceof Element ? event.target : null;
-      if (target && target.closest('input, textarea')) return;
+      if (target && target.closest(EDITABLE_SELECTOR)) return;
+      if (event.cancelable) event.preventDefault();
+      clearSelectionIfNotEditable(doc);
+    },
+    { passive: false },
+  );
+
+  // 5. Block text selection initiation and clear any stray iOS selection range.
+  doc.addEventListener(
+    'selectstart',
+    event => {
+      const target = event.target instanceof Element ? event.target : null;
+      if (target && target.closest(EDITABLE_SELECTOR)) return;
       if (event.cancelable) event.preventDefault();
     },
     { passive: false },
   );
+  doc.addEventListener('selectionchange', () => {
+    clearSelectionIfNotEditable(doc);
+  });
 }
 
 installNoZoomGuard(document);

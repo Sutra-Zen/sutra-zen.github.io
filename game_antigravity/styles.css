@@ -23,6 +23,23 @@
 }
 
 html,
+body.ag-app,
+body.ag-app *,
+body.ag-shelf-page,
+body.ag-shelf-page * {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+input,
+textarea,
+[contenteditable="true"] {
+  -webkit-user-select: text !important;
+  user-select: text !important;
+}
+
+html,
 body.ag-app {
   width: 100%;
   height: 100%;
