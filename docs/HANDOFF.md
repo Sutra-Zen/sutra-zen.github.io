@@ -1,3 +1,24 @@
+# 2026-12-29｜《四如意足》全本 9 幕（S01–S09）去「中毒雜紋」單次清透水彩重畫與全站封面同步
+
+接續 `main`（PR #258，`81e2b3d`），依作者反映《四如意足》舊寬版因先前多輪圖生圖迭代與過度銳化產生「重複重繪中毒／蠕蟲雜紋／波浪白點／粗糙木紋」問題，並經作者確認 `S01`（含第一格閉眼 `> <` 小貓修正）、`S08` 及全本主畫面方向並授權直接發佈，於分支 `art/iddhipada-full-clean-redraw` 完成全本 9 幕重畫並合併上線（`game25D/` 與 `googlee0c995331ec518ae.html` 維持原樣）：
+
+## 修改內容
+1. **《四如意足》全本 9 幕單次清透水彩重畫（`iddhipada/book/images/wide/*.webp`，皆為 `2048×847`、`2.418:1`，零 `UnsharpMask`）**
+   - 以無高頻雜訊的柔和構圖底圖搭配作者核可之柔和繪本風格進行**單次重繪**，徹底移除彩帆蠕蟲雜紋、螢光過飽和色、死黑粗描邊、海浪密集白點與粗糙木紋麻點；多格頁（`S01`、`S06`、`S08`）按原像素分隔線精準拼接（偏移 0–3px 內）；單幕全景頁（`S02`、`S03`、`S04`、`S05`、`S07`、`S09`）先單次繪製中央 `16:9` 主畫面，再無縫延展左右各 `272px` 寬銀幕邊景並以 smoothstep 遮罩在有效重疊區內融合（並對 `S02` 右上方夜空做細微色階平滑），中央主畫面維持單次原稿零二次重繪。
+   - **零修改疊字座標程式碼**：維持原本 `S01` 12 面彩帆區域、`S01`/`S06` 分格聚焦邊界與 `S02`–`S08` 教學疊字安全區，繁／簡／英／日四語疊字全部自然居中對齊。
+2. **全站封面與 16:9 素材同步更新**
+   - 自新寬版中央 `16:9` 視窗同步輸出 `iddhipada/assets/S01.webp`–`S09.webp`（`1672×941`），同步更新首頁書架封面、OG 圖與導讀預覽。
+   - 重建 `sutra-reader/covers/iddhipada.webp`（`320×432`）與 `game_antigravity/assets/covers/iddhipada.webp`（`480×270`）。
+3. **快取鏈同步（`iddhipada-20261229-*` / `iddhipada-art-20261229-1`）**
+   - 更新 `iddhipada/book/i18n.js` 全部 9 幕寬圖 `?v=iddhipada-20261229-<sha12>`、`iddhipada/book/index.html`、`iddhipada/index.html`、重建 `guide-book-assets.json`，並同步升級 `game_antigravity/reader-host.js`（`READER_CACHE_VERSION`）、`reader.js`、`shelf.js`（`COVER_THUMB_VERSION`）、`app.js`、`city.js` 與四個入口 HTML（`store.js`／`eligibility.js`／`selectors.js` 維持單例版號一致不分裂）。
+
+## 驗證
+- **自動化與靜態檢查**：`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-seo.py --check`（`googlee0c995331ec518ae.html` SHA-256 維持不變）、`python3 -B scripts/build-book-reading-meta.py --check`、`node play/route/check-route.mjs` 與修改 JS 檔 `node --check` 皆通過。
+- **Playwright（Linux Headless Chromium，0 console/page 錯誤）實測截圖**：驗證全 9 幕（`S01`–`S09`）於獨立網頁閱讀器（iPad 橫式 `1180×820`、超寬手機橫式 `932×430`、手機直式 `390×844`，含繁中／英／日疊字）、導讀頁封面（`iddhipada/index.html`）與遊戲內閱讀器（`game_antigravity/reader.html?book=iddhipada` iPad 橫式與 iPhone 直式）皆正確載入新版 `2048×847` 圖片與新快取版號，無接縫、無錯位。
+- **未驗證限制**：本次瀏覽器驗證為 Linux Headless Chromium 模擬，非實體 iPhone／iPad Safari 實機測試，待上線後以實體裝置確認。
+
+---
+
 # 2026-12-28｜《安那般那與止觀》遊戲內保留 S12 五段總結、僅移除「片尾修行總覽」大標題與「閱讀說明」
 
 接續 `main`（PR #257，`f00c5d9`），依作者截圖澄清與發佈授權，於分支 `fix/anapana-s12-keep-summary` 修正《安那般那與止觀》第 12 幕結尾呈現並合併上線：
