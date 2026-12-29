@@ -565,15 +565,8 @@ function sourceClearLane(view,doc,host,line,embedded){
  candidates.sort((a,b)=>b.score-a.score||Math.abs(a.top-desired)-Math.abs(b.top-desired)||a.left-b.left);return candidates[0]||{unresolved:true,longest,minimum,leftBound,rightBound,low,high};
 }
 function syncOwnedScriptureViewport(){
- let host,doc,view=window,embedded=false;try{if(parent===window){doc=document;host=$('.verse-body');}else{embedded=true;view=parent;doc=parent.document;host=doc.getElementById('ag-scripture-preview');}}catch{return;}
- const active=!wideLifecycleHidden&&!document.hidden&&Boolean(host?.isConnected)&&['S02','S03','S05','S06','S09'].includes(pages[current]?.scene)&&innerWidth>innerHeight&&(innerHeight<=520||pages[current]?.scene==='S06')&&!wideArt.hidden&&scenePanel.classList.contains('has-wide-art')&&doc.body.dataset.pure!=='true'&&!$('.page').classList.contains('reader-subtitles-hidden');
- if(!active||!host?.getClientRects().length||view.getComputedStyle(host).visibility==='hidden'){restoreOwnedScriptureViewport();return;}
- const line=parseFloat(view.getComputedStyle(embedded?host:$('#verse')).lineHeight);if(!Number.isFinite(line)||line<=0)return;
- if(ownedSourceHost!==host){restoreOwnedScriptureViewport();ownedSourceHost=host;ownedSourceHadStyle=host.hasAttribute('style');ownedSourceScroll=host.scrollTop;ownedSourceTabindex={present:host.hasAttribute('tabindex'),value:host.getAttribute('tabindex')};if(embedded){ownedSourceModal=doc.getElementById('ag-sheet-verse');if(ownedSourceModal){ownedSourceModalTab={present:ownedSourceModal.hasAttribute('tabindex'),value:ownedSourceModal.getAttribute('tabindex')};ownedSourceModal.tabIndex=0;}}host.tabIndex=0;host.addEventListener('keydown',ownedSourceKeydown);for(const name of['display','max-height','overflow-y','overscroll-behavior','-webkit-line-clamp','position','left','right','top','width','max-width','margin'])ownedSourceStyles.set(name,{value:host.style.getPropertyValue(name),priority:host.style.getPropertyPriority(name)});if(!embedded){ownedSourceParent=$('.scripture');ownedSourceParentStyle={value:ownedSourceParent.style.getPropertyValue('overflow'),priority:ownedSourceParent.style.getPropertyPriority('overflow'),hadStyle:ownedSourceParent.hasAttribute('style')};ownedSourceParent.style.overflow='visible';}}
- const lane=sourceClearLane(view,doc,host,line,embedded);if(!lane||lane.unresolved){host.dataset.bookSourceLane=JSON.stringify(lane);return;}
- const values={'display':'block','max-height':line.toFixed(3)+'px','overflow-y':'auto','overscroll-behavior':'contain','-webkit-line-clamp':'unset','position':'fixed','left':lane.left.toFixed(3)+'px','right':'auto','top':lane.top.toFixed(3)+'px','width':lane.width.toFixed(3)+'px','max-width':'none','margin':'0px'};
- for(const[name,value]of Object.entries(values))if(host.style.getPropertyValue(name)!==value)host.style.setProperty(name,value);
- if(ownedSourceCue!==current){host.scrollTop=0;ownedSourceCue=current;}host.dataset.bookSourceViewport='measured-clear-footer-lane';host.dataset.bookSourceLane=JSON.stringify(lane);
+ // Keep scripture inside the shared bottom reading band rather than scene-specific floating lanes.
+ restoreOwnedScriptureViewport();
 }
 window.addEventListener('pagehide',restoreOwnedScriptureViewport);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)restoreOwnedScriptureViewport();else queueDocumentControlSpace();});

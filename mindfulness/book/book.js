@@ -472,11 +472,7 @@ function syncS10ReadingViewports(){
  const style=doc.defaultView.getComputedStyle(embedded?host:host.querySelector('#verse')||host),line=parseFloat(style.lineHeight)||parseFloat(style.fontSize)*1.7;
  const values={'max-height':line.toFixed(3)+'px','overflow-y':'auto','overscroll-behavior':'contain'};
  if(embedded){
-  const cue=doc.querySelector('.ag-scripture-cue'),pureButton=doc.getElementById('ag-pure-toggle');
-  if(!cue?.getClientRects().length||!pureButton?.getClientRects().length){restoreS10SourceHosts();return;}
-  const c=cue.getBoundingClientRect(),p=pureButton.getBoundingClientRect(),left=c.right+8,width=p.left-8-left;
-  if(width<100){restoreS10SourceHosts();return;}
-  Object.assign(values,{'display':'block','-webkit-line-clamp':'unset','position':'fixed','left':left.toFixed(3)+'px','right':'auto','top':c.top.toFixed(3)+'px','width':width.toFixed(3)+'px','max-width':'none','margin':'0px'});
+  Object.assign(values,{'display':'block','-webkit-line-clamp':'unset'});
   const modal=doc.getElementById('ag-sheet-verse');if(modal)ownS10ReadingHost(modal,{});
  }
  ownS10ReadingHost(host,values);

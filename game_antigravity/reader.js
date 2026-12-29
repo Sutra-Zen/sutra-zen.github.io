@@ -13,11 +13,11 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20261227-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=iddhipada-polish-20261229-2';
-import { installNoZoomGuard } from './no-zoom.js?v=iddhipada-polish-20261229-2';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=sutra-links-20261229-1';
+import { installNoZoomGuard } from './no-zoom.js?v=sutra-links-20261229-1';
 import { t, getLanguage } from './i18n.js?v=portrait-polish-20261224-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=anapana-art-20261227-1';
-import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=iddhipada-polish-20261229-2';
+import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-links-20261229-1';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;
@@ -1625,15 +1625,41 @@ function scriptureSourceLabel(sourceHref) {
 }
 
 function extractScriptureData() {
-  if (!frameDoc) return { previewText: '', fullHtml: '', sourceHref: '' };
+  if (!frameDoc) return { previewText: '', fullHtml: '', sourceHref: '', sourceText: '' };
   const verse = frameDoc.querySelector('#verse');
   const dialogVerse = frameDoc.querySelector('#dialog-verse');
   const sourceLink = frameDoc.querySelector('#source-link');
   const dialogSource = frameDoc.querySelector('#dialog-source');
 
   const rawPreview = (verse?.textContent || '').replace(/\s+/g, ' ').trim();
-  const fullHtml =
-    (dialogVerse?.innerHTML?.trim() ? dialogVerse.innerHTML : verse?.innerHTML || '').trim();
+  let fullHtml = '';
+  let sourceText = '';
+  const sourceContainer = dialogVerse?.innerHTML?.trim() ? dialogVerse : verse;
+  if (sourceContainer) {
+    const clone = sourceContainer.cloneNode(true);
+    for (const a of clone.querySelectorAll('a[href]')) {
+      const hrefAttr = a.getAttribute('href') || '';
+      if (!hrefAttr || hrefAttr === '#') continue;
+      let absHref = hrefAttr;
+      try {
+        absHref = new URL(hrefAttr, frameWin.location.href).href;
+      } catch {}
+      a.dataset.rawSourceHref = absHref;
+      const linkText = (a.textContent || '').replace(/\s+/g, ' ').trim();
+      a.dataset.rawSourceText = linkText;
+      if (!sourceText && !/creativecommons\.org/i.test(absHref)) sourceText = linkText;
+      if (!/creativecommons\.org/i.test(absHref)) {
+        a.setAttribute('href', absHref);
+        a.removeAttribute('target');
+        a.removeAttribute('rel');
+      }
+    }
+    fullHtml = clone.innerHTML.trim();
+  }
+  if (!sourceText) {
+    const heading = verse?.querySelector('h3, .scripture-source');
+    sourceText = (heading?.textContent || '').replace(/\s+/g, ' ').trim();
+  }
 
   const rawHref =
     dialogSource?.getAttribute('href') ||
@@ -1646,7 +1672,7 @@ function extractScriptureData() {
     } catch {}
   }
 
-  return { previewText: rawPreview, fullHtml, sourceHref };
+  return { previewText: rawPreview, fullHtml, sourceHref, sourceText };
 }
 
 // Runtime-only game immersion filter (standalone web books stay untouched).
@@ -1877,10 +1903,30 @@ function syncFromIframe() {
     if (scriptureBand.hidden !== scriptureHidden) scriptureBand.hidden = scriptureHidden;
     // Keep the open sheet's actual link/text nodes and focus until its source changes.
     const fullHtml = scripture.fullHtml || `<p>${scripture.previewText}</p>`;
-    if (sheetVerse.innerHTML !== fullHtml) sheetVerse.innerHTML = fullHtml;
+    if (sheetVerse.dataset.rawFullHtml !== fullHtml) {
+      sheetVerse.dataset.rawFullHtml = fullHtml;
+      sheetVerse.innerHTML = fullHtml;
+    }
+    for (const a of sheetVerse.querySelectorAll('a[data-raw-source-href]')) {
+      const rawLinkHref = a.dataset.rawSourceHref || '';
+      if (!rawLinkHref || /creativecommons\.org/i.test(rawLinkHref)) continue;
+      const resolved = resolveInAppSutraUrlSync({
+        rawHref: rawLinkHref,
+        sourceText: a.dataset.rawSourceText || a.textContent || '',
+        previewText: scripture.previewText,
+        bookId: book.id,
+        lang: activeLang,
+        source: 'book',
+      });
+      if (a.getAttribute('href') !== resolved) a.setAttribute('href', resolved);
+    }
     sheetSource.dataset.rawSourceHref = scripture.sourceHref || '';
+    sheetSource.dataset.rawSourceText = scripture.sourceText || '';
+    sheetSource.dataset.rawPreviewText = scripture.previewText || '';
     const inAppHref = resolveInAppSutraUrlSync({
       rawHref: scripture.sourceHref,
+      sourceText: scripture.sourceText,
+      previewText: scripture.previewText,
       bookId: book.id,
       lang: activeLang,
       source: 'book',
@@ -2087,14 +2133,41 @@ scriptureBand.addEventListener('click', () => {
 $('#ag-sheet-close')?.addEventListener('click', () => sheetDialog.close());
 $('#ag-sheet-done')?.addEventListener('click', () => sheetDialog.close());
 enableBackdropClose(sheetDialog);
+sheetVerse?.addEventListener('click', event => {
+  const link = event.target?.closest?.('a[href]');
+  if (!link) return;
+  const rawHref = link.dataset.rawSourceHref || link.getAttribute('href') || '';
+  if (/creativecommons\.org/i.test(rawHref)) return;
+  event.preventDefault();
+  audioFx.playSoftUi();
+  clearAutoTimer();
+  const sourceText = link.dataset.rawSourceText || (link.textContent || '').replace(/\s+/g, ' ').trim();
+  const previewText = sheetSource?.dataset.rawPreviewText || scripturePreview?.textContent || '';
+  if (sheetDialog.open) sheetDialog.close();
+  void openInAppSutraReader({
+    rawHref,
+    sourceText,
+    previewText,
+    bookId: book.id,
+    lang: activeLang,
+    source: 'book',
+    onClose: () => {
+      if (autoPlay) scheduleAutoPlay({ force: true });
+    },
+  });
+});
 sheetSource?.addEventListener('click', event => {
   event.preventDefault();
   audioFx.playSoftUi();
   clearAutoTimer();
   const rawHref = sheetSource.dataset.rawSourceHref || '';
+  const sourceText = sheetSource.dataset.rawSourceText || '';
+  const previewText = sheetSource.dataset.rawPreviewText || scripturePreview?.textContent || '';
   if (sheetDialog.open) sheetDialog.close();
   void openInAppSutraReader({
     rawHref,
+    sourceText,
+    previewText,
     bookId: book.id,
     lang: activeLang,
     source: 'book',
@@ -2217,7 +2290,7 @@ rawBookUrl.searchParams.delete('collectionReview');
 if (MULTILINGUAL_BOOKS.has(book.id) && activeLang !== 'zh-Hant') {
   rawBookUrl.searchParams.set('lang', activeLang);
 }
-rawBookUrl.searchParams.set('v', 'iddhipada-polish-20261229-2');
+rawBookUrl.searchParams.set('v', 'sutra-links-20261229-1');
 
 frameEl.addEventListener('load', () => {
   try {

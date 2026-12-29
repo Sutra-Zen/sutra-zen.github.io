@@ -488,17 +488,10 @@ function syncOwnedScriptureViewport(){
  let host,parentDocument;try{if(parent===window)return;parentDocument=parent.document;host=parentDocument.getElementById('ag-scripture-preview');}catch{return;}
  const affected=scenePanel.classList.contains('has-wide-art')&&!wideArt.hidden&&innerWidth>innerHeight&&((innerHeight<=380&&(['S04','S10'].includes(pages[current]?.scene)||(pages[current]?.scene==='S07'&&[66,67].includes(current))))||(innerHeight<=520&&pages[current]?.scene==='S08')||(pages[current]?.scene==='S02'&&(innerHeight<=440||['en','ja'].includes(activeLang))))&&Boolean(pages[current]?.image)&&parentDocument.body.dataset.pure!=='true';
  if(!affected||!host||!host.getClientRects().length||parentDocument.getElementById('ag-scripture-band')?.hidden){restoreOwnedScriptureViewport();return;}
- const mode=pages[current]?.scene==='S08'?'S08-lower-clear-lane':'short-one-line-scroll';
- if(ownedSourceHost!==host||ownedSourceMode!==mode){restoreOwnedScriptureViewport();ownedSourceHost=host;ownedSourceMode=mode;ownedSourceScroll=host.scrollTop;ownedSourceHadStyle=host.hasAttribute('style');if(['S07','S08'].includes(pages[current]?.scene)){ownedSourceTabindex={present:host.hasAttribute('tabindex'),value:host.getAttribute('tabindex')};host.setAttribute('tabindex','0');host.addEventListener('keydown',ownedSourceKeydown);const modal=parentDocument.getElementById('ag-sheet-verse');if(modal){ownedModalTabindex={element:modal,present:modal.hasAttribute('tabindex'),value:modal.getAttribute('tabindex')};modal.setAttribute('tabindex','0');}}for(const name of['display','max-height','overflow-y','overscroll-behavior','-webkit-line-clamp','position','left','right','top','width','max-width','margin'])ownedSourceStyles.set(name,{value:host.style.getPropertyValue(name),priority:host.style.getPropertyPriority(name)});}
+ const mode='short-one-line-scroll';
+ if(ownedSourceHost!==host||ownedSourceMode!==mode){restoreOwnedScriptureViewport();ownedSourceHost=host;ownedSourceMode=mode;ownedSourceScroll=host.scrollTop;ownedSourceHadStyle=host.hasAttribute('style');if(['S07','S08'].includes(pages[current]?.scene)){ownedSourceTabindex={present:host.hasAttribute('tabindex'),value:host.getAttribute('tabindex')};host.setAttribute('tabindex','0');host.addEventListener('keydown',ownedSourceKeydown);const modal=parentDocument.getElementById('ag-sheet-verse');if(modal){ownedModalTabindex={element:modal,present:modal.hasAttribute('tabindex'),value:modal.getAttribute('tabindex')};modal.setAttribute('tabindex','0');}}for(const name of['display','max-height','overflow-y','overscroll-behavior','-webkit-line-clamp'])ownedSourceStyles.set(name,{value:host.style.getPropertyValue(name),priority:host.style.getPropertyPriority(name)});}
  const line=parseFloat(parent.getComputedStyle(host).lineHeight);if(!Number.isFinite(line)||line<=0)return;
  const values={'display':'block','max-height':line.toFixed(3)+'px','overflow-y':'auto','overscroll-behavior':'contain','-webkit-line-clamp':'unset'};
- if(mode==='S08-lower-clear-lane'){
-  const auto=parentDocument.getElementById('ag-auto-toggle'),cue=parentDocument.querySelector('.ag-scripture-cue');
-  if(auto?.getClientRects().length&&cue?.getClientRects().length){
-   const left=auto.getBoundingClientRect().right+8,right=cue.getBoundingClientRect().left-8,width=right-left;
-   if(width>=100)Object.assign(values,{'position':'fixed','left':left.toFixed(3)+'px','right':'auto','top':cue.getBoundingClientRect().top.toFixed(3)+'px','width':width.toFixed(3)+'px','max-width':'none','margin':'0px'});
-  }
- }
 
  for(const[name,value]of Object.entries(values))if(host.style.getPropertyValue(name)!==value)host.style.setProperty(name,value);
  if(ownedSourcePage!==current){host.scrollTop=0;ownedSourcePage=current;}host.dataset.bookSourceViewport=mode;
