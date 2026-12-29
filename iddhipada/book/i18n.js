@@ -40592,55 +40592,55 @@ window.IDDHIPADA_I18N=(()=>{
     "image": "../assets/S01.webp",
     "key": "S01",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S01-wide-v3.webp?v=iddhipada-20261209-38a0fe5386e9"
+    "wide": "images/wide/S01-wide-v3.webp?v=iddhipada-20261229-23425f9b6fb2"
   },
   {
     "image": "../assets/S02.webp",
     "key": "S02",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S02-wide.webp?v=iddhipada-20261209-ced3c678e42e"
+    "wide": "images/wide/S02-wide.webp?v=iddhipada-20261229-d18348901b30"
   },
   {
     "image": "../assets/S03.webp",
     "key": "S03",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S03-wide-v2.webp?v=repair-63ccd24e09fd"
+    "wide": "images/wide/S03-wide-v2.webp?v=iddhipada-20261229-860e760f602f"
   },
   {
     "image": "../assets/S04.webp",
     "key": "S04",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S04-wide.webp?v=iddhipada-20261209-98ca61f777d3"
+    "wide": "images/wide/S04-wide.webp?v=iddhipada-20261229-9907e9580ef2"
   },
   {
     "image": "../assets/S05.webp",
     "key": "S05",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S05-wide.webp?v=iddhipada-20261209-4f7f3103500d"
+    "wide": "images/wide/S05-wide.webp?v=iddhipada-20261229-b89e9a738796"
   },
   {
     "image": "../assets/S06.webp",
     "key": "S06",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S06-wide-v2.webp?v=repair-ca89e842798a"
+    "wide": "images/wide/S06-wide-v2.webp?v=iddhipada-20261229-7047be84fca1"
   },
   {
     "image": "../assets/S07.webp",
     "key": "S07",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S07-wide.webp?v=iddhipada-20261209-1509ab95c9d2"
+    "wide": "images/wide/S07-wide.webp?v=iddhipada-20261229-4ffd0e75d4c0"
   },
   {
     "image": "../assets/S08.webp",
     "key": "S08",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S08-wide-v2.webp?v=iddhipada-20261209-d261b3936e41"
+    "wide": "images/wide/S08-wide-v2.webp?v=iddhipada-20261229-d23250e38da2"
   },
   {
     "image": "../assets/S09.webp",
     "key": "S09",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S09-wide.webp?v=iddhipada-20261209-365545c03fdb"
+    "wide": "images/wide/S09-wide.webp?v=iddhipada-20261229-be11dceff96b"
   }
 ];
  const ARTWORK_DESCRIPTIONS={
