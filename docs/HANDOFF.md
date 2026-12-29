@@ -1,3 +1,21 @@
+# 2026-12-29｜《四如意足》S06 尾巴尾端精修、S07 四語疊字改貓頭上方橫排與全遊戲停用連點選字
+
+接續 `main`（PR #259，`8401c14`），依作者 iPad 實機回饋於分支 `fix/iddhipada-s06-s07-and-game-no-select` 完成三項精修：
+
+## 修改內容
+1. **《四如意足》S06 左下格（昏沉睡眠）小貓尾巴尾端精修（`iddhipada/book/images/wide/S06-wide-v2.webp`、`iddhipada/assets/S06.webp`）**
+   - 僅針對左下格蜷睡小貓尾巴白色尾端誤畫的兩筆趾縫線進行像素級水彩修補（零二次圖生圖重繪），還原蓬鬆圓潤的條紋尾巴尖端，與下巴旁收起的前掌自然分離；更新 `iddhipada/book/i18n.js` 雜湊版號（`iddhipada-20261229-ebb3bdee7f00`）。
+2. **《四如意足》S07 疊字移至貓頭上方橫排置中（四語同步：`iddhipada/book/art-layout.json`、`iddhipada/book/i18n.js`、`iddhipada/book/index.html`）**
+   - 將 `S07-0` 由左側窄欄（`x: 2, width: 35`）改為上方寬橫幅置中（`zh-Hant`／`zh-Hans` `x: 4, y: 13.5, width: 92` 單行橫排；`ja` `x: 3, y: 13, width: 94, fontSizeCqw: 3.6` 含 ruby 單行橫排；`en` `x: 4, y: 11.5, width: 92, fontSizeCqw: 3.0` 雙行平衡置中），並針對直式與短橫式（`shortLandscape`）分別設安全高度，避開頂部字幕條與貓耳。
+3. **全遊戲停用連點選字與 iOS 彈出選單（`game_antigravity/no-zoom.js`、`styles.css`、`reader.css`、`city.html`、`sutra-modal.js`）**
+   - 於 `no-zoom.js` 內 `installNoZoomGuard(doc)` 注入 `#ag-no-select-style`（`-webkit-user-select: none !important; user-select: none !important; -webkit-touch-callout: none !important;`、保留輸入欄位），攔截 `selectstart` 並於 `selectionchange`／連點／雙擊時清除殘留選取；同時於 `styles.css`、`reader.css`、`city.html` 加上首幀防選取 CSS，並於 `sutra-modal.js` 掛載至內嵌經文 iframe；獨立公開網頁版（非 `game_antigravity/`）維持可正常選字複製。同步升級 `game_antigravity/` 快取版號至 `iddhipada-polish-20261229-2`（不更動單例 `store.js`/`eligibility.js`/`selectors.js`）。
+
+## 驗證
+- **自動化與靜態檢查**：修改 JS `node --check`、`build-guide-book-assets.cjs --check`、`build-seo.py --check`、`build-book-reading-meta.py --check`、`node play/route/check-route.mjs`（16,384 子集）皆通過。
+- **Playwright（Linux Headless Chromium，0 錯誤）實測**：驗證 `S07` 四語（繁／簡／英／日）於遊戲內 iPad 橫式（`1180×820`）及 iPhone 橫／直式（`844×390`、`390×844`）皆置中清晰無壓字；驗證 `game_antigravity/{index,shelf,city,reader}.html` 與內嵌繪本 iframe 全數 `user-select: none`、`selectstart` 攔截且選取字數為 `0`，獨立網頁版仍維持可選字。實體 iPad／iPhone Safari 長按／連點不彈出「拷貝／查詢」選單需待合併上線後實機確認。
+
+---
+
 # 2026-12-29｜《四如意足》全本 9 幕（S01–S09）去「中毒雜紋」單次清透水彩重畫與全站封面同步
 
 接續 `main`（PR #258，`81e2b3d`），依作者反映《四如意足》舊寬版因先前多輪圖生圖迭代與過度銳化產生「重複重繪中毒／蠕蟲雜紋／波浪白點／粗糙木紋」問題，並經作者確認 `S01`（含第一格閉眼 `> <` 小貓修正）、`S08` 及全本主畫面方向並授權直接發佈，於分支 `art/iddhipada-full-clean-redraw` 完成全本 9 幕重畫並合併上線（`game25D/` 與 `googlee0c995331ec518ae.html` 維持原樣）：

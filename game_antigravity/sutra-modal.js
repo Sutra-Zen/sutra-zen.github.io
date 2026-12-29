@@ -2,6 +2,8 @@
 // Ensures all "Read Full Scripture / Source" actions inside game_antigravity open
 // directly inside the in-app sutra-reader instead of launching external tabs.
 
+import { installNoZoomGuard } from './no-zoom.js?v=iddhipada-polish-20261229-2';
+
 const SUTRA_INDEX_URL = new URL('../sutra-reader/data/index.json', import.meta.url).href;
 const SUTRA_BASE_URL = new URL('../sutra-reader/', import.meta.url).href;
 
@@ -249,6 +251,11 @@ export async function openInAppSutraReader(options = {}) {
   const frame = document.createElement('iframe');
   frame.className = 'ag-sutra-overlay__frame';
   frame.title = 'SutraZen Scripture Reader';
+  frame.addEventListener('load', () => {
+    try {
+      if (frame.contentDocument) installNoZoomGuard(frame.contentDocument);
+    } catch {}
+  });
   frame.src = url;
   overlayFrame = frame;
   overlayRoot.append(frame);
