@@ -7,7 +7,7 @@ import { entryComplete, getRequiredStoryEvent } from '../play/story/flow.js?v=si
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
 import { readerEntryLabel } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 import { t, getLanguage, onLocaleChange } from './i18n.js?v=portrait-polish-20261224-1';
-import { installNoZoomGuard } from './no-zoom.js?v=iddhipada-polish-20261229-2';
+import { installNoZoomGuard } from './no-zoom.js?v=sutra-links-20261229-1';
 
 const BOOK_IDS = new Set(CATALOG.map(book => book.id));
 const BASE = new URL('./', import.meta.url);
@@ -16,7 +16,7 @@ const SUTRA_READER_BASE = new URL('../sutra-reader/', import.meta.url);
 const SUTRA_READER_PATHS = new Set([SUTRA_READER_BASE.pathname, new URL('index.html', SUTRA_READER_BASE).pathname]);
 const MAP_PATH = new URL('index.html', BASE).pathname;
 const OWNER_KEY = 'sutrazenAGView';
-const READER_CACHE_VERSION = 'iddhipada-polish-20261229-2';
+const READER_CACHE_VERSION = 'sutra-links-20261229-1';
 
 export function connectReaderHost() {
   try {

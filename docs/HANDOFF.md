@@ -1,3 +1,26 @@
+# 2026-12-29｜底部經文條跑版修正（移除浮動經文列）與全 14 本繪本原典深度連結全面修復
+
+接續 `main`（PR #260，`935610e`），依作者 iPad 實機回饋於分支 `fix/scripture-bar-and-sutra-deeplinks` 完成兩項跨全站修復並開立 PR 待審核（未合併上線，`game25D/` 與 `googlee0c995331ec518ae.html` 維持原樣）：
+
+## 修改內容
+1. **底部原經典條跑版至右側之根治（`iddhipada/book/book.js`、`anapana/book/book.js`、`mindfulness/book/book.js`、`game_antigravity/reader.css`）**
+   - **根因**：(a) `iddhipada/book/book.js`（`S06` 全橫式尺寸與 `S02/S03/S05/S09` 短橫式）、`anapana/book/book.js`（`S08` 短橫式）及 `mindfulness/book/book.js`（`S10` 短橫式）曾直接把父視窗 `#ag-scripture-preview`（及獨立版 `.verse-body`）設為 `position: fixed; left: <cue右側>; max-width: none`，將經文從深色圓角膠囊 `#ag-scripture-band` 中硬生生抽離並推到「點擊展開完整經文與出處 ▴」右側；(b) `game_antigravity/reader.css` 橫式平板膠囊原為 `flex-direction: row; flex-wrap: wrap;`。
+   - **修法**：移除上述 3 本書之場景專屬 `position: fixed` 浮動經文列（符合規範「經文留在共用底部閱讀條」）；將 `game_antigravity/reader.css` 橫式膠囊改為 `flex-direction: column; flex-wrap: nowrap;` 穩定直向置中堆疊（短單行與長三行皆一致），並於 `.ag-scripture-preview` 加上 `position: static !important; max-width: min(860px, 100%) !important;` 防禦規則。
+2. **全 14 本繪本原經深度連結清查與修復（`game_antigravity/sutra-modal.js`、`game_antigravity/reader.js`）**
+   - **全量清查發現**：原本全 14 本書共 1,118 頁插畫經文頁中，第 7–13 本（`mindfulness` 96/96、`right-effort` 79/79、`anapana` 113/113、`iddhipada` 70/81、`four-jhanas` 130/130、`five-roots-powers` 75/75、`seven-factors` 30/30）合計 **593 頁**因使用書內錨點（`#Q01`–`#Q41`、`#dn2-*`）或莊春江《相應部》流水號（`agama.buddhason.org/SN/SN1563.htm` 等），無法對上 `sutra-reader/data/index.json` 而全部退回主題經文選單；另查出 587 頁展開經文卡（`#ag-sheet-verse`）內含行內 `<a class="quote-source-link">` 未遭攔截（點按會外跳或誤連相對路徑），且舊版 `sutra-modal.js` 將 `21dzk.l.u-tokyo.ac.jp/SAT/` 一律誤判為 `t251`（《心經》）。
+   - **修法**：於 `sutra-modal.js` 新增全 7 本書精準錨點表 `BOOK_QUOTE_ANCHORS`、`BUDDHASON_SN_MAP`（`SN1552/1554/1561/1563` → `sn51.11/13/20/22`）、CBETA／PDF／SAT2018 規則與四語經文標題／經號文字解析（`extractCandidateUidsFromText`），移除 `SAT/` 誤判 `t251` 之錯誤規則；於 `reader.js` 改寫並攔截 `#ag-sheet-verse` 內所有非 CC 授權之行內經文連結，點按「前往原典導讀與完整出處」或任一引文標題（含一頁多經）皆直接進入 `sutra-reader` 該篇經文全文（頂部直接顯示 `< 返回繪本`）。
+3. **快取鏈同步（`sutra-links-20261229-1`）**
+   - 同步升級 `game_antigravity/{index,reader,shelf,city}.html`、`game_antigravity/{app,reader,reader-host,shelf,city,sutra-modal}.js` 與 `iddhipada`/`anapana`/`mindfulness` 之 `book/index.html`（`book.js?v=sutra-links-20261229-1`），並重建 `guide-book-assets.json`（單例 `store.js`/`eligibility.js`/`selectors.js` 版號維持不動）。
+
+## 驗證
+- **自動化與靜態檢查**：所有修改 JS `node --check`、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-seo.py --check`（`googlee0c995331ec518ae.html` SHA-256 維持不變）、`python3 -B scripts/build-book-reading-meta.py --check`、`node play/route/check-route.mjs`（16,384 子集）皆通過。
+- **Playwright（Linux Headless WebKit 與 Chromium，0 錯誤）實測**：
+  - **底部經文條**：先於 Playwright WebKit 重現與作者 iPad 截圖完全一致的 `iddhipada S06` 跑版，修正後於 WebKit 與 Chromium 雙引擎實測 `iddhipada S01/S06/S07`、`four-jhanas S01`（短單行）、`seven-factors S03`（短單行）、`anapana S08`、`mindfulness S10`（涵蓋 iPad 橫式 `1180×820`、iPhone 橫式 `844×390`、iPhone 直式 `390×844` 及獨立網頁版）共 18/18 全數 `PASS`（`position: static`、`flex-direction: column`、完整包覆置中）。
+  - **全 14 本書原經深度連結**：逐頁掃描繁中全 14 本＋英／日語第 7–14 本（共 **2,461 頁**主按鈕與 **2,955 條**彈窗行內連結）及簡中 6 本抽驗，**`broken = 0`、`inline_broken = 0`**，且無任何 `SAT/` 誤判《心經》；實際點擊開啟 `sutra-reader`（含《四如意足》S01 鐵球經主鈕與行內標題、S06 解析經、《四念處》S05/S18、《四正勤》S01、《安那般那》S01/S10 修次/S11 安般守意經、《四禪》S01 沙門果經、《五根五力》S09 雙引文各別點擊、《七覺支》S03 雜阿含 713）全數直接進入該篇經文全文閱讀頁（`is-reading`，無「選擇經文」選單、保留防選字），點 `< 返回繪本` 正常返回原頁。
+- **未驗證限制**：本次瀏覽器測試為 Linux Headless WebKitGTK 與 Chromium，非實體 iPad／iPhone Safari 實機測試，待作者核准合併上線後於實體裝置複測。
+
+---
+
 # 2026-12-29｜《四如意足》S06 尾巴尾端精修、S07 四語疊字改貓頭上方橫排與全遊戲停用連點選字
 
 接續 `main`（PR #259，`8401c14`），依作者 iPad 實機回饋於分支 `fix/iddhipada-s06-s07-and-game-no-select` 完成三項精修：
