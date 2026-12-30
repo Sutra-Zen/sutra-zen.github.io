@@ -5,9 +5,16 @@
 const INTERACTIVE_SELECTOR =
   'button, a, input, select, textarea, label, summary, [role="button"], .sz-joystick, #wisdom-stage, .mod-city__viewport';
 
+const EDGE_SWIPE_EXEMPT_SELECTOR =
+  INTERACTIVE_SELECTOR + ', dialog, #ag-scripture-band, .verse-body, .verse-scroll, .ag-sheet-body, .ag-toc-list';
+const EDGE_SWIPE_GUARD_PX = 40;
+
 const EDITABLE_SELECTOR = 'input, textarea, [contenteditable="true"]';
 
 const NO_SELECT_CSS = `
+html, body {
+  overscroll-behavior-x: none;
+}
 html, body, body * {
   -webkit-user-select: none !important;
   user-select: none !important;
@@ -19,10 +26,17 @@ input, textarea, [contenteditable="true"] {
 }
 `;
 
+function eventElement(target) {
+  if (!target) return null;
+  if (typeof target.closest === 'function') return target;
+  if (target.parentElement && typeof target.parentElement.closest === 'function') return target.parentElement;
+  return null;
+}
+
 function clearSelectionIfNotEditable(doc) {
   try {
     const active = doc.activeElement;
-    if (active instanceof Element && active.matches(EDITABLE_SELECTOR)) return;
+    if (active && typeof active.matches === 'function' && active.matches(EDITABLE_SELECTOR)) return;
     const sel = doc.defaultView?.getSelection?.();
     if (sel && sel.rangeCount > 0 && !sel.isCollapsed) {
       sel.removeAllRanges();
@@ -52,13 +66,33 @@ export function installNoZoomGuard(doc = document) {
   doc.addEventListener('gesturechange', preventIfCancelable, { passive: false });
   doc.addEventListener('gestureend', preventIfCancelable, { passive: false });
 
-  // 2. Block multi-touch pinch zoom (2+ fingers) while keeping 1-finger pan/scroll/swipe.
+  // 2. Block multi-touch pinch zoom (2+ fingers) AND iOS/iPadOS left/right screen-edge
+  //    browser back/forward swipe on non-interactive surfaces (still delivering JS touch
+  //    events so horizontal reader page-turn swipes and button taps work normally).
+  const guardTouchStart = event => {
+    if (!event.touches) return;
+    if (event.touches.length > 1) {
+      if (event.cancelable) event.preventDefault();
+      return;
+    }
+    if (event.touches.length === 1 && event.cancelable) {
+      const touch = event.touches[0];
+      const vw = doc.defaultView?.innerWidth || 0;
+      const nearEdge = touch.clientX <= EDGE_SWIPE_GUARD_PX || (vw > 0 && touch.clientX >= vw - EDGE_SWIPE_GUARD_PX);
+      if (nearEdge) {
+        const target = eventElement(event.target);
+        if (!target || !target.closest(EDGE_SWIPE_EXEMPT_SELECTOR)) {
+          event.preventDefault();
+        }
+      }
+    }
+  };
   const blockMultiTouch = event => {
     if (event.touches && event.touches.length > 1 && event.cancelable) {
       event.preventDefault();
     }
   };
-  doc.addEventListener('touchstart', blockMultiTouch, { passive: false });
+  doc.addEventListener('touchstart', guardTouchStart, { passive: false });
   doc.addEventListener('touchmove', blockMultiTouch, { passive: false });
 
   // 3. Fallback guard for rapid double-taps on non-interactive surfaces (e.g. images,
@@ -81,7 +115,7 @@ export function installNoZoomGuard(doc = document) {
       lastTapY = touch.clientY;
       if (dt >= 0 && dt < 350 && dist < 44) {
         clearSelectionIfNotEditable(doc);
-        const target = event.target instanceof Element ? event.target : null;
+        const target = eventElement(event.target);
         if (target && target.closest(INTERACTIVE_SELECTOR)) return;
         if (event.cancelable) event.preventDefault();
       }
@@ -93,7 +127,7 @@ export function installNoZoomGuard(doc = document) {
   doc.addEventListener(
     'dblclick',
     event => {
-      const target = event.target instanceof Element ? event.target : null;
+      const target = eventElement(event.target);
       if (target && target.closest(EDITABLE_SELECTOR)) return;
       if (event.cancelable) event.preventDefault();
       clearSelectionIfNotEditable(doc);
@@ -105,7 +139,7 @@ export function installNoZoomGuard(doc = document) {
   doc.addEventListener(
     'selectstart',
     event => {
-      const target = event.target instanceof Element ? event.target : null;
+      const target = eventElement(event.target);
       if (target && target.closest(EDITABLE_SELECTOR)) return;
       if (event.cancelable) event.preventDefault();
     },

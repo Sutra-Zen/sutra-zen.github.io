@@ -1,3 +1,34 @@
+# 2026-12-30｜《四禪》S04 移除右上重複疊字、四格字幕移除「第X格：」前綴、修正遊戲內繪本左緣滑動誤跳回書架
+
+接續 `main`（PR #262，`cdb4603`），依作者 iPad PWA 實機測試回饋，於分支 `fix/four-jhanas-s04-panel-prefix-and-edge-swipe` 完成三項修正並開立 PR 待審核（未合併上線，`game25D/` 與 `googlee0c995331ec518ae.html` 維持原樣）：
+
+## 修改內容
+1. **《四禪》S04 移除右上角重複疊字（`four-jhanas/book/art-layout.json`、`four-jhanas/book/i18n.js`）**
+   - 因「如鳥飛往何處，都只帶著自己的雙翼。」與上方旁白字幕重複，自 `ART_LAYOUT.inscriptions` 移除 `S04-bird-quote`（46 → 45 組，S04 四語皆為 0 疊字，保留潔淨藍天與藍鳥畫面）。
+2. **《四禪》四格漫畫字幕移除「第X格：」前綴（四語同步：`four-jhanas/book/book-data.js`、`four-jhanas/book/i18n.js`）**
+   - 已有分格遮黑聚焦（`panel-focus-data.js` 以索引陣列運作，不依賴文字解析），同步移除 S06–S09 共 16 個分格標題頁的前綴：
+     - 繁中（`book-data.js`）：`【第[一二三四]格：` → `【`（例：`【第三格：定生喜樂】` → `【定生喜樂】`），共 16 處。
+     - 簡中（`i18n.js` `zh-Hans`）：`【第[一二三四]格：` → `【`，共 16 處。
+     - 英文（`i18n.js` `en`）：`[Panel [1-4]: ` → `[`，共 16 處。
+     - 日文（`i18n.js` `ja`）：`【[一二三四]つ目の絵：` → `【`，共 16 處。
+3. **根治遊戲內繪本左緣右滑誤觸系統返回跳回古卷書架／書架（`game_antigravity/reader-host.js`、`game_antigravity/no-zoom.js`、`game_antigravity/reader.js`）**
+   - **根因**：過去 `reader-host.js` 開啟 `reader.html`／`shelf.html`／`city.html` 時呼叫 `history.pushState()`（且掛載 iframe 後才設 `src`），使 iPadOS PWA（WebKit）在歷史堆疊中留下前一畫面的返回節點與快照（例如開啟《四禪》前停留在「書架地圖・三十七道品古卷」或 `shelf.html`）；閱讀時在螢幕左緣向右滑動，便觸發 iOS 原生邊緣返回手勢（`history.back()` → `popstate`），帶出古卷書架快照並直接退出繪本。
+   - **雙層防護修法**：
+     - **`game_antigravity/reader-host.js` & `game_antigravity/reader.js`**：將 `history.pushState` 全面改為 `history.replaceState`，移除 `navigate()` 的 `history.back()` 與 `260ms` 計時器，改為直接由 `open()`／`deactivate()` 切換視圖；同時改於掛載 DOM 前先設定 `frame.src`（並於 `reader.js` 以 `frameEl.contentWindow.location.replace(rawBookUrl.href)` 載入書頁），確保遊戲 SPA 內 `window.history.length` 恆定不成長，完全不產生可供系統側滑返回的歷史節點。
+     - **`game_antigravity/no-zoom.js`**：補上 `html, body { overscroll-behavior-x: none; }` 與非被動（`passive: false`）`touchstart` 左右螢幕邊緣 `40px` 防護（改用跨 iframe 安全的 `eventElement()`，避開 `instanceof Element` 跨視窗失效問題），於插畫／背景處阻止瀏覽器原生邊緣返回，同時豁免按鈕、連結、彈窗與底部經文條（`<` 上一頁、`← 回到地圖` 等點擊不受影響），且不影響 `reader.js` 既有左右滑動翻頁事件。
+4. **快取鏈同步（`four-jhanas-polish-20261230-2`）**
+   - 統一更新 `four-jhanas/book/index.html`、`game_antigravity/{index,city,shelf,reader}.html`、`game_antigravity/{app,city,shelf,reader-host,reader,sutra-modal}.js`（`no-zoom.js`、`reader-host.js`、`sutra-modal.js` 單一進口版號無分裂，單例 `store.js`/`eligibility.js`/`selectors.js` 維持不動），並同步更新 `guide-book-assets.json`。
+
+## 驗證
+- **自動化與靜態檢查**：`node --check`（全部 9 支修改 JS）、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-seo.py --check`（`googlee0c995331ec518ae.html` SHA-256 不變）、`python3 -B scripts/build-book-reading-meta.py --check`、`node play/route/check-route.mjs`（16,384 子集）全數通過。
+- **Playwright（Linux Headless Chromium 與 WebKitGTK，0 JS／HTTP 錯誤）實測**：
+  - 獨立版 `four-jhanas/book/index.html` 四語（`zh-Hant`／`zh-Hans`／`en`／`ja`，每語 131 頁）：零殘留 `第X格：`／`Panel X:`／`Xつ目の絵：` 前綴，`S04` 呈現 0 疊字。
+  - 遊戲 SPA 全流程（`地圖 → 古卷書架對話框 → 四禪 → 回地圖 → 書架 → 四禪 → 回書架 → 回地圖`）：全程 `window.history.length` 恆定不變；三層文件（主頁／`reader.html`／書頁 iframe）皆 `overscroll-behavior-x: none`；左緣 `x=12` 觸碰插畫被 `defaultPrevented` 攔截、中央 `x=500` 與左緣 `#ag-prev`／`#ag-reader-back` 正常豁免；實測左緣滑動（`x=14 → 180`）停留在《四禪》內並翻回上一頁，完全不退出繪本。
+  - 目視檢查 WebKit 與 Chromium 之 iPad 橫式（`1024×768`）`S04 P013` 與 `S07` 第三格截圖：`S04` 右上藍天潔淨無疊字、`S07` 上方字幕為 `【定生喜樂】這時，喜與樂仍然存在。` 且第三格高亮、其餘三格遮黑正常。
+- **未驗證限制**：本次瀏覽器測試為 Linux Headless Chromium 與 WebKitGTK，並非實體 iPad／iPhone Safari 或 Standalone PWA 實機測試；實體 iPadOS PWA 左緣系統返回手勢阻斷效果待合併上線後於實體裝置複測確認。
+
+---
+
 # 2026-12-30｜《四禪》S04、S06–S09 柔和手繪水彩重畫、S10 盤腿小貓修腳、S04 移除木牌與沙門果經出處疊字
 
 接續 `main`（PR #261，`4f903a1`），依作者提供並核准之重畫圖檔與發佈授權，於分支 `art/four-jhanas-redraw-s04-s06-s10` 同步更新《四禪》獨立繪本、專頁／書架封面與遊戲內閱讀器（`game25D/` 與 `googlee0c995331ec518ae.html` 維持原樣）：

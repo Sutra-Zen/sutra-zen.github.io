@@ -2,7 +2,7 @@
 // Ensures all "Read Full Scripture / Source" actions inside game_antigravity open
 // directly inside the in-app sutra-reader instead of launching external tabs.
 
-import { installNoZoomGuard } from './no-zoom.js?v=sutra-links-20261229-1';
+import { installNoZoomGuard } from './no-zoom.js?v=four-jhanas-polish-20261230-2';
 
 const SUTRA_INDEX_URL = new URL('../sutra-reader/data/index.json', import.meta.url).href;
 const SUTRA_BASE_URL = new URL('../sutra-reader/', import.meta.url).href;

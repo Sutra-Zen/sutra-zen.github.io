@@ -7,7 +7,7 @@ import { entryComplete, getRequiredStoryEvent } from '../play/story/flow.js?v=si
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
 import { readerEntryLabel } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 import { t, getLanguage, onLocaleChange } from './i18n.js?v=portrait-polish-20261224-1';
-import { installNoZoomGuard } from './no-zoom.js?v=sutra-links-20261229-1';
+import { installNoZoomGuard } from './no-zoom.js?v=four-jhanas-polish-20261230-2';
 
 const BOOK_IDS = new Set(CATALOG.map(book => book.id));
 const BASE = new URL('./', import.meta.url);
@@ -16,7 +16,7 @@ const SUTRA_READER_BASE = new URL('../sutra-reader/', import.meta.url);
 const SUTRA_READER_PATHS = new Set([SUTRA_READER_BASE.pathname, new URL('index.html', SUTRA_READER_BASE).pathname]);
 const MAP_PATH = new URL('index.html', BASE).pathname;
 const OWNER_KEY = 'sutrazenAGView';
-const READER_CACHE_VERSION = 'four-jhanas-art-20261230-1';
+const READER_CACHE_VERSION = 'four-jhanas-polish-20261230-2';
 
 export function connectReaderHost() {
   try {
@@ -57,13 +57,9 @@ export function bindHostedNavigation(session, { beforeNavigate } = {}) {
 
 export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map', onOpen, onReturn, onBlocked } = {}) {
   const owner = Math.random().toString(36).slice(2) + Date.now().toString(36);
-  let active = null, waiting = null, waitingTimer = 0, destroyed = false;
+  let active = null, destroyed = false;
   const ownerURL = new URL(location.href);
   let underlay = [], previousFocus = null;
-  function clearWaiting() {
-    if (waitingTimer) { clearTimeout(waitingTimer); waitingTimer = 0; }
-    waiting = null;
-  }
   const frameTitle = kind => kind === 'sutra-reader' ? readerEntryLabel(getLanguage()) : t(kind === 'reader' ? '佛法繪本閱讀畫面' : kind === 'city' ? '心靈城池' : '繪本書架');
   const stopLocale = onLocaleChange(() => { if (active) active.frame.title = frameTitle(active.kind); });
   const insetStyle = document.createElement('style');
@@ -122,7 +118,6 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
     underlay = [];
   }
   function deactivate(url, { completedId = null, blockedBookId = null, fromKind = null } = {}) {
-    clearWaiting();
     const closingKind = fromKind || active?.kind || null;
     removeFrame();
     mark(null);
@@ -155,64 +150,41 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
         if (frame.contentDocument) installNoZoomGuard(frame.contentDocument);
       } catch {}
     });
-    document.body.append(frame);
     mark(next.kind);
     onOpen?.({ kind: next.kind, bookId: next.bookId });
     if (!isSutraReader) syncMusic(gesture);
+    // Set src before appending so initial load never creates a joint history entry.
     frame.src = next.url.href;
+    document.body.append(frame);
     return true;
   }
   function open(raw, { gesture = true } = {}) {
-    if (destroyed || waiting) return false;
+    if (destroyed) return false;
     const next = target(raw);
     if (!next || next.kind === 'map') return false;
     if (next.kind === 'reader' && !canRead(next.bookId)) { onBlocked?.(next.bookId); return false; }
     const returnURL = location.href;
     const record = { owner, url: next.url.href, returnURL };
     if (!activate(record, { gesture })) return false;
-    let pushHref = next.url.href;
+    let replaceHref = next.url.href;
     if (next.kind === 'sutra-reader') {
       // Keep the parent URL strictly inside /game_antigravity/ PWA scope.
       const scoped = new URL(BASE.href);
       scoped.searchParams.set('screen', 'sutra-reader');
-      pushHref = scoped.href;
+      replaceHref = scoped.href;
     }
-    history.pushState({ [OWNER_KEY]: record }, '', pushHref);
+    // Use replaceState instead of pushState so iOS/iPadOS left-edge swipe-back
+    // inside a book can never jump back into a stale shelf/city history entry.
+    history.replaceState({ [OWNER_KEY]: record }, '', replaceHref);
     return true;
   }
   function navigate(child, raw, { gesture = false } = {}) {
-    if (!active || active.frame.contentWindow !== child || waiting) return false;
+    if (!active || active.frame.contentWindow !== child) return false;
     const next = target(raw);
     if (!next) return false;
     const completedId = next.url.searchParams.get('completed');
     if (completedId && (active.kind !== 'reader' || completedId !== active.bookId || !store.get().completed.includes(completedId))) return false;
     if (next.kind === 'reader') return open(next.url.href, { gesture });
-    const destination = new URL(active.record.returnURL);
-    if (!completedId && next.kind === target(destination)?.kind && history.state?.[OWNER_KEY]?.owner === owner) {
-      saveActivePosition();
-      // Preserve the trusted child click for audio before asynchronous popstate.
-      mark(next.kind);
-      syncMusic(gesture);
-      const fallbackUrl = new URL(next.url.href);
-      fallbackUrl.searchParams.delete('completed');
-      waiting = { raw: fallbackUrl.href };
-      // Safety net: if a child iframe ever consumed history.back() without firing top popstate,
-      // recover immediately instead of deadlocking the return button.
-      waitingTimer = setTimeout(() => {
-        if (!waiting || destroyed) return;
-        const pendingRaw = waiting.raw;
-        clearWaiting();
-        const dest = target(pendingRaw);
-        if (dest && dest.kind !== ownerKind && ownerKind === 'map' && dest.kind !== 'map') {
-          open(dest.url.href, { gesture: false });
-          return;
-        }
-        history.replaceState(null, '', fallbackUrl.href);
-        deactivate(fallbackUrl, { completedId: null });
-      }, 260);
-      history.back();
-      return true;
-    }
     if (next.kind !== ownerKind) {
       // A root map can retain its audio while visiting city/shelf. A standalone
       // legacy host keeps its original cross-document fallback for other roots.
@@ -243,7 +215,6 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
   }
   function pop() {
     if (destroyed) return;
-    clearWaiting();
     const record = history.state?.[OWNER_KEY];
     if (record?.owner === owner) {
       if (activate(record)) return;
@@ -282,7 +253,6 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
     destroy() {
       if (destroyed) return;
       destroyed = true;
-      clearWaiting();
       window.removeEventListener('message', onMessage);
       window.removeEventListener('popstate', pop);
       stopLocale();

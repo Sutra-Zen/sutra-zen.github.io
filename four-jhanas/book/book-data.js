@@ -760,7 +760,7 @@ const BOOK = {
       "endSeconds": 124,
       "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=120s",
       "lines": [
-        "【第一格：離欲、離惡不善法】"
+        "【離欲、離惡不善法】"
       ],
       "quotes": [
         {
@@ -900,7 +900,7 @@ const BOOK = {
       "endSeconds": 146,
       "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=138s",
       "lines": [
-        "【第二格：有覺有觀】但是初禪的心，還不是完全寂靜。"
+        "【有覺有觀】但是初禪的心，還不是完全寂靜。"
       ],
       "quotes": [
         {
@@ -1145,7 +1145,7 @@ const BOOK = {
       "endSeconds": 191,
       "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=183s",
       "lines": [
-        "【第三格：離生喜樂】當心遠離欲與惡不善法，便生起「離生喜樂」。"
+        "【離生喜樂】當心遠離欲與惡不善法，便生起「離生喜樂」。"
       ],
       "quotes": [
         {
@@ -1250,7 +1250,7 @@ const BOOK = {
       "endSeconds": 213,
       "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=204s",
       "lines": [
-        "【第四格：初禪具足住】《長部》第2經《沙門果經》用了一個很生動的譬喻。"
+        "【初禪具足住】《長部》第2經《沙門果經》用了一個很生動的譬喻。"
       ],
       "quotes": [
         {
@@ -1585,7 +1585,7 @@ const BOOK = {
       "endSeconds": 265,
       "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=262s",
       "lines": [
-        "【第一格：有覺有觀息】"
+        "【有覺有觀息】"
       ],
       "quotes": [
         {
@@ -1795,7 +1795,7 @@ const BOOK = {
       "endSeconds": 298,
       "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=295s",
       "lines": [
-        "【第二格：內淨一心，無覺無觀】"
+        "【內淨一心，無覺無觀】"
       ],
       "quotes": [
         {
@@ -1935,7 +1935,7 @@ const BOOK = {
       "endSeconds": 321,
       "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=315s",
       "lines": [
-        "【第三格：定生喜樂】這時，喜與樂仍然存在。"
+        "【定生喜樂】這時，喜與樂仍然存在。"
       ],
       "quotes": [
         {
@@ -2075,7 +2075,7 @@ const BOOK = {
       "endSeconds": 341,
       "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=338s",
       "lines": [
-        "【第四格：第二禪具足住】"
+        "【第二禪具足住】"
       ],
       "quotes": [
         {
@@ -2565,7 +2565,7 @@ const BOOK = {
       "endSeconds": 419,
       "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=413s",
       "lines": [
-        "【第一格：離喜、貪】在第二禪中，「覺」與「觀」已經止息，"
+        "【離喜、貪】在第二禪中，「覺」與「觀」已經止息，"
       ],
       "quotes": [
         {
@@ -2775,7 +2775,7 @@ const BOOK = {
       "endSeconds": 453,
       "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=445s",
       "lines": [
-        "【第二格：捨心，住正念、正知】當「喜」逐漸平息，心安住於「捨」。"
+        "【捨心，住正念、正知】當「喜」逐漸平息，心安住於「捨」。"
       ],
       "quotes": [
         {
@@ -2915,7 +2915,7 @@ const BOOK = {
       "endSeconds": 480,
       "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=472s",
       "lines": [
-        "【第三格：安樂住彼聖說捨】雖然「喜」已經退去，但是「樂」仍然存在。"
+        "【安樂住彼聖說捨】雖然「喜」已經退去，但是「樂」仍然存在。"
       ],
       "quotes": [
         {
@@ -3090,7 +3090,7 @@ const BOOK = {
       "endSeconds": 505,
       "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=502s",
       "lines": [
-        "【第四格：第三禪具足住】"
+        "【第三禪具足住】"
       ],
       "quotes": [
         {
@@ -3645,7 +3645,7 @@ const BOOK = {
       "endSeconds": 585,
       "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=581s",
       "lines": [
-        "【第一格：離苦息樂，憂喜先已離】"
+        "【離苦息樂，憂喜先已離】"
       ],
       "quotes": [
         {
@@ -3855,7 +3855,7 @@ const BOOK = {
       "endSeconds": 615,
       "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=612s",
       "lines": [
-        "【第二格：不苦不樂】"
+        "【不苦不樂】"
       ],
       "quotes": [
         {
@@ -3995,7 +3995,7 @@ const BOOK = {
       "endSeconds": 637,
       "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=634s",
       "lines": [
-        "【第三格：捨淨念，一心】"
+        "【捨淨念，一心】"
       ],
       "quotes": [
         {
@@ -4170,7 +4170,7 @@ const BOOK = {
       "endSeconds": 671,
       "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=668s",
       "lines": [
-        "【第四格：第四禪具足住】"
+        "【第四禪具足住】"
       ],
       "quotes": [
         {

@@ -13,10 +13,10 @@ import { initializeModularCity } from '../play/city/modules/scene.js?v=webp-sutr
 import { initializeCityThoughts } from '../play/city/thoughts.js?v=city-labels-top-20261213-1';
 import { T } from '../play/city/text.js?v=city-labels-top-20261213-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20261227-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=four-jhanas-art-20261230-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=four-jhanas-polish-20261230-2';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
 import { getCityCanonicalEdition } from './city-source-i18n.js?v=game-four-languages-20261212-1';
-import { buildSutraReaderUrl, openInAppSutraReader } from './sutra-modal.js?v=sutra-links-20261229-1';
+import { buildSutraReaderUrl, openInAppSutraReader } from './sutra-modal.js?v=four-jhanas-polish-20261230-2';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;

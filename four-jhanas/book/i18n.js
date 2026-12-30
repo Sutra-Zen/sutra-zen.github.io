@@ -685,7 +685,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 124,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=120s",
         "lines": [
-          "【第一格：离欲、离恶不善法】"
+          "【离欲、离恶不善法】"
         ],
         "quotes": [
           {
@@ -829,7 +829,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 146,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=138s",
         "lines": [
-          "【第二格：有觉有观】但是初禅的心，还不是完全寂静。"
+          "【有觉有观】但是初禅的心，还不是完全寂静。"
         ],
         "quotes": [
           {
@@ -1081,7 +1081,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 191,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=183s",
         "lines": [
-          "【第三格：离生喜乐】当心远离欲与恶不善法，便生起「离生喜乐」。"
+          "【离生喜乐】当心远离欲与恶不善法，便生起「离生喜乐」。"
         ],
         "quotes": [
           {
@@ -1189,7 +1189,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 213,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=204s",
         "lines": [
-          "【第四格：初禅具足住】《长部》第2经《沙门果经》用了一个很生动的譬喻。"
+          "【初禅具足住】《长部》第2经《沙门果经》用了一个很生动的譬喻。"
         ],
         "quotes": [
           {
@@ -1533,7 +1533,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 265,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=262s",
         "lines": [
-          "【第一格：有觉有观息】"
+          "【有觉有观息】"
         ],
         "quotes": [
           {
@@ -1749,7 +1749,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 298,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=295s",
         "lines": [
-          "【第二格：内净一心，无觉无观】"
+          "【内净一心，无觉无观】"
         ],
         "quotes": [
           {
@@ -1893,7 +1893,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 321,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=315s",
         "lines": [
-          "【第三格：定生喜乐】这时，喜与乐仍然存在。"
+          "【定生喜乐】这时，喜与乐仍然存在。"
         ],
         "quotes": [
           {
@@ -2037,7 +2037,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 341,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=338s",
         "lines": [
-          "【第四格：第二禅具足住】"
+          "【第二禅具足住】"
         ],
         "quotes": [
           {
@@ -2540,7 +2540,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 419,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=413s",
         "lines": [
-          "【第一格：离喜、贪】在第二禅中，「觉」与「观」已经止息，"
+          "【离喜、贪】在第二禅中，「觉」与「观」已经止息，"
         ],
         "quotes": [
           {
@@ -2756,7 +2756,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 453,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=445s",
         "lines": [
-          "【第二格：舍心，住正念、正知】当「喜」逐渐平息，心安住于「舍」。"
+          "【舍心，住正念、正知】当「喜」逐渐平息，心安住于「舍」。"
         ],
         "quotes": [
           {
@@ -2900,7 +2900,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 480,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=472s",
         "lines": [
-          "【第三格：安乐住彼圣说舍】虽然「喜」已经退去，但是「乐」仍然存在。"
+          "【安乐住彼圣说舍】虽然「喜」已经退去，但是「乐」仍然存在。"
         ],
         "quotes": [
           {
@@ -3080,7 +3080,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 505,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=502s",
         "lines": [
-          "【第四格：第三禅具足住】"
+          "【第三禅具足住】"
         ],
         "quotes": [
           {
@@ -3650,7 +3650,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 585,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=581s",
         "lines": [
-          "【第一格：离苦息乐，忧喜先已离】"
+          "【离苦息乐，忧喜先已离】"
         ],
         "quotes": [
           {
@@ -3866,7 +3866,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 615,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=612s",
         "lines": [
-          "【第二格：不苦不乐】"
+          "【不苦不乐】"
         ],
         "quotes": [
           {
@@ -4010,7 +4010,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 637,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=634s",
         "lines": [
-          "【第三格：舍净念，一心】"
+          "【舍净念，一心】"
         ],
         "quotes": [
           {
@@ -4190,7 +4190,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 671,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=668s",
         "lines": [
-          "【第四格：第四禅具足住】"
+          "【第四禅具足住】"
         ],
         "quotes": [
           {
@@ -6527,7 +6527,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 124,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=120s",
         "lines": [
-          "[Panel 1: Secluded from sensual pleasures and unskillful qualities]"
+          "[Secluded from sensual pleasures and unskillful qualities]"
         ],
         "quotes": [
           {
@@ -6671,7 +6671,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 146,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=138s",
         "lines": [
-          "[Panel 2: Placing the mind and keeping it connected] In the first absorption, the mind is not yet completely still."
+          "[Placing the mind and keeping it connected] In the first absorption, the mind is not yet completely still."
         ],
         "quotes": [
           {
@@ -6923,7 +6923,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 191,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=183s",
         "lines": [
-          "[Panel 3: Rapture and bliss born of seclusion] When the mind leaves sensual pleasures and unskillful qualities behind, rapture and bliss arise."
+          "[Rapture and bliss born of seclusion] When the mind leaves sensual pleasures and unskillful qualities behind, rapture and bliss arise."
         ],
         "quotes": [
           {
@@ -7031,7 +7031,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 213,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=204s",
         "lines": [
-          "[Panel 4: Entering and remaining in the first absorption] DN 2, The Fruits of the Ascetic Life, gives a vivid comparison."
+          "[Entering and remaining in the first absorption] DN 2, The Fruits of the Ascetic Life, gives a vivid comparison."
         ],
         "quotes": [
           {
@@ -7375,7 +7375,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 265,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=262s",
         "lines": [
-          "[Panel 1: Placing the mind and keeping it connected are stilled]"
+          "[Placing the mind and keeping it connected are stilled]"
         ],
         "quotes": [
           {
@@ -7591,7 +7591,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 298,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=295s",
         "lines": [
-          "[Panel 2: Internal clarity and mind at one]"
+          "[Internal clarity and mind at one]"
         ],
         "quotes": [
           {
@@ -7735,7 +7735,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 321,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=315s",
         "lines": [
-          "[Panel 3: Rapture and bliss born of immersion] Rapture and bliss are still present."
+          "[Rapture and bliss born of immersion] Rapture and bliss are still present."
         ],
         "quotes": [
           {
@@ -7879,7 +7879,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 341,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=338s",
         "lines": [
-          "[Panel 4: Entering and remaining in the second absorption]"
+          "[Entering and remaining in the second absorption]"
         ],
         "quotes": [
           {
@@ -8382,7 +8382,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 419,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=413s",
         "lines": [
-          "[Panel 1: Rapture fades] In the second absorption, placing the mind and keeping it connected have already settled,"
+          "[Rapture fades] In the second absorption, placing the mind and keeping it connected have already settled,"
         ],
         "quotes": [
           {
@@ -8598,7 +8598,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 453,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=445s",
         "lines": [
-          "[Panel 2: Equanimous, mindful, and aware] As rapture fades, the mind rests in equanimity."
+          "[Equanimous, mindful, and aware] As rapture fades, the mind rests in equanimity."
         ],
         "quotes": [
           {
@@ -8742,7 +8742,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 480,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=472s",
         "lines": [
-          "[Panel 3: Equanimous and mindful, one meditates in bliss] Though rapture has faded, bliss remains."
+          "[Equanimous and mindful, one meditates in bliss] Though rapture has faded, bliss remains."
         ],
         "quotes": [
           {
@@ -8922,7 +8922,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 505,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=502s",
         "lines": [
-          "[Panel 4: Entering and remaining in the third absorption]"
+          "[Entering and remaining in the third absorption]"
         ],
         "quotes": [
           {
@@ -9486,7 +9486,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 585,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=581s",
         "lines": [
-          "[Panel 1: Giving up pleasure and pain; former happiness and sadness have disappeared]"
+          "[Giving up pleasure and pain; former happiness and sadness have disappeared]"
         ],
         "quotes": [
           {
@@ -9702,7 +9702,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 615,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=612s",
         "lines": [
-          "[Panel 2: Without pleasure or pain]"
+          "[Without pleasure or pain]"
         ],
         "quotes": [
           {
@@ -9846,7 +9846,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 637,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=634s",
         "lines": [
-          "[Panel 3: Pure equanimity and mindfulness]"
+          "[Pure equanimity and mindfulness]"
         ],
         "quotes": [
           {
@@ -10026,7 +10026,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 671,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=668s",
         "lines": [
-          "[Panel 4: Entering and remaining in the fourth absorption]"
+          "[Entering and remaining in the fourth absorption]"
         ],
         "quotes": [
           {
@@ -17244,7 +17244,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 124,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=120s",
         "lines": [
-          "【一つ目の絵：欲と不善の法を離れる】"
+          "【欲と不善の法を離れる】"
         ],
         "quotes": [
           {
@@ -17388,7 +17388,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 146,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=138s",
         "lines": [
-          "【二つ目の絵：尋と伺がある】ただし、初禅では、心のはたらきがすべて静まっているわけではありません。"
+          "【尋と伺がある】ただし、初禅では、心のはたらきがすべて静まっているわけではありません。"
         ],
         "quotes": [
           {
@@ -17640,7 +17640,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 191,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=183s",
         "lines": [
-          "【三つ目の絵：遠離から生まれる喜と楽】欲と不善の法から離れると、喜びと安らぎが生まれます。"
+          "【遠離から生まれる喜と楽】欲と不善の法から離れると、喜びと安らぎが生まれます。"
         ],
         "quotes": [
           {
@@ -17748,7 +17748,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 213,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=204s",
         "lines": [
-          "【四つ目の絵：初禅に入ってとどまる】長部2『沙門果経』は、これを生き生きとしたたとえで説明しています。"
+          "【初禅に入ってとどまる】長部2『沙門果経』は、これを生き生きとしたたとえで説明しています。"
         ],
         "quotes": [
           {
@@ -18077,7 +18077,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 265,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=262s",
         "lines": [
-          "【一つ目の絵：尋と伺が静まる】"
+          "【尋と伺が静まる】"
         ],
         "quotes": [
           {
@@ -18293,7 +18293,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 298,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=295s",
         "lines": [
-          "【二つ目の絵：内に澄み、一つにまとまる心】"
+          "【内に澄み、一つにまとまる心】"
         ],
         "quotes": [
           {
@@ -18437,7 +18437,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 321,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=315s",
         "lines": [
-          "【三つ目の絵：定から生まれる喜と楽】この段階でも、喜びと安らぎはあります。"
+          "【定から生まれる喜と楽】この段階でも、喜びと安らぎはあります。"
         ],
         "quotes": [
           {
@@ -18581,7 +18581,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 341,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=338s",
         "lines": [
-          "【四つ目の絵：第二禅に入ってとどまる】"
+          "【第二禅に入ってとどまる】"
         ],
         "quotes": [
           {
@@ -19056,7 +19056,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 419,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=413s",
         "lines": [
-          "【一つ目の絵：喜への執着を離れる】第二禅では「尋」と「伺」は、すでに静まっています。"
+          "【喜への執着を離れる】第二禅では「尋」と「伺」は、すでに静まっています。"
         ],
         "quotes": [
           {
@@ -19272,7 +19272,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 453,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=445s",
         "lines": [
-          "【二つ目の絵：捨・正念・正知】「喜」が静まっていくと、心は「捨」にとどまります。"
+          "【捨・正念・正知】「喜」が静まっていくと、心は「捨」にとどまります。"
         ],
         "quotes": [
           {
@@ -19416,7 +19416,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 480,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=472s",
         "lines": [
-          "【三つ目の絵：捨と念を保ち、安楽にとどまる】「喜」は退いても、「楽」はまだあります。"
+          "【捨と念を保ち、安楽にとどまる】「喜」は退いても、「楽」はまだあります。"
         ],
         "quotes": [
           {
@@ -19596,7 +19596,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 505,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=502s",
         "lines": [
-          "【四つ目の絵：第三禅に入ってとどまる】"
+          "【第三禅に入ってとどまる】"
         ],
         "quotes": [
           {
@@ -20142,7 +20142,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 585,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=581s",
         "lines": [
-          "【一つ目の絵：苦と楽が静まり、憂と喜もすでに離れている】"
+          "【苦と楽が静まり、憂と喜もすでに離れている】"
         ],
         "quotes": [
           {
@@ -20358,7 +20358,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 615,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=612s",
         "lines": [
-          "【二つ目の絵：不苦不楽】"
+          "【不苦不楽】"
         ],
         "quotes": [
           {
@@ -20502,7 +20502,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 637,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=634s",
         "lines": [
-          "【三つ目の絵：捨で清らかな念・心の統一】"
+          "【捨で清らかな念・心の統一】"
         ],
         "quotes": [
           {
@@ -20682,7 +20682,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         "endSeconds": 671,
         "videoUrl": "https://www.youtube.com/watch?v=cNXY6hsxn6o&t=668s",
         "lines": [
-          "【四つ目の絵：第四禅に入ってとどまる】"
+          "【第四禅に入ってとどまる】"
         ],
         "quotes": [
           {
@@ -62001,85 +62001,6 @@ window.FOUR_JHANAS_I18N=(()=>{
           79.65260545905707
         ]
       ]
-    },
-    {
-      "id": "S04-bird-quote",
-      "scene": "S04",
-      "labelKey": "如鳥飛往何處，\n都只帶著自己的雙翼。",
-      "left": 89.55,
-      "top": 12.75,
-      "width": 19.18,
-      "kind": "sky",
-      "safeBox": {
-        "left": 79.96,
-        "right": 99.14,
-        "top": 6.5,
-        "bottom": 19.0
-      },
-      "fullWidePaperBox": [
-        72.18,
-        6.5,
-        14.2,
-        12.5
-      ],
-      "observedWidePaperPolygon": [
-        [
-          72.18,
-          6.5
-        ],
-        [
-          86.38,
-          6.5
-        ],
-        [
-          86.38,
-          19.0
-        ],
-        [
-          72.18,
-          19.0
-        ]
-      ],
-      "lineHeight": 1.18,
-      "anchor": "actual independently observed blank material field",
-      "size": 1.85,
-      "sizes": {
-        "zh-Hant": 1.85,
-        "zh-Hans": 1.85,
-        "en": 1.22,
-        "ja": 1.28
-      },
-      "color": "#172d45",
-      "align": "left",
-      "languages": {
-        "en": {
-          "left": 86.8,
-          "top": 11.8,
-          "width": 24.6,
-          "lineHeight": 1.15,
-          "shortLandscape": {
-            "left": 77.2,
-            "top": 21.5,
-            "width": 22.0
-          }
-        },
-        "ja": {
-          "left": 86.6,
-          "top": 11.8,
-          "width": 25.0,
-          "lineHeight": 1.16,
-          "shortLandscape": {
-            "left": 77.0,
-            "top": 21.5,
-            "width": 22.5
-          }
-        }
-      },
-      "shortLandscape": {
-        "left": 78.5,
-        "top": 21.5,
-        "width": 19.5
-      }
     },
     {
       "id": "S10-header-1",
