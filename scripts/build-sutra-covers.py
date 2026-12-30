@@ -35,8 +35,8 @@ SPECS: list[tuple[str, str, tuple[float, float, float]]] = [
     ('anapana', 'anapana/book/images/wide/S01-wide.webp', (0.28, 0.04, 0.96)),
     # Single-panel clean crop strictly inside 3rd sailboat panel (x=1308..1768, zero white dividers)
     ('iddhipada', 'iddhipada/book/images/wide/S01-wide-v3.webp', (0.5888, 0.23, 0.802)),
-    # Single-panel clean crop strictly inside 3rd glowing-jhana meditating kitten (x=1317..1746, zero dividers/plaque)
-    ('four-jhanas', 'four-jhanas/book/images/wide/S06-wide.webp', (0.5863, 0.22, 0.752)),
+    # Single-panel clean crop strictly inside 3rd glowing-jhana meditating kitten (clean watercolor, zero dividers/plaque)
+    ('four-jhanas', 'four-jhanas/book/images/wide/S06-lap-boards-v2.webp', (0.5881, 0.19, 0.72)),
     ('five-roots-powers', 'five-roots-powers/book/images/wide/S03-wide.webp', (0.47, 0.0, 1.0)),
     ('seven-factors', 'seven-factors/book/images/wide/S12-wide.webp', (0.50, 0.0, 1.0)),
 ]

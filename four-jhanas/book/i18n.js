@@ -51423,7 +51423,7 @@ window.FOUR_JHANAS_I18N=(()=>{
       "coordinateBasis": "wide-percent",
       "originalCentralRatioPreserved": true,
       "originalCentralPixelsPreserved": false,
-      "deliverySHA256": "96791c1fd4ac2c8102ae0e55f0e160ec2f8051b5acf6694ce2cfb2104c653f7f",
+      "deliverySHA256": "67a3141a2531f6c0c947e4428b0285f09f63961a24a6b1902b1491b68536bc26",
       "fullWideGuards": {
         "burdened-cat-complete": [
           25.076923,
@@ -51498,10 +51498,10 @@ window.FOUR_JHANAS_I18N=(()=>{
           9.541511999999997
         ],
         "flying-bird-complete": [
-          59.333333,
-          11.400248,
-          11.794871999999991,
-          21.80917
+          79.4,
+          20.8,
+          7.0,
+          14.2
         ]
       },
       "fullWideGuardPolygons": {
@@ -52355,124 +52355,20 @@ window.FOUR_JHANAS_I18N=(()=>{
         ],
         "flying-bird-complete": [
           [
-            60.25641,
-            11.400248
+            79.4,
+            20.8
           ],
           [
-            61.076923,
-            13.630731
+            86.4,
+            20.8
           ],
           [
-            63.487179,
-            17.967782
+            86.4,
+            35.0
           ],
           [
-            64.564103,
-            19.083024
-          ],
-          [
-            65.794872,
-            18.463445
-          ],
-          [
-            67.025641,
-            17.71995
-          ],
-          [
-            68.25641,
-            18.711276
-          ],
-          [
-            68.615385,
-            20.693928
-          ],
-          [
-            69.384615,
-            21.189591
-          ],
-          [
-            68.666667,
-            22.67658
-          ],
-          [
-            71.076923,
-            22.924411
-          ],
-          [
-            71.128205,
-            24.659232
-          ],
-          [
-            70.461538,
-            26.394052
-          ],
-          [
-            69.128205,
-            27.385378
-          ],
-          [
-            68.102564,
-            27.757125
-          ],
-          [
-            66.615385,
-            29.987608
-          ],
-          [
-            65.538462,
-            30.855019
-          ],
-          [
-            64.358974,
-            32.589839
-          ],
-          [
-            63.179487,
-            33.209418
-          ],
-          [
-            61.846154,
-            31.97026
-          ],
-          [
-            60.102564,
-            33.209418
-          ],
-          [
-            59.333333,
-            31.722429
-          ],
-          [
-            61.025641,
-            29.987608
-          ],
-          [
-            62.153846,
-            28.50062
-          ],
-          [
-            61.128205,
-            26.641884
-          ],
-          [
-            60.820513,
-            24.163569
-          ],
-          [
-            60.153846,
-            21.313507
-          ],
-          [
-            60.0,
-            17.967782
-          ],
-          [
-            60.205128,
-            15.737299
-          ],
-          [
-            59.897436,
-            13.630731
+            79.4,
+            35.0
           ]
         ]
       },
@@ -53458,7 +53354,7 @@ window.FOUR_JHANAS_I18N=(()=>{
       "coordinateBasis": "wide-percent",
       "originalCentralRatioPreserved": true,
       "originalCentralPixelsPreserved": false,
-      "deliverySHA256": "e066a4173928565608d679c21b724378a34fe930f83d5f1fd317ce6c33b1e2ea",
+      "deliverySHA256": "d0472058fb95d17466624ad502e7935c19361c011d3c9f0a05cc127eda298d24",
       "fullWideGuards": {
         "jhana1-complete-cat": [
           28.25641,
@@ -62107,399 +62003,83 @@ window.FOUR_JHANAS_I18N=(()=>{
       ]
     },
     {
-      "id": "S04-left-1",
-      "scene": "S04",
-      "labelKey": "過多的欲望",
-      "left": 6.922268517103646,
-      "top": 16.60470879801735,
-      "width": 12.604738150943945,
-      "kind": "paper",
-      "safeBox": {
-        "left": 0.6198994416316737,
-        "right": 13.224637592575618,
-        "top": 13.258983890954152,
-        "bottom": 19.950433705080545
-      },
-      "fullWidePaperBox": [
-        13.435897435897438,
-        13.258983890954152,
-        9.333333333333334,
-        6.691449814126393
-      ],
-      "observedWidePaperPolygon": [
-        [
-          13.435897,
-          13.258984
-        ],
-        [
-          22.769231,
-          13.258984
-        ],
-        [
-          22.769231,
-          19.950434
-        ],
-        [
-          13.435897,
-          19.950434
-        ]
-      ],
-      "lineHeight": 1.1,
-      "anchor": "actual independently observed blank material field",
-      "size": 1.9,
-      "sizes": {
-        "zh-Hant": 1.9,
-        "zh-Hans": 1.9,
-        "en": 1.35,
-        "ja": 1.55
-      }
-    },
-    {
-      "id": "S04-left-2",
-      "scene": "S04",
-      "labelKey": "過多的物品",
-      "left": 6.922268517103646,
-      "top": 28.25278810408922,
-      "width": 12.604738150943945,
-      "kind": "paper",
-      "safeBox": {
-        "left": 0.6198994416316737,
-        "right": 13.224637592575618,
-        "top": 24.907063197026023,
-        "bottom": 31.59851301115242
-      },
-      "fullWidePaperBox": [
-        13.435897435897438,
-        24.907063197026023,
-        9.333333333333334,
-        6.691449814126393
-      ],
-      "observedWidePaperPolygon": [
-        [
-          13.435897,
-          24.907063
-        ],
-        [
-          22.769231,
-          24.907063
-        ],
-        [
-          22.769231,
-          31.598513
-        ],
-        [
-          13.435897,
-          31.598513
-        ]
-      ],
-      "lineHeight": 1.1,
-      "anchor": "actual independently observed blank material field",
-      "size": 1.9,
-      "sizes": {
-        "zh-Hant": 1.9,
-        "zh-Hans": 1.9,
-        "en": 1.35,
-        "ja": 1.55
-      }
-    },
-    {
-      "id": "S04-left-3",
-      "scene": "S04",
-      "labelKey": "無盡的追求",
-      "left": 6.922268517103646,
-      "top": 39.5910780669145,
-      "width": 12.604738150943945,
-      "kind": "paper",
-      "safeBox": {
-        "left": 0.6198994416316737,
-        "right": 13.224637592575618,
-        "top": 36.43122676579926,
-        "bottom": 42.75092936802974
-      },
-      "fullWidePaperBox": [
-        13.435897435897438,
-        36.43122676579926,
-        9.333333333333334,
-        6.319702602230483
-      ],
-      "observedWidePaperPolygon": [
-        [
-          13.435897,
-          36.431227
-        ],
-        [
-          22.769231,
-          36.431227
-        ],
-        [
-          22.769231,
-          42.750929
-        ],
-        [
-          13.435897,
-          42.750929
-        ]
-      ],
-      "lineHeight": 1.1,
-      "anchor": "actual independently observed blank material field",
-      "size": 1.9,
-      "sizes": {
-        "zh-Hant": 1.9,
-        "zh-Hans": 1.9,
-        "en": 1.35,
-        "ja": 1.55
-      }
-    },
-    {
-      "id": "S04-left-4",
-      "scene": "S04",
-      "labelKey": "心很疲累",
-      "left": 6.922268517103646,
-      "top": 51.05328376703841,
-      "width": 12.604738150943945,
-      "kind": "paper",
-      "safeBox": {
-        "left": 0.6198994416316737,
-        "right": 13.224637592575618,
-        "top": 47.83147459727385,
-        "bottom": 54.27509293680297
-      },
-      "fullWidePaperBox": [
-        13.435897435897438,
-        47.83147459727385,
-        9.333333333333334,
-        6.443618339529119
-      ],
-      "observedWidePaperPolygon": [
-        [
-          13.435897,
-          47.831475
-        ],
-        [
-          22.769231,
-          47.831475
-        ],
-        [
-          22.769231,
-          54.275093
-        ],
-        [
-          13.435897,
-          54.275093
-        ]
-      ],
-      "lineHeight": 1.1,
-      "anchor": "actual independently observed blank material field",
-      "size": 1.9,
-      "sizes": {
-        "zh-Hant": 1.9,
-        "zh-Hans": 1.9,
-        "en": 1.35,
-        "ja": 1.55
-      }
-    },
-    {
-      "id": "S04-left-5",
-      "scene": "S04",
-      "labelKey": "難以安定",
-      "left": 6.922268517103646,
-      "top": 62.63940520446097,
-      "width": 12.604738150943945,
-      "kind": "paper",
-      "safeBox": {
-        "left": 0.6198994416316737,
-        "right": 13.224637592575618,
-        "top": 59.479553903345725,
-        "bottom": 65.79925650557621
-      },
-      "fullWidePaperBox": [
-        13.435897435897438,
-        59.479553903345725,
-        9.333333333333334,
-        6.319702602230483
-      ],
-      "observedWidePaperPolygon": [
-        [
-          13.435897,
-          59.479554
-        ],
-        [
-          22.769231,
-          59.479554
-        ],
-        [
-          22.769231,
-          65.799257
-        ],
-        [
-          13.435897,
-          65.799257
-        ]
-      ],
-      "lineHeight": 1.1,
-      "anchor": "actual independently observed blank material field",
-      "size": 1.9,
-      "sizes": {
-        "zh-Hant": 1.9,
-        "zh-Hans": 1.9,
-        "en": 1.35,
-        "ja": 1.55
-      }
-    },
-    {
-      "id": "S04-contentment",
-      "scene": "S04",
-      "labelKey": "少欲知足",
-      "left": 92.66219066473337,
-      "top": 74.8451053283767,
-      "width": 12.60473815094393,
-      "kind": "paper",
-      "safeBox": {
-        "left": 86.3598215892614,
-        "right": 98.96455974020533,
-        "top": 71.00371747211895,
-        "bottom": 78.68649318463446
-      },
-      "fullWidePaperBox": [
-        76.92307692307693,
-        71.00371747211895,
-        9.333333333333334,
-        7.68277571251549
-      ],
-      "observedWidePaperPolygon": [
-        [
-          76.923077,
-          71.003717
-        ],
-        [
-          86.25641,
-          71.003717
-        ],
-        [
-          86.25641,
-          78.686493
-        ],
-        [
-          76.923077,
-          78.686493
-        ]
-      ],
-      "lineHeight": 1.1,
-      "anchor": "actual independently observed blank material field",
-      "size": 1.9,
-      "sizes": {
-        "zh-Hant": 1.9,
-        "zh-Hans": 1.9,
-        "en": 1.35,
-        "ja": 1.55
-      }
-    },
-    {
       "id": "S04-bird-quote",
       "scene": "S04",
       "labelKey": "如鳥飛往何處，\n都只帶著自己的雙翼。",
-      "left": 89.33786411942947,
-      "top": 20.01239157372986,
-      "width": 19.807445665769038,
+      "left": 89.55,
+      "top": 12.75,
+      "width": 19.18,
       "kind": "sky",
       "safeBox": {
-        "left": 79.43414128654494,
-        "right": 99.24158695231398,
-        "top": 7.187112763320942,
-        "bottom": 32.83767038413878
+        "left": 79.96,
+        "right": 99.14,
+        "top": 6.5,
+        "bottom": 19.0
       },
       "fullWidePaperBox": [
-        71.7948717948718,
-        7.187112763320942,
-        14.666666666666666,
-        25.650557620817843
+        72.18,
+        6.5,
+        14.2,
+        12.5
       ],
       "observedWidePaperPolygon": [
         [
-          71.794872,
-          7.187113
+          72.18,
+          6.5
         ],
         [
-          86.461538,
-          7.187113
+          86.38,
+          6.5
         ],
         [
-          86.461538,
-          32.83767
+          86.38,
+          19.0
         ],
         [
-          71.794872,
-          32.83767
+          72.18,
+          19.0
         ]
       ],
-      "lineHeight": 1.2,
+      "lineHeight": 1.18,
       "anchor": "actual independently observed blank material field",
-      "size": 1.9,
+      "size": 1.85,
       "sizes": {
-        "zh-Hant": 1.9,
-        "zh-Hans": 1.9,
-        "en": 1.35,
-        "ja": 1.5
+        "zh-Hant": 1.85,
+        "zh-Hans": 1.85,
+        "en": 1.22,
+        "ja": 1.28
       },
       "color": "#172d45",
       "align": "left",
       "languages": {
+        "en": {
+          "left": 86.8,
+          "top": 11.8,
+          "width": 24.6,
+          "lineHeight": 1.15,
+          "shortLandscape": {
+            "left": 77.2,
+            "top": 21.5,
+            "width": 22.0
+          }
+        },
         "ja": {
-          "short380": {
-            "top": 21.12350268484097
+          "left": 86.6,
+          "top": 11.8,
+          "width": 25.0,
+          "lineHeight": 1.16,
+          "shortLandscape": {
+            "left": 77.0,
+            "top": 21.5,
+            "width": 22.5
           }
         }
+      },
+      "shortLandscape": {
+        "left": 78.5,
+        "top": 21.5,
+        "width": 19.5
       }
-    },
-    {
-      "id": "S04-attribution",
-      "scene": "S04",
-      "labelKey": "—DN 2 沙門果經",
-      "left": 89.33786411942947,
-      "top": 39.09541511771995,
-      "width": 19.807445665769038,
-      "kind": "sky",
-      "safeBox": {
-        "left": 79.43414128654494,
-        "right": 99.24158695231398,
-        "top": 33.705080545229244,
-        "bottom": 44.48574969021066
-      },
-      "fullWidePaperBox": [
-        71.7948717948718,
-        33.705080545229244,
-        14.666666666666666,
-        10.780669144981413
-      ],
-      "observedWidePaperPolygon": [
-        [
-          71.794872,
-          33.705081
-        ],
-        [
-          86.461538,
-          33.705081
-        ],
-        [
-          86.461538,
-          44.48575
-        ],
-        [
-          71.794872,
-          44.48575
-        ]
-      ],
-      "lineHeight": 1.2,
-      "anchor": "actual independently observed blank material field",
-      "size": 1.05,
-      "sizes": {
-        "zh-Hant": 1.05,
-        "zh-Hans": 1.05,
-        "en": 1.0,
-        "ja": 1.05
-      },
-      "color": "#172d45",
-      "align": "left"
     },
     {
       "id": "S10-header-1",
@@ -65112,11 +64692,11 @@ window.FOUR_JHANAS_I18N=(()=>{
             0
           ],
           [
-            67.1963095848283,
+            67.67578125,
             0
           ],
           [
-            67.1963095848283,
+            67.67578125,
             100
           ],
           [
@@ -65126,7 +64706,7 @@ window.FOUR_JHANAS_I18N=(()=>{
         ],
         "p4": [
           [
-            67.1963095848283,
+            67.67578125,
             0
           ],
           [
@@ -65138,17 +64718,17 @@ window.FOUR_JHANAS_I18N=(()=>{
             100
           ],
           [
-            67.1963095848283,
+            67.67578125,
             100
           ]
         ]
       },
       "measuredDividerPixelCenters": [
-        631.0,
-        976.5,
-        1311.0
+        661.0,
+        1023.0,
+        1386.0
       ],
-      "nativeImageWidth": 1951
+      "nativeImageWidth": 2048
     },
     "S07": {
       "coordinateBasis": "wide-percent",
@@ -81233,7 +80813,7 @@ window.FOUR_JHANAS_I18N=(()=>{
     "key": "S04",
     "image": "../assets/S04.webp",
     "ratio": 1.7908217716115262,
-    "wide": "images/wide/S04-wide.webp?v=96791c1fd4ac"
+    "wide": "images/wide/S04-wide.webp?v=67a3141a2531"
   },
   {
     "key": "S05",
@@ -81245,31 +80825,31 @@ window.FOUR_JHANAS_I18N=(()=>{
     "key": "S06",
     "image": "../assets/S06.webp",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S06-lap-boards-v2.webp?v=lap-boards-20261212-1"
+    "wide": "images/wide/S06-lap-boards-v2.webp?v=c284f3140787"
   },
   {
     "key": "S07",
     "image": "../assets/S07.webp",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S07-lap-boards-v2.webp?v=lap-boards-20261212-1"
+    "wide": "images/wide/S07-lap-boards-v2.webp?v=c5f466c211a1"
   },
   {
     "key": "S08",
     "image": "../assets/S08.webp",
     "ratio": 1.7777777777777777,
-    "wide": "images/wide/S08-lap-boards-v2.webp?v=lap-boards-20261212-1"
+    "wide": "images/wide/S08-lap-boards-v2.webp?v=211e8b91d65e"
   },
   {
     "key": "S09",
     "image": "../assets/S09.webp",
     "ratio": 1.7777777777777777,
-    "wide": "images/wide/S09-lap-boards-v2.webp?v=lap-boards-20261212-1"
+    "wide": "images/wide/S09-lap-boards-v2.webp?v=d426799d51b5"
   },
   {
     "key": "S10",
     "image": "../assets/S10.webp",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S10-wide.webp?v=e066a4173928"
+    "wide": "images/wide/S10-wide.webp?v=d0472058fb95"
   }
 ];
  const ARTWORK_DESCRIPTIONS={
