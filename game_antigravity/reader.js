@@ -13,11 +13,11 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20261227-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=four-jhanas-art-20261230-1';
-import { installNoZoomGuard } from './no-zoom.js?v=sutra-links-20261229-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=four-jhanas-polish-20261230-2';
+import { installNoZoomGuard } from './no-zoom.js?v=four-jhanas-polish-20261230-2';
 import { t, getLanguage } from './i18n.js?v=portrait-polish-20261224-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=anapana-art-20261227-1';
-import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=sutra-links-20261229-1';
+import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=four-jhanas-polish-20261230-2';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;
@@ -2290,7 +2290,7 @@ rawBookUrl.searchParams.delete('collectionReview');
 if (MULTILINGUAL_BOOKS.has(book.id) && activeLang !== 'zh-Hant') {
   rawBookUrl.searchParams.set('lang', activeLang);
 }
-rawBookUrl.searchParams.set('v', 'four-jhanas-art-20261230-1');
+rawBookUrl.searchParams.set('v', 'four-jhanas-polish-20261230-2');
 
 frameEl.addEventListener('load', () => {
   try {
@@ -2419,4 +2419,9 @@ frameEl.addEventListener('load', () => {
   }
 });
 
-frameEl.src = rawBookUrl.href;
+// Replace initial about:blank in-place so loading the book iframe never appends a joint history entry.
+try {
+  frameEl.contentWindow.location.replace(rawBookUrl.href);
+} catch {
+  frameEl.src = rawBookUrl.href;
+}
