@@ -1,3 +1,30 @@
+# 2026-12-30｜《四禪》S04、S06–S09 柔和手繪水彩重畫、S10 盤腿小貓修腳、S04 移除木牌與沙門果經出處疊字
+
+接續 `main`（PR #261，`4f903a1`），依作者提供並核准之重畫圖檔與發佈授權，於分支 `art/four-jhanas-redraw-s04-s06-s10` 同步更新《四禪》獨立繪本、專頁／書架封面與遊戲內閱讀器（`game25D/` 與 `googlee0c995331ec518ae.html` 維持原樣）：
+
+## 修改內容
+1. **《四禪》寬版插畫與 16:9 基礎圖全面替換（`four-jhanas/book/images/wide/S04-wide.webp`、`S06..S09-lap-boards-v2.webp`、`S10-wide.webp` 與 `four-jhanas/assets/S04, S06..S10.webp`）**
+   - **S04（少欲知足）**：改為貼近 `S01-wide.webp` 的柔和手繪水彩風格，畫面完全移除左側 5 塊木牌與右下「少欲知足」木牌，保留左右對比與跨中線白箭頭及右上藍鳥。
+   - **S06–S09（初禪～第四禪四格漫畫）**：全面消除重墨「中毒」質感，還原乾淨水彩筆觸，並精細重繪 S09 最左第一格上方 4 隻情緒小貓（喜／樂／苦／憂）；全部 16 個底部牛皮紙框與分格線對齊原四語疊字位置，並同步微調 `S06` 第 3 條分格線 `panelPolygons`（`67.20%` → `67.68%`）讓聚焦遮罩貼齊實圖白隔線。
+   - **S10（四禪總結）**：僅局部修正第 1～3 欄盤坐小貓的盤腿與腳掌（`bbox=(598, 335, 1315, 461)`），表格、文字底色、沐浴盆、泉水、蓮花與第 4 欄白布小貓維持原貌。
+   - 依各幕原始 `wideScale` 與 `book-data.js` 尺寸精準裁切更新 `four-jhanas/assets/S04, S06..S10.webp`（同步更新首頁書架卡片與 `four-jhanas/index.html` OG／分享圖）。
+2. **S04 移除木牌與《沙門果經》出處疊字，並重新對位鳥翼譬喻（`four-jhanas/book/art-layout.json`、`four-jhanas/book/i18n.js`）**
+   - 移除 `S04-left-1`～`S04-left-5`、`S04-contentment`（少欲知足木牌）與 `S04-attribution`（`—DN 2 沙門果經`）共 7 組疊字（四語同步）。
+   - 保留並微調 `S04-bird-quote`（「如鳥飛往何處，都只帶著自己的雙翼。」），於 iPad／桌機／直式穩置於藍鳥上方潔淨藍天（`y ≈ 8%–17%`，遠離藍鳥 `y = 20.8%`），並補上 `shortLandscape`（iPhone 橫式 `max-height: 500px`）位置規則，避開右上角章節選單膠囊與頂部字幕條。
+3. **封面與快取鏈同步（`four-jhanas-art-20261230-1`）**
+   - 由新版 `S06` 同步更新遊戲書架縮圖 `game_antigravity/assets/covers/four-jhanas.webp`（`480×270`）與經文閱讀器封面 `sutra-reader/covers/four-jhanas.webp`（`320×432`，並更新 `scripts/build-sutra-covers.py` 指向新版 `S06-lap-boards-v2.webp` 第 3 格）。
+   - 更新 `four-jhanas/book/i18n.js` 6 張寬版圖雜湊 `?v=`、`four-jhanas/book/index.html`、`game_antigravity/{index,reader,shelf,city}.html`、`game_antigravity/{app,city,shelf,reader-host,reader}.js`（統一 `reader-host.js` 與 `COVER_THUMB_VERSION` 版號，未更動單例 `store.js`/`eligibility.js`/`selectors.js`），並重建 `guide-book-assets.json`。
+
+## 驗證
+- **自動化與靜態檢查**：`node --check`（`i18n.js` 與所有修改之 `game_antigravity/*.js`）、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-seo.py --check`（`googlee0c995331ec518ae.html` SHA-256 維持不變）、`python3 -B scripts/build-book-reading-meta.py --check`、`node play/route/check-route.mjs`（16,384 子集）皆通過。
+- **Playwright（Linux Headless Chromium 與 WebKit，0 錯誤）實測**：
+  - 截圖目視檢查 `S04` 四語（繁／簡／英／日）於 iPad 橫式（`1180×820`）、iPhone 橫式（`844×390`）、iPhone 直式（`390×844`）及獨立網頁版（`1280×800`）：僅保留 1 組 `S04-bird-quote`，零壓鳥、零壓頂部章節膠囊、無任何木牌或沙門果經出處疊字。
+  - 截圖目視檢查 `S06`–`S10`（含 `S06` 第 3 格聚焦、`S09` 第 1 格聚焦與英／日文版、`S10` 總結表與遊戲書架封面）：全部 16 個底部牛皮紙框文字對準無跑位、分格聚焦貼齊隔線、S10 三隻盤腿小貓自然無怪腳。
+  - WebKit 掃描全 10 幕（`S01`–`S10`）載入寬版新圖與疊字數量完全正確（`errors = []`）。
+- **未驗證限制**：本次瀏覽器驗證為 Linux Headless Chromium 與 WebKitGTK，非實體 iPad／iPhone Safari 實機測試；待合併發佈後可於實體裝置複測。
+
+---
+
 # 2026-12-29｜底部經文條跑版修正（移除浮動經文列）與全 14 本繪本原典深度連結全面修復
 
 接續 `main`（PR #260，`935610e`），依作者 iPad 實機回饋於分支 `fix/scripture-bar-and-sutra-deeplinks` 完成兩項跨全站修復並開立 PR 待審核（未合併上線，`game25D/` 與 `googlee0c995331ec518ae.html` 維持原樣）：

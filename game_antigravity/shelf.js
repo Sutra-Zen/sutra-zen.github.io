@@ -5,7 +5,7 @@ import { routeStatus } from '../play/route/selectors.js?v=anapana-s12-20261228-1
 import { canReviewGameBook } from '../play/route/eligibility.js?v=anapana-s12-20261228-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20261227-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=sutra-links-20261229-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=four-jhanas-art-20261230-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
 import { formatBookEstimate } from './book-reading-meta.js?v=anapana-art-20261227-1';
 
@@ -29,7 +29,7 @@ try {
   if (!hostedSession) musicInstance = initializeGameMusic({ scene: 'shelf', translate: t });
 } catch {}
 
-const COVER_THUMB_VERSION = 'iddhipada-art-20261229-1';
+const COVER_THUMB_VERSION = 'four-jhanas-art-20261230-1';
 
 function render() {
   const saved = store.get();
