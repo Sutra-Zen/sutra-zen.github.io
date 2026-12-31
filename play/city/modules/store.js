@@ -1,5 +1,5 @@
 import {routeOrder} from '../../route/data.js?v=joy-walk-game-1';
-import {isFinalGameBookRevealed} from '../../route/eligibility.js?v=anapana-s12-20261228-1';
+import {isFinalGameBookRevealed} from '../../route/eligibility.js?v=seven-factors-polish-20261231-1';
 import {MODULES,MODULE_IDS,MODULE_BY_ID,THOUGHT_IDS,BASE_PLINTH} from './catalog.js?v=joy-walk-game-1';
 import {MODULE_UI} from './text.js?v=joy-walk-game-1';
 

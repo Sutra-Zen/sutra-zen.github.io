@@ -17,6 +17,7 @@ export const GAME_TRAILING_SKIP_STEPS = Object.freeze({
   'iddhipada': 1,
   'four-jhanas': 1,
   'five-roots-powers': 1,
+  'seven-factors': 1,
   'four-fruits-ten-fetters': 1,
 });
 export function getEffectiveLastIndex(id, totalSteps = catalog.get(id)?.totalSteps ?? 0) {

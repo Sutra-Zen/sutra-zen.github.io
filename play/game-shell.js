@@ -1,6 +1,6 @@
 import {exportJourneyBackup,restoreJourneyBackup,resetJourney} from './journey-save.js?v=joy-walk-game-1';
 import {cityStore} from './city/modules/store.js?v=joy-walk-game-1';
-import {store} from './collection/store.js?v=anapana-s12-20261228-1';
+import {store} from './collection/store.js?v=seven-factors-polish-20261231-1';
 import {CATALOG_IDS} from './collection/catalog.js?v=anapana-art-20261227-1';
 import {GAME_UI as T} from './game-ui-text.js?v=title-north-books-1';
 import {renderGameNavigation,GAME_URLS} from './navigation.js?v=title-north-books-1';

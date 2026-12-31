@@ -1,10 +1,10 @@
 // Presentation-only handoff for the single painted game. No old map renderer,
 // background atlas or alternative-mode selector is loaded by this document.
-import {store} from '../collection/store.js?v=anapana-s12-20261228-1';
+import {store} from '../collection/store.js?v=seven-factors-polish-20261231-1';
 import {CATALOG} from '../collection/catalog.js?v=anapana-art-20261227-1';
-import {routeStatus} from '../route/selectors.js?v=anapana-s12-20261228-1';
+import {routeStatus} from '../route/selectors.js?v=seven-factors-polish-20261231-1';
 import {routeMetadata} from '../route/metadata.js?v=joy-walk-game-1';
-import {getGameBookAccess} from '../route/eligibility.js?v=anapana-s12-20261228-1';
+import {getGameBookAccess} from '../route/eligibility.js?v=seven-factors-polish-20261231-1';
 import {storyStore} from '../story/store.js?v=joy-walk-game-1';
 import {pendingStory} from '../story/pending.js?v=joy-walk-game-1';
 import {getRequiredStoryEvent,ENDING_FINISHED_ID} from '../story/flow.js?v=singleton-store-20261220-2';
