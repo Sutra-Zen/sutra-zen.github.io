@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "book-covers-9ab29d41cbf39cca",
+  "version": "book-covers-a13eb2e42bb60116",
   "books": {
     "four-truths": {
       "topicId": "four-truths",
@@ -361,9 +361,9 @@
         "en": "Seven Awakening Factors",
         "ja": "七覚支"
       },
-      "image": "/seven-factors/book/images/wide/S01-wide.webp?v=seven-factors-wide-2",
-      "width": 2048,
-      "height": 847,
+      "image": "/seven-factors/book/images/wide/S01-wide.webp?v=seven-factors-wide-20261231-1",
+      "width": 2612,
+      "height": 1080,
       "reader": "/seven-factors/book/",
       "guide": "/seven-factors/",
       "sceneId": "S01",
@@ -377,7 +377,7 @@
         "rendererPath": "seven-factors/book/book.js",
         "resolver": "current i18n.getWideSrc(originalImage)",
         "imagePath": "seven-factors/book/images/wide/S01-wide.webp",
-        "imageSha256": "efd7a2ce96fa43864ad66c452eee49346b06def7ee930cf4aaa93071f7a4ca9b"
+        "imageSha256": "b9cbf2ba5aed35a660b577c4d99f26c15c7f13566d9cccefd6fcae690b66a5e9"
       }
     }
   },
@@ -423,7 +423,7 @@
     "five-roots-powers/book/i18n.js": "01e9c101b82cad845786de9244aaee336cb2f3eb5b0e95f6b78d3fcc32acb948",
     "five-roots-powers/book/book.js": "f5629aa9c2cd830b79f43ce576b1a405c028517ed69042395ece4e1830fe82de",
     "seven-factors/book/book-data.js": "136dc707236dedc0e3a3a022c1df702d7bcbbc7e577eae41fad3b5788c3805cc",
-    "seven-factors/book/i18n.js": "55a4e15592dfc443e0c8253c2ad669a11bb5d8a0242ffbcdfc1d2e7ba8bfe1a4",
+    "seven-factors/book/i18n.js": "ed8da7d840e3fc65b781f82164a256e096d02367a70fc3b9e074a087ede3c9a0",
     "seven-factors/book/book.js": "99e4b055c797e83281a96fb37b45307a67bad4f9fae9402346be7a83710978f4"
   }
 }
