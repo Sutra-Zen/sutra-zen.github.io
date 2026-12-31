@@ -3,9 +3,9 @@
 // strict 1->14 eligibility, saves bookmarks to the canonical store, renders
 // full-bleed cover/contain artwork + gradient subtitles, removes duplicate
 // controls, and expands full scripture & source on tapping the bottom band.
-import { store as localStore } from '../play/collection/store.js?v=anapana-s12-20261228-1';
+import { store as localStore } from '../play/collection/store.js?v=seven-factors-polish-20261231-1';
 import { CATALOG } from '../play/collection/catalog.js?v=anapana-art-20261227-1';
-import { canReadGameBook, canReviewGameBook, canCompleteGameBook, getGameBookAccess, getEffectiveLastIndex as getSharedEffectiveLastIndex } from '../play/route/eligibility.js?v=anapana-s12-20261228-1';
+import { canReadGameBook, canReviewGameBook, canCompleteGameBook, getGameBookAccess, getEffectiveLastIndex as getSharedEffectiveLastIndex } from '../play/route/eligibility.js?v=seven-factors-polish-20261231-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { entryComplete } from '../play/story/flow.js?v=singleton-store-20261220-2';
 import { issueFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20261227-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=seven-factors-wide-20261231-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=seven-factors-polish-20261231-1';
 import { installNoZoomGuard } from './no-zoom.js?v=four-jhanas-polish-20261230-2';
 import { t, getLanguage } from './i18n.js?v=portrait-polish-20261224-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=anapana-art-20261227-1';
@@ -524,10 +524,11 @@ const INJECTED_CSS = `
     user-select: none !important;
   }
   body:not(.ag-inner-illustrated) #ag-ambient-bg,
-  body.ag-has-wide-art:not(.ag-landscape-letterbox) #ag-ambient-bg {
+  body.ag-has-wide-art:not(.ag-landscape-letterbox):not(.ag-diagram-letterbox) #ag-ambient-bg {
     display: none !important;
   }
-  body.ag-inner-illustrated.ag-landscape-letterbox #ag-ambient-bg {
+  body.ag-inner-illustrated.ag-landscape-letterbox #ag-ambient-bg,
+  body.ag-inner-illustrated.ag-diagram-letterbox #ag-ambient-bg {
     display: block !important;
     filter: blur(34px) brightness(0.46) saturate(1.18) !important;
   }
@@ -2290,7 +2291,7 @@ rawBookUrl.searchParams.delete('collectionReview');
 if (MULTILINGUAL_BOOKS.has(book.id) && activeLang !== 'zh-Hant') {
   rawBookUrl.searchParams.set('lang', activeLang);
 }
-rawBookUrl.searchParams.set('v', 'seven-factors-wide-20261231-1');
+rawBookUrl.searchParams.set('v', 'seven-factors-polish-20261231-1');
 
 frameEl.addEventListener('load', () => {
   try {

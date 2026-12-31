@@ -1,4 +1,4 @@
-import {store} from './collection/store.js?v=anapana-s12-20261228-1';
+import {store} from './collection/store.js?v=seven-factors-polish-20261231-1';
 import {GAME_UI as T} from './game-ui-text.js?v=painted-world-game-1';
 import {initializePrologue} from './prologue/prologue.js?v=game-four-languages-20261212-1';
 import {authorReviewEnabled,resetAuthorJourney} from './title-review.js?v=joy-walk-game-1';

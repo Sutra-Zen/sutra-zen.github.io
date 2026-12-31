@@ -1,3 +1,26 @@
+# 2026-12-31｜《七覺支》S11／S12 動物疊字精準對齊、S12 手機橫式左右滿版與遊戲略過片尾閱讀說明
+
+接續 `main`（PR #265，`f0f93fa`），依作者回報於分支 `fix/seven-factors-labels-s12-ending` 修正四項細節（`game25D/` 與 `googlee0c995331ec518ae.html` 維持原樣）：
+
+## 修改內容
+1. **《七覺支》S11／S12 全部 14 組動物捲軸／雲朵／燈籠疊字重新精準對位（`seven-factors/book/art-layout.json`）**
+   - 依新版 `2612×1080` `S11-wide.webp`／`S12-wide.webp` 實際空白捲軸、雲朵與燈籠區域量測，重新校準 `S11` 與 `S12` 各 7 組 `box`／`paperBox` 與繁／簡／英／日四語字級（特別修正 `S11` 貓頭鷹捲軸「擇法」左偏與換行、蓮花「定」與小鹿「捨」右偏，以及 `S12` 捲軸「擇法」貼到左捲軸邊框、烏龜「輕安」／小鹿「捨」偏低、蓮花「定」偏右，並微調英文 `Energy`/`Immersion` 字級不壓框）。
+2. **遊戲閱讀器 S11／S12 手機與平板橫式滿版修正（`seven-factors/book/book.js`、`game_antigravity/reader.js`）**
+   - 調整 `syncDiagramArtPlacement()` 於遊戲內嵌模式（`embedded === true`）下，以 16:9 主體比例為橫向寬度上限（讓 iPad 橫式恢復與 `S01`–`S10` 一致的大尺寸構圖，不再縮成窄條），並設定最小左右滿版高度下限（`minFullWidthHeight`），確保 `S12` 於手機橫式（含模擬 21px iOS 底部安全區）維持 100% 左右滿版不出現左右黑邊，同時維持底部「捨」雲朵不撞經文；另新增 `.ag-diagram-letterbox` 啟用柔焦 `#ag-ambient-bg` 填補上下字幕／經文列後方，消除生硬黑條。獨立公開網頁版（`seven-factors/book/`）維持既有完整無裁切規則。
+3. **遊戲內略過《七覺支》片尾「閱讀說明」，獨立專頁維持保留（`play/route/eligibility.js`、`play/route/check-route.mjs`）**
+   - 於 `GAME_TRAILING_SKIP_STEPS` 新增 `'seven-factors': 1`（`check-route.mjs` 對應斷言由 `12` 更新為 `13`），使遊戲內讀至第 12 幕最後一段（`index = 35`）直接顯示「完成這本 ✓／複習完畢 ✓」並完成書本回地圖，不再進入片尾「閱讀說明」；獨立公開網頁版 `seven-factors/book/` 保留完整 37 步與片尾「閱讀說明」。
+4. **統一單例與遊戲入口快取版號（`seven-factors-polish-20261231-1`）**
+   - 更新 `seven-factors/book/book.js`（`art-layout.json?v=seven-factors-polish-20261231-1`）、`seven-factors/book/index.html`，以及全專案現行 `eligibility.js`／`store.js`／`selectors.js`／`reader-host.js` 與 `game_antigravity/`、`play/`、`game3D/journey.js` 之查詢版號為 `seven-factors-polish-20261231-1`（確保單例模組不分裂），並重建 `guide-book-assets.json`。
+
+## 驗證
+- **自動化與靜態檢查**：修改 JS `node --check`、全專案單例查詢版號一致性掃描、`node play/route/check-route.mjs`（16,384 子集＋14 本循序完讀驗證）、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-seo.py --check`（`googlee0c995331ec518ae.html` SHA-256 維持不變）、`python3 -B scripts/build-book-reading-meta.py --check` 全數通過。
+- **Playwright（Linux Headless Chromium 與 WebKitGTK，0 JS／HTTP 錯誤）實測**：
+  - 雙引擎驗證 iPhone 橫式 `932×430`／`844×390`（含一般與模擬 21px iOS 底部安全區）與 iPad `1024×768`／`1180×820` 之 `S11`、`S12` 全數達 100% 左右滿版且 `S12`「捨」不壓經文；驗證主線未完讀狀態於 `S12` 最後一段直接出現「完成這本 ✓」並完成寫入不進片尾，獨立網頁版 `seven-factors/book/` 仍保留完整片尾「閱讀說明」。
+  - 目視檢查 WebKit 截圖（iPhone 橫式繁／英／日＋模擬安全區、iPhone 直式、iPad 橫式、桌機獨立網頁版與片尾）：`S11`/`S12` 全部 14 組疊字（含單行「擇法」與日文 ruby）皆置中於空白捲軸／雲朵／燈籠內。
+- **未驗證限制**：本次瀏覽器測試為 Linux Headless Chromium 與 WebKitGTK，非實體 iPad／iPhone Safari 實機測試；待作者確認視覺預覽並核准發佈上線後，仍建議於實體裝置複測。
+
+---
+
 # 2026-12-31｜《七覺支》10 幕寬版插畫去雜點高解析重擴（`2612×1080`）與全站快取同步
 
 接續 `main`（PR #264，`32b5ff7`），依作者回報與核准發佈授權，將《七覺支》原本因整張重跑降壓成 `2048×847` 而長出黑褐雜點與縮景的 10 幕寬圖（`S01, S02, S03, S04, S06, S07, S09, S10, S11, S12`）全數替換為以乾淨原圖鎖定中央 100% 高度、僅左右自然擴展的無雜點高解析 `2612×1080` 版本（`S05`、`S08` 原本即為乾淨 `2612×1080` 維持原樣，`game25D/` 與 `googlee0c995331ec518ae.html` 維持原樣）：

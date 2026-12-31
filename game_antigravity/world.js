@@ -2,10 +2,10 @@
 // Reuses the canonical continuous terrain, artwork, navigation, boat/kitten
 // renderer, and local saves without modifying game25D/ or play/.
 import * as THREE from 'three';
-import { store } from '../play/collection/store.js?v=anapana-s12-20261228-1';
+import { store } from '../play/collection/store.js?v=seven-factors-polish-20261231-1';
 import { CATALOG } from '../play/collection/catalog.js?v=anapana-art-20261227-1';
 import { routeOrder, FINAL_BOOK_ID } from '../play/route/data.js?v=joy-walk-game-1';
-import { getGameBookAccess, isFinalGameBookRevealed } from '../play/route/eligibility.js?v=anapana-s12-20261228-1';
+import { getGameBookAccess, isFinalGameBookRevealed } from '../play/route/eligibility.js?v=seven-factors-polish-20261231-1';
 import { PRIMARY_BOOK_LANDMARK } from '../play/worldmap-v4/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';

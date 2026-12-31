@@ -1,8 +1,8 @@
 import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=game-four-languages-20261212-1';
-import {store} from '../collection/store.js?v=anapana-s12-20261228-1';
+import {store} from '../collection/store.js?v=seven-factors-polish-20261231-1';
 import {routeMetadata} from '../route/metadata.js?v=joy-walk-game-1';
-import {routeStatus,routeBooks} from '../route/selectors.js?v=anapana-s12-20261228-1';
-import {canStartGameBook,canReviewGameBook} from '../route/eligibility.js?v=anapana-s12-20261228-1';
+import {routeStatus,routeBooks} from '../route/selectors.js?v=seven-factors-polish-20261231-1';
+import {canStartGameBook,canReviewGameBook} from '../route/eligibility.js?v=seven-factors-polish-20261231-1';
 import {CANONICAL_EXPLANATIONS,MODULE_EXPLANATIONS} from './explanations.js?v=joy-walk-game-1';
 import {cityStore,CITY_LAYOUT_EVENT} from './modules/store.js?v=joy-walk-game-1';
 import {MODULE_UI as U} from './modules/text.js?v=joy-walk-game-1';

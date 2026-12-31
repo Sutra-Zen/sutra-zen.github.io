@@ -199,6 +199,7 @@ const diagramArtProperties=['--book-diagram-core-width','--book-diagram-wide-wid
 const diagramReserveCache=new Map();
 const diagramTypography=['font-family','font-size','font-style','font-weight','font-stretch','font-variant','line-height','letter-spacing','word-spacing','white-space','word-break','overflow-wrap','text-wrap','hyphens','direction'];
 function restoreDiagramArtPlacement(){
+ document.body.classList.remove('ag-diagram-letterbox');
  if(!diagramArtOwner)return;
  restoreStyleRecord(scenePanel,diagramArtOwner.styles);
  if(diagramArtOwner.marker===null)scenePanel.removeAttribute('data-book-diagram-fit');else scenePanel.setAttribute('data-book-diagram-fit',diagramArtOwner.marker);
@@ -264,15 +265,35 @@ function syncDiagramArtPlacement(){
  const a=reserve.content.top,b=reserve.content.bottom,start=visible.top,end=visible.bottom;
  if(!Number.isFinite(ratio)||ratio<=0||bottom<=top||!Number.isFinite(a)||!Number.isFinite(b)||b<=a){restoreDiagramArtPlacement();return;}
  // Maximize one coherent image subject to real text/important-object bounds.
- // Scenery may sit under the ordinary translucent bands; no critical polygon,
- // paper, native teaching glyph or part of the full plate leaves the viewport.
- const height=Math.min(view.innerWidth/ratio,end-start,(bottom-top)/(b-a),b>0?(bottom-start)/b:Infinity,a<1?(end-top)/(1-a):Infinity);
- const lower=Math.max(start,top-a*height),upper=Math.min(end-height,bottom-b*height);
- if(!Number.isFinite(height)||height<=0||lower>upper+.05){restoreDiagramArtPlacement();return;}
- const imageTop=Math.max(lower,Math.min((start+end-height)/2,upper)),wideWidth=height*ratio,coreWidth=wideWidth/scaleForCurrent(),center=imageTop+height/2;
+ // Scenery may sit under the ordinary translucent bands; in the embedded game
+ // reader, decorative wide wings fill left-to-right (never black side pillars)
+ // while keeping the 16:9 core uncropped and lower diagram labels clear of scripture.
+ const scale=scaleForCurrent();
+ const maxWidthHeight=embedded?(view.innerWidth/(ratio/scale)):(view.innerWidth/ratio);
+ let height=Math.min(maxWidthHeight,end-start,(bottom-top)/(b-a),b>0?(bottom-start)/b:Infinity,a<1?(end-top)/(1-a):Infinity);
+ let imageTop;
+ if(embedded){
+  const minFullWidthHeight=Math.min(maxWidthHeight,end-start,view.innerWidth/ratio);
+  if(height<minFullWidthHeight){
+   height=minFullWidthHeight;
+   const upper=Math.min(end-height,bottom-b*height);
+   imageTop=Math.max(start,Math.min((start+end-height)/2,upper));
+  }else{
+   const lower=Math.max(start,top-a*height),upper=Math.min(end-height,bottom-b*height);
+   if(lower>upper+.05){restoreDiagramArtPlacement();return;}
+   imageTop=Math.max(lower,Math.min((start+end-height)/2,upper));
+  }
+ }else{
+  const lower=Math.max(start,top-a*height),upper=Math.min(end-height,bottom-b*height);
+  if(!Number.isFinite(height)||height<=0||lower>upper+.05){restoreDiagramArtPlacement();return;}
+  imageTop=Math.max(lower,Math.min((start+end-height)/2,upper));
+ }
+ if(!Number.isFinite(height)||height<=0){restoreDiagramArtPlacement();return;}
+ const wideWidth=height*ratio,coreWidth=wideWidth/scale,center=imageTop+height/2;
  if(!diagramArtOwner)diagramArtOwner={styles:styleRecord(scenePanel,diagramArtProperties),marker:scenePanel.getAttribute('data-book-diagram-fit')};
  for(const[name,value]of[['--book-diagram-core-width',coreWidth],['--book-diagram-wide-width',wideWidth],['--book-diagram-height',height],['--book-diagram-center-y',center]])setStyle(scenePanel,name,value.toFixed(3)+'px');
  if(scenePanel.dataset.bookDiagramFit!==sceneId)scenePanel.dataset.bookDiagramFit=sceneId;
+ document.body.classList.toggle('ag-diagram-letterbox',embedded&&height<(end-start)-2);
 }
 
 function clearWideArt(){restoreDiagramArtPlacement();setHidden(wideArt,true);scenePanel.classList.remove('has-wide-art');document.body.classList.remove('ag-has-wide-art');renderSceneArtLabels(false);syncWideFocus();restorePortraitClearance();scheduleBookLayout();}
@@ -284,7 +305,7 @@ window.addEventListener('resize',scheduleBookLayout);window.visualViewport?.addE
 window.addEventListener('pagehide',()=>{wideLifecycleHidden=true;wideRequest++;clearWideArt();restoreSummaryReadingCard();disconnectParentControls();});
 window.addEventListener('pageshow',()=>{wideLifecycleHidden=false;syncWideArtForCurrentImage(currentItem().image);watchParentControls();scheduleBookLayout();});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){clearWideArt();restoreSummaryReadingCard();}else{revealWideArt();scheduleBookLayout();}});
-fetch('art-layout.json?v=reader-corrections-20261212-1').then(r=>{if(!r.ok)throw Error('Art layout '+r.status);return r.json();}).then(value=>{if(value.schema!==1||value.coordinateBasis!=='wide-percent')throw Error('Invalid artwork layout');artLayout=value;window.SEVEN_FACTORS_ART_LAYOUT=value;layoutReady=true;layoutRevision++;labelSignature='';focusSignature='';revealWideArt();scheduleBookLayout();}).catch(error=>{document.documentElement.dataset.bookArtLayoutError=String(error);layoutReady=false;clearWideArt();});
+fetch('art-layout.json?v=seven-factors-polish-20261231-1').then(r=>{if(!r.ok)throw Error('Art layout '+r.status);return r.json();}).then(value=>{if(value.schema!==1||value.coordinateBasis!=='wide-percent')throw Error('Invalid artwork layout');artLayout=value;window.SEVEN_FACTORS_ART_LAYOUT=value;layoutReady=true;layoutRevision++;labelSignature='';focusSignature='';revealWideArt();scheduleBookLayout();}).catch(error=>{document.documentElement.dataset.bookArtLayoutError=String(error);layoutReady=false;clearWideArt();});
 function appendAfterwordSources(){const sources=i18n.getAfterwordSources(activeLang);if(!sources.length)return;const section=document.createElement('section');section.className='editorial-sources';for(const row of sources){const p=document.createElement('p'),a=document.createElement('a');a.className='editorial-source-link';a.textContent=row.label;setSourceURL(a,row.href);p.append(a);section.append(p);}$('#summary-text').append(section);}
 
 function pureArt(){try{return(parent===window?document:parent.document).body.dataset.pure==='true';}catch{return false;}}

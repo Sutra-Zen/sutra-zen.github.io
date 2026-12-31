@@ -1,5 +1,5 @@
 import { CATALOG } from '../collection/catalog.js?v=anapana-art-20261227-1';
-import { getGameBookAccess, isFinalGameBookRevealed } from './eligibility.js?v=anapana-s12-20261228-1';
+import { getGameBookAccess, isFinalGameBookRevealed } from './eligibility.js?v=seven-factors-polish-20261231-1';
 import {
   routeOrder, FINAL_BOOK_ID, FIRST_THIRTEEN, rewardDefinitions,
   combinationScenes, facultiesSources, landmarkBooks, endingDefinition,
