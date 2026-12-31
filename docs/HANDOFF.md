@@ -1,3 +1,26 @@
+# 2026-12-31｜《四禪》S03（行住坐臥）、S05（斷五蓋）與《四念處與四顛倒》S06（行住坐臥）統一水彩畫風更新
+
+接續 `main`（PR #263，`5e6c023`），依作者上傳並核准上線之新版水彩插畫（`four-jhanas-s03-s05.zip`），於分支 `art/four-jhanas-s03-s05-and-mindfulness-s06` 同步更新《四禪》與《四念處與四顛倒》之遊戲內閱讀器與獨立公開網頁版（`docs/mindfulness/` 原始交接素材、`game25D/` 與 `googlee0c995331ec518ae.html` 維持原樣）：
+
+## 修改內容
+1. **《四禪》S03（行住坐臥／正念正知）與《四念處與四顛倒》S06（日常姿勢）寬版插畫同步替換**
+   - 更新 `four-jhanas/book/images/wide/S03-wide.jpg` 與 `mindfulness/book/images/wide/S06-wide.jpg`（`2612×1080`，`sha12: fd07905be5c9`）：五格皆統一為最新柔和手繪水彩畫風與穿橘色袈裟之橘貓（行／住／坐／臥／寤，含柔和燈泡意象），五條直卡邊框與原圖誤差 ≤ 1px，上下空白米色區域零內嵌文字，完整相容兩本書既有四語 10 組網頁疊字。
+   - 由新版 `S03-wide.jpg` 中央五卡區域等比裁切補邊更新 `four-jhanas/assets/S03.webp`（`1376×768`，`sha12: 1e19515ea7f7`），避免預載階段閃現舊無衣卡通貓。
+2. **《四禪》S05（斷五蓋）寬版與 16:9 基礎圖替換**
+   - 更新 `four-jhanas/book/images/wide/S05-wide.webp`（`2048×847`，`sha12: 3b8ef06726ce`）：改為柔和手繪水彩森林與穿橘色袈裟揹行囊之橘貓（銜接新版 `S04`／`S06`），五蓋精靈維持原位供四語 5 組疊字（貪欲／瞋恚／惛沉／掉悔／疑）對位。
+   - 依原 16:9 中央比例（`1505×847`）精準裁切縮放更新 `four-jhanas/assets/S05.webp`（`1672×941`，`sha12: d321344b131c`）。
+3. **快取鏈同步（`four-jhanas-s03-s05-20261231-1`）**
+   - 更新 `four-jhanas/book/i18n.js`（`S03` `?v=fd07905be5c9`、`S05` `?v=3b8ef06726ce`）、`four-jhanas/book/index.html`、`mindfulness/book/i18n.js`（`S06` `?v=mindfulness-wide-20261231-1-fd07905be5c9`）、`mindfulness/book/index.html`，以及 `game_antigravity/{index,reader,city,shelf}.html`、`game_antigravity/{app,city,shelf,reader-host,reader}.js`（統一 `reader-host.js` 與 `rawBookUrl` 版號，未更動單例 `store.js`/`eligibility.js`/`selectors.js`/`no-zoom.js`/`sutra-modal.js`），並重建 `guide-book-assets.json`（`book-covers-9ab29d41cbf39cca`）。
+
+## 驗證
+- **自動化與靜態檢查**：全部修改 JS `node --check`、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-seo.py --check`（`googlee0c995331ec518ae.html` SHA-256 維持不變）、`python3 -B scripts/build-book-reading-meta.py --check`、`node play/route/check-route.mjs`（16,384 子集）全數通過。
+- **Playwright（Linux Headless Chromium 與 WebKitGTK，0 JS／HTTP 錯誤）實測**：
+  - 遊戲內閱讀器 iPad 橫式（`1024×768`）涵蓋四語（`zh-Hant`／`zh-Hans`／`en`／`ja`）：《四禪》S03（10 組疊字）、《四禪》S05（5 組疊字）、《四念處》S06（10 組疊字）全數載入新版寬圖（`naturalWidth` 2612／2048）並正確顯示。
+  - 目視檢查 WebKit 截圖（iPad 橫式繁／英／日、iPhone 橫式 `844×390`、iPhone 直式 `390×844` 與獨立網頁版 `1280×800`）：五格行住坐臥十組四語文字全數置中於米色空白框內，五蓋標籤清晰置於各精靈下方無壓臉或跑版。
+- **未驗證限制**：本次瀏覽器測試為 Linux Headless Chromium 與 WebKitGTK，非實體 iPad／iPhone Safari 實機測試；發佈上線後仍建議於實體裝置複測。
+
+---
+
 # 2026-12-30｜《四禪》S04 移除右上重複疊字、四格字幕移除「第X格：」前綴、修正遊戲內繪本左緣滑動誤跳回書架
 
 接續 `main`（PR #262，`cdb4603`），依作者 iPad PWA 實機測試回饋，於分支 `fix/four-jhanas-s04-panel-prefix-and-edge-swipe` 完成三項修正並開立 PR 待審核（未合併上線，`game25D/` 與 `googlee0c995331ec518ae.html` 維持原樣）：

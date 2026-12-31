@@ -80728,7 +80728,7 @@ window.FOUR_JHANAS_I18N=(()=>{
     "key": "S03",
     "image": "../assets/S03.webp",
     "ratio": 1.7916666666666667,
-    "wide": "images/wide/S03-wide.jpg?v=2df68add0fe7"
+    "wide": "images/wide/S03-wide.jpg?v=fd07905be5c9"
   },
   {
     "key": "S04",
@@ -80740,7 +80740,7 @@ window.FOUR_JHANAS_I18N=(()=>{
     "key": "S05",
     "image": "../assets/S05.webp",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S05-wide.webp?v=eaf64769e71e"
+    "wide": "images/wide/S05-wide.webp?v=3b8ef06726ce"
   },
   {
     "key": "S06",
