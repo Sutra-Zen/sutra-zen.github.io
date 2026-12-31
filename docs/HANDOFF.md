@@ -1,3 +1,24 @@
+# 2026-12-31｜《七覺支》10 幕寬版插畫去雜點高解析重擴（`2612×1080`）與全站快取同步
+
+接續 `main`（PR #264，`32b5ff7`），依作者回報與核准發佈授權，將《七覺支》原本因整張重跑降壓成 `2048×847` 而長出黑褐雜點與縮景的 10 幕寬圖（`S01, S02, S03, S04, S06, S07, S09, S10, S11, S12`）全數替換為以乾淨原圖鎖定中央 100% 高度、僅左右自然擴展的無雜點高解析 `2612×1080` 版本（`S05`、`S08` 原本即為乾淨 `2612×1080` 維持原樣，`game25D/` 與 `googlee0c995331ec518ae.html` 維持原樣）：
+
+## 修改內容
+1. **《七覺支》10 幕寬版插畫全數升級無雜點 `2612×1080`（`seven-factors/book/images/wide/S{01,02,03,04,06,07,09,10,11,12}-wide.webp`）**
+   - 第一批（`S01, S02, S04, S06, S09`）：與原 16:9 乾淨圖中央像素誤差僅 `MAE 1.93–2.44`，高頻雜訊大幅下降近半（如 `S01: 8.46→5.07`、`S04: 5.98→3.17`、`S09: 4.90→2.58`），完整恢復 `S06` 澆花與 `S09` 近景特寫構圖，小貓臉頰／前臂／雙手黑褐麻點完全消失。
+   - 第二批（`S03, S07, S10, S11, S12`）：`S03/S07/S10` 中央 `MAE 2.25–2.49`，完整恢復原比例且零雜點；`S11/S12` 乾淨抹除 7 個原圖中文字保留空白紙捲／雲朵／燈籠（且 `S11` 柔和融合上空微弱中線），7 組四語疊字框（擇法／精進／喜／輕安／定／捨／念）100% 精準落位，左右兩翼高頻雜訊由 `10.7–13.1` 降至 `4.9–5.2`。
+   - 同步由新版乾淨 `S12-wide.webp` 重建經藏書架封面 `sutra-reader/covers/seven-factors.webp`（`320×432`，消除舊封面上殘留的顆粒雜點）。
+2. **專頁、繪本、首頁書架與遊戲快取鏈同步（`seven-factors-wide-20261231-1`）**
+   - 更新 `seven-factors/book/i18n.js`（`WIDE_WEBP` 統一 `?v=seven-factors-wide-20261231-1`）、`seven-factors/book/index.html`、`seven-factors/index.html`（專頁封面 `S01-wide.webp?v=seven-factors-wide-20261231-1`）、`game_antigravity/{index,reader,city,shelf}.html`、`game_antigravity/{app,city,shelf,reader-host,reader}.js`（單例 `store.js`/`eligibility.js`/`selectors.js`/`no-zoom.js`/`sutra-modal.js` 維持不動），並重建 `guide-book-assets.json`（`book-covers-a13eb2e42bb60116`）。
+
+## 驗證
+- **自動化與靜態檢查**：修改 JS `node --check`、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-seo.py --check`（`googlee0c995331ec518ae.html` SHA-256 維持不變）、`python3 -B scripts/build-book-reading-meta.py --check`、`node play/route/check-route.mjs`（16,384 子集）全數通過。
+- **Playwright（Linux Headless Chromium 與 WebKitGTK，0 JS／HTTP 錯誤）實測**：
+  - 雙引擎驗證《七覺支》全部 12 幕皆載入 `2612×1080`（10 幕皆命中新版 `?v=seven-factors-wide-20261231-1`），專頁封面載入新版 `2612px` `S01-wide.webp`。
+  - 目視檢查 WebKit 截圖（iPad 橫式 `S01/S03/S06/S09/S10/S11/S12` 繁／英／日、iPhone 橫直式與獨立網頁版 `S12`）：全幕毛髮柔順無雜點、接縫無痕、五蓋標籤與 `S11/S12` 七組多語疊字（含日文 ruby）皆精準對位。
+- **未驗證限制**：本次瀏覽器測試為 Linux Headless Chromium 與 WebKitGTK，非實體 iPad／iPhone Safari 實機測試；發佈上線後仍建議於實體裝置複測。
+
+---
+
 # 2026-12-31｜《四禪》S03（行住坐臥）、S05（斷五蓋）與《四念處與四顛倒》S06（行住坐臥）統一水彩畫風更新
 
 接續 `main`（PR #263，`5e6c023`），依作者上傳並核准上線之新版水彩插畫（`four-jhanas-s03-s05.zip`），於分支 `art/four-jhanas-s03-s05-and-mindfulness-s06` 同步更新《四禪》與《四念處與四顛倒》之遊戲內閱讀器與獨立公開網頁版（`docs/mindfulness/` 原始交接素材、`game25D/` 與 `googlee0c995331ec518ae.html` 維持原樣）：
