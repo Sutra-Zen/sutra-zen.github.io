@@ -23344,7 +23344,7 @@ window.MINDFULNESS_I18N = (() => {
     "image": "../../docs/mindfulness/assets/IMG_0527.jpeg",
     "key": "S06",
     "ratio": 1.7916666666666667,
-    "wide": "images/wide/S06-wide.jpg?v=mindfulness-wide-20261208-1-2df68add0fe7"
+    "wide": "images/wide/S06-wide.jpg?v=mindfulness-wide-20261231-1-fd07905be5c9"
   },
   {
     "image": "../../docs/mindfulness/assets/IMG_0528.jpeg",

@@ -15,7 +15,7 @@ import { createStoryOverlay } from './story-overlay.js?v=anapana-s12-20261228-1'
 import { createCutsceneController } from './cutscenes.js?v=ipad-landscape-20261224-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { createReaderHost } from './reader-host.js?v=four-jhanas-polish-20261230-2';
+import { createReaderHost } from './reader-host.js?v=four-jhanas-s03-s05-20261231-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
 import { readerEntryLabel, openSutraReader } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 
