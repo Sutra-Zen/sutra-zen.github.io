@@ -15,7 +15,7 @@ import { createStoryOverlay } from './story-overlay.js?v=seven-factors-polish-20
 import { createCutsceneController } from './cutscenes.js?v=ipad-landscape-20261224-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { createReaderHost } from './reader-host.js?v=seven-factors-polish-20261231-1';
+import { createReaderHost } from './reader-host.js?v=five-roots-clean-20261231-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
 import { readerEntryLabel, openSutraReader } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "book-covers-9f703502b3f63cd3",
+  "version": "book-covers-0d3dfbc425f4da53",
   "books": {
     "four-truths": {
       "topicId": "four-truths",
@@ -334,9 +334,9 @@
         "en": "Five Faculties and Five Powers",
         "ja": "五根五力"
       },
-      "image": "/five-roots-powers/book/images/wide/S01-river-v2.webp?v=roots-river-20261212-2",
-      "width": 2048,
-      "height": 847,
+      "image": "/five-roots-powers/book/images/wide/S01-river-v2.webp?v=five-roots-clean-20261231-1",
+      "width": 2612,
+      "height": 1080,
       "reader": "/five-roots-powers/book/",
       "guide": "/five-roots-powers/",
       "sceneId": "S01",
@@ -350,7 +350,7 @@
         "rendererPath": "five-roots-powers/book/book.js",
         "resolver": "current i18n.getWideSrc(originalImage)",
         "imagePath": "five-roots-powers/book/images/wide/S01-river-v2.webp",
-        "imageSha256": "52ab41c72e6aa681b317363e8af6f0c9b9c8183f5c999570db41405d3c578d88"
+        "imageSha256": "b71b1a0b6921d9085d9bcd6d37d53b521196de40ef8ffee5d4dd898b01dd93ba"
       }
     },
     "seven-factors": {
@@ -420,8 +420,8 @@
     "four-jhanas/book/i18n.js": "881c5e52db0358783f223b86b37c95f2952da8755434658f8c667ebe96f0fe67",
     "four-jhanas/book/book.js": "154eef20db809dd8fa462781d08f10b62918b220be9594322a99301508e2d0aa",
     "five-roots-powers/book/book-data.js": "ee2021d479d9c2f98c0e75b98a73e40ceaf69ad23bfb01fad1d38c29fd2ed5ea",
-    "five-roots-powers/book/i18n.js": "01e9c101b82cad845786de9244aaee336cb2f3eb5b0e95f6b78d3fcc32acb948",
-    "five-roots-powers/book/book.js": "f5629aa9c2cd830b79f43ce576b1a405c028517ed69042395ece4e1830fe82de",
+    "five-roots-powers/book/i18n.js": "7353e542c3c613308b8c34880468281b0b23c60326951e20459aabaeda050556",
+    "five-roots-powers/book/book.js": "fbc010b5628283094e33ecd0e1d7f3977d8dfd86abee424c103756e91deb8495",
     "seven-factors/book/book-data.js": "136dc707236dedc0e3a3a022c1df702d7bcbbc7e577eae41fad3b5788c3805cc",
     "seven-factors/book/i18n.js": "ed8da7d840e3fc65b781f82164a256e096d02367a70fc3b9e074a087ede3c9a0",
     "seven-factors/book/book.js": "e1423103453c40e47a3e8a53c328488e81e59490e2276d139c31447e9ecc743b"

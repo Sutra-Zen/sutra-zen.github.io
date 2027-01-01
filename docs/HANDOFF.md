@@ -1,3 +1,27 @@
+# 2027-01-01｜《五根五力》全部 9 張獨立寬版插畫去中毒高解析重擴（`2612×1080`）、S03／S04 疊字校準與全站快取同步
+
+接續 `main`（PR #266，`9fa2219`），依作者稽核與核准發佈授權，於分支 `art/five-roots-powers-clean-wide-9` 將《五根五力》全部 9 張獨立寬圖（原本 `2048×847` 重跑導致厚黑漫畫描邊、霓虹過飽和、小貓五官變形與高頻雜訊 `1.69×`）全面替換為鎖定 16:9 原圖中央、僅左右自然水彩擴展的乾淨 `2612×1080` 版本（`game25D/`、既有單例模組版號 `seven-factors-polish-20261231-1` 與 `googlee0c995331ec518ae.html` 維持原樣）：
+
+## 修改內容
+1. **《五根五力》全部 12 檔寬版插畫升級無雜訊 `2612×1080`（`five-roots-powers/book/images/wide/`）**
+   - 替換 `S01-wide.webp`／`S01-river-v2.webp`／`S03-wide.webp`（共用乾淨 `S01`）、`S02-wide.webp`、`S04-wide.webp`、`S05-wide.webp`、`S06-wide.webp`、`S07-wide.webp`、`S08-wide.webp`、`S09-wide.webp`／`S09-river-v2.webp`（共用乾淨 `S09`）與 `S10-wide.webp` 共 12 檔：
+     - 第一批（`S01, S02, S04, S05, S06`）：中央 16:9 像素誤差由 `MAE 57.0–68.6` 降至 `1.46–3.59`，左右接縫比 `0.66–1.10` 無痕。
+     - 第二批（`S07, S08, S09, S10`）：中央 16:9 像素誤差由 `MAE 56.1–70.7` 降至 `1.41–3.13`，左右接縫比 `0.64–0.96` 無痕，完整救回 `S07` 池上靜坐小貓與 `S10` 木匠小貓之原始柔和手繪水彩。
+   - 同步以新版乾淨 `S03-wide.webp` 依 `scripts/build-sutra-covers.py` 規則重建經藏書架封面 `sutra-reader/covers/five-roots-powers.webp`（`320×432`，`59,932` bytes；遊戲書架封面 `game_antigravity/assets/covers/five-roots-powers.webp` 原本即取自乾淨 16:9 `S03.webp` 無須更動）。
+2. **`S03` 五根膠囊與 `S04` 教學疊字依還原原圖構圖微調（`five-roots-powers/book/art-layout.json`）**
+   - 依還原後之原圖地景位置重新校準 `S03` 五根膠囊（`信`、`精進`、`念`、`定`、`慧`）與 `S04`「信」字教學標籤位置，並加寬 `S03-mindfulness`（`[18.5, 39.0, 15.0, 6]`）與 `S03-immersion`（`[35.75, 62.5, 13.5, 6]`），確保英文 `Mindfulness`、`Immersion` 與繁／簡／日四語皆置中不貼邊、不遮擋涼亭燈籠。
+3. **遊戲內閱讀器、獨立網頁繪本、專頁與書架快取同步（`five-roots-clean-20261231-1`）**
+   - 更新 `five-roots-powers/book/i18n.js`（`getWideSrc` `?v=five-roots-clean-20261231-1`）、`five-roots-powers/book/book.js`（`art-layout.json?v=five-roots-clean-20261231-1`）、`five-roots-powers/book/index.html`、`five-roots-powers/index.html`（專頁封面 `S01-river-v2.webp?v=five-roots-clean-20261231-1`），以及 `game_antigravity/{index,reader,city,shelf}.html`、`game_antigravity/{app,city,shelf,reader-host,reader}.js`（單例 `store.js`/`eligibility.js`/`selectors.js`/`no-zoom.js`/`sutra-modal.js` 維持統一版號 `seven-factors-polish-20261231-1` 不分裂），並重建 `guide-book-assets.json`（`book-covers-0d3dfbc425f4da53`）。
+
+## 驗證
+- **自動化與靜態檢查**：修改 JS `node --check`、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-seo.py --check`（`googlee0c995331ec518ae.html` SHA-256 維持 `05359eab14af...` 不變）、`python3 -B scripts/build-book-reading-meta.py --check`、`python3 -B scripts/build-sutra-covers.py --check`（15 檔封面一致）、`node play/route/check-route.mjs`（16,384 子集＋14 本循序完讀）全數通過。
+- **Playwright（Linux Headless Chromium 與 WebKitGTK，0 JS／HTTP 錯誤）實測**：
+  - 雙引擎驗證《五根五力》全部 10 幕皆載入 `2612×1080` 且命中 `?v=five-roots-clean-20261231-1`，專頁封面載入新版 `2612×1080` `S01-river-v2.webp`。
+  - 目視檢查 WebKit 截圖（iPhone 橫式 `932×430` 全 10 幕拼圖與 `S03/S04` 繁／英／日、iPad 橫式 `1024×768`、iPhone 直式 `390×844`、桌機獨立網頁版 `1280×800`）：全 10 幕恢復柔和手繪水彩無雜訊無接縫，`S03` 四語五組膠囊（含英文 `Mindfulness`/`Immersion`）與 `S04`–`S08` 疊字皆清楚對位。
+- **未驗證限制**：本次瀏覽器測試為 Linux Headless Chromium 與 WebKitGTK，非實體 iPad／iPhone Safari 實機測試；發佈上線後仍建議於實體裝置複測。
+
+---
+
 # 2026-12-31｜《七覺支》S11／S12 動物疊字精準對齊、S12 手機橫式左右滿版與遊戲略過片尾閱讀說明
 
 接續 `main`（PR #265，`f0f93fa`），依作者回報於分支 `fix/seven-factors-labels-s12-ending` 修正四項細節（`game25D/` 與 `googlee0c995331ec518ae.html` 維持原樣）：
