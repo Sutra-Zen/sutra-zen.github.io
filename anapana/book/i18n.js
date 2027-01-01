@@ -24590,7 +24590,7 @@ window.ANAPANA_I18N = (() => {
     "image": "../assets/S01.webp",
     "key": "S01",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S01-wide.webp?v=anapana-wide-20261208-1-4413a2c5cf07"
+    "wide": "images/wide/S01-wide.webp?v=mindfulness-anapana-art-20270101-1-8a0e149e0b86"
   },
   {
     "image": "../assets/S02.webp",
