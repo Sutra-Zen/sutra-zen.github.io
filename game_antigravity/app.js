@@ -11,11 +11,11 @@ import { BOOK_FLOWS } from '../play/story/handoff.js?v=webp-sutra-20261216-1';
 import { ENDING_FINISHED_ID } from '../play/story/flow.js?v=singleton-store-20261220-2';
 import { exportJourneyBackup, restoreJourneyBackup, resetJourney } from '../play/journey-save.js?v=singleton-store-20261220-2';
 import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20261227-1';
-import { createStoryOverlay } from './story-overlay.js?v=seven-factors-polish-20261231-1';
-import { createCutsceneController } from './cutscenes.js?v=ipad-landscape-20261224-1';
+import { createStoryOverlay } from './story-overlay.js?v=ios-orientation-20270101-1';
+import { createCutsceneController } from './cutscenes.js?v=ios-orientation-20270101-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { loadPrefs, savePrefs } from './prefs.js?v=game-four-languages-20261212-1';
-import { createReaderHost } from './reader-host.js?v=five-roots-clean-20261231-1';
+import { createReaderHost } from './reader-host.js?v=ios-orientation-20270101-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
 import { readerEntryLabel, openSutraReader } from '../play/sutra-reader-entry.js?v=sutra-reader-20261212-1';
 
@@ -84,6 +84,7 @@ const viewHost = createReaderHost({
     hostOpenedFromTitle = false;
     if (completedId) pendingCompletionId = completedId;
     enterLiveWorld({ updateHash: false });
+    world?.syncViewport?.();
     if (!storyOverlay.isOpen && !cutscenes.isPlaying) $('#wisdom-stage')?.focus({ preventScroll: true });
   },
   onBlocked: bookId => { if (bookId) storyOverlay.enterBook(bookId); },
@@ -274,7 +275,7 @@ function ensureWorld() {
       updateLoadProgressUI(pct, '正在載入繪本世界地景（{loaded} / {total}）…', { loaded, total: unifiedTotal });
     }
   });
-  worldPromise = import('./world.js?v=seven-factors-polish-20261231-1').then(({ createWorldController }) => {
+  worldPromise = import('./world.js?v=ios-orientation-20270101-1').then(({ createWorldController }) => {
     world = createWorldController({
       onLoadProgress: (loaded, total, label, vars = {}) => {
         const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;
@@ -860,6 +861,7 @@ window.addEventListener('pageshow', event => {
     world?.refreshProgress();
     musicInstance?.syncScene?.();
   }
+  world?.syncViewport?.();
 });
 window.addEventListener('hashchange', () => {
   const nextHash = location.hash.slice(1).split('?')[0];

@@ -1,8 +1,8 @@
-import { getLanguage, setLanguage, onLanguageChange, localized, t } from './i18n.js?v=sutra-reader-20261226-1';
-import { getState, setPrefs, getPosition, getResume, savePosition } from './state.js?v=sutra-reader-20261226-1';
-import { preloadGlossary, lookupWord, extractWordAtPoint, decoratePaliTerms, createGlossaryPopover } from './glossary.js?v=sutra-reader-20261226-1';
+import { getLanguage, setLanguage, onLanguageChange, localized, t } from './i18n.js?v=sutra-reader-20270101-1';
+import { getState, setPrefs, getPosition, getResume, savePosition } from './state.js?v=sutra-reader-20270101-1';
+import { preloadGlossary, lookupWord, extractWordAtPoint, decoratePaliTerms, createGlossaryPopover } from './glossary.js?v=sutra-reader-20270101-1';
 
-const RELEASE = 'sutra-reader-20261226-1';
+const RELEASE = 'sutra-reader-20270101-1';
 const SHELF_TONES = ['sz-gold', 'sz-blue', 'sz-blue', 'sz-ochre', 'sz-blue', 'sz-plum', 'sz-rust', 'sz-ochre', 'sz-rust', 'sz-blue', 'sz-plum', 'sz-sage', 'sz-blue', 'sz-rust'];
 function topicCoverUrl(topic) {
   return new URL(`./covers/${topic.id}.webp?v=${RELEASE}`, location.href).href;
@@ -54,7 +54,9 @@ function syncEmbeddedInsets() {
 }
 syncEmbeddedInsets();
 window.addEventListener('resize', syncEmbeddedInsets);
+window.addEventListener('orientationchange', () => { syncEmbeddedInsets(); setTimeout(syncEmbeddedInsets, 180); });
 window.visualViewport?.addEventListener('resize', syncEmbeddedInsets);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) syncEmbeddedInsets(); });
 const icon = name => {
   const paths = { arrow: 'm9 5 7 7-7 7', book: 'M12 6c-3-3-7-3-10-2v15c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2Zm0 0v15', back: 'm14 5-7 7 7 7', external: 'M14 3h7v7M10 14 21 3M21 14v7H3V3h7' };
   const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');

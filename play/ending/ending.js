@@ -16,7 +16,7 @@ const PARAGRAPH_RATE = 35;
 const SPEEDS = Object.freeze([1, 1.5, 2]);
 const clamp = (n,min,max) => Math.max(min,Math.min(max,n));
 const getEvent = id => EVENT_BY_ID instanceof Map ? EVENT_BY_ID.get(id) : EVENT_BY_ID[id];
-export function initializeJourneyEnding({host=document.body,onCheckpoint,onComplete,onShelf,t,eventText,eventSource,onLocaleChange}={}) {
+export function initializeJourneyEnding({host=document.body,onCheckpoint,onComplete,onShelf,onOpenSource,t,eventText,eventSource,onLocaleChange}={}) {
  const styleURL=new URL('./ending.css?v=ipad-landscape-20261224-1',import.meta.url).href;
  if(![...document.querySelectorAll('link[rel=stylesheet]')].some(n=>n.href===styleURL)) {
   const link=document.createElement('link');link.rel='stylesheet';link.href=styleURL;document.head.append(link);
@@ -32,7 +32,7 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
  let elapsed=0,clockStartedAt=0,clockTimer=0,clockRevision=0,playbackToken=0,paintFrame=0,decodedImageToken=0,suspended=false;
  let staticNeedsEndExposure=false,bottomElapsed=0,bottomStartedAt=0;
  let speedIndex=0,holdBoost=false,rewatchUnlocked=false,holdTimer=0;
- let listeners=[],underlay=[],observer=null;
+ let listeners=[],underlay=[],observer=null,settleTimers=[];
  const staticMode=()=>reduced.matches||typeof Element.prototype.animate!=='function';
  const effectiveSpeed=()=>holdBoost?Math.max(2,SPEEDS[speedIndex]):SPEEDS[speedIndex];
  const text=(source,vars={})=>typeof t==='function'?t(source,vars):source;
@@ -55,7 +55,7 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   homeSign.setAttribute('aria-hidden',String(!show));
  }
  function lockUnderlay(){
-  underlay=[...host.children].filter(n=>n!==overlay&&!['SCRIPT','STYLE','LINK'].includes(n.tagName)).map(node=>({node,inert:node.getAttribute('inert'),aria:node.getAttribute('aria-hidden')}));
+  underlay=[...host.children].filter(n=>n!==overlay&&!['SCRIPT','STYLE','LINK'].includes(n.tagName)&&!n.classList?.contains('ag-sutra-overlay')).map(node=>({node,inert:node.getAttribute('inert'),aria:node.getAttribute('aria-hidden')}));
   // Hide opaque underlay siblings on all devices while the full-screen ending plays so the 2.5D map frees GPU VRAM.
   for(const {node} of underlay){node.setAttribute('inert','');node.setAttribute('aria-hidden','true');node.dataset.endingPrevVisibility=node.style.visibility;node.style.visibility='hidden';}
  }
@@ -167,7 +167,15 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   animation.onfinish=()=>{if(ticket===playbackToken)completeParagraph();};
   if(!canPlay())animation.pause();
  }
+ function clearSettleTimers(){for(const id of settleTimers)clearTimeout(id);settleTimers=[];}
  function scheduleLayout(){if(!layoutFrame&&overlay)layoutFrame=requestAnimationFrame(layoutCrawl);}
+ function scheduleViewportSync(){
+  scheduleLayout();
+  clearSettleTimers();
+  for(const delay of [120,360]){
+   settleTimers.push(setTimeout(()=>{if(overlay&&!document.hidden)scheduleLayout();},delay));
+  }
+ }
  function finishPage({focus=false}={}){
   const moveFocus=focus||controls.contains(document.activeElement)||viewport.contains(document.activeElement);
   stopAnimation();phase='page-complete';paragraphIndex=paragraphs.length;overlay.dataset.phase=phase;overlay.dataset.paragraph=String(paragraphIndex);
@@ -201,7 +209,8 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   }
   artCanvas.hidden=false;
   if(!art.naturalWidth)return;
-  const w=overlay.clientWidth||innerWidth,h=overlay.clientHeight||innerHeight;
+  const rect=overlay.getBoundingClientRect();
+  const w=Math.round(rect.width)||overlay.clientWidth||innerWidth,h=Math.round(rect.height)||overlay.clientHeight||innerHeight;
   if(w<=0||h<=0)return;
   const rawDpr=Math.min(window.devicePixelRatio||1,2);
   const dpr=Math.max(1,Math.min(rawDpr,Math.sqrt(2400000/Math.max(1,w*h))));
@@ -316,7 +325,7 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   else loadArt();
  }
  function remove({focus=false}={}){
-  ++imageToken;clearTimeout(holdTimer);holdTimer=0;holdBoost=false;stopAnimation();cancelAnimationFrame(layoutFrame);layoutFrame=0;cancelAnimationFrame(paintFrame);paintFrame=0;observer?.disconnect();observer=null;
+  ++imageToken;clearTimeout(holdTimer);holdTimer=0;holdBoost=false;clearSettleTimers();stopAnimation();cancelAnimationFrame(layoutFrame);layoutFrame=0;cancelAnimationFrame(paintFrame);paintFrame=0;observer?.disconnect();observer=null;
   for(const off of listeners)off();listeners=[];restoreUnderlay();overlay?.remove();overlay=null;
   if(focus&&previousFocus?.isConnected)previousFocus.focus({preventScroll:true});
  }
@@ -363,6 +372,19 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   listen(retryButton,'click',event=>{eat(event);loadArt();});
   listen(overlay.querySelector('[data-ending-map]'),'click',event=>{eat(event);finish('map');});
   listen(overlay.querySelector('[data-ending-shelf]'),'click',event=>{eat(event);finish('shelf');});
+  listen(versePanel,'click',event=>{
+   if(typeof onOpenSource!=='function'||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+   const link=event.target?.closest?.('.journey-ending__source a[href]');
+   if(!link)return;
+   const handled=onOpenSource({
+    href:link.href,
+    label:(link.textContent||'').replace(/\s+/g,' ').trim(),
+    isOriginal:link.classList.contains('journey-ending__original-source'),
+    event,
+    onClose:scheduleViewportSync,
+   });
+   if(handled)event.preventDefault();
+  });
   listen(overlay,'keydown',event=>{
    event.stopPropagation();
    if(event.key==='Escape'){eat(event);return;}
@@ -373,20 +395,24 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
     else if(!event.shiftKey&&(at<0||at===nodes.length-1)){eat(event);nodes[0]?.focus({preventScroll:true});}
    }
   });
-  listen(window,'resize',scheduleLayout);if(window.visualViewport){listen(window.visualViewport,'resize',scheduleLayout);listen(window.visualViewport,'scroll',scheduleLayout);}
+  listen(window,'resize',scheduleViewportSync);
+  listen(window,'orientationchange',scheduleViewportSync);
+  listen(window,'focus',scheduleViewportSync);
+  if(window.visualViewport){listen(window.visualViewport,'resize',scheduleViewportSync);listen(window.visualViewport,'scroll',scheduleViewportSync);}
   const recover=()=>{
    if(!overlay||document.hidden||suspended)return;
+   scheduleViewportSync();
    if(!imageReady&&decodedImageToken===imageToken)paintDecodedArt(imageToken,art.getAttribute('src'));
    else resumePlayback();
   };
-  listen(document,'visibilitychange',()=>{if(document.hidden){endHold();pausePlayback();cancelAnimationFrame(paintFrame);paintFrame=0;}else recover();});
-  listen(window,'pagehide',()=>{suspended=true;endHold();pausePlayback();cancelAnimationFrame(paintFrame);paintFrame=0;});
+  listen(document,'visibilitychange',()=>{if(document.hidden){endHold();pausePlayback();cancelAnimationFrame(paintFrame);paintFrame=0;clearSettleTimers();}else recover();});
+  listen(window,'pagehide',()=>{suspended=true;endHold();pausePlayback();cancelAnimationFrame(paintFrame);paintFrame=0;clearSettleTimers();});
   listen(window,'pageshow',()=>{suspended=false;recover();});
   listen(viewport,'scroll',()=>{if(phase==='crawl'&&imageReady&&staticMode())runStaticClock();},{passive:true});
   listen(reduced,'change',scheduleLayout);
-  if(typeof ResizeObserver==='function'){observer=new ResizeObserver(scheduleLayout);observer.observe(viewport);observer.observe(copy);}
+  if(typeof ResizeObserver==='function'){observer=new ResizeObserver(scheduleViewportSync);observer.observe(overlay);observer.observe(viewport);observer.observe(copy);}
   if(eventId===ENDING_VERSE_ID)showVerse();else showScene(ENDING_CRAWL_IDS.indexOf(eventId),startParagraph);
   return true;
  }
- return {start,cancel(){remove({focus:true});},get isPlaying(){return Boolean(overlay);}};
+ return {start,cancel(){remove({focus:true});},syncLayout:scheduleViewportSync,get isPlaying(){return Boolean(overlay);}};
 }

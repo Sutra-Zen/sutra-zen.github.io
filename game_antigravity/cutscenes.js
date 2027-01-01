@@ -34,6 +34,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
   let resizeFrame = 0;
   let decodeTimer = 0;
   let decodeToken = 0;
+  let settleTimers = [];
   let activeKind = null;
   let duration = 0;
   let staticMode = false;
@@ -42,6 +43,11 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     target.addEventListener(type, fn, opts);
     listeners.push(() => target.removeEventListener(type, fn, opts));
   };
+
+  function clearSettleTimers() {
+    for (const id of settleTimers) clearTimeout(id);
+    settleTimers = [];
+  }
 
   function stopAnimation() {
     if (animation) {
@@ -55,6 +61,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     decodeToken += 1;
     clearTimeout(decodeTimer);
     decodeTimer = 0;
+    clearSettleTimers();
     stopAnimation();
     cancelAnimationFrame(resizeFrame);
     resizeFrame = 0;
@@ -113,7 +120,17 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     // Plain <img> (no <picture>/<source> race) using portrait-cropped 780x1688 WebP on
     // portrait viewports with synchronous decode before launching WAAPI crawl animation,
     // matching play/ending/ending.js so iOS Safari always paints the art on frame 1.
-    const desiredArtSrc = () => (portraitArtUrl && window.innerHeight > window.innerWidth ? portraitArtUrl : artUrl);
+    const measureOverlay = () => {
+      const rect = overlay?.getBoundingClientRect?.();
+      return {
+        w: Math.round(rect?.width || 0) || overlay?.clientWidth || window.innerWidth,
+        h: Math.round(rect?.height || 0) || overlay?.clientHeight || window.innerHeight,
+      };
+    };
+    const desiredArtSrc = () => {
+      const { w, h } = measureOverlay();
+      return portraitArtUrl && h > w ? portraitArtUrl : artUrl;
+    };
     const img = document.createElement('img');
     img.className = 'ag-cutscene__art';
     img.alt = t(artAlt);
@@ -133,8 +150,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       const sw = source.naturalWidth || source.width;
       const sh = source.naturalHeight || source.height;
       if (!sw || !overlay) return false;
-      const w = overlay.clientWidth || window.innerWidth;
-      const h = overlay.clientHeight || window.innerHeight;
+      const { w, h } = measureOverlay();
       if (w <= 0 || h <= 0) return false;
       const rawDpr = Math.min(2, window.devicePixelRatio || 1);
       const dpr = Math.max(1, Math.min(rawDpr, Math.sqrt(2400000 / Math.max(1, w * h))));
@@ -145,6 +161,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       if (artCanvas.height !== ch) artCanvas.height = ch;
       const ctx = artCanvas.getContext('2d');
       if (!ctx) return false;
+      ctx.clearRect(0, 0, cw, ch);
       const scale = Math.max(cw / sw, ch / sh);
       const dw = sw * scale;
       const dh = sh * scale;
@@ -402,22 +419,47 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       }
     });
 
-    listen(window, 'resize', () => {
+    const syncViewport = ({ settle = false } = {}) => {
+      if (myToken !== decodeToken || !overlay || document.hidden) return;
       const nextSrc = desiredArtSrc();
       if (nextSrc && img.getAttribute('src') !== nextSrc && fallbackIndex === 0) {
         img.src = nextSrc;
+        if (img.complete && img.naturalWidth > 0) schedulePaint();
+      } else if (img.complete && img.naturalWidth > 0) {
+        paintArtCanvas(img);
+      } else if (canvasPainted) {
+        schedulePaint();
       }
-      if (canvasPainted) schedulePaint();
       scheduleLayout();
-    });
+      if (settle) {
+        clearSettleTimers();
+        for (const delay of [120, 360]) {
+          settleTimers.push(window.setTimeout(() => syncViewport({ settle: false }), delay));
+        }
+      }
+    };
+    const onViewportEvent = () => syncViewport({ settle: true });
+
+    listen(window, 'resize', onViewportEvent);
+    listen(window, 'orientationchange', onViewportEvent);
+    listen(window, 'pageshow', onViewportEvent);
+    listen(window, 'focus', onViewportEvent);
+    if (window.visualViewport) {
+      listen(window.visualViewport, 'resize', onViewportEvent);
+    }
     listen(document, 'visibilitychange', () => {
-      if (!animation) return;
-      if (document.hidden) animation.pause();
-      else animation.play();
+      if (document.hidden) {
+        clearSettleTimers();
+        animation?.pause();
+      } else {
+        animation?.play();
+        syncViewport({ settle: true });
+      }
     });
 
     if (typeof ResizeObserver === 'function') {
-      observer = new ResizeObserver(scheduleLayout);
+      observer = new ResizeObserver(() => syncViewport({ settle: false }));
+      observer.observe(overlay);
       observer.observe(viewport);
       observer.observe(copy);
     }

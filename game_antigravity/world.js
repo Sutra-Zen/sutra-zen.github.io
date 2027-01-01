@@ -2399,13 +2399,38 @@ export function createWorldController({
     window.addEventListener(name, refreshProgress);
   }
 
+  let viewportSettleTimers = [];
+  const clearViewportSettleTimers = () => {
+    for (const id of viewportSettleTimers) clearTimeout(id);
+    viewportSettleTimers = [];
+  };
   const syncViewport = () => {
     lastUIAt = -Infinity;
     view.scale = defaultScale();
     if (ready) updateView();
+    if (overview?.open) fitOverviewArt();
   };
-  new ResizeObserver(syncViewport).observe(stage);
-  window.visualViewport?.addEventListener('resize', syncViewport);
+  const scheduleViewportSync = () => {
+    if (disposed || document.hidden) return;
+    syncViewport();
+    clearViewportSettleTimers();
+    for (const delay of [120, 360]) {
+      viewportSettleTimers.push(window.setTimeout(() => {
+        if (!disposed && !document.hidden) syncViewport();
+      }, delay));
+    }
+  };
+  const stageResizeObserver = new ResizeObserver(syncViewport);
+  stageResizeObserver.observe(stage);
+  window.addEventListener('resize', scheduleViewportSync);
+  window.addEventListener('orientationchange', scheduleViewportSync);
+  window.addEventListener('pageshow', scheduleViewportSync);
+  window.addEventListener('focus', scheduleViewportSync);
+  window.visualViewport?.addEventListener('resize', scheduleViewportSync);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) clearViewportSettleTimers();
+    else scheduleViewportSync();
+  });
 
   // Immediately begin preloading the continuous picture-book world in the background!
   async function preloadAndStart() {
@@ -3333,6 +3358,7 @@ export function createWorldController({
       }
     },
     refreshProgress,
+    syncViewport: scheduleViewportSync,
     snapToBook,
     openOverview,
     playLampLightingCeremony,
@@ -3346,7 +3372,9 @@ export function createWorldController({
       disposed = true;
       stopLocale();
       stop();
+      clearViewportSettleTimers();
       cancelAnimationFrame(frame);
+      stageResizeObserver.disconnect();
       overviewResizeObserver.disconnect();
       scrollOverview?.destroy();
       oceanContexts?.dispose?.();

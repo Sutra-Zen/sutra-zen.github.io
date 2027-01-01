@@ -1,3 +1,34 @@
+# 2027-01-01｜修復片尾與過場 Canvas 旋轉／切回前景壓扁問題、片尾經文改走內建閱讀浮層與全遊戲旋轉同步
+
+接續 `main`（PR #267，`77a7ad1`），依作者回報與核准授權，於分支 `fix/ios-orientation-canvas-and-ending-sutra` 根治 iOS Safari／PWA 在經文連結返回並切換直橫屏時造成全螢幕 `<canvas>` 壓扁成雙倍寬（含上下黑邊）之問題，並同步補齊全遊戲五處旋轉與前景復原邏輯（`game25D/`、既有單例 `store.js`/`eligibility.js`/`selectors.js`/`no-zoom.js` 與 `googlee0c995331ec518ae.html` 維持原樣）：
+
+## 修改內容
+1. **片尾結局全螢幕 Canvas 旋轉／前景復原與來源回呼（`play/ending/ending.js`）**
+   - `ResizeObserver` 改為一併觀察外層 `overlay`（原僅觀察於 `verse`／`page-complete` 階段會隱藏的 `viewport` 與 `copy`）。
+   - 新增 `scheduleViewportSync()`（於 `120ms`／`360ms` 補繪收尾並於 `remove()`／`document.hidden` 清除計時器），綁定 `resize`、`orientationchange`、`focus`、`visualViewport.resize/scroll`，並於 `recover()`（`visibilitychange`／`pageshow`）一律重繪畫布；改以 `overlay.getBoundingClientRect()` 精準量測容器尺寸。
+   - 新增可選回呼 `onOpenSource`（保留既有舊版 `play/` 呼叫端行為不變）與 `syncLayout` 方法，並讓 `lockUnderlay()` 略過 `.ag-sutra-overlay` 避免二次重開經文浮層遭設為 `inert`。
+2. **序章跑馬燈與電車過場同源 Canvas 旋轉修復（`game_antigravity/cutscenes.js`）**
+   - 改以 `overlay.getBoundingClientRect()` 判斷方向與畫布尺寸、`paintArtCanvas()` 重繪前先 `clearRect`，並將 `ResizeObserver` 擴大觀察 `overlay` 本體；補齊 `orientationchange`、`visualViewport.resize`、`pageshow`、`focus`、`visibilitychange` 同步切換直／橫版插畫與延遲收尾重繪（含 `clearSettleTimers()` 清理）。
+3. **片尾右上角經文連結改接遊戲內建經文浮層（`game_antigravity/story-overlay.js`、`game_antigravity/sutra-modal.js`）**
+   - `sutra-modal.js` 支援可選 `text` 參數（如 `sa262-original`）與同源 `sutra-reader/` 網址直接解析，且開啟時主動清除任何殘留 `inert`/`aria-hidden`/`visibility` 並置於 `document.body` 最頂層。
+   - `story-overlay.js` 透過 `onOpenSource` 將四語片尾經文（繁／簡 `《雜阿含經》卷十・第262經` 對應 `topic=mindfulness&entry=sn22.90&text=sa262-original`；英／日主連結 `SN12.15` 對應 `topic=twelve-links&entry=sn12.15`、漢譯原典連結對應 `sa262-original`＋`lang=zh-Hant`）全部留在遊戲內開啟，不跳出 PWA 亦不中斷音樂，關閉浮層時自動呼叫片尾重繪。
+4. **遊戲閱讀器、2.5D 大地圖、心靈城池與內嵌安全區旋轉／前景復原（`game_antigravity/{reader,world,city,reader-host,app}.js`、`sutra-reader/reader.js`）**
+   - `reader.js` 新增 `scheduleLayoutRecovery()`，掛載於 `resize`、`orientationchange`、`pageshow`、`focus`、`visibilitychange` 與兩處經文浮層 `onClose`。
+   - `world.js` 新增並匯出 `syncViewport`（同步重算鏡頭縮放與開啟中總覽卷軸）並於 `app.js` 的 `viewHost.onReturn` 與 `pageshow` 呼叫。
+   - `city.js` 新增 `scheduleCityViewportSync()`（重算頂欄高度與城池鏡頭），掛載於旋轉／前景事件與經文浮層 `onClose`。
+   - `reader-host.js` 與 `sutra-reader/reader.js` 補齊 `orientationchange`／`visibilitychange`／`pageshow`／`focus` 之安全區同步。
+5. **快取版號同步（`ios-orientation-20270101-1` / `sutra-reader-20270101-1`）**
+   - 統一更新 `game_antigravity/{index,reader,city,shelf}.html`、`game_antigravity/{app,story-overlay,reader,city,shelf,reader-host}.js`（`sutra-modal.js` 與 `reader-host.js` 全站單例維持唯一版號 `ios-orientation-20270101-1`），並同步更新 `sutra-reader/{index.html,reader.js,offline.js,sw.js}` 的 `RELEASE` 為 `sutra-reader-20270101-1`。
+
+## 驗證
+- **自動化與靜態檢查**：全部 13 個修改 JS `node --check`、全專案單例模組查詢版號統一性掃描、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-seo.py --check`（`googlee0c995331ec518ae.html` SHA-256 維持 `05359eab14af...` 不變）、`python3 -B scripts/build-book-reading-meta.py --check`、`python3 -B scripts/build-sutra-covers.py --check`、`node play/route/check-route.mjs`（16,384 子集＋14 本循序完讀）全數通過。
+- **Playwright（Linux Headless Chromium 與 WebKitGTK，模擬 iPhone Safari UA，0 JS／HTTP 錯誤）實測**：
+  - 雙引擎驗證 5 大情境全過：(1) 繁中片尾點擊《雜阿含經》第262經直接開啟遊戲內建經文浮層（0 外部彈窗）→ 浮層內轉直式關閉返回（canvas 精準重繪 `860×1864`）→ 二次重開浮層轉橫式＋觸發 `orientationchange`/`visibilitychange`/`pageshow` 關閉返回（canvas 精準重繪 `1864×860`）；(2) 英文片尾 `SN12.15` 與 `SA 262` 原典連結各自精準開啟內建閱讀器；(3) 電車開場過場由直式旋轉至橫式自動切換 `cutscene-train.webp` 並重繪 `1864×860`；(4) 遊戲閱讀器開經文浮層後旋轉直／橫式關閉，畫框等比與 `portraitCohesive` 正確切換；(5) 心靈城池直橫切換零錯誤。
+  - 已目視確認 WebKit 實拍截圖（片尾開經文浮層、直式返回、橫式返回、過場旋轉至橫式）：零壓扁、零黑邊、比例自然。
+- **未驗證限制**：本次瀏覽器測試為 Linux Headless Chromium 與 WebKitGTK 模擬 iPhone UA，非實體 iPhone／iPad Safari 或 iOS 主畫面 PWA 實機測試；發佈上線後仍建議於實體裝置複測。
+
+---
+
 # 2027-01-01｜《五根五力》全部 9 張獨立寬版插畫去中毒高解析重擴（`2612×1080`）、S03／S04 疊字校準與全站快取同步
 
 接續 `main`（PR #266，`9fa2219`），依作者稽核與核准發佈授權，於分支 `art/five-roots-powers-clean-wide-9` 將《五根五力》全部 9 張獨立寬圖（原本 `2048×847` 重跑導致厚黑漫畫描邊、霓虹過飽和、小貓五官變形與高頻雜訊 `1.69×`）全面替換為鎖定 16:9 原圖中央、僅左右自然水彩擴展的乾淨 `2612×1080` 版本（`game25D/`、既有單例模組版號 `seven-factors-polish-20261231-1` 與 `googlee0c995331ec518ae.html` 維持原樣）：
