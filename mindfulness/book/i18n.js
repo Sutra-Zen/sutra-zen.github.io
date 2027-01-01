@@ -22631,16 +22631,20 @@ window.MINDFULNESS_I18N = (() => {
     {
       "scene": "S08",
       "overlayId": "S08-0",
-      "x": 43,
-      "y": 31.8,
+      "x": 42.5,
+      "y": 20.5,
       "width": 22,
       "languages": {
         "en": {
-          "fontSizeCqw": 3.2,
-          "width": 18
+          "fontSizeCqw": 3.1,
+          "x": 40.5,
+          "y": 18.5,
+          "width": 21
         },
         "ja": {
           "fontSizeCqw": 4.5,
+          "x": 42.5,
+          "y": 19.5,
           "width": 18
         }
       }
@@ -23350,13 +23354,13 @@ window.MINDFULNESS_I18N = (() => {
     "image": "../../docs/mindfulness/assets/IMG_0528.jpeg",
     "key": "S07",
     "ratio": 1.7916666666666667,
-    "wide": "images/wide/S07-wide.jpg?v=mindfulness-wide-20261208-1-7bd49d6b2506"
+    "wide": "images/wide/S07-wide.jpg?v=mindfulness-anapana-art-20270101-1-af278492fa61"
   },
   {
     "image": "../../docs/mindfulness/assets/C2350C0A-3A01-42DD-95F1-346029469087.png",
     "key": "S08",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S08-wide.webp?v=mindfulness-wide-20261208-1-3f6987a1bf0a"
+    "wide": "images/wide/S08-wide.webp?v=mindfulness-anapana-art-20270101-1-7e87560ca665"
   },
   {
     "image": "../../docs/mindfulness/assets/IMG_0532.jpeg",
@@ -23398,13 +23402,13 @@ window.MINDFULNESS_I18N = (() => {
     "image": "../../docs/mindfulness/assets/D86791B4-6640-4FD4-BA5D-EF3E04B87F97.png",
     "key": "S15",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S15-wide.webp?v=mindfulness-wide-20261208-1-cdffa392b5b3"
+    "wide": "images/wide/S15-wide.webp?v=mindfulness-anapana-art-20270101-1-ea0aea2de9c5"
   },
   {
     "image": "../../docs/mindfulness/assets/236DF7C4-998F-425E-8C89-C3AE82F54330.png",
     "key": "S16",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S16-wide.webp?v=mindfulness-wide-20261208-1-959af9538a71"
+    "wide": "images/wide/S16-wide.webp?v=mindfulness-anapana-art-20270101-1-3f68a7621c37"
   },
   {
     "image": "../../docs/mindfulness/assets/7DB731F6-CA65-4F5F-A665-5221D2194981.png",

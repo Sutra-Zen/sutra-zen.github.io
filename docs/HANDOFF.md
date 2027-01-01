@@ -1,3 +1,31 @@
+# 2027-01-01｜《四念處》S07／S08／S15／S16 小貓眼神統一與 S08 站姿＋四顛倒上移、《安那般那》S01 柔和手繪重繪與封面快取同步
+
+接續 `main`（PR #268，`3046d92`），依作者回報與授權發佈指令（「這五張好了你更新發佈吧」），於分支 `art/mindfulness-eyes-s08-anapana-s01` 完成《四念處》4 張寬圖精準羽化鎖定合成與 `S08` 疊字上移，以及《安那般那》`S01` 全新 `2612×1080` 寬圖替換與全站封面同步（`docs/mindfulness/assets/`、`game25D/`、既有單例 `store.js`/`eligibility.js`/`selectors.js`/`no-zoom.js`/`sutra-modal.js` 與 `googlee0c995331ec518ae.html` 維持原樣）：
+
+## 修改內容
+1. **《四念處與四顛倒》4 張寬圖局部羽化鎖定合成（`mindfulness/book/images/wide/`）**
+   - 依原圖像素鎖定僅羽化合成變更區域，確保邊框、四顆泡泡、圖鑑 13 個字框與雙鏡 6 個字框零偏移：
+     - `S07-wide.jpg`（第 8 幕，`2612×1080`，`af278492fa61`）：左右兩隻觀呼吸小貓水汪汪眼神替換為同 `S09` 之溫潤深褐圓眼＋單亮點。
+     - `S08-wide.webp`（第 9 幕，`2048×847`，`7e87560ca665`）：中央四腳小貓替換為雙腳站立小貓與 `S09` 圓眼，四顆「常／樂／淨／我」泡泡與周遭森林背景像素完全不動。
+     - `S15-wide.webp`（第 17 幕，`2048×847`，`ea0aea2de9c5`）：左側蓋章小貓眼神統一為 `S09` 圓眼；右側圖鑑與 13 個疊字框零位移。
+     - `S16-wide.webp`（第 18 幕，`2048×847`，`3f68a7621c37`）：中央大貓眼神統一為 `S09` 圓眼；左右鏡面與 6 個疊字框零位移。
+2. **《四念處》`S08-0`「四顛倒」四語疊字上移校準（`mindfulness/book/art-layout.json`、`mindfulness/book/i18n.js`）**
+   - 配合站立小貓耳尖高度（`y ≈ 33.4%`），將 `S08-0` 由 `y: 31.8` 上移至林間亮地中央：繁／簡 `x: 42.5, y: 20.5, width: 22`、英文 `Four Distortions` `x: 40.5, y: 18.5, width: 21, fontSizeCqw: 3.1`、日文 `<ruby>四顛倒<rt>してんどう</rt></ruby>` `x: 42.5, y: 19.5, width: 18, fontSizeCqw: 4.5`；所有語系在手機橫式 2 行字幕、iPad、直式與獨立網頁版皆與頂部字幕、貓耳尖及「常／樂」泡泡留出清楚間距。
+3. **《安那般那與止觀》`S01` 全新柔和手繪寬圖與三處封面同步**
+   - 替換 `anapana/book/images/wide/S01-wide.webp`（`2612×1080`，`8a0e149e0b86`），畫風與色調全面對齊 `S02-wide-v3` 與 `S04`–`S07`（素色暖橘僧袍、禪定手印、暖金入息／清藍出息與柔和林間霧光）。
+   - 同步更新 `anapana/index.html` 專頁封面、`guide-book-assets.json`（`book-covers-6cdbc46ed535a1f1`）、遊戲繪本書架封面 `game_antigravity/assets/covers/anapana.webp`（`480×270` 無字 16:9 裁切）與經藏書架封面 `sutra-reader/covers/anapana.webp`（`320×432`，以 `scripts/build-sutra-covers.py` 重建）。
+4. **全站快取版號同步（`mindfulness-anapana-art-20270101-1` / `sutra-reader-20270101-2`）**
+   - 更新 `mindfulness/book/{i18n.js,index.html}`、`anapana/book/{i18n.js,index.html}`、`anapana/index.html`、`game_antigravity/{index,city,reader,shelf}.html`、`game_antigravity/{app,city,reader,shelf,reader-host}.js`（`reader-host.js` 單例維持全站一致、`COVER_THUMB_VERSION` 與 `rawBookUrl` 同步更新）及 `sutra-reader/{index.html,reader.js,offline.js,sw.js}`（`RELEASE` 升至 `sutra-reader-20270101-2`）。
+
+## 驗證
+- **自動化與靜態檢查**：全部修改 JS `node --check`、JSON 結構檢查、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-seo.py --check`（`googlee0c995331ec518ae.html` SHA-256 維持 `05359eab14af...` 不變）、`python3 -B scripts/build-book-reading-meta.py --check`、`python3 -B scripts/build-sutra-covers.py --check`、`node play/route/check-route.mjs`（16,384 子集＋14 本循序完讀）全數通過。
+- **Playwright（Linux Headless Chromium 與 WebKitGTK，0 JS／HTTP 錯誤）與目視檢核**：
+  - 雙引擎驗證《四念處》`S07`／`S08`／`S15`／`S16` 與《安那般那》`S01` 皆命中新版 `?v=mindfulness-anapana-art-20270101-1-*` 與正確解析度（`2612×1080`／`2048×847`），`anapana/` 專頁、遊戲書架與經藏書架封面均載入無誤。
+  - 已目視確認合成前後放大對比（零接縫、背景與字框像素鎖定）及 WebKit 實拍截圖：《四念處》`S07`、`S08`（iPad 繁中、iPhone 橫式繁中第 3 頁 2 行字幕／英／日、iPhone 直式、桌機獨立版）、`S15`、`S16`；《安那般那》`S01`（iPad、iPhone 橫式繁／英／日、直式、獨立版）、專頁封面、遊戲書架與經藏書架封面，全數排版清晰無遮擋。
+- **未驗證限制**：本次瀏覽器測試為 Linux Headless Chromium 與 WebKitGTK，非實體 iPhone／iPad Safari 實機測試；發佈上線後仍建議於實體裝置複測。
+
+---
+
 # 2027-01-01｜修復片尾與過場 Canvas 旋轉／切回前景壓扁問題、片尾經文改走內建閱讀浮層與全遊戲旋轉同步
 
 接續 `main`（PR #267，`77a7ad1`），依作者回報與核准授權，於分支 `fix/ios-orientation-canvas-and-ending-sutra` 根治 iOS Safari／PWA 在經文連結返回並切換直橫屏時造成全螢幕 `<canvas>` 壓扁成雙倍寬（含上下黑邊）之問題，並同步補齊全遊戲五處旋轉與前景復原邏輯（`game25D/`、既有單例 `store.js`/`eligibility.js`/`selectors.js`/`no-zoom.js` 與 `googlee0c995331ec518ae.html` 維持原樣）：

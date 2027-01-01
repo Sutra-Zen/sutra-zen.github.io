@@ -4107,16 +4107,20 @@
     {
       "scene": "S08",
       "overlayId": "S08-0",
-      "x": 43,
-      "y": 31.8,
+      "x": 42.5,
+      "y": 20.5,
       "width": 22,
       "languages": {
         "en": {
-          "fontSizeCqw": 3.2,
-          "width": 18
+          "fontSizeCqw": 3.1,
+          "x": 40.5,
+          "y": 18.5,
+          "width": 21
         },
         "ja": {
           "fontSizeCqw": 4.5,
+          "x": 42.5,
+          "y": 19.5,
           "width": 18
         }
       }
