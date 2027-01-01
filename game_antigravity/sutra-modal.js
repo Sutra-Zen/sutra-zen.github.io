@@ -296,15 +296,31 @@ function findEntryInCatalog(catalog, candidates, preferredTopic) {
   return null;
 }
 
-export function buildSutraReaderUrl({ topic = '', entry = '', lang = 'zh-Hant', embedded = true, mode = 'ref', source = '' } = {}) {
+export function buildSutraReaderUrl({ topic = '', entry = '', text = '', lang = 'zh-Hant', embedded = true, mode = 'ref', source = '' } = {}) {
   const url = new URL(SUTRA_BASE_URL);
   if (topic) url.searchParams.set('topic', topic);
   if (entry) url.searchParams.set('entry', entry);
+  if (text) url.searchParams.set('text', text);
   if (lang) url.searchParams.set('lang', lang);
   if (embedded) url.searchParams.set('embedded', '1');
   if (embedded && mode) url.searchParams.set('mode', mode);
   if (embedded && source) url.searchParams.set('source', source);
   return url.href;
+}
+
+function parseDirectSutraReaderHref(rawHref) {
+  if (!rawHref || typeof rawHref !== 'string') return null;
+  try {
+    const base = new URL(SUTRA_BASE_URL);
+    const parsed = new URL(rawHref, location.href);
+    if (parsed.origin !== base.origin) return null;
+    if (parsed.pathname !== base.pathname && parsed.pathname !== new URL('index.html', base).pathname) return null;
+    const topic = parsed.searchParams.get('topic') || '';
+    const entry = parsed.searchParams.get('entry') || '';
+    const text = parsed.searchParams.get('text') || '';
+    if (topic || entry || text) return { topic, entry, text };
+  } catch {}
+  return null;
 }
 
 export function resolveInAppSutraUrlSync({
@@ -314,18 +330,31 @@ export function resolveInAppSutraUrlSync({
   bookId = '',
   topic = '',
   entry = '',
+  text = '',
   lang = 'zh-Hant',
   mode = 'ref',
   source = '',
 } = {}) {
-  if (topic) return buildSutraReaderUrl({ topic, entry, lang, mode, source });
+  if (topic) return buildSutraReaderUrl({ topic, entry, text, lang, mode, source });
+
+  const directSutra = parseDirectSutraReaderHref(rawHref);
+  if (directSutra) {
+    return buildSutraReaderUrl({
+      topic: directSutra.topic,
+      entry: directSutra.entry,
+      text: text || directSutra.text,
+      lang,
+      mode,
+      source,
+    });
+  }
 
   const preferredTopic = inferTopicFromHref(rawHref) || bookId || '';
 
   // 1. Direct book-scoped guide anchor map (#Q01..#Q41, #dn2-*) — works synchronously even before index.json loads
   const directAnchor = resolveDirectBookAnchor(rawHref, bookId);
   if (directAnchor) {
-    return buildSutraReaderUrl({ topic: directAnchor.topic, entry: directAnchor.entry, lang, mode, source });
+    return buildSutraReaderUrl({ topic: directAnchor.topic, entry: directAnchor.entry, text, lang, mode, source });
   }
 
   // 2. Direct buddhason SN serial-number map (e.g. SN1563 -> sn51.22)
@@ -352,19 +381,19 @@ export function resolveInAppSutraUrlSync({
 
   // Prefer exact matches in the loaded catalog (prioritizing preferredTopic) before global aliases
   const hit = findEntryInCatalog(cachedIndex, candidates, preferredTopic);
-  if (hit) return buildSutraReaderUrl({ topic: hit.topic, entry: hit.entry, lang, mode, source });
+  if (hit) return buildSutraReaderUrl({ topic: hit.topic, entry: hit.entry, text, lang, mode, source });
 
   for (const cand of candidates) {
     if (UID_ALIASES[cand]) {
       const a = UID_ALIASES[cand];
-      return buildSutraReaderUrl({ topic: a.topic, entry: a.entry, lang, mode, source });
+      return buildSutraReaderUrl({ topic: a.topic, entry: a.entry, text, lang, mode, source });
     }
   }
   if (candidates.includes('t251')) {
     const tTopic = ['four-truths', 'five-aggregates', 'six-senses'].includes(bookId) ? bookId : 'four-truths';
-    return buildSutraReaderUrl({ topic: tTopic, entry: 't251', lang, mode, source });
+    return buildSutraReaderUrl({ topic: tTopic, entry: 't251', text, lang, mode, source });
   }
-  return buildSutraReaderUrl({ topic: preferredTopic, entry: '', lang, mode, source });
+  return buildSutraReaderUrl({ topic: preferredTopic, entry: '', text, lang, mode, source });
 }
 
 export async function resolveInAppSutraUrl(options = {}) {
@@ -456,8 +485,11 @@ export async function openInAppSutraReader(options = {}) {
     overlayRoot.setAttribute('role', 'dialog');
     overlayRoot.setAttribute('aria-modal', 'true');
     overlayRoot.setAttribute('aria-label', '經文全文閱讀');
-    document.body.append(overlayRoot);
   }
+  overlayRoot.removeAttribute('inert');
+  overlayRoot.removeAttribute('aria-hidden');
+  overlayRoot.style.visibility = '';
+  document.body.append(overlayRoot);
   if (overlayFrame) {
     overlayFrame.remove();
     overlayFrame = null;

@@ -13,10 +13,10 @@ import { initializeModularCity } from '../play/city/modules/scene.js?v=webp-sutr
 import { initializeCityThoughts } from '../play/city/thoughts.js?v=city-labels-top-20261213-1';
 import { T } from '../play/city/text.js?v=city-labels-top-20261213-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20261227-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=five-roots-clean-20261231-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=ios-orientation-20270101-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
 import { getCityCanonicalEdition } from './city-source-i18n.js?v=game-four-languages-20261212-1';
-import { buildSutraReaderUrl, openInAppSutraReader } from './sutra-modal.js?v=four-jhanas-polish-20261230-2';
+import { buildSutraReaderUrl, openInAppSutraReader } from './sutra-modal.js?v=ios-orientation-20270101-1';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;
@@ -213,12 +213,47 @@ dialog.addEventListener('click', e => {
     const topic = sourceLink.dataset.sutraTopic || 'city-simile';
     const entry = sourceLink.dataset.sutraEntry || 'sn35.245';
     if (dialog.open) dialog.close();
-    void openInAppSutraReader({ topic, entry, lang: getLanguage(), source: 'city' });
+    void openInAppSutraReader({
+      topic,
+      entry,
+      lang: getLanguage(),
+      source: 'city',
+      onClose: scheduleCityViewportSync,
+    });
   }
 });
 dialog.addEventListener('close', () => {
   currentExplanation = null;
   if (!thoughts.isOpen && lastTrigger?.isConnected) lastTrigger.focus({ preventScroll: true });
+});
+
+let cityViewportTimers = [];
+function clearCityViewportTimers() {
+  for (const id of cityViewportTimers) clearTimeout(id);
+  cityViewportTimers = [];
+}
+function scheduleCityViewportSync() {
+  if (document.hidden) return;
+  syncHeaderSize();
+  scene?.refresh();
+  clearCityViewportTimers();
+  for (const delay of [150, 360]) {
+    cityViewportTimers.push(window.setTimeout(() => {
+      if (!document.hidden) {
+        syncHeaderSize();
+        scene?.refresh();
+      }
+    }, delay));
+  }
+}
+window.addEventListener('resize', scheduleCityViewportSync);
+window.addEventListener('orientationchange', scheduleCityViewportSync);
+window.addEventListener('pageshow', scheduleCityViewportSync);
+window.addEventListener('focus', scheduleCityViewportSync);
+window.visualViewport?.addEventListener('resize', scheduleCityViewportSync);
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) clearCityViewportTimers();
+  else scheduleCityViewportSync();
 });
 
 onLocaleChange(() => {

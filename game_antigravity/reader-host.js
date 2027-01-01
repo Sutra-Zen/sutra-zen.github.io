@@ -16,7 +16,7 @@ const SUTRA_READER_BASE = new URL('../sutra-reader/', import.meta.url);
 const SUTRA_READER_PATHS = new Set([SUTRA_READER_BASE.pathname, new URL('index.html', SUTRA_READER_BASE).pathname]);
 const MAP_PATH = new URL('index.html', BASE).pathname;
 const OWNER_KEY = 'sutrazenAGView';
-const READER_CACHE_VERSION = 'five-roots-clean-20261231-1';
+const READER_CACHE_VERSION = 'ios-orientation-20270101-1';
 
 export function connectReaderHost() {
   try {
@@ -37,13 +37,25 @@ export function bindHostedGestures(session, targetDocument = document) {
 
 export function bindHostedNavigation(session, { beforeNavigate } = {}) {
   if (!session) return;
+  let insetTimer = 0;
   const syncInsets = () => {
     const insets = session.getInsets();
     for (const [edge, value] of Object.entries(insets)) document.documentElement.style.setProperty('--ag-parent-safe-' + edge, value + 'px');
   };
+  const scheduleInsetSync = () => {
+    syncInsets();
+    clearTimeout(insetTimer);
+    insetTimer = window.setTimeout(syncInsets, 180);
+  };
   syncInsets();
-  window.addEventListener('resize', syncInsets);
-  window.visualViewport?.addEventListener('resize', syncInsets);
+  window.addEventListener('resize', scheduleInsetSync);
+  window.addEventListener('orientationchange', scheduleInsetSync);
+  window.addEventListener('pageshow', scheduleInsetSync);
+  window.addEventListener('focus', scheduleInsetSync);
+  window.visualViewport?.addEventListener('resize', scheduleInsetSync);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) scheduleInsetSync();
+  });
   bindHostedGestures(session);
   document.addEventListener('click', event => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;

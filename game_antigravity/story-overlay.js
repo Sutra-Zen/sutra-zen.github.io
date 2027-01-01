@@ -14,7 +14,7 @@ import { BOOK_FLOWS, ENDING_EVENTS, ENDING_TRIGGER_ID } from '../play/story/hand
 import { STORY_ACTORS, STORY_SCENES, canonicalStoryId } from '../play/story/data.js?v=webp-sutra-20261216-1';
 import { initializeStoryDialogue } from '../play/story/dialogue.js?v=portrait-refactor-20261222-1';
 import { initializeDoubtStage } from '../play/story/doubt-stage.js?v=game-four-languages-20261212-1';
-import { initializeJourneyEnding } from '../play/ending/ending.js?v=ending-robe-20261227-1';
+import { initializeJourneyEnding } from '../play/ending/ending.js?v=ios-orientation-20270101-1';
 import { consumeFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
 import { compactCompletionFeedback } from '../play/worldmap-v4/completion-feedback.js?v=webp-sutra-20261216-1';
 import { createStoryStage, warmStoryStageAssets } from './story-stage.js?v=webp-sutra-20261216-1';
@@ -22,6 +22,7 @@ import { cityStore } from '../play/city/modules/store.js?v=joy-walk-game-1';
 import { MODULE_UI } from '../play/city/modules/text.js?v=joy-walk-game-1';
 import { t, getLanguage, onLocaleChange } from './i18n.js?v=portrait-polish-20261224-1';
 import { getStoryText, getStoryActorName, getStorySource } from './story-i18n.js?v=portrait-polish-20261224-1';
+import { openInAppSutraReader, closeInAppSutraReader } from './sutra-modal.js?v=ios-orientation-20270101-1';
 
 const booksById = new Map(CATALOG.map(book => [book.id, book]));
 
@@ -259,6 +260,20 @@ export function createStoryOverlay({
     eventText: getStoryText,
     eventSource: getStorySource,
     onLocaleChange,
+    onOpenSource: ({ href, label, isOriginal, onClose }) => {
+      if (!href || /creativecommons\.org/i.test(href)) return false;
+      void openInAppSutraReader({
+        rawHref: href,
+        sourceText: label || '',
+        text: isOriginal ? 'sa262-original' : '',
+        lang: isOriginal ? 'zh-Hant' : getLanguage(),
+        source: 'ending',
+        onClose: () => {
+          onClose?.();
+        },
+      });
+      return true;
+    },
     onCheckpoint: ({ eventId, paragraphIndex }) => {
       if (endingEventId && endingEventId !== eventId) {
         storyStore.markSeen(endingEventId);
@@ -442,6 +457,7 @@ export function createStoryOverlay({
   }
 
   function closeAll() {
+    closeInAppSutraReader();
     ending.cancel();
     story.close({ restoreFocus: false });
     clearStage();

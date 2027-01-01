@@ -13,11 +13,11 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20261227-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=five-roots-clean-20261231-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=ios-orientation-20270101-1';
 import { installNoZoomGuard } from './no-zoom.js?v=four-jhanas-polish-20261230-2';
 import { t, getLanguage } from './i18n.js?v=portrait-polish-20261224-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=anapana-art-20261227-1';
-import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=four-jhanas-polish-20261230-2';
+import { openInAppSutraReader, resolveInAppSutraUrlSync, isInAppSutraReaderOpen } from './sutra-modal.js?v=ios-orientation-20270101-1';
 
 const hostedSession = connectReaderHost();
 const store = hostedSession?.store || localStore;
@@ -2153,6 +2153,7 @@ sheetVerse?.addEventListener('click', event => {
     lang: activeLang,
     source: 'book',
     onClose: () => {
+      scheduleLayoutRecovery();
       if (autoPlay) scheduleAutoPlay({ force: true });
     },
   });
@@ -2173,6 +2174,7 @@ sheetSource?.addEventListener('click', event => {
     lang: activeLang,
     source: 'book',
     onClose: () => {
+      scheduleLayoutRecovery();
       if (autoPlay) scheduleAutoPlay({ force: true });
     },
   });
@@ -2261,8 +2263,12 @@ function handleKeydown(e) {
   }
 }
 
-window.addEventListener('keydown', handleKeydown);
-window.addEventListener('resize', () => {
+let layoutRecoveryTimers = [];
+function clearLayoutRecoveryTimers() {
+  for (const id of layoutRecoveryTimers) clearTimeout(id);
+  layoutRecoveryTimers = [];
+}
+function runLayoutRecovery() {
   layoutInnerArtwork();
   alignHeartSutraRightEdge(true);
   if (etaEl && !etaEl.hidden && currentState.total > 0) {
@@ -2271,13 +2277,35 @@ window.addEventListener('resize', () => {
       compact: window.innerWidth <= 560,
     });
   }
-});
+}
+function scheduleLayoutRecovery() {
+  if (document.hidden) return;
+  runLayoutRecovery();
+  clearLayoutRecoveryTimers();
+  for (const delay of [120, 360]) {
+    layoutRecoveryTimers.push(window.setTimeout(() => {
+      if (!document.hidden) runLayoutRecovery();
+    }, delay));
+  }
+}
+
+window.addEventListener('keydown', handleKeydown);
+window.addEventListener('resize', scheduleLayoutRecovery);
+window.addEventListener('orientationchange', scheduleLayoutRecovery);
+window.addEventListener('pageshow', scheduleLayoutRecovery);
+window.addEventListener('focus', scheduleLayoutRecovery);
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) clearAutoTimer();
-  else if (autoPlay) scheduleAutoPlay({ force: true });
+  if (document.hidden) {
+    clearAutoTimer();
+    clearLayoutRecoveryTimers();
+  } else {
+    scheduleLayoutRecovery();
+    if (autoPlay) scheduleAutoPlay({ force: true });
+  }
 });
 window.addEventListener('pagehide', () => {
   clearAutoTimer();
+  clearLayoutRecoveryTimers();
   if (finishing) return;
   const pos = readInnerPosition();
   if (pos) store.savePosition(book.id, pos.index);
