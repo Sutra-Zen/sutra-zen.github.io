@@ -14,7 +14,7 @@
     "zh-Hans"
   ],
   "availability": "excerpt",
-  "hasExcerptHighlights": false,
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
       "id": "t1558+t1542-five-aggregates-q01-p001",
@@ -22,7 +22,27 @@
       "sourceLocator": "five-aggregates/index.html#treatises blockquote[1] p[1]",
       "sourceCard": "five-aggregates#treatises",
       "excerptGroup": "five-aggregates#treatises",
-      "zhHans": "《俱舍论》：想谓于境取差别相。"
+      "zhHans": "《俱舍论》：想谓于境取差别相。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 6,
+            "end": 15,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 6,
+            "end": 15,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "t1558+t1542-five-aggregates-q01-p002",
@@ -30,7 +50,27 @@
       "sourceLocator": "five-aggregates/index.html#treatises blockquote[1] p[2]",
       "sourceCard": "five-aggregates#treatises",
       "excerptGroup": "five-aggregates#treatises",
-      "zhHans": "《品类足论》：想云何？谓取像性。此有三种，谓小想、大想、无量想。"
+      "zhHans": "《品类足论》：想云何？谓取像性。此有三种，谓小想、大想、无量想。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 11,
+            "end": 32,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 11,
+            "end": 32,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -103,10 +143,10 @@
           "漢譯論典"
         ],
         "guidePath": "five-aggregates/index.html",
-        "guideSha256": "4c23c3f1752fecf97b4699e8be2119b18f8dd0b925379ee69e9786c33d8b167d"
+        "guideSha256": "9cd6c502275d40d4b7eda7748a4a636169d82525207f9ad48d21ab95bf40ac00"
       }
     ]
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

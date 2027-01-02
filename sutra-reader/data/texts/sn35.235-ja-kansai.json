@@ -99,7 +99,18 @@
       "sourceParagraphIndex": 7,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "fdd59630fa4b610296ee7d656a591ba61dad55d2e6100f120b254d807c5921cc"
+      "sourceTextSha256": "fdd59630fa4b610296ee7d656a591ba61dad55d2e6100f120b254d807c5921cc",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 0,
+            "end": 267,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn35.235-ja-p008",
@@ -217,6 +228,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

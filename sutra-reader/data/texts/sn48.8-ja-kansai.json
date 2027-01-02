@@ -27,7 +27,25 @@
       "sourceAnchors": [
         "msdiv478"
       ],
-      "sourceTextSha256": "5e65d6bbec526f6a34f38129825383e5e8e027138a0c22e8a75f06ab998a4cb3"
+      "sourceTextSha256": "5e65d6bbec526f6a34f38129825383e5e8e027138a0c22e8a75f06ab998a4cb3",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 1,
+            "end": 54,
+            "topics": [
+              "five-roots-powers"
+            ]
+          },
+          {
+            "start": 59,
+            "end": 501,
+            "topics": [
+              "five-roots-powers"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -73,6 +91,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

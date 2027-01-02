@@ -39,7 +39,18 @@
       "sourceParagraphIndex": 2,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "ec35310968f50d80d86c0d6ae1d709b21eccf027d5466ce8079c2e48724d5e00"
+      "sourceTextSha256": "ec35310968f50d80d86c0d6ae1d709b21eccf027d5466ce8079c2e48724d5e00",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 110,
+            "end": 217,
+            "topics": [
+              "four-truths"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn56.11-ja-p003",
@@ -51,7 +62,18 @@
       "sourceParagraphIndex": 3,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "919d25fb8fb89504fea108e58ac06d2a013b59f527e8da11e192da261ec8d817"
+      "sourceTextSha256": "919d25fb8fb89504fea108e58ac06d2a013b59f527e8da11e192da261ec8d817",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 0,
+            "end": 497,
+            "topics": [
+              "four-truths"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn56.11-ja-p004",
@@ -63,7 +85,18 @@
       "sourceParagraphIndex": 4,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "ae3e74b512fee1e8ba0b7552668a2ebfd027ceb40822b2d826f91de0d4cd6aed"
+      "sourceTextSha256": "ae3e74b512fee1e8ba0b7552668a2ebfd027ceb40822b2d826f91de0d4cd6aed",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 0,
+            "end": 94,
+            "topics": [
+              "four-truths"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn56.11-ja-p005",
@@ -135,7 +168,18 @@
       "sourceParagraphIndex": 10,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "d8c4fd3e6805894db2e6c2d4f086cd2d072914c5a09c8b51da82c44f155c5402"
+      "sourceTextSha256": "d8c4fd3e6805894db2e6c2d4f086cd2d072914c5a09c8b51da82c44f155c5402",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 0,
+            "end": 113,
+            "topics": [
+              "four-truths"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn56.11-ja-p011",
@@ -217,6 +261,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

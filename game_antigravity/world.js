@@ -17,12 +17,13 @@ import { getLiveWorldProgress } from '../game25D/world/progression.js?v=singleto
 import { REGIONAL_LANDMARKS } from '../game25D/regions.js?v=title-north-books-1';
 import { CONTINUOUS_LAYOUT as L, CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
-import { createAntigravityTerrain } from './terrain-patch.js?v=boat-island-sandsea-20270102-1';
+import { createAntigravityTerrain } from './terrain-patch.js?v=ocean-nav-sutra-20270102-1';
 import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js?v=map-batch2-20261227-1';
-import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
-import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
+import { OCEAN_CONTEXT_RECORDS } from './ocean-context-data.js?v=ocean-context-20261213-1';
+import { applyOceanContextMasks, buildOceanContextMaskCanvas } from './ocean-context.js?v=ocean-nav-sutra-20270102-1';
+import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=ocean-nav-sutra-20270102-1';
 import { createStorybookTraveller } from './traveller.js?v=webp-sutra-20261216-1';
-import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ipad-landscape-20261224-1';
+import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=ocean-nav-sutra-20270102-1';
 import { createScrollOverview } from './scroll-overview.js?v=portrait-polish-20261224-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
@@ -1142,42 +1143,43 @@ export function createWorldController({
       return subLead?.waypoints?.length ? subLead.waypoints : null;
     };
 
-    const planCrossSeaViaDock = () => {
+    const planCrossSeaViaDock = (fromPos = startPos, leadWaypoints = []) => {
       if (!Array.isArray(terrain.transportLinks)) return null;
-      const startRegion = terrain.locate?.(startPos)?.regionId || null;
+      const fromSailing = terrain.isSailing(fromPos);
+      const startRegion = terrain.locate?.(fromPos)?.regionId || null;
       const targetRegion = terrain.locate?.(target)?.regionId || null;
       const startNorth = startRegion === 'northsea';
       const targetNorth = targetRegion === 'northsea';
-      if (startNorth === targetNorth && sailing === targetIsSailing) return null;
+      if (startNorth === targetNorth && fromSailing === targetIsSailing) return null;
 
       // Case A: Mainland/Peninsula land -> North Sea (island, peak, or open sea)
-      if (!sailing && !startNorth && (targetNorth || targetIsSailing)) {
+      if (!fromSailing && !startNorth && (targetNorth || targetIsSailing)) {
         const dockSeen = new Set();
         const outLinks = terrain.transportLinks
           .filter(link => link.regionId === 'fjord' && link.modeFrom === 'walk' && link.modeTo === 'boat' && terrain.validTransportLink?.(link))
-          .sort((a, b) => Math.hypot(a.from.x - startPos.x, a.from.z - startPos.z) - Math.hypot(b.from.x - startPos.x, b.from.z - startPos.z))
+          .sort((a, b) => Math.hypot(a.from.x - fromPos.x, a.from.z - fromPos.z) - Math.hypot(b.from.x - fromPos.x, b.from.z - fromPos.z))
           .filter(link => {
             if (dockSeen.has(link.dockId)) return false;
             dockSeen.add(link.dockId);
             return true;
           });
         for (const link of outLinks) {
-          const landLeg = Math.hypot(startPos.x - link.from.x, startPos.z - link.from.z) <= 0.35
+          const landLeg = Math.hypot(fromPos.x - link.from.x, fromPos.z - link.from.z) <= 0.35
             ? { waypoints: [], distance: 0 }
-            : navigation.plan(startPos, link.from);
+            : navigation.plan(fromPos, link.from);
           if (!landLeg) continue;
           const seaLeg = navigation.plan(link.to, target);
           if (!seaLeg?.waypoints?.length) continue;
           return {
             ...seaLeg,
-            waypoints: [...landLeg.waypoints, makeTransitionWp(link), ...seaLeg.waypoints],
+            waypoints: [...leadWaypoints, ...landLeg.waypoints, makeTransitionWp(link), ...seaLeg.waypoints],
             distance: (landLeg.distance || 0) + (seaLeg.distance || 0),
           };
         }
       }
 
       // Case B: North Sea (island or sea) -> Mainland/Peninsula land
-      if ((startNorth || sailing) && targetIsLand && !targetNorth) {
+      if ((startNorth || fromSailing) && targetIsLand && !targetNorth) {
         const dockSeen = new Set();
         const inLinks = terrain.transportLinks
           .filter(link => link.regionId === 'fjord' && link.modeFrom === 'boat' && link.modeTo === 'walk' && terrain.validTransportLink?.(link))
@@ -1188,9 +1190,9 @@ export function createWorldController({
             return true;
           });
         for (const link of inLinks) {
-          const seaLeg = Math.hypot(startPos.x - link.from.x, startPos.z - link.from.z) <= 0.35
+          const seaLeg = Math.hypot(fromPos.x - link.from.x, fromPos.z - link.from.z) <= 0.35
             ? { waypoints: [], distance: 0 }
-            : navigation.plan(startPos, link.from);
+            : navigation.plan(fromPos, link.from);
           if (!seaLeg) continue;
           const landLeg = Math.hypot(link.to.x - target.x, link.to.z - target.z) <= 0.35
             ? { waypoints: [], distance: 0 }
@@ -1198,7 +1200,7 @@ export function createWorldController({
           if (!landLeg) continue;
           return {
             ...landLeg,
-            waypoints: [...seaLeg.waypoints, makeTransitionWp(link), ...landLeg.waypoints],
+            waypoints: [...leadWaypoints, ...seaLeg.waypoints, makeTransitionWp(link), ...landLeg.waypoints],
             distance: (seaLeg.distance || 0) + (landLeg.distance || 0),
           };
         }
@@ -1231,8 +1233,65 @@ export function createWorldController({
         }
       }
 
-      // 2. Try nearby dock safeWater anchors FIRST (separate from tiny spiral probes so harbor
-      //    pockets always try reaching open dock water instead of exhausting retries at r=1.2).
+      // 2. Pinched-shoreline boat escape: when hull can only orient parallel to shore (e.g. yaw=±90°
+      //    along Sand Sea / Effort / Bamboo / Wisdom north coast), first slide along the clear hull axis
+      //    or step perpendicularly into open water (where all headings fit), then plan from there.
+      const startBoatSample = terrain.sample(startPos.x, startPos.z, { radius: C.footRadius });
+      const curYaw = Number.isFinite(startBoatSample?.hullYaw) ? startBoatSample.hullYaw : 0;
+      const openWaterEscape = [];
+      const addEscape = (pt, lead, dist) => {
+        if (!pt || lead === null) return;
+        const full360 = terrain.sample(pt.x, pt.z, { radius: C.footRadius, boatYaw: 0 }).walkable
+          && terrain.sample(pt.x, pt.z, { radius: C.footRadius, boatYaw: Math.PI / 2 }).walkable;
+        openWaterEscape.push({ pt, lead, dist, full360 });
+      };
+      // 2a. Parallel slide forward/backward along the current legal hull orientation
+      for (const step of [1.5, -1.5, 2.5, -2.5, 5.5, -5.5, 9.0, -9.0]) {
+        const tx = startPos.x + Math.sin(curYaw) * step;
+        const tz = startPos.z + Math.cos(curYaw) * step;
+        const probe = terrain.solveMotion(startPos, { x: tx - startPos.x, z: tz - startPos.z }, { radius: C.footRadius, fromYaw: curYaw, boatYaw: step >= 0 ? curYaw : curYaw + Math.PI });
+        const moved = Math.hypot(probe.x - startPos.x, probe.z - startPos.z);
+        if (!probe.invalidStart && probe.walkable !== false && moved >= 0.8) {
+          addEscape({ x: probe.x, y: 0, z: probe.z }, interpolateWaypoints(startPos, { x: probe.x, y: 0, z: probe.z }, 0.7), moved);
+        }
+      }
+      // 2b. Direct offshore / spiral probes into open water (including north offshore up to 14u)
+      for (const [dx, dz] of [
+        [0, -3.0], [0, -6.0], [0, -10.0], [0, -14.0],
+        [-3.0, -3.0], [3.0, -3.0], [-5.5, -5.5], [5.5, -5.5],
+        [-3.0, 0], [3.0, 0], [0, 3.0], [-4.0, 4.0], [4.0, 4.0],
+      ]) {
+        const tx = startPos.x + dx, tz = startPos.z + dz;
+        const s = terrain.sample(tx, tz, { radius: C.footRadius });
+        if (!s.walkable || s.transport !== 'boat') continue;
+        const dist = Math.hypot(dx, dz);
+        const lead = verifiedWaterLead(startPos, { x: tx, y: 0, z: tz });
+        if (lead !== null) {
+          addEscape({ x: tx, y: 0, z: tz }, lead, dist);
+        } else if (dist <= 6.5) {
+          // 2-step gentle unpinch if straight turn was pinched against the shoreline
+          const slide = openWaterEscape.find(e => e.dist <= 6);
+          if (slide) {
+            const lead2 = verifiedWaterLead(slide.pt, { x: tx, y: 0, z: tz });
+            if (lead2 !== null) addEscape({ x: tx, y: 0, z: tz }, [...slide.lead, ...lead2], slide.dist + Math.hypot(tx - slide.pt.x, tz - slide.pt.z));
+          }
+        }
+      }
+      openWaterEscape.sort((a, b) => Number(b.full360) - Number(a.full360) || a.dist - b.dist);
+      for (let idx = 0; idx < Math.min(4, openWaterEscape.length); idx++) {
+        if (idx > 0 && performance.now() - recoveryStart >= RECOVERY_BUDGET_MS) break;
+        const cand = openWaterEscape[idx];
+        const sub = navigation.plan(cand.pt, target) || planCrossSeaViaDock(cand.pt, []);
+        if (sub?.waypoints?.length) {
+          return {
+            ...sub,
+            waypoints: [...cand.lead, ...sub.waypoints],
+            distance: cand.dist + (sub.distance || 0),
+          };
+        }
+      }
+
+      // 3. Try nearby dock safeWater anchors (so harbor pockets always try reaching open dock water).
       const dockCandidates = [];
       for (const dock of terrain.boardingAreas || []) {
         if (!dock?.safeWater) continue;
@@ -1245,35 +1304,7 @@ export function createWorldController({
         const cand = dockCandidates[idx];
         const lead = verifiedWaterLead(startPos, cand.pt);
         if (lead === null) continue;
-        const sub = navigation.plan(cand.pt, target);
-        if (sub?.waypoints?.length) {
-          return {
-            ...sub,
-            waypoints: [...lead, ...sub.waypoints],
-            distance: cand.dist + (sub.distance || 0),
-          };
-        }
-      }
-
-      // 3. Local open-water spiral escape if pinched right against a pier or coastline.
-      const spiralCandidates = [];
-      for (const r of [1.2, 2.8, 5.0]) {
-        for (let i = 0; i < 8; i++) {
-          const a = (i * Math.PI) / 4;
-          const x = startPos.x + Math.cos(a) * r;
-          const z = startPos.z + Math.sin(a) * r;
-          const s = terrain.sample(x, z, { radius: C.footRadius });
-          if (s.walkable && s.transport === 'boat') {
-            spiralCandidates.push({ pt: { x, y: s.height ?? 0, z }, dist: r });
-          }
-        }
-      }
-      for (let idx = 0; idx < Math.min(4, spiralCandidates.length); idx++) {
-        if (idx > 0 && performance.now() - recoveryStart >= RECOVERY_BUDGET_MS) break;
-        const cand = spiralCandidates[idx];
-        const lead = verifiedWaterLead(startPos, cand.pt);
-        if (lead === null) continue;
-        const sub = navigation.plan(cand.pt, target);
+        const sub = navigation.plan(cand.pt, target) || planCrossSeaViaDock(cand.pt, []);
         if (sub?.waypoints?.length) {
           return {
             ...sub,
@@ -1291,9 +1322,9 @@ export function createWorldController({
       if (landStaged?.waypoints?.length) return landStaged;
 
       // Recover gently if standing right on a tight edge/corner.
-      const open = terrain.nearestWalkable(startPos, { radius: C.footRadius, maxRadius: 2.6 });
+      const open = terrain.nearestWalkable(startPos, { radius: C.footRadius, maxRadius: 4.5 });
       if (open && !terrain.isSailing(open)) {
-        const sub = navigation.plan(open, target);
+        const sub = navigation.plan(open, target) || planCrossSeaViaDock(open, []);
         if (sub?.waypoints?.length) {
           const lead = interpolateWaypoints(startPos, open, 0.6);
           return {
@@ -2777,6 +2808,23 @@ export function createWorldController({
     // Expose the common sea only inside reviewed native water contexts. The
     // prepared land, surf, dock pixels and registration stay intact.
     oceanContexts = applyOceanContextMasks({ worldHost: world });
+    if (typeof artwork?.applyCanvasOceanOverrides === 'function' && document.documentElement.dataset.agCanvasWorld === '1') {
+      await artwork.applyCanvasOceanOverrides({
+        oceanUrl: uniformOceanUrl,
+        maskSpecs: OCEAN_CONTEXT_RECORDS.map(record => ({
+          id: record.id,
+          nativeSize: record.nativeSize,
+          maskCanvas: buildOceanContextMaskCanvas(document, record, 320),
+        })),
+        pieceClips: {
+          sandsea: [
+            [0, 46], [160, 46], [210, 0], [1890, 0],
+            [1940, 56], ['100%', 56], ['100%', '100%'], [0, '100%'],
+          ],
+        },
+      });
+    }
+    if (disposed) return;
 
     // Hide retired/ghost foreground occluders that sat over repainted earth roads, replaced bridges, removed coastal trees, or loose roof polygons
     const ghostOccluderSelectors = [

@@ -1,3 +1,33 @@
+# 2027-01-02｜北境海面無接縫、全圖尋路加速與狹岸脫困、《安那般那》Q32–Q41 英日雙軌出處、中英白話「中略」補全與四語經文節錄底線全站上線
+
+接續 `main`（PR #274，`fe6322f`），依作者回報之海面接縫、尋路失敗與經文底線缺漏問題、兩項交接規格（《安那般那》Q32–Q41 英日雙軌出處；`sutra-reader` 71 部中英白話「中略」核心法數補全）以及發佈授權（「你全部處理完可直接發佈上線供我明早確認」），於分支 `fix/ocean-seams-pathfinding-sutra-underlines` 完成五大工作項目（`googlee0c995331ec518ae.html` 維持原樣，`SHA-256: 05359eab14af...`）：
+
+## 修改內容
+1. **iPad／iPhone 海面區塊接縫消除（`game_antigravity/ocean-context.js`、`game25D/continuous/artwork.js`、`game_antigravity/world.js`、`game_antigravity/app.js`、`game_antigravity/index.html`）**
+   - 修正 `ocean-context.js` 與 `artwork.js` 之北境海面圖塊邊緣羽化與接縫銜接（特別修復沙海東北角 `x≈4443, y≈1461` 處直角接縫），並將遊戲入口快取查詢版號同步升至 `ocean-nav-sutra-20270102-1`。
+2. **全圖尋路修復、175× 效能加速與狹岸船隻脫困（`game_antigravity/terrain-patch.js`、`game25D/continuous/navigation.js`、`game_antigravity/world.js`）**
+   - 修正 `terrain-patch.js` 中 `pointWater()` 無條件優先判定 `base.isSailing` 以消除 30× `base.sample` 船體遞迴，新增開闊北海矩形 `[700..11640, 400..1470]` 與已核實純水北岸帶 `[2350..11600, 1410..1760]`（0/2500 非水點）快速路徑；對齊 `wisdom:clear-west-climb` 西橋頭至 `[9718, 2538]` 中心、全 5 座北境島嶼海路端點改連 `dock.safeWater`、移除 6 條過時濕碼頭舊線，並調整 `fjord:fjord-safe-bay-lane` 與 `ag-certified-northern-water-lane`。
+   - 於 `game25D/continuous/navigation.js` 以二元最小堆加速 `shortestCandidate()` 並加入 `heuristicCache` 與 `existing-dock-fan-approach` 弦長上限，將回報座標至法輪遺跡尋路耗時由 `31,663ms` 降至 `180ms`（全圖所有海路與橋樑 `0` 斷段）。
+   - 於 `game_antigravity/world.js` 強化 `planPathWithRecovery`（狹岸平行滑動偏移 `[±1.5..±9.0]`、外海探測、兩段解困與跨海碼頭串接），12/12 緊貼北岸點位全數可解不報「找不到路徑」。
+3. **《安那般那》繪本 Q32–Q41 英／日文出處雙軌補齊（`anapana/book/{book.js,book.css,i18n.js,index.html,sources.json,validation.json}`、`guide-book-assets.json`）**
+   - 維持 `editorial-translation` 編譯聲明不抄錄版權譯本，將 Q32–Q38（蓮花戒《修次中編／下編》）與 Q39–Q41（金剛寺本《安般守意經》）改為雙軌可點擊結構：上方主連結連往該語系開放資源（Sachen Foundation、Heidelberg JIABS PDF、法藏館書目／INBUDS、J-STAGE／KAKEN），下方 `canonical-original` 區保留逐字漢文原文並將 `originalSourceLabel` 渲染為可開啟新分頁之 `<a>`（連往 CBETA `B10n0067_p0715a13` 與站內論文 `212202.pdf#page=130`），同步重算 `sources.json`／`validation.json`／`guide-book-assets.json`。
+4. **`sutra-reader` 全站 71 部中英白話「中略」補全與資料對齊修正（`sutra-reader/bilingual-expansions.json`、`sutra-reader/extra-sources/`、`scripts/build-sutra-reader.py`、`scripts/check-sutra-reader-corpus.py`）**
+   - 全面盤點 71 部中英白話經典，以 100% 莊春江同部前經原譯句補全 **27 部經、57 個段落、59 處規則**（涵蓋全部 P0 核心法數與定義：八正道、五根、四念住、集滅諦、五取蘊、六界、四無量心、十二緣起、十六勝行與七覺支，及主要 P1 段落）；全部補入處加上全形六角括號 `〔……〕` 並以 `<span class="abbr-expanded">` 淡色區分、JSON 紀錄 `expandedFrom`、簡體 `zhHans` 同步由 OpenCC 轉換，且於「來源與譯者」摺疊區顯示四語補全說明。
+   - 修正 `SN 12.15`（7/7 段 1:1 完整對齊，0 空白英文）與 `SN 35.245`（修復 `u014`/`u020`/`u021` 空白英文並將誤入正文的 2 段 SuttaCentral 頁尾移回 `paratext.footer`；經查 `u005/u007/u008/u010/u011` 屬 Sujato 原譯合併重複問答之單邊省略）；同步將 `sa301`/`sn12.15` 與第 15 主題「心靈城池・城喻經」（`sa1175`/`sn35.245`）納管至 `sutra-reader/extra-sources/`，恢復 `build-sutra-reader.py --check` 與 `check-sutra-reader-corpus.py` 100% 離線可重現。
+5. **四語（繁／簡／英／日）經文節錄底線全站補齊與閱讀器渲染升級（`scripts/extract-book-excerpts.cjs`、`sutra-reader/book-excerpts.json`、`sutra-reader/parallel-excerpts.json`、`sutra-reader/agama/parse_html.py`、`sutra-reader/{reader.js,reader.css,index.html,offline.js,sw.js}`、`sutra-reader/data/`）**
+   - 擷取全 14 本繪本與城喻經之繁／英／日原典引文（不含創作旁白），升級 `parse_html.py` 支援 `〔……〕` 補全區跨段銜接、引言前綴剝離、全卡短經核心正文回退，以及英／日文節錄比對與雙語 1:1 同步，使全站 **218／218 份經文**（76 篇阿含、71 篇中英白話、71 篇現代日譯）四語節錄底線涵蓋率皆達 **100%**（含原無底線之 `EA 25.1` 及新補全之 `SN 56.11`、`SN 22.105`、`SN 48.10` 等核心法數）。
+   - 更新 `reader.js`／`reader.css`：於繁／簡／英／日四語同步繪製節錄底線與底線圖例，新增 `<ruby>` 振假名安全包裹演算法（`wrapJaExcerptSpans`＋`mark.game-excerpt rt{text-decoration:none}`，保留振假名對齊與巴利專詞點選查字），並升版 `sutra-reader` 快取版號至 `sutra-reader-20270102-3`。
+
+## 驗證
+- **CLI 與資料完整性驗證**：`python3 -B scripts/build-sutra-reader.py --check`（15 主題、93 條目、218 份共用正文，`reader-1a6d8ac71c4b082f`）、`python3 -B scripts/check-sutra-reader-corpus.py`（`status: pass`，57 處 `bilingualExpandedUnits`、`highlightedTexts: 218/218`、1,189 處 `jaRuby` 完整校驗）、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-seo.py --check`、`node play/route/check-route.mjs`（16,384 子集）、全修改 JS `node --check` 與 `googlee0c995331ec518ae.html` SHA-256 全數通過。
+- **Playwright 雙引擎視覺與互動實測（Linux WebKitGTK iPad `canvasWorld=1` 與 Headless Chromium，0 JS 錯誤）**：
+  - WebKitGTK iPad 實拍確認沙海東北角海面完全無接縫，狹岸船隻（`2750, 1680`）點擊海面平滑啟航（顯示「停止移動／前往指定地點」且無「找不到路徑」提示）。
+  - Chromium 實拍確認《安那般那》英／日文 S10（Q32）與 S11（Q39）經文彈窗雙連結與原典說明均正確渲染無破版。
+  - Chromium 實拍確認 `EA 25.1`（繁中）、`SN 56.11`（繁／簡／英／日四語）、`SN 22.105`（繁中）與 `SN 35.245`（日文）皆正確顯示底線、四語底線圖例、`〔……〕` 淡色樣式、「來源與譯者」補全說明與無下劃線之日文振假名。
+- **未驗證限制**：本次瀏覽器測試為 Linux WebKitGTK 與 Headless Chromium 模擬，並非實體 iPad／iPhone Safari 實機測試。
+
+---
+
 # 2027-01-02｜正念沙海補丁左側羽化邊緣綠縫修正
 
 接續 `main`（PR #273，`3578fdd`），針對作者於實體 iPad 實測回報之正念沙海小貓左側垂直綠縫，於分支 `fix/sandsea-left-edge-green-seam` 完成修正（`game25D/`、`googlee0c995331ec518ae.html` 與其餘檔案維持原樣）：

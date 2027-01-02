@@ -27,7 +27,25 @@
       "sourceAnchors": [
         "msdiv93"
       ],
-      "sourceTextSha256": "d0f171def343c015f9624895315b23000b72b19a2a5c2fcd0f68cee957871049"
+      "sourceTextSha256": "d0f171def343c015f9624895315b23000b72b19a2a5c2fcd0f68cee957871049",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 281,
+            "end": 310,
+            "topics": [
+              "six-senses"
+            ]
+          },
+          {
+            "start": 359,
+            "end": 366,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn14.9-ja-p002",
@@ -109,6 +127,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

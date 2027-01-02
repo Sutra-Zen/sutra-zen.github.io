@@ -126,7 +126,36 @@
       ],
       "kind": "prose",
       "zhHant": "比丘們！明是善法等至的先導，慚、愧隨後。",
-      "zhHans": "比丘们！明是善法等至的先导，惭、愧随后。"
+      "zhHans": "比丘们！明是善法等至的先导，惭、愧随后。",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 99,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 20,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 20,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn45.1-u009",
@@ -147,7 +176,36 @@
       ],
       "kind": "prose",
       "zhHant": "比丘們！對進入了明的智者來說，能生正見，正見者能生正志，正志者能生正語，正語者能生正業，正業者能生正命，正命者能生正精進，正精進者能生正念，正念者能生正定。」",
-      "zhHans": "比丘们！对进入了明的智者来说，能生正见，正见者能生正志，正志者能生正语，正语者能生正业，正业者能生正命，正命者能生正精进，正精进者能生正念，正念者能生正定。」"
+      "zhHans": "比丘们！对进入了明的智者来说，能生正见，正见者能生正志，正志者能生正语，正语者能生正业，正业者能生正命，正命者能生正精进，正精进者能生正念，正念者能生正定。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 79,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 79,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "start": 0,
+            "end": 335,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -199,7 +257,7 @@
       }
     }
   ],
-  "hasExcerptHighlights": false,
+  "hasExcerptHighlights": true,
   "conversion": {
     "engine": "opencc-python-reimplemented",
     "version": "0.1.7",
@@ -384,6 +442,6 @@
     "sha256": "72229d036a6c378964a61550a62f6af12a575c53830d72cf73587a40dbeb8c99",
     "sourceExcerpts": []
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

@@ -27,13 +27,15 @@ def text(n):
     return ''.join(parts).strip()
 
 index = read('sutra-reader/data/index.json')
+expansions_manifest = read('sutra-reader/bilingual-expansions.json')
+exp_rules_by_uid = expansions_manifest.get('expansions', {})
 texts = {}
 errors = []
 counts = {'topics': len(index['topics']), 'sourceCards': 0, 'entriesIncludingExtensions': 0,
-          'bilingualDatasets': 0, 'bilingualUnits': 0, 'originalTexts': 0,
-          'sourceQuotationParagraphs': 0, 'originalColophons': 0}
-assert len(index['topics']) == 14
-assert [t['number'] for t in index['topics']] == list(range(1, 15))
+          'bilingualDatasets': 0, 'bilingualUnits': 0, 'bilingualExpandedUnits': 0,
+          'originalTexts': 0, 'sourceQuotationParagraphs': 0, 'originalColophons': 0}
+assert len(index['topics']) == 15
+assert [t['number'] for t in index['topics']] == list(range(1, 16))
 for key, ref in index['texts'].items():
     p = ref['path'].lstrip('/')
     raw = (ROOT / p).read_bytes()
@@ -49,18 +51,33 @@ for key, ref in index['texts'].items():
             assert isinstance(s.get('license'), str) and s['license']
         src = read(d['provenance']['path'])
         body = {p['id']: p for p in d['paragraphs']}
+        rules_by_unit = {}
+        for r in exp_rules_by_uid.get(d['uid'], []):
+            rules_by_unit.setdefault(r['unitId'], []).append(r)
         for unit in src['units']:
-            expected = {('zhHant' if k == 'zh' else k): v for k, v in unit.items()}
-            for field, value in expected.items():
-                assert body[unit['id']].get(field) == value, (key, unit['id'], field)
-        assert d['sourceDataset'] == {k:v for k,v in src.items() if k != 'units'}, key
+            actual_p = body[unit['id']]
+            assert actual_p.get('en') == unit.get('en'), (key, unit['id'], 'en')
+            expected_zh = unit.get('zh')
+            unit_rules = rules_by_unit.get(unit['id'], [])
+            for r in unit_rules:
+                assert expected_zh and r['find'] in expected_zh, (key, unit['id'], 'expansion rule')
+                expected_zh = expected_zh.replace(r['find'], r['replace'], 1)
+            assert actual_p.get('zhHant') == expected_zh, (key, unit['id'], 'zhHant')
+            if unit_rules:
+                assert actual_p.get('expandedFrom'), (key, unit['id'], 'expandedFrom')
+                assert actual_p['zhHant'].count('〔') == actual_p['zhHant'].count('〕') > 0, (key, unit['id'], 'brackets')
+                counts['bilingualExpandedUnits'] += 1
+            for field, value in unit.items():
+                if field not in ('zh', 'en'):
+                    assert actual_p.get(field) == value, (key, unit['id'], field)
+        assert d['sourceDataset'] == {k: v for k, v in src.items() if k != 'units'}, key
         colophons = src.get('paratext', {}).get('colophons', [])
         for c in colophons:
             if not any(c.get(k) for k in ['text', 'zh', 'en']): continue
             actual = body[c['id']]
-            for field, value in c.items(): assert actual.get(field) == value, (key,c['id'],field)
+            for field, value in c.items(): assert actual.get(field) == value, (key, c['id'], field)
             after = c.get('afterUnitId')
-            if after: assert ids.index(c['id']) > ids.index(after), (key,c['id'])
+            if after: assert ids.index(c['id']) > ids.index(after), (key, c['id'])
         counts['bilingualDatasets'] += 1
         counts['bilingualUnits'] += len(src['units'])
         counts['originalColophons'] += len(colophons)
@@ -69,29 +86,37 @@ for key, ref in index['texts'].items():
 guide_map = read('scripture-bilingual/guide-map.json')['guides']
 card_expected = {slug: v['cards'] for slug, v in guide_map.items()}
 card_expected['four-truths'] = [
-    {'cardId':c} for c in ['ea25-1','ma30','sa379','sn56-11','heart-sutra']]
+    {'cardId': c} for c in ['ea25-1', 'ma30', 'sa379', 'sn56-11', 'heart-sutra']]
 quotation_card_keys = set()
 for t in index['topics']:
     counts['entriesIncludingExtensions'] += len(t['entries'])
-    found = [(c,e) for e in t['entries'] for c in e['cardIds']]
-    assert len(found) == len(card_expected[t['id']]), t['id']
-    assert {c for c,e in found} == {x['cardId'] for x in card_expected[t['id']]}, t['id']
-    counts['sourceCards'] += len(found)
-    html_path = t['id'] + '/index.html'
-    doc = html.fromstring((ROOT/html_path).read_bytes())
     variant_ids = [v['textId'] for e in t['entries'] for v in e['variants']]
     assert len(variant_ids) == len(set(variant_ids)), t['id']
+    for e in t['entries']:
+        for variant in e['variants']:
+            assert variant['textId'] in texts
+            for k in ['uid', 'kind', 'languages', 'availability']:
+                assert variant[k] == texts[variant['textId']][k], (t['id'], e['id'], k)
+    if t['id'] == 'city-simile':
+        continue
+    guide_entries = [e for e in t['entries'] if not e.get('extraEntry')]
+    found = [(c, e) for e in guide_entries for c in e['cardIds']]
+    assert len(found) == len(card_expected[t['id']]), t['id']
+    assert {c for c, e in found} == {x['cardId'] for x in card_expected[t['id']]}, t['id']
+    counts['sourceCards'] += len(found)
+    html_path = t['id'] + '/index.html'
+    doc = html.fromstring((ROOT / html_path).read_bytes())
     for expected in card_expected[t['id']]:
         cid = expected['cardId']
-        entry = next(e for c,e in found if c == cid)
+        entry = next(e for c, e in found if c == cid)
         ref = next(r for r in entry['sourceRefs'] if r['cardId'] == cid)
         assert ref['url'] == '/' + t['id'] + '/index.html#' + cid
         if t['id'] != 'four-truths':
-            assert next(x for x in entry['relationMappings'] if x['cardId'] == cid) == expected, (t['id'],cid,'relation')
+            assert next(x for x in entry['relationMappings'] if x['cardId'] == cid) == expected, (t['id'], cid, 'relation')
         else:
             mapping = next(x for x in entry['relationMappings'] if x['cardId'] == cid)
             research = read('four-truths/bilingual/source-research.json')
-            refs = {x['guideSourceUid']:x for x in research['parallelRelations']}
+            refs = {x['guideSourceUid']: x for x in research['parallelRelations']}
             if mapping['sourceUid'] in refs:
                 src = refs[mapping['sourceUid']]
                 assert mapping['suttaUid'] == src['chosenPaliUid']
@@ -105,61 +130,62 @@ for t in index['topics']:
                 assert mapping['suttaUid'] is None and mapping['relation'] == 'none'
                 assert mapping['note'] == research['heartSutra']['reason']
         card = doc.get_element_by_id(cid)
-        original_links = [(text(link), urljoin('/'+t['id']+'/', link.get('href')))
+        original_links = [(text(link), urljoin('/' + t['id'] + '/', link.get('href')))
                           for link in card.xpath('.//*[contains(concat(" ",normalize-space(@class)," ")," source-actions ")]/a[@href]')
                           if not link.get('href').startswith('#')]
         for label, url in original_links:
-            assert any(s['label'] == label and s['url'] == url for s in entry['sources']), (t['id'],cid,url,'source action')
+            assert any(s['label'] == label and s['url'] == url for s in entry['sources']), (t['id'], cid, url, 'source action')
         paras = []
         for q in card.xpath('.//blockquote[not(ancestor::*[contains(@class,"bilingual")])]'):
             for p in q.xpath('./p') or [q]:
                 if text(p): paras.append(text(p))
         relevant = [texts[v['textId']] for v in entry['variants']]
-        source_excerpts = [e for d in relevant for e in d.get('provenance',{}).get('sourceExcerpts',[])
+        source_excerpts = [e for d in relevant for e in d.get('provenance', {}).get('sourceExcerpts', [])
                            if e['topicId'] == t['id'] and e['cardId'] == cid]
         if paras:
-            assert source_excerpts, (t['id'],cid,'quotation missing')
-            assert any([p['zhHant'] for p in e['paragraphs']] == paras for e in source_excerpts), (t['id'],cid,'quotation changed')
+            assert source_excerpts, (t['id'], cid, 'quotation missing')
+            assert any([p['zhHant'] for p in e['paragraphs']] == paras for e in source_excerpts), (t['id'], cid, 'quotation changed')
             metadata = [text(p) for p in card.xpath('./p') if text(p)]
             title = next(text(h) for h in card.xpath('./h2|./h3|./h4'))
             for record in source_excerpts:
-                assert record['sourceMetadata'] == metadata, (t['id'],cid,'source metadata')
-                assert record['title'] == title, (t['id'],cid,'source title')
-                assert record['guideSha256'] == sha((ROOT/html_path).read_bytes()), (t['id'],cid,'source SHA')
+                assert record['sourceMetadata'] == metadata, (t['id'], cid, 'source metadata')
+                assert record['title'] == title, (t['id'], cid, 'source title')
+                assert record['guideSha256'] == sha((ROOT / html_path).read_bytes()), (t['id'], cid, 'source SHA')
             counts['sourceQuotationParagraphs'] += len(paras)
-            quotation_card_keys.add(t['id']+'#'+cid)
+            quotation_card_keys.add(t['id'] + '#' + cid)
         elif not entry['variants']:
-            assert entry['availability'] == 'source-only', (t['id'],cid)
-        for variant in entry['variants']:
-            assert variant['textId'] in texts
-            for k in ['uid','kind','languages','availability']:
-                assert variant[k] == texts[variant['textId']][k], (t['id'],cid,k)
+            assert entry['availability'] == 'source-only', (t['id'], cid)
 
 def entry(topic, source):
-    return next(e for t in index['topics'] if t['id']==topic for e in t['entries'] if source in e['cardIds'])
-assert entry('five-aggregates','sa46')['id']=='sn22.79'
-assert entry('five-aggregates','sa55')['cardIds']==['sa55','sn22-48']
-dn2=entry('four-jhanas','dn2')
-assert not any(v['kind']=='agama' for v in dn2['variants'])
-sa322=entry('six-senses','sa322')
-assert len(sa322['variants'])==1 and sa322['variants'][0]['availability']=='full'
-assert len(texts[sa322['variants'][0]['textId']]['paragraphs'])>=12 and texts[sa322['variants'][0]['textId']].get('hasExcerptHighlights') is True
-four=next(t for t in index['topics'] if t['id']=='four-truths')
-assert len(four['entries'])==4
-assert len([d for d in texts.values() if d['kind']=='bilingual' and d['uid'] in ['sn56.21','mn28','sn56.11']])==3
-mn=texts['mn10-bilingual']
-dn22=[p for p in mn['paragraphs'] if p.get('enSourceUid')=='dn22']
-assert len(dn22)==32 and all(p.get('sourceNote') for p in dn22)
-assert any(s.get('role')=='supplement' and '/dn22/' in s['url'] for s in mn['sources'])
-heart=texts['t251-original']
-assert len(heart['paragraphs'])==1, 'Full Heart Sutra must not append repeat source-card excerpts'
+    return next(e for t in index['topics'] if t['id'] == topic for e in t['entries'] if source in e['cardIds'])
+assert entry('five-aggregates', 'sa46')['id'] == 'sn22.79'
+assert entry('five-aggregates', 'sa55')['cardIds'] == ['sa55', 'sn22-48']
+dn2 = entry('four-jhanas', 'dn2')
+assert not any(v['kind'] == 'agama' for v in dn2['variants'])
+sa322 = entry('six-senses', 'sa322')
+assert len(sa322['variants']) == 1 and sa322['variants'][0]['availability'] == 'full'
+assert len(texts[sa322['variants'][0]['textId']]['paragraphs']) >= 12 and texts[sa322['variants'][0]['textId']].get('hasExcerptHighlights') is True
+four = next(t for t in index['topics'] if t['id'] == 'four-truths')
+assert len(four['entries']) == 4
+assert len([d for d in texts.values() if d['kind'] == 'bilingual' and d['uid'] in ['sn56.21', 'mn28', 'sn56.11']]) == 3
+mn = texts['mn10-bilingual']
+dn22 = [p for p in mn['paragraphs'] if p.get('enSourceUid') == 'dn22']
+assert len(dn22) == 32 and all(p.get('sourceNote') for p in dn22)
+assert any(s.get('role') == 'supplement' and '/dn22/' in s['url'] for s in mn['sources'])
+heart = texts['t251-original']
+assert len(heart['paragraphs']) == 1, 'Full Heart Sutra must not append repeat source-card excerpts'
 
-# Verify all 57 archived Taishō/CBETA Āgama full-text HTML snapshots and excerptSpans.
+# Verify all 57 archived Taishō/CBETA Āgama full-text HTML snapshots and 4-language excerptSpans.
 import sys
 sys.path.insert(0, str(ROOT / 'sutra-reader/agama'))
 from parse_html import parse_agama_html
 agama_retrieval = read('sutra-reader/agama/retrieval.json')
-agama_counts = {'fullArchivedAgamas': len(agama_retrieval['records']), 'highlightedTexts': 0, 'highlightedParagraphs': 0}
+agama_counts = {
+    'fullArchivedAgamas': len(agama_retrieval['records']),
+    'highlightedTexts': 0,
+    'highlightedParagraphs': 0,
+    'highlightedByField': {'zhHant': 0, 'zhHans': 0, 'en': 0, 'ja': 0},
+}
 for rec in agama_retrieval['records']:
     uid = rec['uid']
     raw = (ROOT / 'sutra-reader/agama/sources' / (uid + '.html')).read_bytes()
@@ -175,10 +201,13 @@ for d in texts.values():
     for p in d['paragraphs']:
         if 'excerptSpans' in p:
             agama_counts['highlightedParagraphs'] += 1
-            for field in ('zhHant', 'zhHans'):
+            for field in ('zhHant', 'zhHans', 'en', 'ja'):
                 body = p.get(field, '')
+                spans = p['excerptSpans'].get(field, [])
+                if spans:
+                    agama_counts['highlightedByField'][field] += 1
                 prev = 0
-                for sp in p['excerptSpans'].get(field, []):
+                for sp in spans:
                     assert prev <= sp['start'] < sp['end'] <= len(body), (d['id'], p['id'], field, sp)
                     prev = sp['end']
 
@@ -186,15 +215,15 @@ for d in texts.values():
 # reference anchors and Unicode whitespace are excluded, not any scripture.
 ja_manifest = read('sutra-reader/japanese/manifest.json')
 norm = lambda s: re.sub(r'\s+', '', s)
-ja_counts = {'editions':len(ja_manifest['editions']), 'bodyParagraphsAndHeadings':0,
-             'footerParagraphs':0, 'rubyMarks':0, 'pinnedRepository':0,
-             'officialApiSnapshot':0, 'originalWitnessPending':len(ja_manifest['originalWitnessPending'])}
+ja_counts = {'editions': len(ja_manifest['editions']), 'extraEditions': 2, 'bodyParagraphsAndHeadings': 0,
+             'footerParagraphs': 0, 'rubyMarks': 0, 'pinnedRepository': 0,
+             'officialApiSnapshot': 0, 'originalWitnessPending': len(ja_manifest['originalWitnessPending'])}
 for uid, edition in ja_manifest['editions'].items():
     source = edition['source']
-    raw = (ROOT/source['rawSourcePath']).read_bytes()
+    raw = (ROOT / source['rawSourcePath']).read_bytes()
     assert sha(raw) == source['sha256'], uid
     if source['sourceKind'] == 'official-api-snapshot':
-        api = (ROOT/source['apiResponsePath']).read_bytes()
+        api = (ROOT / source['apiResponsePath']).read_bytes()
         assert sha(api) == source['apiResponseSha256'], uid
         assert json.loads(api)['root_text']['text'].encode() == raw, uid
         ja_counts['officialApiSnapshot'] += 1
@@ -207,20 +236,29 @@ for uid, edition in ja_manifest['editions'].items():
     body = [''.join(p.itertext()).strip() for p in article.xpath('.//*[self::p or self::h2 or self::h3 or self::h4 or self::h5 or self::h6][not(ancestor::header) and not(ancestor::footer)]')]
     body = [p for p in body if p]
     d = read(edition['path'])
-    assert d['sources'] == [source], (uid,'Japanese source metadata')
-    assert texts[d['id']]['sources'] == d['sources'], (uid,'normalized Japanese source metadata')
+    assert d['sources'] == [source], (uid, 'Japanese source metadata')
+    assert texts[d['id']]['sources'] == d['sources'], (uid, 'normalized Japanese source metadata')
     assert [norm(p) for p in body] == [norm(p['ja']) for p in d['paragraphs']], uid
     assert d['sources'][0]['translator'] and d['sources'][0]['license'] == 'CC BY-NC-ND 3.0', uid
     assert d['alignment']['verified'] is False, uid
     for paragraph in d['paragraphs']:
-        fragment = html.fragment_fromstring('<span>'+paragraph['jaRuby']+'</span>')
+        fragment = html.fragment_fromstring('<span>' + paragraph['jaRuby'] + '</span>')
         for rt in fragment.xpath('.//rt|.//rp'): rt.drop_tree()
-        assert ''.join(fragment.itertext()) == paragraph['ja'], (uid,paragraph['id'])
+        assert ''.join(fragment.itertext()) == paragraph['ja'], (uid, paragraph['id'])
         ja_counts['rubyMarks'] += len(fragment.xpath('.//ruby'))
     footer = [''.join(p.itertext()).strip() for p in article.xpath('.//footer/p')]
     assert [norm(p) for p in footer] == [norm(p['ja']) if isinstance(p, dict) else norm(p) for p in d['paratext']['footer']], uid
     ja_counts['bodyParagraphsAndHeadings'] += len(body)
     ja_counts['footerParagraphs'] += len(footer)
+# Also verify jaRuby integrity for extra-source Japanese editions (SN 12.15, SN 35.245)
+for extra_ja in ('sn12.15-ja-kansai', 'sn35.245-ja-kansai'):
+    d = texts[extra_ja]
+    for paragraph in d['paragraphs']:
+        if paragraph.get('jaRuby'):
+            fragment = html.fragment_fromstring('<span>' + paragraph['jaRuby'] + '</span>')
+            for rt in fragment.xpath('.//rt|.//rp'): rt.drop_tree()
+            assert ''.join(fragment.itertext()) == paragraph['ja'], (extra_ja, paragraph['id'])
+            ja_counts['rubyMarks'] += len(fragment.xpath('.//ruby'))
 for pending in ja_manifest['originalWitnessPending']:
     original = texts[pending['textId']]
     assert [p['id'] for p in original['paragraphs']] == pending['baseParagraphIds']

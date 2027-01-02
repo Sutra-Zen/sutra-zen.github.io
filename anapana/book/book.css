@@ -326,6 +326,7 @@ html[lang="en"] :is(.story,#verse,#dialog-verse) { word-break:normal; overflow-w
 html body.ag-inner-text-page .page.afterword-scene .scene { padding-bottom:calc(18px + var(--document-control-bottom,0px)) !important; }
 body.ag-inner-text-page .afterword-scene #narration { padding-inline-start:var(--document-control-start,0px); padding-inline-end:var(--afterword-finish-inset,0px); }
 .editorial-source-link,.quote-source-link { color:inherit; text-decoration:underline; text-underline-offset:.15em; }
+.canonical-original .original-source-link,.additional-ref-link { display:inline-block; margin-top:.35em; }
 .canonical-note { color:var(--accent); }
 /* Each native comic polygon is continued through its two outer wings. */
 #wide-panel-focus { position:absolute; z-index:2; pointer-events:none; }

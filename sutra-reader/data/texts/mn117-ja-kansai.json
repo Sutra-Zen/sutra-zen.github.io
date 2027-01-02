@@ -63,7 +63,18 @@
       "sourceParagraphIndex": 4,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "8daaaa28291dd18006bdada24f98c6de4133ddc0894061b46bea0c5c3375e931"
+      "sourceTextSha256": "8daaaa28291dd18006bdada24f98c6de4133ddc0894061b46bea0c5c3375e931",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 169,
+            "end": 500,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mn117-ja-p005",
@@ -75,7 +86,18 @@
       "sourceParagraphIndex": 5,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "11b27cc94accf704e7055e48ce76f278d5e49e148f9d3721d1413edfcdce81ac"
+      "sourceTextSha256": "11b27cc94accf704e7055e48ce76f278d5e49e148f9d3721d1413edfcdce81ac",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 0,
+            "end": 241,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mn117-ja-p006",
@@ -153,7 +175,18 @@
       "sourceAnchors": [
         "msdiv139"
       ],
-      "sourceTextSha256": "86a657fa531c9e8108d8d4c824cd6075559bead8ba76e62c11c26e6a2d97df07"
+      "sourceTextSha256": "86a657fa531c9e8108d8d4c824cd6075559bead8ba76e62c11c26e6a2d97df07",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 385,
+            "end": 589,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mn117-ja-p012",
@@ -291,6 +324,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

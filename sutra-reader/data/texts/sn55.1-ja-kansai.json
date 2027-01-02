@@ -27,7 +27,18 @@
       "sourceAnchors": [
         "msdiv997"
       ],
-      "sourceTextSha256": "a5fec3922812ac0a1087b51a27c38125a427fa9440e4530427e36aa6cd54b059"
+      "sourceTextSha256": "a5fec3922812ac0a1087b51a27c38125a427fa9440e4530427e36aa6cd54b059",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 42,
+            "end": 497,
+            "topics": [
+              "four-purities-six-recollections"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn55.1-ja-p002",
@@ -39,7 +50,18 @@
       "sourceParagraphIndex": 2,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "d56c8a83894fd1eb9800d9cf1b43e5e63703d23685e6d8035bc54c00a94bcfbf"
+      "sourceTextSha256": "d56c8a83894fd1eb9800d9cf1b43e5e63703d23685e6d8035bc54c00a94bcfbf",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 20,
+            "end": 759,
+            "topics": [
+              "four-purities-six-recollections"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -85,6 +107,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

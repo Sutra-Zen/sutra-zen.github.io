@@ -14,7 +14,7 @@
     "zh-Hans"
   ],
   "availability": "excerpt",
-  "hasExcerptHighlights": false,
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
       "id": "bhavanakrama-anapana-q01-p001",
@@ -22,7 +22,27 @@
       "sourceLocator": "anapana/index.html#bhavanakrama blockquote[1] p[1]",
       "sourceCard": "anapana#bhavanakrama",
       "excerptGroup": "anapana#bhavanakrama",
-      "zhHans": "如《修次中编》、《下编》所说，于安乐具身具八法。足者，谓全跏趺，如毘卢遮那佛坐，或半跏趺。眼者，谓不应太开，亦非太闭，垂注鼻端。身者，谓非过后仰，莫太前屈，端身内念。肩者，谓平齐而住。头者，莫扬，莫低，莫歪一方，自鼻至脐正直而住。齿与唇者，随自然住。舌者，令抵上齿。息者，内外出入莫令有声、粗猛急滑，必使出入无所知觉，全无功用徐徐而转。"
+      "zhHans": "如《修次中编》、《下编》所说，于安乐具身具八法。足者，谓全跏趺，如毘卢遮那佛坐，或半跏趺。眼者，谓不应太开，亦非太闭，垂注鼻端。身者，谓非过后仰，莫太前屈，端身内念。肩者，谓平齐而住。头者，莫扬，莫低，莫歪一方，自鼻至脐正直而住。齿与唇者，随自然住。舌者，令抵上齿。息者，内外出入莫令有声、粗猛急滑，必使出入无所知觉，全无功用徐徐而转。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 168,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 168,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -81,10 +101,10 @@
           "《菩提道次第廣論》卷十四引述 · 宗喀巴大師造／法尊法師譯"
         ],
         "guidePath": "anapana/index.html",
-        "guideSha256": "71dcb4dbb778d1a7ce5c752a83c6931fc64fc6fe07ab3b200c4dc683823483ae"
+        "guideSha256": "502c9c8f4e736bd0ccc463d38def722da30cf71b57b18cd083289779cda60471"
       }
     ]
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

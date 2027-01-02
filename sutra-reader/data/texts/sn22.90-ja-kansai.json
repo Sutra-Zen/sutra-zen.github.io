@@ -123,7 +123,18 @@
       "sourceParagraphIndex": 9,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "4eddcf024e8e65b21c461db66d70189b549ae9677b88c8a754715a3c9b50731d"
+      "sourceTextSha256": "4eddcf024e8e65b21c461db66d70189b549ae9677b88c8a754715a3c9b50731d",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 145,
+            "end": 285,
+            "topics": [
+              "mindfulness"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn22.90-ja-p010",
@@ -181,6 +192,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

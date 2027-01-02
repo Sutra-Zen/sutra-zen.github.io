@@ -111,4 +111,9 @@
 .ref-return-button svg{width:18px;height:18px}
 @media(max-width:420px){.ref-return-button{padding:0 10px 0 6px;font-size:12.5px;height:38px;min-height:38px}}
 
+/* Expanded 〔……〕 Zhuang Chunjiang abbreviations & ruby-safe 4-language excerpt underlines */
+.abbr-expanded{color:var(--muted)}
+mark.game-excerpt rt{text-decoration:none}
+.source-details .expansion-notice{padding:8px 11px;border-radius:7px;background:var(--soft);border-left:3px solid var(--excerpt-line);color:var(--ink);line-height:1.75}
+
 

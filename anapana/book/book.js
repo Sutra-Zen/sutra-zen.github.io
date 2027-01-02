@@ -189,8 +189,20 @@ function comparisonNotes(item){
 }
 function appendComparisonNotes(element,item){
   for(const text of comparisonNotes(item)){element.append('\n\n');const note=document.createElement('span');note.className='canonical-note';note.textContent=text;element.append(note);}
-  if(['en','ja'].includes(activeLang)&&item.originalChineseText&&item.originalChineseLabel){element.append('\n\n');const original=document.createElement('section');original.className='canonical-original';const heading=document.createElement('strong');heading.textContent=item.originalChineseLabel;const text=document.createElement('p');text.lang='zh-Hant';text.textContent=item.originalChineseText;original.append(heading,text);element.append(original);}
-  if(['en','ja'].includes(activeLang)&&item.originalSourceHref&&item.originalSourceLabel){element.append('\n');const link=document.createElement('a');link.className='quote-source-link original-source-link';link.textContent=item.originalSourceLabel;setSourceURL(link,item.originalSourceHref);element.append(link);}
+  if(['en','ja'].includes(activeLang)&&item.additionalSourceHref&&item.additionalSourceLabel){element.append('\n');const extra=document.createElement('a');extra.className='quote-source-link additional-ref-link';extra.textContent=item.additionalSourceLabel;setFullSourceURL(extra,item.additionalSourceHref);element.append(extra);}
+  if(['en','ja'].includes(activeLang)&&item.originalChineseText&&item.originalChineseLabel){
+    element.append('\n\n');
+    const original=document.createElement('section');original.className='canonical-original';
+    const heading=document.createElement('strong');heading.textContent=item.originalChineseLabel;
+    const text=document.createElement('p');text.lang='zh-Hant';text.textContent=item.originalChineseText;
+    original.append(heading,text);
+    if(item.originalSourceHref&&item.originalSourceLabel){
+      const link=document.createElement('a');link.className='quote-source-link original-source-link';link.textContent=item.originalSourceLabel;setFullSourceURL(link,item.originalSourceHref);original.append(link);
+    }
+    element.append(original);
+  }else if(['en','ja'].includes(activeLang)&&item.originalSourceHref&&item.originalSourceLabel){
+    element.append('\n');const link=document.createElement('a');link.className='quote-source-link original-source-link';link.textContent=item.originalSourceLabel;setFullSourceURL(link,item.originalSourceHref);element.append(link);
+  }
 }
 function linkEditorialProviders(){
   if(!['en','ja'].includes(activeLang)||!pages[current]?.afterword)return;

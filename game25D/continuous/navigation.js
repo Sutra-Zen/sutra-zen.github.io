@@ -31,7 +31,7 @@ export function createContinuousNavigation(terrain, options = {}) {
   }
   if (!Number.isInteger(joinLimit) || joinLimit < 1) throw new RangeError('joinLimit must be a positive integer.');
   const EPS = 1e-6, reachTolerance = .012;
-  const sharedChecks=new Map();let eligibilityState=null;
+  const sharedChecks=new Map(),sharedTimes=new Map();let eligibilityState=null;
   const finitePoint = p => Number.isFinite(p?.x) && Number.isFinite(p?.z);
   const distance = (a, b) => Math.hypot(a.x - b.x, a.z - b.z);
   const key = p => p.x.toFixed(6) + ':' + p.z.toFixed(6);
@@ -85,7 +85,7 @@ export function createContinuousNavigation(terrain, options = {}) {
     }
     const origin = onFloor(start), destination = onFloor(target);
     if (!walkable(origin) || !walkable(destination)) return null;
-    const checks = new Map(), pointChecks = new Map(), timeChecks = new Map();
+    const checks = new Map(), pointChecks = new Map(), timeChecks = sharedTimes;
     let checkedEdges = 0,sharedClearanceCacheHits=0;
     function clearPoint(p) {
       const k=key(p);
@@ -116,12 +116,13 @@ export function createContinuousNavigation(terrain, options = {}) {
       const k=key(a)+'>'+key(b);
       if(!timeChecks.has(k)){
         const length=distance(a,b),count=Math.max(1,Math.ceil(length/costSpacing));
-        if(uniformPace){timeChecks.set(k,length/uniformPace);return length/uniformPace;}
+        if(uniformPace){if(timeChecks.size>40000)timeChecks.clear();timeChecks.set(k,length/uniformPace);return length/uniformPace;}
         let seconds=0;
         for(let i=0;i<count;i++){
           const t=(i+.5)/count,p={x:a.x+(b.x-a.x)*t,z:a.z+(b.z-a.z)*t};
           seconds+=length/count/paceAt(p);
         }
+        if(timeChecks.size>40000)timeChecks.clear();
         timeChecks.set(k,seconds);
       }
       return timeChecks.get(k);
@@ -252,6 +253,7 @@ export function createContinuousNavigation(terrain, options = {}) {
       const weight=elapsed(vertices[a],vertices[b]);
       for (const [from,to] of [[a,b],[b,a]]) {
         if(transition&&from!==a)continue;
+        if(!known&&sharedChecks.get(key(vertices[from])+'>'+key(vertices[to]))===false)continue;
         const old=adjacency[from].get(to);
         if (!old || weight<old.weight) adjacency[from].set(to,{weight,routeId,known,transition});
       }
@@ -271,7 +273,7 @@ export function createContinuousNavigation(terrain, options = {}) {
     // without them alternate fan nodes would have no incoming sea edges.
     if(terrain.isSailing?.(origin))for(const approach of (terrain.navigationBoatApproaches||[]).slice(0,64)){
       const id=nodeKeys.get(key(approach.point));if(id===undefined)continue;
-      edge(source,id,'existing-dock-fan-approach');
+      if(distance(origin,approach.point)<=maxJoinDistance*3)edge(source,id,'existing-dock-fan-approach');
       // An obstructed start can retain its legal bay-entry bend and then
       // approach the same dock fan, without visiting the fixed west anchor.
       const nearby=nodes.slice(0,routeNodeCount).map((p,index)=>({p,index,distance:distance(p,approach.point)}))
@@ -335,23 +337,45 @@ export function createContinuousNavigation(terrain, options = {}) {
       points.sort((a,b)=>a.t-b.t);
       for (let i=1;i<points.length;i++) edge(points[i-1].id,points[i].id,segment.routeId);
     }
+    const heuristicCache=new Float64Array(vertices.length);
+    for (let i=0;i<vertices.length;i++) heuristicCache[i]=distance(vertices[i],destination)/maximumSpeed;
     function shortestCandidate(){
-     const costs=new Float64Array(vertices.length).fill(Infinity),previous=new Int32Array(vertices.length).fill(-1),used=new Uint8Array(vertices.length);costs[source]=0;
-     for(let iteration=0;iteration<vertices.length;iteration++){
-      let current=-1, priority=Infinity;
-      // Distance divided by the fastest allowed pace is a consistent lower
-      // bound in seconds, even when the longer route uses fast sea/road legs.
-      for (let i=0;i<vertices.length;i++) {
-        const candidate=costs[i]+distance(vertices[i],destination)/maximumSpeed;
-        if (!used[i]&&candidate<priority) {current=i;priority=candidate;}
-      }
-      if(current<0)return null;
-      if (current===goal) break;
+     const n=vertices.length;
+     const costs=new Float64Array(n).fill(Infinity),previous=new Int32Array(n).fill(-1),used=new Uint8Array(n);
+     const heapId=[],heapF=[];
+     const push=(id,f)=>{
+       let i=heapId.length;heapId.push(id);heapF.push(f);
+       while(i>0){const p=(i-1)>>1;if(heapF[p]<=f)break;heapId[i]=heapId[p];heapF[i]=heapF[p];i=p;}
+       heapId[i]=id;heapF[i]=f;
+     };
+     const pop=()=>{
+       const top=heapId[0],lastId=heapId.pop(),lastF=heapF.pop(),len=heapId.length;
+       if(len){
+         let i=0;
+         while(true){
+           let l=i*2+1,r=l+1,s=i;
+           if(l<len&&heapF[l]<lastF)s=l;
+           if(r<len&&heapF[r]<(s===i?lastF:heapF[s]))s=r;
+           if(s===i)break;
+           heapId[i]=heapId[s];heapF[i]=heapF[s];i=s;
+         }
+         heapId[i]=lastId;heapF[i]=lastF;
+       }
+       return top;
+     };
+     costs[source]=0;push(source,heuristicCache[source]??distance(vertices[source],destination)/maximumSpeed);
+     while(heapId.length){
+      const current=pop();
+      if(used[current])continue;
+      if(current===goal)break;
       used[current]=1;
       const cost=costs[current];
       for (const [next,e] of adjacency[current]) {
-        if (used[next] || cost+e.weight>=costs[next]) continue;
-        costs[next]=cost+e.weight;previous[next]=current;
+        const nextCost=cost+e.weight;
+        if (used[next] || nextCost>=costs[next]) continue;
+        costs[next]=nextCost;previous[next]=current;
+        const h=next<heuristicCache.length?heuristicCache[next]:distance(vertices[next],destination)/maximumSpeed;
+        push(next,nextCost+h);
       }
      }
      if(!Number.isFinite(costs[goal]))return null;

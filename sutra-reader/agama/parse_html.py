@@ -246,8 +246,193 @@ def _expand_span_punctuation(text: str, start: int, end: int) -> tuple[int, int]
     return start, end
 
 
-def annotate_excerpt_spans(paragraphs: list[dict], source_excerpts: list[dict], max_full_ratio: float = 0.92) -> int:
-    """Attach verified game/guide excerpt underline spans onto paragraphs in-place.
+def _merge_spans(text: str, raw_spans: list[tuple[int, int, str]], is_word_char) -> list[dict]:
+    if not raw_spans:
+        return []
+    raw_spans.sort(key=lambda item: (item[0], item[1]))
+    merged: list[dict] = []
+    for s, e, topic_id in raw_spans:
+        s = max(0, min(len(text), s))
+        e = max(0, min(len(text), e))
+        if e <= s:
+            continue
+        if merged:
+            prev = merged[-1]
+            gap = text[prev['end']:s]
+            same_topics = (not topic_id) or (topic_id in prev['topics'])
+            if s <= prev['end'] or (same_topics and len(gap) <= 3 and all(not is_word_char(ch) for ch in gap)):
+                prev['end'] = max(prev['end'], e)
+                if topic_id and topic_id not in prev['topics']:
+                    prev['topics'].append(topic_id)
+                continue
+        merged.append({'start': s, 'end': e, 'topics': [topic_id] if topic_id else []})
+    # Ensure strictly non-overlapping spans even across different topics
+    clean: list[dict] = []
+    for sp in merged:
+        if clean and sp['start'] < clean[-1]['end']:
+            prev = clean[-1]
+            prev['end'] = max(prev['end'], sp['end'])
+            for tid in sp['topics']:
+                if tid and tid not in prev['topics']:
+                    prev['topics'].append(tid)
+        else:
+            clean.append(sp)
+    return clean
+
+
+def _bridge_expanded_brackets(text: str, spans: list[tuple[int, int, str]]) -> list[tuple[int, int, str]]:
+    """Bridge matched spans cleanly across 〔……〕 expanded abbreviation blocks in the same paragraph."""
+    if '〔' not in text or not spans:
+        return spans
+    brackets = [(m.start(), m.end()) for m in re.finditer(r'〔[^〕]+〕', text)]
+    if not brackets:
+        return spans
+    by_topic: dict[str, list[tuple[int, int]]] = {}
+    for s, e, tid in spans:
+        by_topic.setdefault(tid, []).append((s, e))
+    out: list[tuple[int, int, str]] = []
+    for tid, segs in by_topic.items():
+        segs.sort()
+        # Collapse overlapping/adjacent first
+        collapsed: list[list[int]] = []
+        for s, e in segs:
+            if collapsed and s <= collapsed[-1][1] + 2:
+                collapsed[-1][1] = max(collapsed[-1][1], e)
+            else:
+                collapsed.append([s, e])
+        # Bridge across a 〔……〕 block if segments sit directly before and after it
+        changed = True
+        while changed:
+            changed = False
+            i = 0
+            while i < len(collapsed):
+                s, e = collapsed[i]
+                # Check if next segment sits on the other side of a 〔……〕 block
+                if i + 1 < len(collapsed):
+                    ns, ne = collapsed[i + 1]
+                    between = text[e:ns]
+                    stripped_between = re.sub(r'〔[^〕]+〕', '', between)
+                    if '〔' in between and len(_cjk_stream(stripped_between)[0]) <= 3:
+                        collapsed[i][1] = ne
+                        collapsed.pop(i + 1)
+                        changed = True
+                        continue
+                # Also extend over an immediately touching 〔……〕 block inside the same clause
+                for bs, be in brackets:
+                    if e <= bs <= e + 2 and all(ch in '，、；： ' for ch in text[e:bs]):
+                        # Check if right after 〕 there's a short closing phrase (<=6 CJK) before sentence end
+                        tail_m = re.match(r'[^。！？\n]{0,8}[。！？]?', text[be:])
+                        if tail_m and len(_cjk_stream(tail_m.group(0))[0]) <= 6:
+                            collapsed[i][1] = be + len(tail_m.group(0))
+                        else:
+                            collapsed[i][1] = be
+                        changed = True
+                        break
+                    if bs <= s <= be:
+                        collapsed[i][0] = min(s, bs)
+                        collapsed[i][1] = max(e, be)
+                        changed = True
+                        break
+                i += 1
+        for s, e in collapsed:
+            out.append((s, e, tid))
+    return out
+
+
+def _match_zh_quote_into_stream(raw_ex: str, full_norm: str, paragraphs: list[dict], pos_map: list[tuple[int, int]], topic_id: str, per_para: dict[int, list[tuple[int, int, str]]]):
+    """Match a single Chinese quotation (handling ……（中略） around 〔……〕 expansions) into per_para."""
+    matched_global: list[tuple[int, int]] = []
+    # Also check direct ellipsis-bridging against paragraphs containing 〔……〕
+    if _ELLIPSIS_SPLIT_RE.search(raw_ex):
+        parts = [_cjk_stream(c)[0] for c in _ELLIPSIS_SPLIT_RE.split(raw_ex)]
+        parts = [p for p in parts if len(p) >= 2]
+        if len(parts) >= 2:
+            for pi, para in enumerate(paragraphs):
+                if para.get('paratext') or '〔' not in (para.get('zhHant') or ''):
+                    continue
+                p_text = para['zhHant']
+                p_norm, p_idx = _cjk_stream(p_text)
+                first_pos = p_norm.find(parts[0])
+                if first_pos != -1:
+                    last_pos = p_norm.find(parts[-1], first_pos + len(parts[0]))
+                    if last_pos != -1 and last_pos + len(parts[-1]) - first_pos <= len(p_norm):
+                        s, e = _expand_span_punctuation(p_text, p_idx[first_pos], p_idx[last_pos + len(parts[-1]) - 1] + 1)
+                        per_para.setdefault(pi, []).append((s, e, topic_id))
+
+    # Strip optional leading citation prefix (e.g. "增壹阿含經四諦品第二十五：" or "相應部56.11經：")
+    # so the verbatim quotation matches as one unbroken span before falling back to sentence splits.
+    cleaned_ex = re.sub(r'^[^。！？\n]{1,28}(?:經|品|部|論|本|疏)[^：:\n]{0,16}[：:]\s*', '', raw_ex.strip())
+
+    for chunk in _ELLIPSIS_SPLIT_RE.split(cleaned_ex):
+        cn, _ = _cjk_stream(chunk)
+        if len(cn) < 4:
+            continue
+        pos = full_norm.find(cn)
+        if pos != -1:
+            matched_global.append((pos, pos + len(cn)))
+            continue
+        # Try whole-sentence splits first (preserving commas/enumeration commas intact)
+        coarse_sents = [s for s in re.split(r'[。！？；\n]+', chunk) if len(_cjk_stream(s)[0]) >= 4]
+        for csent in coarse_sents:
+            csn, _ = _cjk_stream(csent)
+            csp = full_norm.find(csn)
+            if csp != -1:
+                matched_global.append((csp, csp + len(csn)))
+                continue
+            cfz = _fuzzy_find(full_norm, csn)
+            if cfz:
+                matched_global.append(cfz)
+                continue
+            # Fall back to fine clause splits
+            sents = [s for s in _SENTENCE_SPLIT_RE.split(csent) if len(_cjk_stream(s)[0]) >= 4]
+            for sent in sents:
+                sn, _ = _cjk_stream(sent)
+                sp = full_norm.find(sn)
+                if sp != -1:
+                    matched_global.append((sp, sp + len(sn)))
+                else:
+                    fuzzy = _fuzzy_find(full_norm, sn)
+                    if fuzzy:
+                        matched_global.append(fuzzy)
+
+    for g_start, g_end in matched_global:
+        if g_start >= g_end:
+            continue
+        by_p: dict[int, list[int]] = {}
+        for gi in range(g_start, g_end):
+            pi, ci = pos_map[gi]
+            by_p.setdefault(pi, []).append(ci)
+        for pi, indices in by_p.items():
+            text = paragraphs[pi]['zhHant']
+            s, e = _expand_span_punctuation(text, indices[0], indices[-1] + 1)
+            per_para.setdefault(pi, []).append((s, e, topic_id))
+
+
+def _core_teaching_range_zh(text: str) -> tuple[int, int] | None:
+    """For a short complete discourse quoted in full on its guide card, underline its core teaching body
+    while excluding pure framing formulas (如是我聞/聞如是 opening and 佛說此經已...歡喜奉行 closing)."""
+    s, e = 0, len(text)
+    open_m = re.match(r'^(?:如是我聞[：:。，、\s]*|聞如是[：:。，、\s]*)(?:一時[，,、\s]*[^。！？\n]{0,40}[。！？]\s*)?', text)
+    if open_m and open_m.end() < e - 12:
+        s = open_m.end()
+    close_m = re.search(r'(?:佛說此經已|爾時[，,、]?諸比丘聞佛所說)[^。\n]{0,40}歡喜奉行[。！\s]*$', text)
+    if close_m and close_m.start() > s + 12:
+        e = close_m.start()
+    while s < e and text[s].isspace():
+        s += 1
+    while e > s and text[e - 1].isspace():
+        e -= 1
+    return (s, e) if e > s + 4 else None
+
+
+def annotate_excerpt_spans(
+    paragraphs: list[dict],
+    source_excerpts: list[dict],
+    max_full_ratio: float = 0.92,
+    book_zh_excerpts: list[tuple[str, str]] | None = None,
+    allow_full_card_fallback: bool = True,
+) -> int:
+    """Attach verified game/guide/book excerpt underline spans onto zhHant & zhHans paragraphs in-place.
 
     Each paragraph with matches receives:
       paragraph['excerptSpans'] = {
@@ -256,14 +441,13 @@ def annotate_excerpt_spans(paragraphs: list[dict], source_excerpts: list[dict], 
       }
     Returns the total number of highlighted paragraphs.
     """
-    if not paragraphs or not source_excerpts:
+    if not paragraphs or (not source_excerpts and not book_zh_excerpts):
         return 0
 
-    # Flatten non-paratext zhHant stream across paragraphs
     stream_chars = []
-    pos_map = []  # global CJK index -> (para_idx, char_idx)
+    pos_map = []
     for pi, p in enumerate(paragraphs):
-        if p.get('paratext') or not p.get('zhHant'):
+        if p.get('paratext') or p.get('kind') in ('paratext', 'colophon') or not p.get('zhHant'):
             continue
         nc, idxs = _cjk_stream(p['zhHant'])
         for ch, ci in zip(nc, idxs):
@@ -274,80 +458,398 @@ def annotate_excerpt_spans(paragraphs: list[dict], source_excerpts: list[dict], 
     if total_cjk == 0:
         return 0
 
-    # per_para[pi] = list of (start, end, topicId)
     per_para: dict[int, list[tuple[int, int, str]]] = {}
+    topics_matched: set[str] = set()
 
-    for ex in source_excerpts:
+    # 1. Picture-book / City zh-Hant scripture quotations (targeted passages even when guide card pastes 100%)
+    for topic_id, raw_quote in (book_zh_excerpts or []):
+        before_cnt = sum(len(v) for v in per_para.values())
+        _match_zh_quote_into_stream(raw_quote, full_norm, paragraphs, pos_map, topic_id, per_para)
+        if sum(len(v) for v in per_para.values()) > before_cnt and topic_id:
+            topics_matched.add(topic_id)
+
+    # 2. Guide-card excerpts (skip cards that paste >= max_full_ratio of the discourse unless needed in step 3)
+    skipped_full_cards: list[dict] = []
+    for ex in (source_excerpts or []):
         topic_id = ex.get('topicId') or ''
         ex_paras = ex.get('paragraphs') or []
         if not ex_paras:
             continue
         ex_total_cjk = sum(len(_cjk_stream(ep.get('zhHant', ''))[0]) for ep in ex_paras)
-        # Skip marking a card when the card itself already reproduces almost the entire discourse
-        # (so short discourses that were already quoted verbatim in full aren't 100% underlined).
         if ex_total_cjk / total_cjk >= max_full_ratio:
+            skipped_full_cards.append(ex)
             continue
-
-        matched_global: list[tuple[int, int]] = []
+        before_cnt = sum(len(v) for v in per_para.values())
         for ep in ex_paras:
-            raw_ex = ep.get('zhHant') or ''
-            for chunk in _ELLIPSIS_SPLIT_RE.split(raw_ex):
-                cn, _ = _cjk_stream(chunk)
-                if len(cn) < 4:
-                    continue
-                pos = full_norm.find(cn)
-                if pos != -1:
-                    matched_global.append((pos, pos + len(cn)))
-                    continue
-                # Split by sentence punctuation and match each clause
-                sents = [s for s in _SENTENCE_SPLIT_RE.split(chunk) if len(_cjk_stream(s)[0]) >= 4]
-                for sent in sents:
-                    sn, _ = _cjk_stream(sent)
-                    sp = full_norm.find(sn)
-                    if sp != -1:
-                        matched_global.append((sp, sp + len(sn)))
-                    else:
-                        fuzzy = _fuzzy_find(full_norm, sn)
-                        if fuzzy:
-                            matched_global.append(fuzzy)
+            _match_zh_quote_into_stream(ep.get('zhHant') or '', full_norm, paragraphs, pos_map, topic_id, per_para)
+        if sum(len(v) for v in per_para.values()) > before_cnt and topic_id:
+            topics_matched.add(topic_id)
 
-        # Project matched global CJK intervals onto per-paragraph character intervals
-        for g_start, g_end in matched_global:
-            if g_start >= g_end:
+    # 3. Fallback for complete short inline discourses (e.g. twelve-links short suttas or excerpt-only texts)
+    # where the guide card quoted the entire discourse and the picture book quoted a parallel or summary:
+    # underline the core teaching body (excluding 如是我聞 / 歡喜奉行 framing) so no sutra lacks underlines.
+    if allow_full_card_fallback:
+        for ex in skipped_full_cards:
+            topic_id = ex.get('topicId') or ''
+            if topic_id and topic_id in topics_matched:
                 continue
-            by_p: dict[int, list[int]] = {}
-            for gi in range(g_start, g_end):
-                pi, ci = pos_map[gi]
-                by_p.setdefault(pi, []).append(ci)
-            for pi, indices in by_p.items():
-                text = paragraphs[pi]['zhHant']
-                s, e = _expand_span_punctuation(text, indices[0], indices[-1] + 1)
-                per_para.setdefault(pi, []).append((s, e, topic_id))
+            body_indices = [
+                pi for pi, p in enumerate(paragraphs)
+                if not p.get('paratext') and p.get('kind') not in ('paratext', 'colophon') and p.get('zhHant')
+            ]
+            for pi in body_indices:
+                txt = paragraphs[pi]['zhHant']
+                # Skip standalone framing paragraphs like "如是我聞：" or "一時，佛住舍衛國..."
+                stripped = _cjk_stream(txt)[0]
+                if len(body_indices) >= 3 and (
+                    stripped in ('如是我聞', '聞如是')
+                    or (len(stripped) <= 22 and stripped.startswith(('一時佛住', '佛說此經已', '爾時諸比丘聞佛所說')))
+                    or (len(stripped) <= 36 and stripped.endswith('歡喜奉行'))
+                ):
+                    continue
+                rng = _core_teaching_range_zh(txt)
+                if rng:
+                    per_para.setdefault(pi, []).append((rng[0], rng[1], topic_id))
+            if topic_id:
+                topics_matched.add(topic_id)
 
     highlighted_count = 0
     for pi, raw_spans in per_para.items():
         text = paragraphs[pi]['zhHant']
-        # Merge overlapping or tightly adjacent spans (gap <= 2 punctuation/space chars)
-        raw_spans.sort(key=lambda item: (item[0], item[1]))
-        merged: list[dict] = []
-        for s, e, topic_id in raw_spans:
-            if merged:
-                prev = merged[-1]
-                gap = text[prev['end']:s]
-                same_topics = (not topic_id) or (topic_id in prev['topics'])
-                if s <= prev['end'] or (same_topics and len(gap) <= 2 and all(not _is_cjk(ch) for ch in gap)):
-                    prev['end'] = max(prev['end'], e)
-                    if topic_id and topic_id not in prev['topics']:
-                        prev['topics'].append(topic_id)
-                    continue
-            merged.append({'start': s, 'end': e, 'topics': [topic_id] if topic_id else []})
-
+        bridged = _bridge_expanded_brackets(text, raw_spans)
+        merged = _merge_spans(text, bridged, _is_cjk)
+        if not merged:
+            continue
         zh_hans = paragraphs[pi].get('zhHans') or ''
         hans_spans = _align_spans_to_converted(text, zh_hans, merged) if zh_hans else []
-        paragraphs[pi]['excerptSpans'] = {
-            'zhHant': merged,
-            'zhHans': hans_spans,
-        }
+        existing = paragraphs[pi].setdefault('excerptSpans', {})
+        existing['zhHant'] = merged
+        existing['zhHans'] = hans_spans
         highlighted_count += 1
 
     return highlighted_count
+
+
+# --- English (Bhikkhu Sujato) excerpt span matching ---
+
+_EN_WORD_RE = re.compile(r"[A-Za-z0-9\u00C0-\u024F\u1E00-\u1EFF]+(?:['’][A-Za-z]+)*")
+_EN_ELLIPSIS_RE = re.compile(r'\s*(?:…|\.\.\.|\[…\]|\[\.\.\.\])\s*')
+_EN_SENT_SPLIT_RE = re.compile(r'(?<=[.!?;:])\s+|\n+')
+_EN_OPEN_QUOTES = set('“‘"\'(')
+_EN_CLOSE_PUNCT = set('.,!?;:”’"\')')
+
+
+def _en_norm_word(w: str) -> str:
+    w = w.lower().replace('’', "'")
+    # Fold Pali diacritics lightly for robust matching
+    w = w.translate(str.maketrans('āīūṁṃṅṇṭḍḷñ', 'aiummnntdln'))
+    return w
+
+
+def _en_token_stream(text: str) -> tuple[list[str], list[tuple[int, int]]]:
+    words, offsets = [], []
+    for m in _EN_WORD_RE.finditer(text):
+        words.append(_en_norm_word(m.group(0)))
+        offsets.append((m.start(), m.end()))
+    return words, offsets
+
+
+def _find_subseq(haystack: list[str], needle: list[str]) -> int:
+    n = len(needle)
+    if n == 0 or n > len(haystack):
+        return -1
+    first = needle[0]
+    limit = len(haystack) - n + 1
+    i = 0
+    while i < limit:
+        try:
+            idx = haystack.index(first, i, limit)
+        except ValueError:
+            return -1
+        if haystack[idx:idx + n] == needle:
+            return idx
+        i = idx + 1
+    return -1
+
+
+def _fuzzy_find_words(haystack: list[str], needle: list[str], min_ratio: float = 0.78) -> tuple[int, int] | None:
+    n = len(needle)
+    if n < 5 or len(haystack) < n:
+        return None
+    # Index 2-word anchors from start/middle/end
+    pos_map: dict[tuple[str, str], list[int]] = {}
+    for i in range(len(haystack) - 1):
+        bg = (haystack[i], haystack[i + 1])
+        pos_map.setdefault(bg, []).append(i)
+    candidates = set()
+    for off in (0, max(0, n // 2 - 1), max(0, n - 2)):
+        if off + 1 < n:
+            bg = (needle[off], needle[off + 1])
+            for pos in pos_map.get(bg, ()):
+                candidates.add(max(0, pos - off - 2))
+    best = None
+    best_score = (min_ratio, 0)
+    for start in sorted(candidates):
+        for delta in (-2, -1, 0, 1, 2, 3):
+            end = start + n + delta
+            if end <= start or end > len(haystack):
+                continue
+            for s_off in range(0, min(4, end - start)):
+                s = start + s_off
+                win = haystack[s:end]
+                if not win:
+                    continue
+                ratio = difflib.SequenceMatcher(None, needle, win).ratio()
+                if ratio < min_ratio:
+                    continue
+                bonus = (1 if win[0] == needle[0] else 0) + (1 if win[-1] == needle[-1] else 0)
+                score = (round(ratio, 3), bonus, len(win))
+                if score > best_score:
+                    best_score = score
+                    best = (s, end)
+    return best
+
+
+def _expand_en_punctuation(text: str, start: int, end: int) -> tuple[int, int]:
+    while end < len(text) and text[end] in _EN_CLOSE_PUNCT:
+        end += 1
+    if start > 0 and text[start - 1] in _EN_OPEN_QUOTES:
+        opener = text[start - 1]
+        closer = {'“': '”', '‘': '’', '"': '"', "'": "'", '(': ')'}[opener]
+        if text[start:end].count(closer) >= text[start:end].count(opener):
+            start -= 1
+    return start, end
+
+
+def annotate_en_excerpt_spans(
+    paragraphs: list[dict],
+    book_en_excerpts: list[tuple[str, str]],
+) -> int:
+    """Match English picture-book/city scripture quotes (Bhikkhu Sujato) onto paragraph['en']."""
+    if not paragraphs or not book_en_excerpts:
+        return 0
+    all_words: list[str] = []
+    pos_map: list[tuple[int, int, int]] = []  # (para_idx, char_start, char_end)
+    for pi, p in enumerate(paragraphs):
+        if p.get('paratext') or p.get('kind') in ('paratext', 'colophon') or not (p.get('en') or '').strip():
+            continue
+        words, offs = _en_token_stream(p['en'])
+        for w, (cs, ce) in zip(words, offs):
+            all_words.append(w)
+            pos_map.append((pi, cs, ce))
+    if not all_words:
+        return 0
+
+    per_para: dict[int, list[tuple[int, int, str]]] = {}
+    for topic_id, raw_quote in book_en_excerpts:
+        matched_global: list[tuple[int, int]] = []
+        for chunk in _EN_ELLIPSIS_RE.split(raw_quote):
+            cw, _ = _en_token_stream(chunk)
+            if len(cw) < 4:
+                continue
+            pos = _find_subseq(all_words, cw)
+            if pos != -1:
+                matched_global.append((pos, pos + len(cw)))
+                continue
+            # Split into sentences/clauses
+            for sent in _EN_SENT_SPLIT_RE.split(chunk):
+                sw, _ = _en_token_stream(sent)
+                if len(sw) < 4:
+                    continue
+                sp = _find_subseq(all_words, sw)
+                if sp != -1:
+                    matched_global.append((sp, sp + len(sw)))
+                else:
+                    fz = _fuzzy_find_words(all_words, sw)
+                    if fz:
+                        matched_global.append(fz)
+        for gs, ge in matched_global:
+            by_p: dict[int, list[tuple[int, int]]] = {}
+            for gi in range(gs, ge):
+                pi, cs, ce = pos_map[gi]
+                by_p.setdefault(pi, []).append((cs, ce))
+            for pi, segs in by_p.items():
+                txt = paragraphs[pi]['en']
+                s, e = _expand_en_punctuation(txt, segs[0][0], segs[-1][1])
+                per_para.setdefault(pi, []).append((s, e, topic_id))
+
+    count = 0
+    for pi, raw_spans in per_para.items():
+        txt = paragraphs[pi]['en']
+        merged = _merge_spans(txt, raw_spans, lambda c: c.isalnum())
+        if not merged:
+            continue
+        paragraphs[pi].setdefault('excerptSpans', {})['en'] = merged
+        count += 1
+    return count
+
+
+def sync_bilingual_excerpt_spans(paragraphs: list[dict], topics: list[str] | None = None) -> int:
+    """Propagate aligned unit-level highlights between zhHant and en in 1:1 aligned bilingual sutras
+    when one side matched directly (e.g., EN book quote matched Pāli Sujato while ZH book quoted Āgama,
+    or ZH guide card matched Zhuang Chunjiang while EN book quoted a sibling sutta)."""
+    def _coverage(spans_list: list[dict], body: str) -> float:
+        total = len(body.strip())
+        if not total or not spans_list:
+            return 0.0
+        covered = sum(max(0, sp['end'] - sp['start']) for sp in spans_list)
+        return covered / total
+
+    changed = 0
+    for p in paragraphs:
+        if p.get('paratext') or p.get('kind') in ('paratext', 'colophon'):
+            continue
+        spans = p.get('excerptSpans')
+        if not spans:
+            continue
+        zh_spans = spans.get('zhHant') or []
+        en_spans = spans.get('en') or []
+        zh_topics = {tid for sp in zh_spans for tid in (sp.get('topics') or []) if tid}
+        en_topics = {tid for sp in en_spans for tid in (sp.get('topics') or []) if tid}
+        all_topics = sorted(zh_topics | en_topics)
+
+        zh_text = (p.get('zhHant') or '').strip()
+        en_text = (p.get('en') or '').strip()
+        zh_cov = _coverage(zh_spans, zh_text)
+        en_cov = _coverage(en_spans, en_text)
+
+        # zhHant -> en (when en has no span, or en only has a tiny fragment while zh covers the bulk of the unit)
+        if zh_spans and en_text and (not en_spans or (zh_cov >= 0.70 and en_cov < 0.40) or (zh_cov >= 0.55 and en_cov < 0.25)):
+            full_en = p['en']
+            s = len(full_en) - len(full_en.lstrip())
+            e = len(full_en.rstrip())
+            if e > s:
+                spans['en'] = [{'start': s, 'end': e, 'topics': all_topics}]
+                en_spans = spans['en']
+                en_cov = 1.0
+                changed += 1
+        elif zh_spans and en_text and zh_topics - en_topics:
+            for sp in spans['en']:
+                for tid in sorted(zh_topics - en_topics):
+                    if tid not in sp['topics']:
+                        sp['topics'].append(tid)
+
+        # en -> zhHant / zhHans (when zh has no span, or zh only has a tiny fragment while en covers the bulk of the unit)
+        if en_spans and zh_text and (not zh_spans or (en_cov >= 0.70 and zh_cov < 0.40) or (en_cov >= 0.55 and zh_cov < 0.25)):
+            full_zh = p['zhHant']
+            s = len(full_zh) - len(full_zh.lstrip())
+            e = len(full_zh.rstrip())
+            if e > s:
+                zh_m = [{'start': s, 'end': e, 'topics': all_topics}]
+                spans['zhHant'] = zh_m
+                zh_hans = p.get('zhHans') or ''
+                spans['zhHans'] = _align_spans_to_converted(full_zh, zh_hans, zh_m) if zh_hans else []
+                changed += 1
+        elif en_spans and zh_text and en_topics - zh_topics:
+            for field in ('zhHant', 'zhHans'):
+                for sp in spans.get(field, []):
+                    for tid in sorted(en_topics - zh_topics):
+                        if tid not in sp['topics']:
+                            sp['topics'].append(tid)
+    return changed
+
+
+# --- Japanese (Kansai Pāli) excerpt span matching ---
+
+def _is_ja_char(ch: str) -> bool:
+    code = ord(ch)
+    return (
+        _is_cjk(ch)
+        or 0x3041 <= code <= 0x3096  # Hiragana
+        or 0x30A1 <= code <= 0x30FA  # Katakana
+        or ch == 'ー'
+    )
+
+
+_JA_ELLIPSIS_RE = re.compile(r'[…\.]{2,}|…+|……略……|……（略）……|（略）|\(略\)|〔略〕|\[略\]')
+_JA_SENT_SPLIT_RE = re.compile(r'[。！？「」『』\n]+')
+_JA_GLOSS_RE = re.compile(r'〔[^〕]{1,18}〕|（[^）]{1,18}）')
+
+
+def _ja_stream(text: str, strip_glosses: bool = False) -> tuple[str, list[int]]:
+    masked = [False] * len(text)
+    if strip_glosses:
+        for m in _JA_GLOSS_RE.finditer(text):
+            for i in range(m.start(), m.end()):
+                masked[i] = True
+    chars, indices = [], []
+    for i, ch in enumerate(text):
+        if masked[i]:
+            continue
+        if _is_ja_char(ch):
+            chars.append(ch.translate(_VARIANT_MAP))
+            indices.append(i)
+    return ''.join(chars), indices
+
+
+def annotate_ja_excerpt_spans(
+    paragraphs: list[dict],
+    book_ja_excerpts: list[tuple[str, str]],
+) -> int:
+    """Match Japanese picture-book/city Kansai scripture quotes onto paragraph['ja']."""
+    if not paragraphs or not book_ja_excerpts:
+        return 0
+
+    def build_stream(strip_glosses: bool):
+        chars, pmap = [], []
+        for pi, p in enumerate(paragraphs):
+            if p.get('paratext') or p.get('kind') in ('paratext', 'colophon', 'heading') or not (p.get('ja') or '').strip():
+                continue
+            nc, idxs = _ja_stream(p['ja'], strip_glosses=strip_glosses)
+            for ch, ci in zip(nc, idxs):
+                chars.append(ch)
+                pmap.append((pi, ci))
+        return ''.join(chars), pmap
+
+    raw_norm, raw_map = build_stream(False)
+    nogloss_norm, nogloss_map = build_stream(True)
+    if not raw_norm:
+        return 0
+
+    per_para: dict[int, list[tuple[int, int, str]]] = {}
+
+    def match_chunk(chunk: str, topic_id: str) -> bool:
+        for strip_g, hay, pmap in ((False, raw_norm, raw_map), (True, nogloss_norm, nogloss_map)):
+            cn, _ = _ja_stream(chunk, strip_glosses=strip_g)
+            if len(cn) < 6:
+                continue
+            pos = hay.find(cn)
+            if pos != -1:
+                _project_ja(pos, pos + len(cn), pmap, topic_id)
+                return True
+        return False
+
+    def _project_ja(gs: int, ge: int, pmap: list[tuple[int, int]], topic_id: str):
+        by_p: dict[int, list[int]] = {}
+        for gi in range(gs, ge):
+            pi, ci = pmap[gi]
+            by_p.setdefault(pi, []).append(ci)
+        for pi, indices in by_p.items():
+            txt = paragraphs[pi]['ja']
+            s, e = _expand_span_punctuation(txt, indices[0], indices[-1] + 1)
+            per_para.setdefault(pi, []).append((s, e, topic_id))
+
+    for topic_id, raw_quote in book_ja_excerpts:
+        for chunk in _JA_ELLIPSIS_RE.split(raw_quote):
+            if match_chunk(chunk, topic_id):
+                continue
+            for sent in _JA_SENT_SPLIT_RE.split(chunk):
+                if match_chunk(sent, topic_id):
+                    continue
+                # Fuzzy fallback on gloss-stripped stream for minor Kansai bracket/punctuation edits
+                sn, _ = _ja_stream(sent, strip_glosses=True)
+                if len(sn) >= 8:
+                    fz = _fuzzy_find(nogloss_norm, sn, min_ratio=0.80)
+                    if fz:
+                        _project_ja(fz[0], fz[1], nogloss_map, topic_id)
+
+    count = 0
+    for pi, raw_spans in per_para.items():
+        txt = paragraphs[pi]['ja']
+        merged = _merge_spans(txt, raw_spans, _is_ja_char)
+        if not merged:
+            continue
+        paragraphs[pi].setdefault('excerptSpans', {})['ja'] = merged
+        count += 1
+    return count
+

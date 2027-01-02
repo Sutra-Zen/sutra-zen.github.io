@@ -2,12 +2,12 @@ import {NORTHSEA_HULL_OUTLINE} from '../game25D/northsea/boat-footprint.js?v=tit
 import {NORTHERN_WATER_VERSION,NORTHERN_WATER_BOUNDS,certifiedNorthernWaterPixel} from './northern-water-gates.js?v=harbor-water-continuity-20261213-2';
 import {WALKABLE_MASK_VERSION,isWalkableMaskPixel} from './walkable-mask-data.js?v=whitelist-20261227-2';
 const WATER_PPU=24,WATER_SIN=Math.SQRT1_2;
-const WATER_HULL_PROBES=[...NORTHSEA_HULL_OUTLINE];
+const WATER_HULL_PROBES=[[0,0],[0,1.7],[0,-1.7],[.75,0],[-.75,0],...NORTHSEA_HULL_OUTLINE];
 for(let i=0;i<NORTHSEA_HULL_OUTLINE.length;i++){
  const a=NORTHSEA_HULL_OUTLINE[i],b=NORTHSEA_HULL_OUTLINE[(i+1)%NORTHSEA_HULL_OUTLINE.length],n=Math.ceil(Math.hypot(a[0]-b[0],a[1]-b[1])/.65);
  for(let j=1;j<n;j++)WATER_HULL_PROBES.push([a[0]+(b[0]-a[0])*j/n,a[1]+(b[1]-a[1])*j/n]);
 }
-for(const z of[-1.5,-1,-.5,0,.5,1,1.5])WATER_HULL_PROBES.push([0,z]);
+for(const z of[-1.5,-1,-.5,.5,1,1.5])WATER_HULL_PROBES.push([0,z]);
 for(const z of[-1,0,.75])WATER_HULL_PROBES.push([-.4,z],[.4,z]);
 
 // Local walkability & collision refinements for game_antigravity.
@@ -302,32 +302,69 @@ const PATH_STATION_STEPS_PIXEL = Object.freeze({ x: 10845, y: 3060 });
 export function createAntigravityTerrain(base) {
   const waterPointCache=new Map(),waterHullCache=new Map();
   const seaPixel=(x,z)=>({x:x*WATER_PPU,y:z*WATER_PPU*WATER_SIN});
-  const seaKey=(x,z)=>x.toFixed(5)+':'+z.toFixed(5);
+  const seaKey=(x,z)=>{
+    const px=Math.round(x*WATER_PPU/4),py=Math.round(z*WATER_PPU*WATER_SIN/4);
+    return (px+512)*4096+(py+512);
+  };
+  const hullKey=(x,z,yaw)=>{
+    const deg=((Math.round(yaw*57.29577951308232)%360)+360)%360;
+    return seaKey(x,z)*512+deg;
+  };
+  function isOpenNorthSeaHullDisk(px,py){
+    if(px<760||px>11580||py<440||py>1415)return false;
+    for(const poly of BLOCKED_WATER_POLYGONS){
+      if(pointNearRect(px,py,poly.bounds,72))return false;
+    }
+    return true;
+  }
   function pointWater(x,z){
-    const k=seaKey(x,z);if(waterPointCache.has(k))return waterPointCache.get(k);
     const pixel=seaPixel(x,z);
+    // Conservative dry-land fast reject: no navigable water exists below y=2960 anywhere,
+    // nor below y=2240 east of Fjord bay (x>2220). Eliminates ~95% of rawAt() calls during A*.
+    if(pixel.y>2960||(pixel.y>2240&&pixel.x>2220))return false;
+    if(isOpenNorthSeaHullDisk(pixel.x,pixel.y))return true;
+    const k=seaKey(x,z);
+    const cached=waterPointCache.get(k);
+    if(cached!==undefined)return cached;
     if(isBlockedWaterPixel(pixel.x,pixel.y)){
-      if(waterPointCache.size>60000)waterPointCache.clear();waterPointCache.set(k,false);return false;
+      if(waterPointCache.size>250000)waterPointCache.clear();waterPointCache.set(k,false);return false;
     }
-    if(isExtraNavigableWaterPixel(pixel.x,pixel.y)||base.isSailing({x,z})){
-      if(waterPointCache.size>60000)waterPointCache.clear();waterPointCache.set(k,true);return true;
+    if(pixel.x>=700&&pixel.x<=11640&&pixel.y>=400&&pixel.y<=1470){
+      if(waterPointCache.size>250000)waterPointCache.clear();waterPointCache.set(k,true);return true;
     }
-    if(!certifiedNorthernWaterPixel(pixel.x,pixel.y))return false;
-    // A failed complete hull still retains its centre's original boat type.
+    if(isExtraNavigableWaterPixel(pixel.x,pixel.y)){
+      if(waterPointCache.size>250000)waterPointCache.clear();waterPointCache.set(k,true);return true;
+    }
+    const cert=certifiedNorthernWaterPixel(pixel.x,pixel.y);
+    if(cert&&pixel.x>=2350&&pixel.x<=11600&&pixel.y>=1410&&pixel.y<=1760){
+      if(waterPointCache.size>250000)waterPointCache.clear();waterPointCache.set(k,true);return true;
+    }
+    // Always test base.isSailing (1 rawAt, 0 hull probes) before base.sample so
+    // boat-transport water pixels never trigger 30-probe base.hullOrientation inside waterHullFits.
+    if(base.isSailing({x,z})){
+      if(waterPointCache.size>250000)waterPointCache.clear();waterPointCache.set(k,true);return true;
+    }
+    if(!cert){
+      if(waterPointCache.size>250000)waterPointCache.clear();waterPointCache.set(k,false);return false;
+    }
+    // Here rawAt.transport !== 'boat', so base.sample never runs hullOrientation.
     // No walking floor, retained solid, locked ground or painted coast is
     // converted to water by a display-background certificate.
-    const q=base.sample(x,z,{radius:0,boatYaw:0});
-    let water=q.transport==='boat';
-    if(!water){const p=seaPixel(x,z);water=certifiedNorthernWaterPixel(p.x,p.y)&&!q.walkable&&!q.lockedLandmark&&
+    const q=base.sample(x,z,{radius:0});
+    const water=!q.walkable&&!q.lockedLandmark&&
       ['void','sea','water'].includes(q.kind)&&
-      (['atlas-shore-or-edge','chart-edge','fjord-shore-or-chart-edge'].includes(q.blockedReason)||(q.regionId==='sandsea'&&q.kind==='water'&&q.blockedReason==='water'));}
-    if(waterPointCache.size>60000)waterPointCache.clear();waterPointCache.set(k,water);return water;
+      (['atlas-shore-or-edge','chart-edge','fjord-shore-or-chart-edge'].includes(q.blockedReason)||(q.regionId==='sandsea'&&q.kind==='water'&&q.blockedReason==='water'));
+    if(waterPointCache.size>250000)waterPointCache.clear();waterPointCache.set(k,water);return water;
   }
   function waterHullFits(x,z,yaw){
-    const k=seaKey(x,z)+':'+yaw.toFixed(5);if(waterHullCache.has(k))return waterHullCache.get(k);
+    const pixel=seaPixel(x,z);
+    if(isOpenNorthSeaHullDisk(pixel.x,pixel.y))return true;
+    const k=hullKey(x,z,yaw);
+    const cached=waterHullCache.get(k);
+    if(cached!==undefined)return cached;
     const c=Math.cos(yaw),s=Math.sin(yaw);let clear=true;
     for(const[lx,lz]of WATER_HULL_PROBES)if(!pointWater(x+lx*c+lz*s,z-lx*s+lz*c)){clear=false;break;}
-    if(waterHullCache.size>40000)waterHullCache.clear();waterHullCache.set(k,clear);return clear;
+    if(waterHullCache.size>80000)waterHullCache.clear();waterHullCache.set(k,clear);return clear;
   }
   function waterSample(x,z,raw,opts){
     let yaw=Number.isFinite(opts.boatYaw)?opts.boatYaw:null;
@@ -357,19 +394,30 @@ export function createAntigravityTerrain(base) {
     const radius=opts.radius??.2,length=Math.hypot(delta.x,delta.z);
     const proposed=Number.isFinite(opts.boatYaw)?opts.boatYaw:length>1e-8?Math.atan2(delta.x,delta.z):opts.fromYaw;
     let yaw=Number.isFinite(opts.fromYaw)?opts.fromYaw:proposed,cur={x:start.x,z:start.z},blocked=false,reason=null,heldBoatYaw;
-    const finish=(invalidStart=false,substeps=0)=>({...sample(cur.x,cur.z,{...opts,radius,boatYaw:yaw}),blocked,blockedReason:reason,slid:false,substeps,proposedYaw:proposed,...(invalidStart?{invalidStart:true}:{}),...(Number.isFinite(heldBoatYaw)?{heldBoatYaw}:{})});
-    if(!sample(cur.x,cur.z,{...opts,radius,boatYaw:yaw}).walkable){blocked=true;reason='oriented-boat-hull-clearance';return finish(true);}
+    const finish=(invalidStart=false,substeps=0)=>{
+      const p=seaPixel(cur.x,cur.z);
+      const regionId=p.y>1650&&p.x<2250?'fjord':'northsea';
+      const clear=!blocked&&Number.isFinite(yaw)&&waterHullFits(cur.x,cur.z,yaw);
+      return{x:cur.x,z:cur.z,y:0,height:0,normal:{x:0,y:1,z:0},transport:'boat',kind:'sea',regionId,pieceId:null,
+        surfaceId:'ag-certified-northern-water',pathId:'ag-certified-northern-water',pixel:p,
+        walkable:clear,blocked,blockedReason:reason,slid:false,substeps,proposedYaw:proposed,hullYaw:clear?yaw:null,
+        hullShape:'actual-rounded-hull',hullMaximumRadius:2.2,waterContinuity:NORTHERN_WATER_VERSION,
+        ...(invalidStart?{invalidStart:true}:{}),...(Number.isFinite(heldBoatYaw)?{heldBoatYaw}:{})};
+    };
+    if(!Number.isFinite(yaw)||!waterHullFits(cur.x,cur.z,yaw)){blocked=true;reason='oriented-boat-hull-clearance';return finish(true);}
     let motion={...delta};
     if(Number.isFinite(yaw)&&Number.isFinite(proposed)){
       const turn=Math.atan2(Math.sin(proposed-yaw),Math.cos(proposed-yaw)),count=Math.max(1,Math.ceil(Math.abs(turn)/(Math.PI/18)));
-      let safe=true;for(let i=1;i<=count;i++)if(!sample(cur.x,cur.z,{...opts,radius,boatYaw:yaw+turn*i/count}).walkable){safe=false;break;}
+      let safe=true;for(let i=1;i<=count;i++)if(!waterHullFits(cur.x,cur.z,yaw+turn*i/count)){safe=false;break;}
       if(!safe){const reverse=-(delta.x*Math.sin(yaw)+delta.z*Math.cos(yaw));if(length>1e-8&&reverse/length>=.9){heldBoatYaw=yaw;motion={x:-Math.sin(yaw)*length,z:-Math.cos(yaw)*length};}else{blocked=true;reason='boat-turn-shore-clearance';return finish();}}
     }
     if(!Number.isFinite(heldBoatYaw))yaw=proposed;
-    const count=Math.max(1,Math.ceil(Math.hypot(motion.x,motion.z)/.055));if(count>50000)throw RangeError('Motion exceeds finite atlas');
+    const count=Math.max(1,Math.ceil(Math.hypot(motion.x,motion.z)/.22));if(count>50000)throw RangeError('Motion exceeds finite atlas');
+    const stepX=motion.x/count,stepZ=motion.z/count;
     let steps=0;for(let i=0;i<count;i++){
-      const q=sample(cur.x+motion.x/count,cur.z+motion.z/count,{...opts,radius,boatYaw:yaw});steps++;
-      if(!q.walkable||q.transport!=='boat'){blocked=true;reason=q.blockedReason||'boat-shore-clearance';break;}cur=q;
+      const nx=cur.x+stepX,nz=cur.z+stepZ;steps++;
+      if(!waterHullFits(nx,nz,yaw)){blocked=true;reason='boat-shore-clearance';break;}
+      cur={x:nx,z:nz};
     }
     return finish(false,steps);
   }
@@ -502,13 +550,23 @@ export function createAntigravityTerrain(base) {
     return result;
   }
 
+  const FREE_HULL_YAWS = [0, Math.PI/2, Math.PI, -Math.PI/2, Math.PI/4, -Math.PI/4, 3*Math.PI/4, -3*Math.PI/4];
   function isWalkable(x, z, radius = 0.2, opts = {}) {
+    if (!Number.isFinite(x) || !Number.isFinite(z)) return false;
+    if (!opts.allowDockOverlap) {
+      const px = x * WATER_PPU, py = z * WATER_PPU * WATER_SIN;
+      if (py <= 2960 && !(py > 2240 && px > 2220) && pointWater(x, z)) {
+        return Number.isFinite(opts.boatYaw)
+          ? waterHullFits(x, z, opts.boatYaw)
+          : FREE_HULL_YAWS.some(a => waterHullFits(x, z, a));
+      }
+    }
     return sample(x, z, { ...opts, radius }).walkable;
   }
 
   function solveMotion(start, delta, opts = {}) {
-    if (isSailing(start)) {
-      return crossesWaterBand(start,delta)?solveWaterMotion(start,delta,opts):base.solveMotion(start, delta, opts);
+    if (isSailing(start) && !opts.allowDockOverlap) {
+      return solveWaterMotion(start, delta, opts);
     }
     const radius = Number.isFinite(opts.radius) ? opts.radius : 0.2;
     const startSample = sample(start.x, start.z, { ...opts, radius });
@@ -642,11 +700,36 @@ export function createAntigravityTerrain(base) {
   const fjordPeninsulaJoin0 = fjordWestCurvePoints[0];
   const fjordPeninsulaJoin1 = base.pixelToWorld({ x: 307, y: 2176 });
 
+  const dockSafeWaterByIsland = new Map(
+    (base.boardingAreas || [])
+      .filter(d => d?.id?.startsWith('northsea-') && d.safeWater)
+      .map(d => [d.id.replace('northsea-', ''), d.safeWater]),
+  );
+  const RETIRED_WET_DOCK_ROUTES = new Set([
+    'northsea:faith-wet-dock-approach',
+    'northsea:mindfulness-wet-dock-approach',
+    'northsea:energy-wet-dock-approach',
+    'northsea:concentration-wet-dock-approach',
+    'northsea:wisdom-wet-dock-approach',
+    'northsea:snow-wet-dock-approach',
+  ]);
+  const wisdomBridgeWestEntry = base.pixelToWorld({ x: 9718, y: 2538 }, 0.95);
+
   // Re-register obsolete water-side/off-road guide points, shorten wisdom:station-veranda
-  // to the front stone steps, and guide fjord:far-peninsula-road along the widened yellow dirt curve.
-  const routes = base.routes.map(route => {
+  // to the front stone steps, align North Sea island sea approaches to post-margin safeWater,
+  // route fjord:fjord-safe-bay-lane clear of the lighthouse reef shoal, and guide
+  // fjord:far-peninsula-road along the widened yellow dirt curve.
+  const routes = base.routes.filter(route => !RETIRED_WET_DOCK_ROUTES.has(route.id)).map(route => {
     if (route.id === 'wisdom:station-veranda' && route.points?.length >= 2) {
       return { ...route, points: [route.points[0], pathStationStepsApproach, pathStationStepsPoint] };
+    }
+    if (route.id === 'wisdom:clear-west-climb' && route.points?.length >= 15) {
+      const pts = route.points.map(sanitizeLandRoutePoint);
+      const patched = pts.map(p => {
+        const ax = p.x * 24;
+        return ax >= 9695 && ax <= 9740 ? wisdomBridgeWestEntry : p;
+      });
+      return { ...route, points: patched };
     }
     if (route.id === 'fjord:far-peninsula-road') {
       return { ...route, points: [...fjordWestCurvePoints.slice(0, -1), sanitizeLandRoutePoint(route.points[route.points.length - 1])] };
@@ -655,7 +738,24 @@ export function createAntigravityTerrain(base) {
       const rest = route.points.slice(2).map(sanitizeLandRoutePoint);
       return { ...route, points: [fjordPeninsulaJoin0, fjordPeninsulaJoin1, ...rest] };
     }
-    if (route.kind === 'sea') return route;
+    if (route.id === 'fjord:fjord-safe-bay-lane' && route.points?.length >= 3) {
+      const points = route.points.map(pt => {
+        const px = seaPixel(pt.x, pt.z);
+        if (px.x >= 1280 && px.x <= 1350 && px.y >= 2340 && px.y <= 2500) {
+          return base.pixelToWorld({ x: 1364, y: px.y }, 0);
+        }
+        return pt;
+      });
+      return { ...route, points };
+    }
+    if (route.kind === 'sea') {
+      const m = route.id?.match(/^northsea:(faith|mindfulness|energy|concentration|wisdom|snow)-sea-approach$/);
+      if (m && dockSafeWaterByIsland.has(m[1]) && route.points?.length >= 2) {
+        const sw = dockSafeWaterByIsland.get(m[1]);
+        return { ...route, points: [...route.points.slice(0, -1), { x: sw.x, y: 0, z: sw.z }] };
+      }
+      return route;
+    }
     const points = route.points.map(sanitizeLandRoutePoint);
     return points.some((point, index) => point !== route.points[index]) ? { ...route, points } : route;
   });
@@ -727,20 +827,13 @@ export function createAntigravityTerrain(base) {
 
   // Pure deterministic spatial memoization for speedAt & heightAt (cuts multi-region pathfinding overhead).
   // Keep A* graph speedAt canonical so fjord->wisdom routing stays on mainland/fjord instead of detouring via peninsula.
-  const speedCache = new Map();
   const heightCache = new Map();
   function spatialKey(x, z, scale = 4) {
     return `${Math.round(x * scale)},${Math.round(z * scale)}`;
   }
   function speedAt(point) {
-    if (isSailing(point)) return 16.8;
-    if (!point || !Number.isFinite(point.x) || !Number.isFinite(point.z)) return base.speedAt(point);
-    const k = spatialKey(point.x, point.z, 2);
-    if (speedCache.has(k)) return speedCache.get(k);
-    const v = base.speedAt(point);
-    if (speedCache.size > 24000) speedCache.clear();
-    speedCache.set(k, v);
-    return v;
+    if (!point || !Number.isFinite(point.x) || !Number.isFinite(point.z)) return 8.4;
+    return isSailing(point) ? 16.8 : 8.4;
   }
   function moveSpeedAt(point) {
     if (!point || !Number.isFinite(point.x) || !Number.isFinite(point.z)) return speedAt(point);
@@ -763,10 +856,11 @@ export function createAntigravityTerrain(base) {
   const lane=[];
   if(oldSea){
     for(let x=1750;x<11600;x+=260){
+      const yCap=x<2350?1600:NORTHERN_WATER_BOUNDS.bottom;
       let bottom=NORTHERN_WATER_BOUNDS.top;
-      for(let y=NORTHERN_WATER_BOUNDS.top;y<=NORTHERN_WATER_BOUNDS.bottom;y+=16){if(!pointWater(x/WATER_PPU,y/(WATER_PPU*WATER_SIN)))break;bottom=y;}
+      for(let y=NORTHERN_WATER_BOUNDS.top;y<=yCap;y+=16){if(!pointWater(x/WATER_PPU,y/(WATER_PPU*WATER_SIN)))break;bottom=y;}
       const p={x:x/WATER_PPU,y:0,z:(bottom-70)/(WATER_PPU*WATER_SIN)};
-      if(sample(p.x,p.z,{radius:.2,boatYaw:0}).walkable)lane.push(p);
+      if(waterHullFits(p.x,p.z,0)&&waterHullFits(p.x,p.z,Math.PI/2))lane.push(p);
     }
     if(lane.length>1)routes.push({id:'ag-certified-northern-water-lane',kind:'sea',regionId:'northsea',points:lane});
     for(let i=0;i<lane.length;i++){

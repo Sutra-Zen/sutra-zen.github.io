@@ -111,7 +111,18 @@
       "sourceParagraphIndex": 8,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "8fbe580b69791e15d1e3337649fe43c52d886c723eca678bbbaa46728fe79dd6"
+      "sourceTextSha256": "8fbe580b69791e15d1e3337649fe43c52d886c723eca678bbbaa46728fe79dd6",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 34,
+            "end": 146,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "ud1.10-ja-p009",
@@ -289,6 +300,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

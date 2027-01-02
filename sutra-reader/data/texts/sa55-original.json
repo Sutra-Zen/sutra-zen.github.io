@@ -14,7 +14,7 @@
     "zh-Hans"
   ],
   "availability": "full",
-  "hasExcerptHighlights": false,
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
       "id": "sa55-five-aggregates-q01-p001",
@@ -30,7 +30,27 @@
       "sourceLocator": "five-aggregates/index.html#sa55 blockquote[1] p[2]",
       "sourceCard": "five-aggregates#sa55",
       "excerptGroup": "five-aggregates#sa55",
-      "zhHans": "一时，佛在波罗［木＊奈］国仙人住处鹿野苑中。"
+      "zhHans": "一时，佛在波罗［木＊奈］国仙人住处鹿野苑中。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 22,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 22,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sa55-five-aggregates-q01-p003",
@@ -38,7 +58,27 @@
       "sourceLocator": "five-aggregates/index.html#sa55 blockquote[1] p[3]",
       "sourceCard": "five-aggregates#sa55",
       "excerptGroup": "five-aggregates#sa55",
-      "zhHans": "尔时，世尊告诸比丘：「我今当说阴及受阴。云何为阴？若所有诸色，若过去、若未来、若现在，若内，若外，若麤、若细，若好、若丑，若远、若近，彼一切总说色阴。随诸所有受、想、行、识亦复如是。彼一切总说受、想、行、识阴，是名为阴。云何为受阴？若色是有漏、是取，若彼色过去、未来、现在，生贪欲、瞋恚、愚痴及余种种上烦恼心法；受、想、行、识亦复如是，是名受阴。」"
+      "zhHans": "尔时，世尊告诸比丘：「我今当说阴及受阴。云何为阴？若所有诸色，若过去、若未来、若现在，若内，若外，若麤、若细，若好、若丑，若远、若近，彼一切总说色阴。随诸所有受、想、行、识亦复如是。彼一切总说受、想、行、识阴，是名为阴。云何为受阴？若色是有漏、是取，若彼色过去、未来、现在，生贪欲、瞋恚、愚痴及余种种上烦恼心法；受、想、行、识亦复如是，是名受阴。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 174,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 174,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sa55-five-aggregates-q01-p004",
@@ -131,10 +171,10 @@
           "這一經把陰與受陰並列定義。"
         ],
         "guidePath": "five-aggregates/index.html",
-        "guideSha256": "4c23c3f1752fecf97b4699e8be2119b18f8dd0b925379ee69e9786c33d8b167d"
+        "guideSha256": "9cd6c502275d40d4b7eda7748a4a636169d82525207f9ad48d21ab95bf40ac00"
       }
     ]
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

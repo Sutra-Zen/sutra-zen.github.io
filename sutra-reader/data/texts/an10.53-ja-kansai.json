@@ -99,7 +99,18 @@
       "sourceParagraphIndex": 7,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "92aa2d45c55a245f27f244a4a51420c9c50ff207e2890904e624c2215b0fef6a"
+      "sourceTextSha256": "92aa2d45c55a245f27f244a4a51420c9c50ff207e2890904e624c2215b0fef6a",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 314,
+            "end": 777,
+            "topics": [
+              "right-effort"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "an10.53-ja-p008",
@@ -157,6 +168,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

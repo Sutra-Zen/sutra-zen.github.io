@@ -27,7 +27,32 @@
       "sourceAnchors": [
         "msdiv21"
       ],
-      "sourceTextSha256": "0746efd56fc7985d19db9960be429bd7f3efae054c5bc6b675583ae3110e7a17"
+      "sourceTextSha256": "0746efd56fc7985d19db9960be429bd7f3efae054c5bc6b675583ae3110e7a17",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 178,
+            "end": 212,
+            "topics": [
+              "eightfold-path"
+            ]
+          },
+          {
+            "start": 251,
+            "end": 278,
+            "topics": [
+              "eightfold-path"
+            ]
+          },
+          {
+            "start": 281,
+            "end": 291,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -73,6 +98,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

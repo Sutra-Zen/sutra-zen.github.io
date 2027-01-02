@@ -53,7 +53,18 @@
       "sourceAnchors": [
         "msdiv421"
       ],
-      "sourceTextSha256": "6c4b8305396d73bb1f3f75329aee2891bdc94ba715d4fe678ef0165fddfa194f"
+      "sourceTextSha256": "6c4b8305396d73bb1f3f75329aee2891bdc94ba715d4fe678ef0165fddfa194f",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 80,
+            "end": 157,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mn148-ja-p004",
@@ -65,7 +76,18 @@
       "sourceParagraphIndex": 4,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "980e76daa8f57cee715ff658bdde3ab8b85aa34fe2681c6350c5cf1fc6f87b0c"
+      "sourceTextSha256": "980e76daa8f57cee715ff658bdde3ab8b85aa34fe2681c6350c5cf1fc6f87b0c",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 80,
+            "end": 168,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mn148-ja-p005",
@@ -77,7 +99,18 @@
       "sourceParagraphIndex": 5,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "703ecc5184ad178712c26c89b59786bc9e8e907432d3aefdce31c57b63083ce9"
+      "sourceTextSha256": "703ecc5184ad178712c26c89b59786bc9e8e907432d3aefdce31c57b63083ce9",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 79,
+            "end": 354,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mn148-ja-p006",
@@ -89,7 +122,18 @@
       "sourceParagraphIndex": 6,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "d06d7ad30c18891e368e3c0c67e87db0430d63f36bd7074ff87482ae17892c6c"
+      "sourceTextSha256": "d06d7ad30c18891e368e3c0c67e87db0430d63f36bd7074ff87482ae17892c6c",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 120,
+            "end": 135,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mn148-ja-p007",
@@ -101,7 +145,18 @@
       "sourceParagraphIndex": 7,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "64886fd91b0f0e371d70a55024c66e81d5794abe2d8863d373e19d91ff954f1d"
+      "sourceTextSha256": "64886fd91b0f0e371d70a55024c66e81d5794abe2d8863d373e19d91ff954f1d",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 135,
+            "end": 156,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mn148-ja-p008",
@@ -377,7 +432,18 @@
       "sourceParagraphIndex": 29,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "443f118cfd496fd41a1a5633c5c2835993c4ea4d90353a1819ae6977281a3e6d"
+      "sourceTextSha256": "443f118cfd496fd41a1a5633c5c2835993c4ea4d90353a1819ae6977281a3e6d",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 0,
+            "end": 10,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -423,6 +489,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

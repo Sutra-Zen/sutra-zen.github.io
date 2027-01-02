@@ -43,7 +43,32 @@
       "sourceParagraphId": "sn12.15-ja-p003",
       "sourceIdIsLocal": true,
       "sourceParagraphIndex": 3,
-      "sourceTag": "p"
+      "sourceTag": "p",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 172,
+            "end": 195,
+            "topics": [
+              "twelve-links"
+            ]
+          },
+          {
+            "start": 201,
+            "end": 227,
+            "topics": [
+              "twelve-links"
+            ]
+          },
+          {
+            "start": 313,
+            "end": 340,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn12.15-ja-p004",
@@ -81,6 +106,7 @@
     "license": "CC BY-NC-ND 3.0",
     "sourceUrl": "https://suttacentral.net/sn12.15/jpn/kansai"
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

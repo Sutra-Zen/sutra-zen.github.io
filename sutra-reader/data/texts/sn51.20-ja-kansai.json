@@ -39,7 +39,18 @@
       "sourceParagraphIndex": 2,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "e9ff31d006ff2e311dc142fdef0338d665bfe4265695dd54cdae68e38b5d5d38"
+      "sourceTextSha256": "e9ff31d006ff2e311dc142fdef0338d665bfe4265695dd54cdae68e38b5d5d38",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 113,
+            "end": 480,
+            "topics": [
+              "iddhipada"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn51.20-ja-p003",
@@ -385,6 +396,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

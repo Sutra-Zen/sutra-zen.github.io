@@ -27,7 +27,39 @@
       "sourceAnchors": [
         "msdiv48"
       ],
-      "sourceTextSha256": "dcb3a388ee1eda9aebf9e3c297c1abe7f49b18b2d50bf9fded5a20e87301e1db"
+      "sourceTextSha256": "dcb3a388ee1eda9aebf9e3c297c1abe7f49b18b2d50bf9fded5a20e87301e1db",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 89,
+            "end": 127,
+            "topics": [
+              "five-aggregates"
+            ]
+          },
+          {
+            "start": 269,
+            "end": 276,
+            "topics": [
+              "five-aggregates"
+            ]
+          },
+          {
+            "start": 336,
+            "end": 344,
+            "topics": [
+              "five-aggregates"
+            ]
+          },
+          {
+            "start": 569,
+            "end": 576,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn22.48-ja-p002",
@@ -85,6 +117,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }
