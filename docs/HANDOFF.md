@@ -1,3 +1,31 @@
+# 2027-01-02｜全站與遊戲殘留墨綠／藍灰介面全面排查與 iOS 捲軸去背修正
+
+接續 `main`（PR #271，`cead819`），依作者於實體 iPad PWA 回報之 3 張實拍截圖與「全面檢查」要求，並經作者核准發佈（「剛才改綠底那些可發佈上線」），於分支 `fix/theme-audit-loading-scroll-music-ending` 針對全站與遊戲全部靜態及動態注入樣式表進行逐色排查並完成修正（`game25D/`、`docs/mindfulness/assets/`、三十七道品地圖語意四色、`map-topic-resources.css` 三卡色、既有單例 `music.js`/`no-zoom.js`/`sutra-modal.js`/`reader-host.js`/`store.js`/`eligibility.js`/`selectors.js` 與 `googlee0c995331ec518ae.html` 均維持原樣）：
+
+## 修改內容
+1. **作者回報 3 項實機畫面修正**
+   - **載入畫面殘留墨綠底（`#234b48`）**：`game25D/region.css` 以 ID 選擇器 `#wisdom-loading` 蓋過 `.ag-loading`。於 `game_antigravity/styles.css` 改以 `#wisdom-loading.ag-loading, .ag-loading` 覆寫為深胡桃木底（`rgba(34, 24, 18, 0.97) !important`），並將載入失敗連結 `#wisdom-loading.ag-loading a` 改為暖金 `#f7d47c`。
+   - **iPad《山海古圖》捲軸去背變白底**：`game_antigravity/styles.css` 原在 `html[data-ag-ios-webkit="1"] .ag-overview__map-wrap.ag-scroll-overview-wrap` 寫死淺米白 `#f3e6cc`，導致透明捲軸四隅露出白框；改為與外框 `.ag-overview__shell` 同色之不透明胡桃深底 `#211811`（保留 iOS Safari Top-Layer 平面合成安全且恢復無縫去背），並同步將一般 fallback `.ag-overview__map-wrap` 底色由 `#147da5` 改為 `#211811`。
+   - **設定頁「關閉音樂」按鈕仍為藍灰底＋焦點外框亮青色**：`play/audio/music.js` 於執行期動態附加 `play/audio/music.css`（`.game-music-toggle` 原為 `#192d3ce8`），同時 `game25D/region.css` 設 `button:focus-visible { outline: 3px solid #b5f0ff; }`。已同步更新 `play/audio/music.css` 並於 `game_antigravity/styles.css` 以高權重規則 `.ag-settings [data-game-music-settings] .game-music-toggle` 統一為暖胡桃木按鈕，並將全遊戲與心靈城池 `:focus-visible` 改為暖金 `#f7d47c`（不動 `play/audio/music.js` 以保單例穩定）。
+2. **全面排查額外發現之 7 處殘留墨綠／藍灰／亮青介面一併修正**
+   - **左下虛擬搖桿（`#wisdom-stick .sz-joystick`）**：`game3D/joystick.js` 動態注入亮青色搖桿；於 `game_antigravity/styles.css` 以高權重覆寫為暖胡桃木圓盤＋暖金奶油搖桿球。
+   - **地圖登船提示與區域名牌**：於 `game_antigravity/styles.css` 覆寫 `game25D/continuous/continuous.css` 之 `.continuous-boarding-hint`（原 `#111b1ed9`）與 `.continuous-region-name`（原 `#0d141bc9`）為暖胡桃底與暖金邊框。
+   - **故事對話「略過」與停用按鈕**：於 `game_antigravity/styles.css` 覆寫 `play/story/dialogue.css` 之 `.story-dialogue__skip` 與 `:disabled` 按鈕，消除藍灰與冷青漸層。
+   - **心靈城池念頭浮窗與焦點框**：更新 `play/city/thoughts.css` 與 `game_antigravity/city.html`（覆寫 `scene.css` `#c7f7f4` 亮青焦點框與藍灰底色）。
+   - **旅程結局畫面與過場畫布遮罩**：更新 `play/ending/ending.css`、`play/ending/ending.js`（由冷藍黑 `#111c24`／`#172431` 與墨綠 `#263425` 改為深暖褐 `#1c140f`／`#2e2218`／`#3b2b1d`）及 `game_antigravity/cutscenes.js` 畫布漸層遮罩。
+   - **佛典出處總覽（`play/sources.html`，設定頁直連）**：由舊墨綠灰（`#334d44`／`#365f54`／`#e5ecde`）改為 A 方案溫潤宣紙＋胡桃木（`#f8f3e8`／`#3b2a1d`／`#845428`／`#efe7d8`）。
+   - **純粹讀經夜間狀態列與詞彙浮窗陰影**：更新 `sutra-reader/reader.js`（夜間 `theme-color` 由 `#232622` 對齊 `--paper` `#1e1813`）、`sutra-reader/reader.css`（`.glossary-popover` 陰影由 `#18201836` 改為 `#2a1f1736`），並同步全 `sutra-reader` 快取版號至 `sutra-reader-20270102-1`（`index.html`、`reader.js`、`offline.js`、`sw.js`）。
+3. **遊戲快取版號同步（`theme-audit-20270102-1`）**
+   - 同步更新 `game_antigravity/{index,shelf,city}.html`、`game_antigravity/{app,story-overlay}.js` 與 `play/ending/ending.js`。
+
+## 驗證
+- **靜態與完整性檢查**：全修改 JS `node --check`、`python3 -B scripts/build-seo.py --check`、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-book-reading-meta.py --check`、`python3 -B scripts/build-sutra-covers.py --check`、`node play/route/check-route.mjs`（16,384 子集＋14 本循序完讀）、HSV 色彩自動掃描、單例模組引用版號掃描、`googlee0c995331ec518ae.html` SHA-256（`05359eab14af...`）及 `game25D/` 零修改確認，全數通過。
+- **Playwright 雙引擎視覺驗證（Linux WebKitGTK 模擬 iPad Safari UA＋`data-ag-ios-webkit="1"`＋`ag-standalone` 與 Headless Chromium，0 JS 錯誤）**：
+  - 逐張目視比對 15 張實拍截圖（載入畫面、主畫面、活地圖與新暖金虛擬搖桿、書架地圖、山海古圖 iOS 去背、設定頁與底部「關閉音樂」＋暖金焦點框、旅程結局、心靈城池彈窗、故事對話框、首頁三十七道品彈窗、獨立閱讀器經文彈窗、純粹讀經夜間模式、`play/sources.html`、手機直式繪本書架），確認零殘留墨綠／藍灰／亮青介面元件。
+- **未驗證限制**：本次瀏覽器驗證為 Linux Headless Chromium 與 WebKitGTK（含模擬 iPad Safari UA 與 `data-ag-ios-webkit="1"`），非實體 iPad／iPhone Safari 或主畫面 PWA 實機測試；發佈上線後仍建議於實體裝置複測。
+
+---
+
 # 2027-01-02｜《四向四果與十結》第 2 幕（S02）最上排左右金光與斷鏈局部精修對齊
 
 接續 `main`（PR #270，`aee6c41`），依作者回報與核准發佈指令（「可以发布上线」），於分支 `art/four-fruits-s02-top-fields-align` 以本地像素級水彩紋理與原畫斷鏈筆觸局部精修 `four-fruits-ten-fetters/book/images/wide/S02-top-fields-v4.webp`（未動用 AI 生圖，四語疊字座標零改動；`docs/mindfulness/assets/`、`game25D/`、既有單例 `store.js`/`eligibility.js`/`selectors.js`/`no-zoom.js`/`sutra-modal.js` 與 `googlee0c995331ec518ae.html` 維持原樣）：

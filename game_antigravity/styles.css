@@ -54,6 +54,21 @@ body.ag-app {
   -webkit-text-size-adjust: 100%;
 }
 
+body.ag-app :is(button, a, select, input):focus-visible {
+  outline: 3px solid #f7d47c;
+  outline-offset: 2px;
+}
+
+body.ag-app .continuous-boarding-hint {
+  background: rgba(38, 28, 20, 0.92);
+  border-color: rgba(247, 219, 152, 0.52);
+}
+
+body.ag-app .continuous-region-name {
+  background: rgba(34, 24, 18, 0.86);
+  border-color: rgba(247, 219, 152, 0.45);
+}
+
 /* iPadOS/iOS standalone PWA with black-translucent status bar: 100% / 100dvh stops 24px short of the bottom;
    100lvh covers the entire physical screen edge-to-edge without any bottom strip. */
 @media all and (display-mode: standalone) {
@@ -1088,6 +1103,35 @@ body[data-ag-world-state="error"] .continuous-boarding-hint {
   height: 100%;
 }
 
+#ag-stick-wrap #wisdom-stick .sz-joystick {
+  border-color: rgba(247, 219, 152, 0.72);
+  background: radial-gradient(circle at 43% 37%, rgba(245, 214, 146, 0.24), rgba(38, 27, 19, 0.68) 70%);
+  box-shadow: inset 0 0 0 7px rgba(247, 219, 152, 0.1), 0 5px 24px rgba(20, 13, 8, 0.36);
+}
+
+#ag-stick-wrap #wisdom-stick .sz-joystick::before {
+  border-color: rgba(250, 228, 174, 0.38);
+}
+
+#ag-stick-wrap #wisdom-stick .sz-joystick__thumb {
+  border-color: rgba(255, 245, 216, 0.92);
+  background: radial-gradient(circle at 36% 27%, #fff3cf, #e8b85c 68%, #c78b2e);
+  box-shadow: inset 0 2px 5px rgba(255, 250, 232, 0.6), 0 4px 13px rgba(38, 24, 10, 0.45);
+}
+
+#ag-stick-wrap #wisdom-stick .sz-joystick.is-active {
+  border-color: #ffe6a3;
+}
+
+#ag-stick-wrap #wisdom-stick .sz-joystick.is-active .sz-joystick__thumb {
+  box-shadow: inset 0 2px 5px rgba(255, 252, 238, 0.72), 0 3px 17px rgba(247, 212, 124, 0.52);
+}
+
+#ag-stick-wrap #wisdom-stick .sz-joystick:focus-visible {
+  outline: 3px solid #f7d47c;
+  outline-offset: 4px;
+}
+
 /* Bottom-Right Contextual Action Stack (dock transfer + optional review pill + primary CTA) */
 .ag-cta-stack {
   position: absolute;
@@ -1335,6 +1379,19 @@ body[data-ag-world-state="error"] .continuous-boarding-hint {
   border-color: rgba(247, 219, 152, 0.78);
 }
 
+.ag-story-host .story-dialogue__skip {
+  background: rgba(54, 40, 29, 0.85);
+  color: #efe5cf;
+  border-color: rgba(242, 206, 134, 0.42);
+}
+
+.ag-story-host .story-dialogue__next:is(:disabled, [aria-disabled="true"]),
+.ag-story-host .story-dialogue__city:is(:disabled, [aria-disabled="true"]) {
+  background: linear-gradient(180deg, #b8a68b, #97856b);
+  color: #2f2216;
+  border-color: rgba(235, 214, 178, 0.45);
+}
+
 @media (max-width: 600px) {
   .ag-story-host .story-dialogue--has-city-cta .story-dialogue__actions {
     flex-direction: column;
@@ -1484,7 +1541,7 @@ html[data-ag-ios-webkit="1"] .ag-scroll-map {
 }
 
 html[data-ag-ios-webkit="1"] .ag-overview__map-wrap.ag-scroll-overview-wrap {
-  background-color: #f3e6cc;
+  background-color: #211811;
   isolation: auto;
 }
 
@@ -1549,6 +1606,7 @@ html[data-ag-ios-webkit="1"] .ag-overview__close {
 }
 
 /* ---------- Loading Card ---------- */
+#wisdom-loading.ag-loading,
 .ag-loading {
   position: absolute;
   inset: 0;
@@ -1556,7 +1614,11 @@ html[data-ag-ios-webkit="1"] .ag-overview__close {
   display: grid;
   place-items: center;
   padding: 24px;
-  background: rgba(44, 32, 23, 0.97);
+  background: rgba(34, 24, 18, 0.97) !important;
+}
+
+#wisdom-loading.ag-loading a {
+  color: #f7d47c;
 }
 
 .ag-loading__card {
@@ -1756,7 +1818,7 @@ html[data-ag-ios-webkit="1"] .ag-overview__close {
   border-radius: 14px;
   overflow: hidden;
   border: 1px solid rgba(247, 219, 152, 0.32);
-  background: #147da5;
+  background: #211811;
 }
 
 .continuous-world .ag-overview__canvas {
@@ -2233,6 +2295,22 @@ html[data-ag-ios-webkit="1"] .ag-overview__close {
   margin: 0 0 7px;
   font-size: 14px;
   color: #f4d68c;
+}
+
+.ag-settings [data-game-music-settings] .game-music-toggle {
+  min-height: 40px;
+  padding: 8px 14px;
+  border: 1px solid rgba(247, 219, 152, 0.36) !important;
+  border-radius: 12px !important;
+  background: rgba(54, 40, 29, 0.92) !important;
+  color: #fff6e0 !important;
+  font: 600 13.5px/1.35 "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.ag-settings [data-game-music-settings] .game-music-toggle:hover {
+  background: rgba(70, 52, 37, 0.96) !important;
+  border-color: rgba(247, 219, 152, 0.68) !important;
 }
 
 .ag-settings__row {

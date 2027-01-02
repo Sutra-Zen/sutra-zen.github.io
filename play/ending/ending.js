@@ -17,7 +17,7 @@ const SPEEDS = Object.freeze([1, 1.5, 2]);
 const clamp = (n,min,max) => Math.max(min,Math.min(max,n));
 const getEvent = id => EVENT_BY_ID instanceof Map ? EVENT_BY_ID.get(id) : EVENT_BY_ID[id];
 export function initializeJourneyEnding({host=document.body,onCheckpoint,onComplete,onShelf,onOpenSource,t,eventText,eventSource,onLocaleChange}={}) {
- const styleURL=new URL('./ending.css?v=ipad-landscape-20261224-1',import.meta.url).href;
+ const styleURL=new URL('./ending.css?v=theme-audit-20270102-1',import.meta.url).href;
  if(![...document.querySelectorAll('link[rel=stylesheet]')].some(n=>n.href===styleURL)) {
   const link=document.createElement('link');link.rel='stylesheet';link.href=styleURL;document.head.append(link);
  }
@@ -219,7 +219,7 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   if(artCanvas.height!==ch)artCanvas.height=ch;
   const ctx=artCanvas.getContext('2d');if(!ctx)return;
   ctx.setTransform(dpr,0,0,dpr,0,0);
-  ctx.fillStyle='#111c24';ctx.fillRect(0,0,w,h);
+  ctx.fillStyle='#1c140f';ctx.fillRect(0,0,w,h);
   const wideLandscape=w>h&&(w/h)>=17/9;
   const scale=wideLandscape?Math.max(w/art.naturalWidth,h/art.naturalHeight):Math.min(w/art.naturalWidth,h/art.naturalHeight);
   const dw=art.naturalWidth*scale,dh=art.naturalHeight*scale;
@@ -228,12 +228,12 @@ export function initializeJourneyEnding({host=document.body,onCheckpoint,onCompl
   ctx.drawImage(art,dx,dy,dw,dh);
   const grad=ctx.createLinearGradient(0,0,0,h);
   if(phase==='page-complete'){
-   grad.addColorStop(0,'rgba(17,28,36,0)');grad.addColorStop(0.68,'rgba(17,28,36,0)');grad.addColorStop(1,'rgba(17,28,36,0.53)');
+   grad.addColorStop(0,'rgba(28,20,15,0)');grad.addColorStop(0.68,'rgba(28,20,15,0)');grad.addColorStop(1,'rgba(28,20,15,0.53)');
   }else if(phase==='verse'){
-   grad.addColorStop(0,'rgba(17,28,36,0.13)');grad.addColorStop(0.65,'rgba(17,28,36,0)');grad.addColorStop(1,'rgba(17,28,36,0.47)');
+   grad.addColorStop(0,'rgba(28,20,15,0.13)');grad.addColorStop(0.65,'rgba(28,20,15,0)');grad.addColorStop(1,'rgba(28,20,15,0.47)');
   }else{
-   grad.addColorStop(0,'rgba(16,24,33,0.33)');grad.addColorStop(0.42,'rgba(16,24,33,0.55)');
-   grad.addColorStop(0.72,'rgba(16,24,33,0.60)');grad.addColorStop(1,'rgba(16,24,33,0.65)');
+   grad.addColorStop(0,'rgba(24,17,12,0.33)');grad.addColorStop(0.42,'rgba(24,17,12,0.55)');
+   grad.addColorStop(0.72,'rgba(24,17,12,0.60)');grad.addColorStop(1,'rgba(24,17,12,0.65)');
   }
   ctx.fillStyle=grad;ctx.fillRect(0,0,w,h);
   art.style.display='none';

@@ -173,10 +173,10 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       // the duplicate DOM <img> and scrim layers on every viewport (fixes double-scrim
       // darkening and iOS/iPadOS Safari 3-layer GPU eviction).
       const grad = ctx.createLinearGradient(0, 0, 0, ch);
-      grad.addColorStop(0, 'rgba(6,12,18,0.56)');
-      grad.addColorStop(0.26, 'rgba(9,17,25,0.24)');
-      grad.addColorStop(0.64, 'rgba(9,17,25,0.38)');
-      grad.addColorStop(1, 'rgba(5,10,15,0.80)');
+      grad.addColorStop(0, 'rgba(24,16,10,0.56)');
+      grad.addColorStop(0.26, 'rgba(24,16,10,0.24)');
+      grad.addColorStop(0.64, 'rgba(24,16,10,0.38)');
+      grad.addColorStop(1, 'rgba(16,11,7,0.80)');
       ctx.fillStyle = grad;
       ctx.fillRect(0, 0, cw, ch);
       canvasPainted = true;
