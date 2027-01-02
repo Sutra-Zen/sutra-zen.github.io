@@ -2589,7 +2589,7 @@ export function createWorldController({
       },
       {
         cls: 'ag-sandsea-seam',
-        url: new URL('./assets/sandsea-seam-patch.webp?v=boat-island-sandsea-20270102-1', import.meta.url).href,
+        url: new URL('./assets/sandsea-seam-patch.webp?v=sandsea-border-20270102-1', import.meta.url).href,
         left: '2660px',
         top: '1900px',
         width: '1040px',

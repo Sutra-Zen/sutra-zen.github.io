@@ -1,3 +1,21 @@
+# 2027-01-02｜正念沙海補丁左側羽化邊緣綠縫修正
+
+接續 `main`（PR #273，`3578fdd`），針對作者於實體 iPad 實測回報之正念沙海小貓左側垂直綠縫，於分支 `fix/sandsea-left-edge-green-seam` 完成修正（`game25D/`、`googlee0c995331ec518ae.html` 與其餘檔案維持原樣）：
+
+## 問題成因與修改內容
+1. **成因**：PR #273 重新合成 `game_antigravity/assets/sandsea-seam-patch.webp` 時，外框約 56px 羽化邊緣（`x=0..56`）混入底圖深綠草影（`x=20..44` 處由金沙 `(255,178,47)` 變暗橄欖綠 `(159,129,30)`），使圖塊左緣（圖集 `x≈2660..2716`）在沙地上出現垂直綠痕。
+2. **修正（`game_antigravity/assets/sandsea-seam-patch.webp`、`game_antigravity/world.js`、`game_antigravity/app.js`、`game_antigravity/index.html`）**：
+   - 以 `6b211a2` 原版 `sandsea-seam-patch.webp` 為底，僅在內部安全範圍（`x=100..900, y=340..960`，32px 平滑羽化）保留 PR #273 中央四古鏡間的水平色差均衡成果，四邊外圍 100px 羽化框與原透明通道完全還原為未受污染的金沙，並以 `exact=True, quality=92` 儲存。
+   - 同步升版快取查詢參數至 `sandsea-border-20270102-1`（`world.js`、`app.js`、`index.html`）。
+
+## 驗證
+- 像素驗證：外圍 95px 邊界 `max Alpha diff = 0`，`x=16..40`（`y=700/800`）已完全恢復為純金沙 `(247,163,34)`–`(255,180,48)`；中央 `x=470..550` 色彩曲線維持平滑無斷層。
+- 靜態檢查：`node --check`（`world.js`/`app.js`）、`python3 -B scripts/build-seo.py --check`、`googlee0c995331ec518ae.html` SHA-256（`05359eab14af...`）與 `game25D/` 零改動皆通過。
+- Linux WebKitGTK（模擬 iPad Safari UA）實拍 4 處邊界截圖（小貓左側回報位置、中央四古鏡、右側綠洲、上下邊緣，0 JS 錯誤）：目視確認綠色接縫完全消失、中央四古鏡無色差與重影、四邊自然融合。
+- **未驗證限制**：本次為 Linux WebKitGTK 實拍驗證，尚未於實體 iPad／iPhone Safari 主畫面 PWA 實機確認；待作者核准合併上線後即可於實機複測。
+
+---
+
 # 2027-01-02｜北境之海全島船隻避樹禁航、正念沙海色差接縫修復、iOS PWA 背景返回音樂恢復與繪本經文頂端開啟
 
 接續 `main`（PR #272，`6b211a2`），依作者回報與授權發佈指令（「修好可直接發佈上線」「排查完跟前面的可一起發佈上線」「另外閱讀繪本的時候，如果點選下面的經典進去閱讀電子書，應該要內定會從最上面開始」），於分支 `fix/boat-island-clearance-sandsea-seam` 完成四項修正（`game25D/`、`docs/mindfulness/assets/`、既有單例 `store.js`/`eligibility.js`/`selectors.js`/`no-zoom.js`/`sutra-modal.js` 與 `googlee0c995331ec518ae.html` 維持原樣）：
