@@ -1,8 +1,8 @@
-import { getLanguage, setLanguage, onLanguageChange, localized, t } from './i18n.js?v=sutra-reader-20270101-3';
-import { getState, setPrefs, getPosition, getResume, savePosition } from './state.js?v=sutra-reader-20270101-3';
-import { preloadGlossary, lookupWord, extractWordAtPoint, decoratePaliTerms, createGlossaryPopover } from './glossary.js?v=sutra-reader-20270101-3';
+import { getLanguage, setLanguage, onLanguageChange, localized, t } from './i18n.js?v=sutra-reader-20270102-1';
+import { getState, setPrefs, getPosition, getResume, savePosition } from './state.js?v=sutra-reader-20270102-1';
+import { preloadGlossary, lookupWord, extractWordAtPoint, decoratePaliTerms, createGlossaryPopover } from './glossary.js?v=sutra-reader-20270102-1';
 
-const RELEASE = 'sutra-reader-20270101-3';
+const RELEASE = 'sutra-reader-20270102-1';
 const SHELF_TONES = ['sz-gold', 'sz-blue', 'sz-blue', 'sz-ochre', 'sz-blue', 'sz-plum', 'sz-rust', 'sz-ochre', 'sz-rust', 'sz-blue', 'sz-plum', 'sz-sage', 'sz-blue', 'sz-rust'];
 function topicCoverUrl(topic) {
   return new URL(`./covers/${topic.id}.webp?v=${RELEASE}`, location.href).href;
@@ -112,7 +112,7 @@ function resolve(route) {
 function applyPrefs() {
   document.documentElement.dataset.theme = prefs.theme;
   document.documentElement.style.setProperty('--body-size', `${prefs.font}px`);
-  document.querySelector('meta[name="theme-color"]').content = { white: '#ffffff', warm: '#f6f1e7', night: '#232622' }[prefs.theme];
+  document.querySelector('meta[name="theme-color"]').content = { white: '#ffffff', warm: '#f6f1e7', night: '#1e1813' }[prefs.theme];
   app.classList.toggle('font-xl', prefs.font === 28);
   app.classList.toggle('ruby-hidden', !prefs.ruby);
   app.classList.toggle('lookup-disabled', !prefs.wordLookup);
