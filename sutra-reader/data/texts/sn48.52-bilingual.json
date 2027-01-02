@@ -83,7 +83,36 @@
       ],
       "kind": "prose",
       "zhHant": "比丘們！猶如只要重閣的屋頂未被吊起，就還未有椽的固定；就還未有椽的確立，比丘們！但當重閣的屋頂已被吊起，然後有椽的固定；然後有椽的確立。同樣的，比丘們！只要聖弟子的聖智未被生起，就還未有四根的固定；就還未有四根的確立，比丘們！但當聖弟子的聖智已被生起，然後有四根的固定；然後有四根的確立。",
-      "zhHans": "比丘们！犹如只要重阁的屋顶未被吊起，就还未有椽的固定；就还未有椽的确立，比丘们！但当重阁的屋顶已被吊起，然后有椽的固定；然后有椽的确立。同样的，比丘们！只要圣弟子的圣智未被生起，就还未有四根的固定；就还未有四根的确立，比丘们！但当圣弟子的圣智已被生起，然后有四根的固定；然后有四根的确立。"
+      "zhHans": "比丘们！犹如只要重阁的屋顶未被吊起，就还未有椽的固定；就还未有椽的确立，比丘们！但当重阁的屋顶已被吊起，然后有椽的固定；然后有椽的确立。同样的，比丘们！只要圣弟子的圣智未被生起，就还未有四根的固定；就还未有四根的确立，比丘们！但当圣弟子的圣智已被生起，然后有四根的固定；然后有四根的确立。",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 424,
+            "topics": [
+              "five-roots-powers"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 144,
+            "topics": [
+              "five-roots-powers"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 144,
+            "topics": [
+              "five-roots-powers"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn48.52-u006",
@@ -97,7 +126,36 @@
       ],
       "kind": "prose",
       "zhHant": "哪四個呢？信根、活力根、念根、定根。",
-      "zhHans": "哪四个呢？信根、活力根、念根、定根。"
+      "zhHans": "哪四个呢？信根、活力根、念根、定根。",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 70,
+            "topics": [
+              "five-roots-powers"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 18,
+            "topics": [
+              "five-roots-powers"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 18,
+            "topics": [
+              "five-roots-powers"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn48.52-u007",
@@ -111,7 +169,36 @@
       ],
       "kind": "prose",
       "zhHant": "比丘們！如果聖弟子是有慧者，隨之而行的信確立；隨之而行的活力確立；隨之而行的念確立；隨之而行的定確立。」",
-      "zhHans": "比丘们！如果圣弟子是有慧者，随之而行的信确立；随之而行的活力确立；随之而行的念确立；随之而行的定确立。」"
+      "zhHans": "比丘们！如果圣弟子是有慧者，随之而行的信确立；随之而行的活力确立；随之而行的念确立；随之而行的定确立。」",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 127,
+            "topics": [
+              "five-roots-powers"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 52,
+            "topics": [
+              "five-roots-powers"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 52,
+            "topics": [
+              "five-roots-powers"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -167,7 +254,7 @@
       }
     }
   ],
-  "hasExcerptHighlights": false,
+  "hasExcerptHighlights": true,
   "conversion": {
     "engine": "opencc-python-reimplemented",
     "version": "0.1.7",
@@ -367,6 +454,6 @@
     "sha256": "2745ea68dd417de6a6c8c7091546e4b854fa4f3dde33e1f5422a199f5724f444",
     "sourceExcerpts": []
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

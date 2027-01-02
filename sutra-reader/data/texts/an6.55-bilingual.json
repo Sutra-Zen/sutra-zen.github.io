@@ -256,7 +256,36 @@
       ],
       "kind": "prose",
       "zhHant": "「同樣的，受那！過於發動活力，則導向掉舉；鬆弛的活力，則導向懈怠。",
-      "zhHans": "「同样的，受那！过于发动活力，则导向掉举；松弛的活力，则导向懈怠。"
+      "zhHans": "「同样的，受那！过于发动活力，则导向掉举；松弛的活力，则导向懈怠。",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 124,
+            "topics": [
+              "right-effort"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 33,
+            "topics": [
+              "right-effort"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 33,
+            "topics": [
+              "right-effort"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "an6.55-u019",
@@ -269,7 +298,36 @@
       ],
       "kind": "prose",
       "zhHant": "受那！因此，在這裡，你應該確立活力的平衡，以及通達諸根的平衡，並且應在那裡取［禪］相。」",
-      "zhHans": "受那！因此，在这里，你应该确立活力的平衡，以及通达诸根的平衡，并且应在那里取［禅］相。」"
+      "zhHans": "受那！因此，在这里，你应该确立活力的平衡，以及通达诸根的平衡，并且应在那里取［禅］相。」",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 127,
+            "topics": [
+              "right-effort"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 44,
+            "topics": [
+              "right-effort"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 44,
+            "topics": [
+              "right-effort"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "an6.55-u020",
@@ -645,7 +703,7 @@
       }
     }
   ],
-  "hasExcerptHighlights": false,
+  "hasExcerptHighlights": true,
   "conversion": {
     "engine": "opencc-python-reimplemented",
     "version": "0.1.7",
@@ -879,6 +937,6 @@
     "sha256": "4deb44ece39994b6e2f4be976d3f66b7f28d089d202f8ed0dd1aa947a9e4b772",
     "sourceExcerpts": []
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

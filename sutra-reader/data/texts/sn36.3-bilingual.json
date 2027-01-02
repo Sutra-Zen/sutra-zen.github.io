@@ -29,7 +29,43 @@
       ],
       "kind": "prose",
       "zhHant": "「比丘們！有這三受，哪三個呢？樂受、苦受、不苦不樂受。",
-      "zhHans": "「比丘们！有这三受，哪三个呢？乐受、苦受、不苦不乐受。"
+      "zhHans": "「比丘们！有这三受，哪三个呢？乐受、苦受、不苦不乐受。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 27,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 27,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "start": 0,
+            "end": 44,
+            "topics": [
+              "twelve-links"
+            ]
+          },
+          {
+            "start": 57,
+            "end": 96,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn36.3-u002",
@@ -42,7 +78,36 @@
       ],
       "kind": "prose",
       "zhHant": "比丘們！對樂受的貪煩惱潛在趨勢應該被捨斷，對苦受的嫌惡煩惱潛在趨勢應該被捨斷，對不苦不樂受的無明煩惱潛在趨勢應該被捨斷。",
-      "zhHans": "比丘们！对乐受的贪烦恼潜在趋势应该被舍断，对苦受的嫌恶烦恼潜在趋势应该被舍断，对不苦不乐受的无明烦恼潜在趋势应该被舍断。"
+      "zhHans": "比丘们！对乐受的贪烦恼潜在趋势应该被舍断，对苦受的嫌恶烦恼潜在趋势应该被舍断，对不苦不乐受的无明烦恼潜在趋势应该被舍断。",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 265,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 60,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 60,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn36.3-u003",
@@ -192,7 +257,7 @@
       }
     }
   ],
-  "hasExcerptHighlights": false,
+  "hasExcerptHighlights": true,
   "conversion": {
     "engine": "opencc-python-reimplemented",
     "version": "0.1.7",
@@ -392,6 +457,6 @@
     "sha256": "5d528b66b219b0b0162ba2f00d0da914741047855cbc36746378638486c45ee9",
     "sourceExcerpts": []
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

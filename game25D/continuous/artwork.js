@@ -201,6 +201,66 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
  const canvasPeakScenery=canvasScenery.filter(item=>item.spec.peakGroup);
  const canvasPreTimberScenery=canvasScenery.filter(item=>!item.spec.afterTimber&&!item.spec.peakGroup);
  const canvasPostTimberScenery=canvasScenery.filter(item=>item.spec.afterTimber&&!item.spec.peakGroup);
+ let maskScratchCanvas=null;
+ const canvasOceanMasks=[],canvasPieceClips=new Map();
+
+ async function applyCanvasOceanOverrides({oceanUrl=null,maskSpecs=[],pieceClips=null}={}){
+  if(disposed||!useViewportCanvas)return{applied:0,skipped:0,oceanOverridden:false};
+  let oceanOverridden=false,applied=0,skipped=0;
+  const tasks=[];
+  if(oceanUrl){
+   tasks.push((async()=>{
+    try{
+     const img=new Image();img.src=oceanUrl;await img.decode();
+     if(img.naturalWidth){canvasOcean.image=img;oceanOverridden=true;}
+    }catch{}
+   })());
+  }
+  if(pieceClips&&typeof pieceClips==='object'){
+   for(const [id,poly] of Object.entries(pieceClips)){
+    if(Array.isArray(poly)&&poly.length>=3)canvasPieceClips.set(id,poly);
+   }
+  }
+  if(Array.isArray(maskSpecs)&&maskSpecs.length){
+   const byId=new Map();
+   const addTarget=(id,entry)=>{if(!id)return;const list=byId.get(id)||[];list.push(entry);byId.set(id,list);};
+   for(const item of canvasNorthern)addTarget(item.frame?.id,item);
+   for(const item of canvasPeakScenery)addTarget(item.spec?.id,item);
+   for(const item of canvasPreTimberScenery)addTarget(item.spec?.id,item);
+   for(const item of canvasPostTimberScenery)addTarget(item.spec?.id,item);
+   const MAX_MASK_DIM=512;
+   for(const spec of maskSpecs){
+    const targets=byId.get(spec?.id);
+    if(!targets?.length){skipped++;continue;}
+    if(spec.maskCanvas){
+     canvasOceanMasks.push(spec.maskCanvas);
+     for(const target of targets)target.maskCanvas=spec.maskCanvas;
+     applied++;
+     continue;
+    }
+    if(!spec?.maskUri){skipped++;continue;}
+    tasks.push((async()=>{
+     try{
+      const maskImg=new Image();maskImg.src=spec.maskUri;await maskImg.decode();
+      const nw=maskImg.naturalWidth||spec.nativeSize?.[0]||512;
+      const nh=maskImg.naturalHeight||spec.nativeSize?.[1]||512;
+      const scale=Math.min(1,MAX_MASK_DIM/Math.max(1,nw,nh));
+      const mw=Math.max(1,Math.round(nw*scale)),mh=Math.max(1,Math.round(nh*scale));
+      const mc=doc.createElement('canvas');mc.width=mw;mc.height=mh;
+      const mg=mc.getContext('2d');if(!mg){skipped++;return;}
+      mg.drawImage(maskImg,0,0,mw,mh);
+      canvasOceanMasks.push(mc);
+      for(const target of targets)target.maskCanvas=mc;
+      applied++;
+     }catch{skipped++;}
+    })());
+   }
+  }
+  await Promise.all(tasks);
+  lastCanvasView='';
+  if(!disposed&&lastView)drawViewportCanvas(lastView);
+  return{applied,skipped,oceanOverridden};
+ }
 
  function drawViewportCanvas(view){
   if(disposed||!useViewportCanvas||!view)return;
@@ -224,7 +284,7 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
    for(let x=ox;x<w;x+=tile)for(let y=oy;y<h;y+=tile)ctx.drawImage(img,x,y,tile,tile);
   }
   const viewAtlas={left:-view.x/view.scale,top:-view.y/view.scale,right:(w-view.x)/view.scale,bottom:(h-view.y)/view.scale};
-  const paintAtlasImage=(img,left,top,width,height,clipRect=null)=>{
+  const paintAtlasImage=(img,left,top,width,height,clipRect=null,maskCanvas=null)=>{
    const cLeft=clipRect?Math.max(left,clipRect.left):left;
    const cTop=clipRect?Math.max(top,clipRect.top):top;
    const cRight=clipRect?Math.min(left+width,clipRect.right):left+width;
@@ -235,15 +295,39 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
    const natW=img.naturalWidth||img.width,natH=img.naturalHeight||img.height;
    if(!natW||!natH)return;
    const rx=natW/width,ry=natH/height;
-   ctx.drawImage(img,(ix1-left)*rx,(iy1-top)*ry,(ix2-ix1)*rx,(iy2-iy1)*ry,ix1*view.scale+view.x,iy1*view.scale+view.y,(ix2-ix1)*view.scale,(iy2-iy1)*view.scale);
+   const sx=(ix1-left)*rx,sy=(iy1-top)*ry,sw=(ix2-ix1)*rx,sh=(iy2-iy1)*ry;
+   const dx=ix1*view.scale+view.x,dy=iy1*view.scale+view.y,dw=(ix2-ix1)*view.scale,dh=(iy2-iy1)*view.scale;
+   if(!maskCanvas){
+    ctx.drawImage(img,sx,sy,sw,sh,dx,dy,dw,dh);
+    return;
+   }
+   if(!maskScratchCanvas){maskScratchCanvas=doc.createElement('canvas');}
+   if(maskScratchCanvas.width!==cw||maskScratchCanvas.height!==ch){maskScratchCanvas.width=cw;maskScratchCanvas.height=ch;}
+   const sctx=maskScratchCanvas.getContext('2d');if(!sctx){ctx.drawImage(img,sx,sy,sw,sh,dx,dy,dw,dh);return;}
+   const px0=Math.max(0,Math.floor(dx*dpr)-1),py0=Math.max(0,Math.floor(dy*dpr)-1);
+   const px1=Math.min(cw,Math.ceil((dx+dw)*dpr)+1),py1=Math.min(ch,Math.ceil((dy+dh)*dpr)+1);
+   if(px1<=px0||py1<=py0)return;
+   sctx.setTransform(1,0,0,1,0,0);
+   sctx.clearRect(px0,py0,px1-px0,py1-py0);
+   sctx.setTransform(dpr,0,0,dpr,0,0);
+   sctx.globalCompositeOperation='source-over';
+   sctx.drawImage(img,sx,sy,sw,sh,dx,dy,dw,dh);
+   sctx.globalCompositeOperation='destination-in';
+   const mrx=maskCanvas.width/width,mry=maskCanvas.height/height;
+   sctx.drawImage(maskCanvas,(ix1-left)*mrx,(iy1-top)*mry,(ix2-ix1)*mrx,(iy2-iy1)*mry,dx,dy,dw,dh);
+   sctx.globalCompositeOperation='source-over';
+   ctx.save();
+   ctx.setTransform(1,0,0,1,0,0);
+   ctx.drawImage(maskScratchCanvas,px0,py0,px1-px0,py1-py0,px0,py0,px1-px0,py1-py0);
+   ctx.restore();
   };
   // 2. Northern snow-forest coast & shore junctions
-  for(const {frame,image} of canvasNorthern){
-   paintAtlasImage(image,frame.left,frame.top,frame.width,frame.height);
+  for(const item of canvasNorthern){
+   paintAtlasImage(item.image,item.frame.left,item.frame.top,item.frame.width,item.frame.height,null,item.maskCanvas||null);
   }
   // 3. Northern peak forelands
-  for(const {spec,image} of canvasPeakScenery){
-   paintAtlasImage(image,spec.left,spec.top,spec.width,spec.height);
+  for(const item of canvasPeakScenery){
+   paintAtlasImage(item.image,item.spec.left,item.spec.top,item.spec.width,item.spec.height,null,item.maskCanvas||null);
   }
   // 4. Mainland region pieces
   for(const {p,spec,source} of canvasPieces){
@@ -251,18 +335,33 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
    const ix2=Math.min(p.atlasRect.right,viewAtlas.right),iy2=Math.min(p.atlasRect.bottom,viewAtlas.bottom);
    if(ix2<=ix1||iy2<=iy1)continue;
    const rx=source.naturalWidth/spec.scene.width,ry=source.naturalHeight/spec.scene.height;
-   ctx.drawImage(source,(ix1-p.offset.x)*rx,(iy1-p.offset.y)*ry,(ix2-ix1)*rx,(iy2-iy1)*ry,ix1*view.scale+view.x,iy1*view.scale+view.y,(ix2-ix1)*view.scale,(iy2-iy1)*view.scale);
+   const clipPoly=canvasPieceClips.get(p.regionId);
+   if(clipPoly){
+    ctx.save();
+    ctx.beginPath();
+    for(let i=0;i<clipPoly.length;i++){
+     const px=(p.atlasRect.left+(clipPoly[i][0]==='100%'?p.atlasRect.width:clipPoly[i][0]))*view.scale+view.x;
+     const py=(p.atlasRect.top+(clipPoly[i][1]==='100%'?p.atlasRect.height:clipPoly[i][1]))*view.scale+view.y;
+     if(i===0)ctx.moveTo(px,py);else ctx.lineTo(px,py);
+    }
+    ctx.closePath();
+    ctx.clip();
+    ctx.drawImage(source,(ix1-p.offset.x)*rx,(iy1-p.offset.y)*ry,(ix2-ix1)*rx,(iy2-iy1)*ry,ix1*view.scale+view.x,iy1*view.scale+view.y,(ix2-ix1)*view.scale,(iy2-iy1)*view.scale);
+    ctx.restore();
+   }else{
+    ctx.drawImage(source,(ix1-p.offset.x)*rx,(iy1-p.offset.y)*ry,(ix2-ix1)*rx,(iy2-iy1)*ry,ix1*view.scale+view.x,iy1*view.scale+view.y,(ix2-ix1)*view.scale,(iy2-iy1)*view.scale);
+   }
   }
   // 5. Properly masked & spaced North Sea 5 islands
   for(const island of canvasNorthseaIslands){
    paintAtlasImage(island.canvas,island.left,island.top,island.width,island.height,island.clip);
   }
   // 6. Scenery transition, coast, timber landing, and peninsula plates in exact layer order
-  for(const {spec,image} of canvasPreTimberScenery){
-   paintAtlasImage(image,spec.left,spec.top,spec.width,spec.height);
+  for(const item of canvasPreTimberScenery){
+   paintAtlasImage(item.image,item.spec.left,item.spec.top,item.spec.width,item.spec.height,null,item.maskCanvas||null);
   }
-  for(const {spec,image} of canvasPostTimberScenery){
-   paintAtlasImage(image,spec.left,spec.top,spec.width,spec.height);
+  for(const item of canvasPostTimberScenery){
+   paintAtlasImage(item.image,item.spec.left,item.spec.top,item.spec.width,item.spec.height,null,item.maskCanvas||null);
   }
  }
  function update({position,view,actorRect=null,labelBounds=null,labelObstacles=[],modal=false,progress}={}){
@@ -294,5 +393,5 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
   if(next&&next!==regionId){regionId=next;ambient?.destroy();ambient=createAmbientDrift({host:doc.querySelector('#wisdom-stage'),region:regionId});rememberRegionVisit(regionId,progress);const title=doc.querySelector('.wisdom-task>p:first-child');if(title)title.textContent='繪本山海・'+(SPECS[regionId]?.title||'山海之路');}
   ambient?.setPaused(modal);for(const p of patches)p.update?.({position,view,modal,progress});
  }
- return{update,syncViewport:drawViewportCanvas,inspect:()=>({version:C.version,kind:'single continuous world, rigid native artwork chunks',size:{width:C.width,height:C.height},copies:2,loadedImages:images.size,currentRegion:regionId,useViewportCanvas,visibleChunks:pieces.filter(p=>!p.map&&p.outer.style.visibility!=='hidden').map(p=>p.p.regionId+':'+p.p.id),chunks:L.pieces.length,connections:terrain.connections?.length,sourceScale:L.sourceScale,northsea:north.inspect(),wisdomBridges:SPECS.wisdom.nativeBridges??null,water:waters.map(w=>w.water.inspect()),ambient:ambient?.inspect()??null,bridgePatches:patches.map(p=>p.inspect?.()),nativeForeground:foreground.filter(o=>o.nativeTree).map(o=>({id:o.id,sourceId:o.sourceId,footPixel:o.footPixel,depth:o.depth,visible:!o.e.hidden,layerDepth:o.e.dataset.depth})),rendererOwner:'original single traveller',view:lastView,disposed}),dispose(){if(disposed)return;disposed=true;delete doc.documentElement.dataset.agCanvasWorld;observer.disconnect();ambient?.destroy();waters.forEach(w=>w.water.destroy());patches.forEach(p=>p.dispose?.());north.dispose();copies.forEach(c=>c.remove());viewportCanvas?.remove();canvasNorthseaIslands.forEach(i=>{i.canvas.width=1;i.canvas.height=1;});new Set(foreground.map(f=>f.layer)).forEach(e=>e.remove());images.clear();}};
+ return{update,syncViewport:drawViewportCanvas,applyCanvasOceanOverrides,inspect:()=>({version:C.version,kind:'single continuous world, rigid native artwork chunks',size:{width:C.width,height:C.height},copies:2,loadedImages:images.size,currentRegion:regionId,useViewportCanvas,visibleChunks:pieces.filter(p=>!p.map&&p.outer.style.visibility!=='hidden').map(p=>p.p.regionId+':'+p.p.id),chunks:L.pieces.length,connections:terrain.connections?.length,sourceScale:L.sourceScale,northsea:north.inspect(),wisdomBridges:SPECS.wisdom.nativeBridges??null,water:waters.map(w=>w.water.inspect()),ambient:ambient?.inspect()??null,bridgePatches:patches.map(p=>p.inspect?.()),nativeForeground:foreground.filter(o=>o.nativeTree).map(o=>({id:o.id,sourceId:o.sourceId,footPixel:o.footPixel,depth:o.depth,visible:!o.e.hidden,layerDepth:o.e.dataset.depth})),rendererOwner:'original single traveller',view:lastView,disposed}),dispose(){if(disposed)return;disposed=true;delete doc.documentElement.dataset.agCanvasWorld;observer.disconnect();ambient?.destroy();waters.forEach(w=>w.water.destroy());patches.forEach(p=>p.dispose?.());north.dispose();copies.forEach(c=>c.remove());viewportCanvas?.remove();if(maskScratchCanvas){maskScratchCanvas.width=1;maskScratchCanvas.height=1;maskScratchCanvas=null;}canvasOceanMasks.forEach(c=>{c.width=1;c.height=1;});canvasOceanMasks.length=0;canvasNorthseaIslands.forEach(i=>{i.canvas.width=1;i.canvas.height=1;});new Set(foreground.map(f=>f.layer)).forEach(e=>e.remove());images.clear();}};
 }

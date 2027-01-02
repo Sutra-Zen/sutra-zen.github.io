@@ -2249,7 +2249,18 @@
       "sourceParagraphIndex": 177,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "ecae3c3643aac08806ecf9bb522ddffb2f25dd273c2ccdcf830848f65441e3a9"
+      "sourceTextSha256": "ecae3c3643aac08806ecf9bb522ddffb2f25dd273c2ccdcf830848f65441e3a9",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 0,
+            "end": 172,
+            "topics": [
+              "four-fruits-ten-fetters"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "dn33-ja-p178",
@@ -2261,7 +2272,18 @@
       "sourceParagraphIndex": 178,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "f7dae9e7ab98cce7580de4e45f687dd3eb32c9ac4548a9a71e1922fef7b87a88"
+      "sourceTextSha256": "f7dae9e7ab98cce7580de4e45f687dd3eb32c9ac4548a9a71e1922fef7b87a88",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 0,
+            "end": 127,
+            "topics": [
+              "four-fruits-ten-fetters"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "dn33-ja-p179",
@@ -4583,6 +4605,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

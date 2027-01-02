@@ -79,7 +79,18 @@
       "sourceParagraphIndex": 5,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "3b456b8cc2575134ca48aa841747f7b0296d051863d7819f7a5a337a542392b0"
+      "sourceTextSha256": "3b456b8cc2575134ca48aa841747f7b0296d051863d7819f7a5a337a542392b0",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 256,
+            "end": 545,
+            "topics": [
+              "mindfulness"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mn19-ja-p006",
@@ -119,7 +130,18 @@
       "sourceParagraphIndex": 8,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "8ba13763b49867d9c8995420a9c4be92c4cb570d2c0eb76b683a4fd3d0e6c151"
+      "sourceTextSha256": "8ba13763b49867d9c8995420a9c4be92c4cb570d2c0eb76b683a4fd3d0e6c151",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 259,
+            "end": 460,
+            "topics": [
+              "mindfulness"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mn19-ja-p009",
@@ -283,6 +305,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

@@ -93,7 +93,25 @@
       "sourceParagraphId": "sn35.245-ja-p008",
       "sourceIdIsLocal": true,
       "sourceParagraphIndex": 8,
-      "sourceTag": "p"
+      "sourceTag": "p",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 65,
+            "end": 499,
+            "topics": [
+              "city-simile"
+            ]
+          },
+          {
+            "start": 504,
+            "end": 517,
+            "topics": [
+              "city-simile"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn35.245-ja-p009",
@@ -131,6 +149,7 @@
     "license": "CC BY-NC-ND 3.0",
     "sourceUrl": "https://suttacentral.net/sn35.245/jpn/kansai"
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

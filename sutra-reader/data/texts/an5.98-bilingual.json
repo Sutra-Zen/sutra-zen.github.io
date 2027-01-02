@@ -55,7 +55,36 @@
         }
       ],
       "zhHant": "比丘們！這裡，比丘是少惱者、少事者，在活命必需品上是易養者、易喜悅者；",
-      "zhHans": "比丘们！这里，比丘是少恼者、少事者，在活命必需品上是易养者、易喜悦者；"
+      "zhHans": "比丘们！这里，比丘是少恼者、少事者，在活命必需品上是易养者、易喜悦者；",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 112,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 35,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 35,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "an5.98-u003",
@@ -75,7 +104,36 @@
         }
       ],
       "zhHant": "是少食者、不飽食的實行者；",
-      "zhHans": "是少食者、不饱食的实行者；"
+      "zhHans": "是少食者、不饱食的实行者；",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 54,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 13,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 13,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "an5.98-u004",
@@ -95,7 +153,36 @@
         }
       ],
       "zhHant": "是少睡眠者、清醒的實行者；",
-      "zhHans": "是少睡眠者、清醒的实行者；"
+      "zhHans": "是少睡眠者、清醒的实行者；",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 57,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 13,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 13,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "an5.98-u005",
@@ -213,7 +300,7 @@
       }
     }
   ],
-  "hasExcerptHighlights": false,
+  "hasExcerptHighlights": true,
   "conversion": {
     "engine": "opencc-python-reimplemented",
     "version": "0.1.7",
@@ -447,6 +534,6 @@
     "sha256": "1cecbf6a8395ef85f484298f83ccff031b15d3df265b896fec94e321bf17f533",
     "sourceExcerpts": []
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

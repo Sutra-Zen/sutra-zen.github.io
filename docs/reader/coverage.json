@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": "reader-cec0bcbc647d7f77",
-  "scope": "All fourteen existing guide topics and their selected source cards; no fifteenth topic.",
+  "version": "reader-1a6d8ac71c4b082f",
+  "scope": "All fourteen picture-book guide topics (plus SA 301 / SN 12.15) and fifteenth Mind City topic (SA 1175 / SN 35.245).",
   "sourceCardCount": 96,
-  "topicCount": 14,
-  "textCount": 212,
-  "bilingualTextCount": 69,
-  "japaneseTextCount": 69,
+  "topicCount": 15,
+  "textCount": 218,
+  "bilingualTextCount": 71,
+  "japaneseTextCount": 71,
   "japaneseEnglishAlignedTextCount": 0,
   "topics": [
     {
@@ -1131,12 +1131,12 @@
       "id": "twelve-links",
       "title": "十二因緣",
       "sourceCards": 9,
-      "scriptureEntries": 9,
+      "scriptureEntries": 10,
       "counts": {
-        "full": 9,
+        "full": 10,
         "excerpt": 0,
         "source-only": 0,
-        "japaneseFull": 8,
+        "japaneseFull": 9,
         "japanesePreparing": 1,
         "extensions": 0
       },
@@ -1635,6 +1635,40 @@
               "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
             }
           ]
+        },
+        {
+          "id": "sn12.15",
+          "title": "《雜阿含經》第301經／《相應部》12.15〈迦旃延氏經〉",
+          "cardIds": [
+            "sn12-15"
+          ],
+          "availability": "full",
+          "extension": false,
+          "japaneseAvailability": "full",
+          "variants": [
+            {
+              "textId": "sa301-original",
+              "uid": "sa301",
+              "kind": "agama",
+              "availability": "full",
+              "paragraphCount": 5
+            },
+            {
+              "textId": "sn12.15-bilingual",
+              "uid": "sn12.15",
+              "kind": "bilingual",
+              "availability": "full",
+              "paragraphCount": 7
+            },
+            {
+              "textId": "sn12.15-ja-kansai",
+              "uid": "sn12.15",
+              "kind": "japanese",
+              "availability": "full",
+              "paragraphCount": 5
+            }
+          ],
+          "relations": []
         }
       ]
     },
@@ -4851,6 +4885,56 @@
           ]
         }
       ]
+    },
+    {
+      "id": "city-simile",
+      "title": "心靈城池 城喻經",
+      "sourceCards": 0,
+      "scriptureEntries": 1,
+      "counts": {
+        "full": 1,
+        "excerpt": 0,
+        "source-only": 0,
+        "japaneseFull": 1,
+        "japanesePreparing": 0,
+        "extensions": 0
+      },
+      "entries": [
+        {
+          "id": "sn35.245",
+          "title": "《雜阿含經》第1175經／《相應部》35.245〈如緊叔迦經〉（城喻經）",
+          "cardIds": [
+            "sn35-245"
+          ],
+          "availability": "full",
+          "extension": false,
+          "japaneseAvailability": "full",
+          "variants": [
+            {
+              "textId": "sa1175-original",
+              "uid": "sa1175",
+              "kind": "agama",
+              "availability": "full",
+              "paragraphCount": 18
+            },
+            {
+              "textId": "sn35.245-bilingual",
+              "uid": "sn35.245",
+              "kind": "bilingual",
+              "availability": "full",
+              "paragraphCount": 21
+            },
+            {
+              "textId": "sn35.245-ja-kansai",
+              "uid": "sn35.245",
+              "kind": "japanese",
+              "availability": "full",
+              "paragraphCount": 10
+            }
+          ],
+          "relations": []
+        }
+      ]
     }
   ],
   "japanesePending": [
@@ -5264,9 +5348,9 @@
     }
   },
   "preservation": {
-    "bilingual": "All original unit IDs, characters, single-sided omissions, source mappings, supplementary source IDs, notes, licenses and paratext retained. Colophons appear at their original afterUnitId when supplied.",
+    "bilingual": "All original unit IDs, characters, single-sided omissions, source mappings, supplementary source IDs, notes, licenses and paratext retained. Auditable Zhuang Chunjiang abbreviation expansions are marked in 〔 〕 with expandedFrom provenance. Colophons appear at their original afterUnitId when supplied.",
     "original": "Every canonical Āgama discourse is presented in full (from verified local transcriptions or pinned Taishō/CBETA HTML snapshots). Original guide-card quotations and DOM locators are retained in provenance and underlined in-text via excerptSpans. No picture-book narration is used.",
-    "full": "Full bilingual datasets are the previously audited complete datasets; all canonical Chinese Āgama discourses and T 251 are full texts with game-related excerpts underlined. Only the Kongō-ji academic citation (anban) and treatise extensions remain labeled excerpt.",
+    "full": "Full bilingual datasets are the previously audited complete datasets; all canonical Chinese Āgama discourses and T 251 are full texts with game-related excerpts underlined across all four UI languages. Only the Kongō-ji academic citation (anban) and treatise extensions remain labeled excerpt.",
     "japanese": "Only verified official full modern Japanese editions are readable. No inferred paragraph alignment with English; missing translations remain in the catalog."
   },
   "originalWitnessPending": [
@@ -9619,5 +9703,5 @@
       }
     }
   ],
-  "originalScriptureJapanesePendingCount": 72
+  "originalScriptureJapanesePendingCount": 74
 }

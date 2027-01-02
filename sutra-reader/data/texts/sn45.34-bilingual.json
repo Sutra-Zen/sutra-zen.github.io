@@ -42,8 +42,38 @@
         "sn45.34-zh-p002"
       ],
       "kind": "prose",
-      "zhHant": "「比丘們！當這八法已修習、已多修習時，導向從此岸走到彼岸，哪八個呢？即：正見、……（中略）正定，比丘們！當這八法已修習、已多修習時，導向從此岸走到彼岸。」",
-      "zhHans": "「比丘们！当这八法已修习、已多修习时，导向从此岸走到彼岸，哪八个呢？即：正见、……（中略）正定，比丘们！当这八法已修习、已多修习时，导向从此岸走到彼岸。」"
+      "zhHant": "「比丘們！當這八法已修習、已多修習時，導向從此岸走到彼岸，哪八個呢？即：正見、〔正志、正語、正業、正命、正精進、正念、〕正定，比丘們！當這八法已修習、已多修習時，導向從此岸走到彼岸。」",
+      "zhHans": "「比丘们！当这八法已修习、已多修习时，导向从此岸走到彼岸，哪八个呢？即：正见、〔正志、正语、正业、正命、正精进、正念、〕正定，比丘们！当这八法已修习、已多修习时，导向从此岸走到彼岸。」",
+      "expandedFrom": "sn56.11-u004, dn33-u276",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 146,
+            "end": 272,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 92,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 92,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn45.34-u003",
@@ -144,7 +174,7 @@
       }
     }
   ],
-  "hasExcerptHighlights": false,
+  "hasExcerptHighlights": true,
   "conversion": {
     "engine": "opencc-python-reimplemented",
     "version": "0.1.7",
@@ -329,6 +359,17 @@
     "sha256": "ea9c57af1d1701460fcc7036e1c7c88317af6e51d62802f3a88e318392dbe6f9",
     "sourceExcerpts": []
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "abbreviationExpansion": {
+    "expanded": true,
+    "count": 1,
+    "ruleCount": 1,
+    "notice": {
+      "zh-Hant": "原文部分「（中略）」處，為便於閱讀已依莊春江譯本同部前經原句補全，並以〔 〕標示。",
+      "zh-Hans": "原文部分「（中略）」处，为便于阅读已依庄春江译本同部前经原句补全，并以〔 〕标示。",
+      "en": "Selected Chinese abbreviations (“……（中略）”) have been expanded for readability using Zhuang Chunjiang’s verbatim wording from earlier discourses in the same collection, marked in 〔 〕.",
+      "ja": "原文の一部「（中略）」箇所は、読みやすさのため荘春江訳の同部前経の原文により補完し、〔 〕で示しています。"
+    }
+  },
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

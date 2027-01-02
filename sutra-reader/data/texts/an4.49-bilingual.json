@@ -52,6 +52,15 @@
               "mindfulness"
             ]
           }
+        ],
+        "en": [
+          {
+            "start": 0,
+            "end": 273,
+            "topics": [
+              "mindfulness"
+            ]
+          }
         ]
       }
     },
@@ -90,7 +99,36 @@
       ],
       "kind": "prose",
       "zhHant": "「以無常為常想，以苦為樂想，\n\n以無我為我想，以不淨為淨想，\n\n眾生被邪見殺害，心被混亂、想被扭曲。",
-      "zhHans": "「以无常为常想，以苦为乐想，\n\n以无我为我想，以不净为净想，\n\n众生被邪见杀害，心被混乱、想被扭曲。"
+      "zhHans": "「以无常为常想，以苦为乐想，\n\n以无我为我想，以不净为净想，\n\n众生被邪见杀害，心被混乱、想被扭曲。",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 176,
+            "topics": [
+              "mindfulness"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 50,
+            "topics": [
+              "mindfulness"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 50,
+            "topics": [
+              "mindfulness"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "an4.49-u004",
@@ -468,10 +506,10 @@
           "列出把無常看成常、苦看成樂、無我看成我、不淨看成淨的四種顛倒，並說明相應的不顛倒。"
         ],
         "guidePath": "mindfulness/index.html",
-        "guideSha256": "a2558f5aa6e7c206ba629a6a8210ce9431e51ca3561814089aa134a9e49601e2"
+        "guideSha256": "1eb4be8696a5f6813e767ad3fae461b719079126260c22614b3cc6292d14e0da"
       }
     ]
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

@@ -53,7 +53,36 @@
       ],
       "kind": "prose",
       "zhHant": "「大德！關於這有識之身與一切身外諸相，怎樣知、怎樣見而沒有我作、我所作、慢煩惱潛在趨勢呢？」",
-      "zhHans": "「大德！关于这有识之身与一切身外诸相，怎样知、怎样见而没有我作、我所作、慢烦恼潜在趋势呢？」"
+      "zhHans": "「大德！关于这有识之身与一切身外诸相，怎样知、怎样见而没有我作、我所作、慢烦恼潜在趋势呢？」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 1,
+            "end": 43,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 1,
+            "end": 43,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "start": 0,
+            "end": 162,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn22.91-u004",
@@ -66,7 +95,43 @@
       ],
       "kind": "prose",
       "zhHant": "「羅侯羅！凡任何色，不論過去、未來、現在，或內、或外，或粗、或細，或下劣、或勝妙，或遠、或近，所有色以正確之慧這樣如實見：『這不是我的，我不是這個，這不是我的真我。』",
-      "zhHans": "「罗侯罗！凡任何色，不论过去、未来、现在，或内、或外，或粗、或细，或下劣、或胜妙，或远、或近，所有色以正确之慧这样如实见：『这不是我的，我不是这个，这不是我的真我。』"
+      "zhHans": "「罗侯罗！凡任何色，不论过去、未来、现在，或内、或外，或粗、或细，或下劣、或胜妙，或远、或近，所有色以正确之慧这样如实见：『这不是我的，我不是这个，这不是我的真我。』",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 1,
+            "end": 83,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 1,
+            "end": 83,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "start": 0,
+            "end": 73,
+            "topics": [
+              "six-senses"
+            ]
+          },
+          {
+            "start": 152,
+            "end": 247,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn22.91-u005",
@@ -97,7 +162,36 @@
       ],
       "kind": "prose",
       "zhHant": "羅侯羅！當這麼知、這麼見時，關於這有識之身與一切身外諸相，沒有我作、我所作、慢煩惱潛在趨勢。」",
-      "zhHans": "罗侯罗！当这么知、这么见时，关于这有识之身与一切身外诸相，没有我作、我所作、慢烦恼潜在趋势。」"
+      "zhHans": "罗侯罗！当这么知、这么见时，关于这有识之身与一切身外诸相，没有我作、我所作、慢烦恼潜在趋势。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 47,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 47,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "start": 0,
+            "end": 157,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -153,7 +247,7 @@
       }
     }
   ],
-  "hasExcerptHighlights": false,
+  "hasExcerptHighlights": true,
   "conversion": {
     "engine": "opencc-python-reimplemented",
     "version": "0.1.7",
@@ -355,6 +449,6 @@
     "sha256": "6b657b898e73a6377df4fb44fbbdc7a1c692dfa1fcccf6baa034587698cf3344",
     "sourceExcerpts": []
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

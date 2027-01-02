@@ -99,7 +99,18 @@
       "sourceParagraphIndex": 7,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "fcea039f3cc5d6b8e9e2a575639e9f4f09b1f48726ec485dd20f0d82631c26f1"
+      "sourceTextSha256": "fcea039f3cc5d6b8e9e2a575639e9f4f09b1f48726ec485dd20f0d82631c26f1",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 339,
+            "end": 411,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn12.51-ja-p008",
@@ -123,7 +134,18 @@
       "sourceParagraphIndex": 9,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "10b9478f59d64c12845a956cf7c50f0db012e58b87bedab5ca14b020e0842217"
+      "sourceTextSha256": "10b9478f59d64c12845a956cf7c50f0db012e58b87bedab5ca14b020e0842217",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 0,
+            "end": 193,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn12.51-ja-p010",
@@ -171,7 +193,60 @@
       "sourceParagraphIndex": 13,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "4d39e6c8731a7e5df623aa4d978cde7449cec4172044a3d290f2ba24a183bd69"
+      "sourceTextSha256": "4d39e6c8731a7e5df623aa4d978cde7449cec4172044a3d290f2ba24a183bd69",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 108,
+            "end": 130,
+            "topics": [
+              "twelve-links"
+            ]
+          },
+          {
+            "start": 134,
+            "end": 218,
+            "topics": [
+              "twelve-links"
+            ]
+          },
+          {
+            "start": 246,
+            "end": 323,
+            "topics": [
+              "twelve-links"
+            ]
+          },
+          {
+            "start": 351,
+            "end": 431,
+            "topics": [
+              "twelve-links"
+            ]
+          },
+          {
+            "start": 459,
+            "end": 541,
+            "topics": [
+              "twelve-links"
+            ]
+          },
+          {
+            "start": 569,
+            "end": 635,
+            "topics": [
+              "twelve-links"
+            ]
+          },
+          {
+            "start": 663,
+            "end": 729,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn12.51-ja-p014",
@@ -229,6 +304,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

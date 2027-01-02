@@ -54,7 +54,36 @@
       ],
       "kind": "prose",
       "zhHant": "「大德！親近善人是入流支，聽聞正法是入流支，如理作意是入流支，法、隨法行是入流支。」",
-      "zhHans": "「大德！亲近善人是入流支，听闻正法是入流支，如理作意是入流支，法、随法行是入流支。」"
+      "zhHans": "「大德！亲近善人是入流支，听闻正法是入流支，如理作意是入流支，法、随法行是入流支。」",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 174,
+            "topics": [
+              "four-purities-six-recollections"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 42,
+            "topics": [
+              "four-purities-six-recollections"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 42,
+            "topics": [
+              "four-purities-six-recollections"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn55.5-u004",
@@ -96,7 +125,36 @@
       ],
       "kind": "prose",
       "zhHant": "「大德！這八支聖道就是流，即：正見、正志、正語、正業、正命、正精進、正念、正定。」",
-      "zhHans": "「大德！这八支圣道就是流，即：正见、正志、正语、正业、正命、正精进、正念、正定。」"
+      "zhHans": "「大德！这八支圣道就是流，即：正见、正志、正语、正业、正命、正精进、正念、正定。」",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 190,
+            "topics": [
+              "four-purities-six-recollections"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 41,
+            "topics": [
+              "four-purities-six-recollections"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 41,
+            "topics": [
+              "four-purities-six-recollections"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn55.5-u007",
@@ -110,8 +168,9 @@
         "sn55.5-zh-p007"
       ],
       "kind": "prose",
-      "zhHant": "「舍利弗！好！好！舍利弗！這八支聖道就是流，即：正見、……（中略）正定。",
-      "zhHans": "「舍利弗！好！好！舍利弗！这八支圣道就是流，即：正见、……（中略）正定。"
+      "zhHant": "「舍利弗！好！好！舍利弗！這八支聖道就是流，即：正見、〔正志、正語、正業、正命、正精進、正念、〕正定。",
+      "zhHans": "「舍利弗！好！好！舍利弗！这八支圣道就是流，即：正见、〔正志、正语、正业、正命、正精进、正念、〕正定。",
+      "expandedFrom": "sn56.11-u004"
     },
     {
       "id": "sn55.5-u008",
@@ -138,7 +197,36 @@
       ],
       "kind": "prose",
       "zhHant": "「大德！凡具備這八支聖道者，這被稱為入流者：這樣名、這樣姓的那位尊者。」",
-      "zhHans": "「大德！凡具备这八支圣道者，这被称为入流者：这样名、这样姓的那位尊者。」"
+      "zhHans": "「大德！凡具备这八支圣道者，这被称为入流者：这样名、这样姓的那位尊者。」",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 123,
+            "topics": [
+              "four-purities-six-recollections"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 36,
+            "topics": [
+              "four-purities-six-recollections"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 36,
+            "topics": [
+              "four-purities-six-recollections"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn55.5-u010",
@@ -209,7 +297,7 @@
       }
     }
   ],
-  "hasExcerptHighlights": false,
+  "hasExcerptHighlights": true,
   "conversion": {
     "engine": "opencc-python-reimplemented",
     "version": "0.1.7",
@@ -411,6 +499,17 @@
     "sha256": "5398869520d5a099014beaafdcede1d93b7a562f600bafc6c78f8582d66494f6",
     "sourceExcerpts": []
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "abbreviationExpansion": {
+    "expanded": true,
+    "count": 1,
+    "ruleCount": 1,
+    "notice": {
+      "zh-Hant": "原文部分「（中略）」處，為便於閱讀已依莊春江譯本同部前經原句補全，並以〔 〕標示。",
+      "zh-Hans": "原文部分「（中略）」处，为便于阅读已依庄春江译本同部前经原句补全，并以〔 〕标示。",
+      "en": "Selected Chinese abbreviations (“……（中略）”) have been expanded for readability using Zhuang Chunjiang’s verbatim wording from earlier discourses in the same collection, marked in 〔 〕.",
+      "ja": "原文の一部「（中略）」箇所は、読みやすさのため荘春江訳の同部前経の原文により補完し、〔 〕で示しています。"
+    }
+  },
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

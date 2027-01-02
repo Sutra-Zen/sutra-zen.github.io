@@ -14,7 +14,7 @@
     "zh-Hans"
   ],
   "availability": "excerpt",
-  "hasExcerptHighlights": false,
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
       "id": "anban-anapana-q01-p001",
@@ -22,7 +22,27 @@
       "sourceLocator": "anapana/index.html#anban blockquote[1] p[1]",
       "sourceCard": "anapana#anban",
       "excerptGroup": "anapana#anban",
-      "zhHans": "数为何等？入息出息，数十息无得过，十息无得减。十息：入息至竟投一，出息至竟投二。若投二意误，更从一投起。若至九投意误，更从一数起，令莫误。十息：入息出息数，是名为数。何用是数？但从是断家中念。"
+      "zhHans": "数为何等？入息出息，数十息无得过，十息无得减。十息：入息至竟投一，出息至竟投二。若投二意误，更从一投起。若至九投意误，更从一数起，令莫误。十息：入息出息数，是名为数。何用是数？但从是断家中念。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 96,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 96,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "anban-anapana-q02-p001",
@@ -30,7 +50,27 @@
       "sourceLocator": "anapana/index.html#anban blockquote[2] p[1]",
       "sourceCard": "anapana#anban",
       "excerptGroup": "anapana#anban",
-      "zhHans": "随为何等？入息至竟，当随莫投一；出息至竟，当随莫投二，是名随。何用是随？但从是断外念。"
+      "zhHans": "随为何等？入息至竟，当随莫投一；出息至竟，当随莫投二，是名随。何用是随？但从是断外念。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 43,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 43,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "anban-anapana-q03-p001",
@@ -38,7 +78,27 @@
       "sourceLocator": "anapana/index.html#anban blockquote[3] p[1]",
       "sourceCard": "anapana#anban",
       "excerptGroup": "anapana#anban",
-      "zhHans": "止为何等，入息至竟，遍止鼻头。莫随。出息至竟，著鼻头，莫随。是为止。何用是止？但欲从是止念。"
+      "zhHans": "止为何等，入息至竟，遍止鼻头。莫随。出息至竟，著鼻头，莫随。是为止。何用是止？但欲从是止念。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 46,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 46,
+            "topics": [
+              "anapana"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -117,10 +177,10 @@
           "金剛寺本引文"
         ],
         "guidePath": "anapana/index.html",
-        "guideSha256": "71dcb4dbb778d1a7ce5c752a83c6931fc64fc6fe07ab3b200c4dc683823483ae"
+        "guideSha256": "502c9c8f4e736bd0ccc463d38def722da30cf71b57b18cd083289779cda60471"
       }
     ]
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

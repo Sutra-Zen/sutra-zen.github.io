@@ -46,7 +46,36 @@
       ],
       "kind": "prose",
       "zhHant": "比丘們！有能被眼識知，令人滿意的、可愛的、合意的、有樂趣的、伴隨欲的、貪染的色，如果比丘歡喜、歡迎、持續固持，比丘們！則他被稱為上魔釣鉤、遭遇不幸、遭遇災厄、被波旬為所欲為的比丘。",
-      "zhHans": "比丘们！有能被眼识知，令人满意的、可爱的、合意的、有乐趣的、伴随欲的、贪染的色，如果比丘欢喜、欢迎、持续固持，比丘们！则他被称为上魔钓钩、遭遇不幸、遭遇灾厄、被波旬为所欲为的比丘。"
+      "zhHans": "比丘们！有能被眼识知，令人满意的、可爱的、合意的、有乐趣的、伴随欲的、贪染的色，如果比丘欢喜、欢迎、持续固持，比丘们！则他被称为上魔钓钩、遭遇不幸、遭遇灾厄、被波旬为所欲为的比丘。",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 319,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 90,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 90,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn35.230-u003",
@@ -76,7 +105,36 @@
       ],
       "kind": "prose",
       "zhHant": "而，比丘們！有能被眼識知，令人滿意的、可愛的、合意的、有樂趣的、伴隨欲的、貪染的色，如果比丘不歡喜、不歡迎、不持續固持，比丘們！則他被稱為不上魔釣鉤、破壞釣鉤、粉碎釣鉤、不遭遇不幸、不遭遇災厄、不被波旬為所欲為的比丘。",
-      "zhHans": "而，比丘们！有能被眼识知，令人满意的、可爱的、合意的、有乐趣的、伴随欲的、贪染的色，如果比丘不欢喜、不欢迎、不持续固持，比丘们！则他被称为不上魔钓钩、破坏钓钩、粉碎钓钩、不遭遇不幸、不遭遇灾厄、不被波旬为所欲为的比丘。"
+      "zhHans": "而，比丘们！有能被眼识知，令人满意的、可爱的、合意的、有乐趣的、伴随欲的、贪染的色，如果比丘不欢喜、不欢迎、不持续固持，比丘们！则他被称为不上魔钓钩、破坏钓钩、粉碎钓钩、不遭遇不幸、不遭遇灾厄、不被波旬为所欲为的比丘。",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 374,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 109,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 109,
+            "topics": [
+              "six-senses"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn35.230-u005",
@@ -148,7 +206,7 @@
       }
     }
   ],
-  "hasExcerptHighlights": false,
+  "hasExcerptHighlights": true,
   "conversion": {
     "engine": "opencc-python-reimplemented",
     "version": "0.1.7",
@@ -350,6 +408,6 @@
     "sha256": "b6e0807a37290c495d4c99773c393bb996ff73d1eb90d8fcd9cb6c9f735b60c0",
     "sourceExcerpts": []
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

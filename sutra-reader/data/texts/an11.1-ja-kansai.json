@@ -27,7 +27,18 @@
       "sourceAnchors": [
         "msdiv1"
       ],
-      "sourceTextSha256": "1412252ed0eebcdf95dae31604989d1597b29e16b21c491dea966ca3c2fcbc58"
+      "sourceTextSha256": "1412252ed0eebcdf95dae31604989d1597b29e16b21c491dea966ca3c2fcbc58",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 190,
+            "end": 284,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "an11.1-ja-p002",
@@ -39,7 +50,18 @@
       "sourceParagraphIndex": 2,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "f0efb117a6f0252ecd65d3d239b8c59d56306d622e6f7e507e3c3dfc38212507"
+      "sourceTextSha256": "f0efb117a6f0252ecd65d3d239b8c59d56306d622e6f7e507e3c3dfc38212507",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 3,
+            "end": 91,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "an11.1-ja-p003",
@@ -51,7 +73,18 @@
       "sourceParagraphIndex": 3,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "ae78166417529b57cb5861415301a1bbcf04b63ed94432ae74d25a3b1e6ba4b0"
+      "sourceTextSha256": "ae78166417529b57cb5861415301a1bbcf04b63ed94432ae74d25a3b1e6ba4b0",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 3,
+            "end": 79,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "an11.1-ja-p004",
@@ -63,7 +96,18 @@
       "sourceParagraphIndex": 4,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "924e92b4ae454eaa41111442457f42e5a44b7d1f57730fd2d3389744374f7237"
+      "sourceTextSha256": "924e92b4ae454eaa41111442457f42e5a44b7d1f57730fd2d3389744374f7237",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 3,
+            "end": 79,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "an11.1-ja-p005",
@@ -75,7 +119,18 @@
       "sourceParagraphIndex": 5,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "434614878e8b37c8476ef38ebc92be78e7a0fdca86ef7bdaeee7e7f6dbe74f69"
+      "sourceTextSha256": "434614878e8b37c8476ef38ebc92be78e7a0fdca86ef7bdaeee7e7f6dbe74f69",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 3,
+            "end": 79,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "an11.1-ja-p006",
@@ -87,7 +142,18 @@
       "sourceParagraphIndex": 6,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "ddf54808d8da7720a4f25c40172c68e2739d28b1da170e69312eae6847f726c7"
+      "sourceTextSha256": "ddf54808d8da7720a4f25c40172c68e2739d28b1da170e69312eae6847f726c7",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 3,
+            "end": 79,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "an11.1-ja-p007",
@@ -99,7 +165,18 @@
       "sourceParagraphIndex": 7,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "883b719d708351d8b4bcbfc211b60304d447e9cc867a8c2025dfb69c7424f4f4"
+      "sourceTextSha256": "883b719d708351d8b4bcbfc211b60304d447e9cc867a8c2025dfb69c7424f4f4",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 3,
+            "end": 93,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "an11.1-ja-p008",
@@ -147,7 +224,18 @@
       "sourceParagraphIndex": 11,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "a487e4b35e3ee3ef21f648eb617ccbc52a364cf59a46e2e51462752213dac5a0"
+      "sourceTextSha256": "a487e4b35e3ee3ef21f648eb617ccbc52a364cf59a46e2e51462752213dac5a0",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 191,
+            "end": 377,
+            "topics": [
+              "eightfold-path"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -193,6 +281,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

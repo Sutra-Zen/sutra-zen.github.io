@@ -14,7 +14,7 @@
     "zh-Hans"
   ],
   "availability": "full",
-  "hasExcerptHighlights": false,
+  "hasExcerptHighlights": true,
   "paragraphs": [
     {
       "id": "sa468-twelve-links-q01-p001",
@@ -46,7 +46,27 @@
       "sourceLocator": "twelve-links/index.html#sa468 blockquote[1] p[4]",
       "sourceCard": "twelve-links#sa468",
       "excerptGroup": "twelve-links#sa468",
-      "zhHans": "佛告罗睺罗：「有三受——苦受、乐受、不苦不乐受。观于乐受，为断乐受贪使故，于我所修梵行；断苦受瞋恚使故，于我所修梵行；断不苦不乐受痴使故，于我所修梵行。"
+      "zhHans": "佛告罗睺罗：「有三受——苦受、乐受、不苦不乐受。观于乐受，为断乐受贪使故，于我所修梵行；断苦受瞋恚使故，于我所修梵行；断不苦不乐受痴使故，于我所修梵行。",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 7,
+            "end": 76,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 7,
+            "end": 76,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sa468-twelve-links-q01-p005",
@@ -54,7 +74,27 @@
       "sourceLocator": "twelve-links/index.html#sa468 blockquote[1] p[5]",
       "sourceCard": "twelve-links#sa468",
       "excerptGroup": "twelve-links#sa468",
-      "zhHans": "「罗睺罗！若比丘乐受贪使已断、已知，苦受恚使已断、已知，不苦不乐受痴使已断、已知者，是名比丘断除爱欲缚、去诸结，慢无间等，究竟苦边。」"
+      "zhHans": "「罗睺罗！若比丘乐受贪使已断、已知，苦受恚使已断、已知，不苦不乐受痴使已断、已知者，是名比丘断除爱欲缚、去诸结，慢无间等，究竟苦边。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 61,
+            "end": 67,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 61,
+            "end": 67,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sa468-twelve-links-q01-p006",
@@ -183,10 +223,10 @@
           "對樂受、苦受、不苦不樂受，分別斷除貪、瞋、癡。"
         ],
         "guidePath": "twelve-links/index.html",
-        "guideSha256": "92519ced8f6f6c69b33b51103f13a668eb3064528d754816a95a6feeaf3ed57c"
+        "guideSha256": "defc506d7a277320ff0d97c85bd7d8447c6cc6935632573427015994031cffe2"
       }
     ]
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

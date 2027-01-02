@@ -20,7 +20,13 @@ from opencc import OpenCC
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'sutra-reader/agama'))
-from parse_html import annotate_excerpt_spans, parse_agama_html  # noqa: E402
+from parse_html import (  # noqa: E402
+    annotate_en_excerpt_spans,
+    annotate_excerpt_spans,
+    annotate_ja_excerpt_spans,
+    parse_agama_html,
+    sync_bilingual_excerpt_spans,
+)
 
 DATA = ROOT / 'sutra-reader/data'
 REPORT = ROOT / 'docs/reader'
@@ -177,7 +183,7 @@ def source_list(dataset):
         author = source.get('author') or lic.get('author') or author
         if isinstance(author, dict):
             author = author.get('name', '')
-        result.append({'label': author or number(dataset['id']),
+        result.append({'label': source.get('label') or author or number(dataset['id']),
                        'url': source.get('displayUrl') or source.get('pageUrl') or source.get('url') or '',
                        'translator': author, 'language': lang,
                        'license': source.get('license') or lic.get('spdx') or lic.get('license') or '',
@@ -199,7 +205,39 @@ def converted(paragraph):
     return p
 
 
-def bilingual_text(path, excerpts):
+def apply_bilingual_expansions(uid, paragraphs, expansions_manifest):
+    """Apply auditable verbatim Zhuang Chunjiang expansions from bilingual-expansions.json."""
+    rules = (expansions_manifest or {}).get('expansions', {}).get(uid) or []
+    if not rules:
+        return None
+    by_id = {p['id']: p for p in paragraphs}
+    expanded_units = set()
+    for r in rules:
+        p = by_id[r['unitId']]
+        zh = p.get('zhHant') or ''
+        assert r['find'] in zh, (uid, r['unitId'], 'expansion find mismatch', r['find'])
+        p['zhHant'] = zh.replace(r['find'], r['replace'], 1)
+        p['zhHans'] = CC.convert(p['zhHant'])
+        prev_from = p.get('expandedFrom')
+        new_from = r['expandedFrom']
+        if prev_from:
+            parts = [x.strip() for x in prev_from.split(',')]
+            for item in [x.strip() for x in new_from.split(',')]:
+                if item and item not in parts:
+                    parts.append(item)
+            p['expandedFrom'] = ', '.join(parts)
+        else:
+            p['expandedFrom'] = new_from
+        expanded_units.add(r['unitId'])
+    return {
+        'expanded': True,
+        'count': len(expanded_units),
+        'ruleCount': len(rules),
+        'notice': copy.deepcopy(expansions_manifest['notice']),
+    }
+
+
+def bilingual_text(path, excerpts, expansions_manifest=None, book_zh=None, book_en=None):
     d = jread(path)
     paragraphs = []
     for unit in d['units']:
@@ -230,20 +268,31 @@ def bilingual_text(path, excerpts):
         else:
             paragraphs.append(p)
     assert d['units'] and any(p.get('en') or p.get('zhHant') for p in paragraphs)
-    highlighted = annotate_excerpt_spans(paragraphs, excerpts)
-    return {'id': d['id'] + '-bilingual', 'uid': d['id'], 'kind': 'bilingual',
-            'title': titles(d.get('titleZh', number(d['id'])), d.get('titleEn')),
-            'number': number(d['id']), 'availability': 'full',
-            'languages': [l for l, k in [('zh-Hant','zhHant'), ('zh-Hans','zhHans'), ('en','en')]
-                          if any(p.get(k, '').strip() for p in paragraphs)],
-            'paragraphs': paragraphs, 'sources': source_list(d),
-            'hasExcerptHighlights': highlighted > 0,
-            'conversion': CONVERSION, 'sourceDataset': {k: v for k, v in d.items() if k != 'units'},
-            'provenance': {'path': path, 'sha256': digest((ROOT / path).read_bytes()),
-                           'sourceExcerpts': excerpts}}
+    # Apply auditable Zhuang Chunjiang abbreviation expansions BEFORE excerpt span matching
+    # so newly expanded 〔……〕 core dharma lists are seamlessly underlined too!
+    expansion_meta = apply_bilingual_expansions(d['id'], paragraphs, expansions_manifest)
+    zh_hl = annotate_excerpt_spans(paragraphs, excerpts, book_zh_excerpts=book_zh, allow_full_card_fallback=True)
+    en_hl = annotate_en_excerpt_spans(paragraphs, book_en or [])
+    sync_hl = sync_bilingual_excerpt_spans(paragraphs)
+    highlighted = sum(1 for p in paragraphs if p.get('excerptSpans'))
+    res = {'id': d['id'] + '-bilingual', 'uid': d['id'], 'kind': 'bilingual',
+           'title': titles(d.get('titleZh', number(d['id'])), d.get('titleEn'), d.get('titleJa')),
+           'number': number(d['id']), 'availability': 'full',
+           'languages': [l for l, k in [('zh-Hant','zhHant'), ('zh-Hans','zhHans'), ('en','en')]
+                         if any(p.get(k, '').strip() for p in paragraphs)],
+           'paragraphs': paragraphs, 'sources': source_list(d),
+           'hasExcerptHighlights': highlighted > 0,
+           'conversion': CONVERSION, 'sourceDataset': {k: v for k, v in d.items() if k != 'units'},
+           'provenance': {'path': path, 'sha256': digest((ROOT / path).read_bytes()),
+                          'sourceExcerpts': excerpts}}
+    if d.get('paratext', {}).get('footer'):
+        res['paratext'] = {'footer': copy.deepcopy(d['paratext']['footer'])}
+    if expansion_meta:
+        res['abbreviationExpansion'] = expansion_meta
+    return res
 
 
-def original_text(uid, cards, agama_sources=None):
+def original_text(uid, cards, agama_sources=None, book_zh=None):
     readable = [c for c in cards if c['paragraphs']]
     if not readable:
         return None
@@ -255,7 +304,10 @@ def original_text(uid, cards, agama_sources=None):
         assert digest(raw_bytes) == agama_rec['sha256'], (uid, 'archived agama HTML sha256 mismatch')
         parsed = parse_agama_html(raw_bytes, uid)
         paragraphs = [converted(p) for p in parsed['paragraphs']]
-        highlighted = annotate_excerpt_spans(paragraphs, source_excerpts)
+        highlighted = annotate_excerpt_spans(
+            paragraphs, source_excerpts,
+            book_zh_excerpts=book_zh, allow_full_card_fallback=True,
+        )
         readable.sort(key=lambda c: sum(len(p['zhHant']) for p in c['paragraphs']), reverse=True)
         chosen = readable[0]
         result = {
@@ -311,7 +363,11 @@ def original_text(uid, cards, agama_sources=None):
             paragraphs.append(item)
             body += item['zhHant']
     assert paragraphs
-    highlighted = annotate_excerpt_spans(paragraphs, source_excerpts) if uid in COMPLETE_INLINE else 0
+    highlighted = annotate_excerpt_spans(
+        paragraphs, source_excerpts,
+        book_zh_excerpts=book_zh,
+        allow_full_card_fallback=(uid in COMPLETE_INLINE),
+    )
     return {'id': uid + '-original', 'uid': uid,
             'kind': 'agama', 'title': titles(chosen['title'], number(uid), number(uid)),
             'number': number(uid), 'languages': ['zh-Hant', 'zh-Hans'],
@@ -346,6 +402,70 @@ def variant(text, relation='same'):
         'japanese': text.get('japanese'), 'alignment': text.get('alignment')}
 
 
+def _norm_uid(u):
+    return re.sub(r'[-–]', '.', (u or '').strip().lower())
+
+
+def _book_quotes_for(book_excerpts, parallel_excerpts, uid, topics_and_uids, lang):
+    """Collect (topic_id, quote_text) pairs from book-excerpts.json + parallel-excerpts.json matching uid/paired uids.
+    Falls back to all quotes in the topic when specific-uid quotes are absent for that lang."""
+    topic_map = (book_excerpts or {}).get('topics', {})
+    targeted = []
+    broad = []
+    seen_t, seen_b = set(), set()
+    p_rec = (parallel_excerpts or {}).get('byUid', {}).get(uid)
+    if p_rec:
+        p_topic = p_rec.get('topicId', '')
+        for qtext in p_rec.get(lang, []):
+            qtext = (qtext or '').strip()
+            if not qtext:
+                continue
+            key = (p_topic, qtext)
+            if key not in seen_t:
+                seen_t.add(key)
+                targeted.append(key)
+            if key not in seen_b:
+                seen_b.add(key)
+                broad.append(key)
+    for topic_id, related_uids in topics_and_uids.items():
+        norm_rel = {_norm_uid(u) for u in related_uids if u}
+        for item in topic_map.get(topic_id, {}).get(lang, []):
+            qtext = (item.get('text') or '').strip()
+            if not qtext:
+                continue
+            quids = {_norm_uid(u) for u in (item.get('uids') or []) if u}
+            key = (topic_id, qtext)
+            if key not in seen_b:
+                seen_b.add(key)
+                broad.append(key)
+            if (not quids) or (quids & norm_rel):
+                if key not in seen_t:
+                    seen_t.add(key)
+                    targeted.append(key)
+    return targeted, broad
+
+
+def _extra_original_text(rel_path, book_zh, fallback_topic):
+    d = jread(rel_path)
+    paragraphs = []
+    for p in d['paragraphs']:
+        item = {k: copy.deepcopy(v) for k, v in p.items() if k != 'excerptSpans'}
+        paragraphs.append(converted(item))
+    d['paragraphs'] = paragraphs
+    # Pass a synthetic full-card record only if book_zh fails to find any match
+    fallback_ex = [{'topicId': fallback_topic, 'paragraphs': [{'zhHant': p['zhHant']} for p in paragraphs if p.get('zhHant')]}]
+    highlighted = annotate_excerpt_spans(
+        paragraphs, fallback_ex,
+        book_zh_excerpts=book_zh,
+        allow_full_card_fallback=True,
+    )
+    d['hasExcerptHighlights'] = highlighted > 0
+    d['conversion'] = CONVERSION
+    d.setdefault('provenance', {})['extraSourcePath'] = rel_path
+    d['provenance']['extraSourceSha256'] = digest((ROOT / rel_path).read_bytes())
+    return d
+
+
 def build():
     for original, expected in TERM_REVIEW.items():
         assert CC.convert(original) == expected, (original, CC.convert(original), expected)
@@ -356,9 +476,24 @@ def build():
     mappings = {k: v['cards'] for k, v in raw_map['guides'].items()}
     mappings['four-truths'] = four_truths_mappings()
     cards, inputs = extract_cards(catalog, mappings)
-    for dependency in ['scripts/build-sutra-reader.py', 'scripts/requirements-sutra-reader.txt', 'guide-book-assets.json', 'play/collection/catalog.js', 'game_antigravity/ui-translations.js', 'four-truths/bilingual/source-research.json', 'sutra-reader/agama/parse_html.py']:
+    for dependency in [
+        'scripts/build-sutra-reader.py',
+        'scripts/requirements-sutra-reader.txt',
+        'guide-book-assets.json',
+        'play/collection/catalog.js',
+        'game_antigravity/ui-translations.js',
+        'four-truths/bilingual/source-research.json',
+        'sutra-reader/agama/parse_html.py',
+        'sutra-reader/bilingual-expansions.json',
+        'sutra-reader/book-excerpts.json',
+        'sutra-reader/parallel-excerpts.json',
+    ]:
         inputs[dependency] = digest((ROOT / dependency).read_bytes())
     inputs['scripture-bilingual/guide-map.json'] = digest((ROOT / 'scripture-bilingual/guide-map.json').read_bytes())
+    expansions_manifest = jread('sutra-reader/bilingual-expansions.json')
+    book_excerpts = jread('sutra-reader/book-excerpts.json')
+    parallel_excerpts = jread('sutra-reader/parallel-excerpts.json')
+
     agama_retrieval_path = ROOT / 'sutra-reader/agama/retrieval.json'
     agama_sources = {}
     if agama_retrieval_path.exists():
@@ -369,24 +504,103 @@ def build():
             agama_sources[uid] = rec
             src_rel = f'sutra-reader/agama/sources/{uid}.html'
             inputs[src_rel] = digest((ROOT / src_rel).read_bytes())
+
     by_uid = defaultdict(list)
+    # Track which topics and paired UIDs each text UID belongs to (for targeted picture-book quote lookup)
+    uid_context = defaultdict(lambda: defaultdict(set))
     for c in cards:
         by_uid[c['sourceUid']].append(c)
+        suid = c['sourceUid']
+        puid = c['mapping'].get('suttaUid')
+        tid = c['topicId']
+        pair = {u for u in (suid, puid, c['cardId']) if u}
+        uid_context[suid][tid].update(pair)
+        if puid:
+            uid_context[puid][tid].update(pair)
+    # Register extra-source topic contexts
+    uid_context['sa301']['twelve-links'].update({'sa301', 'sn12.15', 'sn12-15'})
+    uid_context['sn12.15']['twelve-links'].update({'sa301', 'sn12.15', 'sn12-15'})
+    uid_context['sa1175']['city-simile'].update({'sa1175', 'sn35.245', 'sn35-245'})
+    uid_context['sn35.245']['city-simile'].update({'sa1175', 'sn35.245', 'sn35-245'})
+
     texts = {}
     for uid, selected in by_uid.items():
         if all(c['mapping'].get('suttaUid') == uid for c in selected) and uid not in EXTENDED:
             continue  # Same southern discourse: one full bilingual edition.
-        text = original_text(uid, selected, agama_sources)
+        zh_targeted, zh_broad = _book_quotes_for(book_excerpts, parallel_excerpts, uid, uid_context[uid], 'zh-Hant')
+        text = original_text(uid, selected, agama_sources, book_zh=zh_targeted)
+        if text and not text.get('hasExcerptHighlights') and zh_broad != zh_targeted:
+            text = original_text(uid, selected, agama_sources, book_zh=zh_broad)
         if text:
             texts[text['id']] = text
+
     selected_pali = sorted({c['mapping']['suttaUid'] for c in cards if c['mapping'].get('suttaUid')})
     for uid in selected_pali:
         path = ('four-truths/bilingual/' if uid in ('sn56.11', 'sn56.21', 'mn28') else 'scripture-bilingual/data/') + uid + '.json'
         inputs[path] = digest((ROOT / path).read_bytes())
-        text = bilingual_text(path, [excerpt(c) for c in cards if c['mapping'].get('suttaUid') == uid and c['sourceUid'] == uid])
+        # Pass all guide cards referencing this Pāli sutta (either direct same-uid OR paired Āgama parallel)
+        direct_excerpts = [excerpt(c) for c in cards if c['mapping'].get('suttaUid') == uid and c['sourceUid'] == uid]
+        zh_t, zh_b = _book_quotes_for(book_excerpts, parallel_excerpts, uid, uid_context[uid], 'zh-Hant')
+        en_t, en_b = _book_quotes_for(book_excerpts, parallel_excerpts, uid, uid_context[uid], 'en')
+        text = bilingual_text(
+            path, direct_excerpts,
+            expansions_manifest=expansions_manifest,
+            book_zh=zh_t, book_en=en_t,
+        )
+        # If targeted quotes didn't find any EN or ZH match (e.g. picture book quoted a sibling sutta in same topic),
+        # retry with topic-broad quotes so valid shared passages are still matched cleanly.
+        if not text.get('hasExcerptHighlights') and (zh_b != zh_t or en_b != en_t):
+            text = bilingual_text(
+                path, direct_excerpts,
+                expansions_manifest=expansions_manifest,
+                book_zh=zh_b, book_en=en_b,
+            )
         texts[text['id']] = text
-    ja_manifest_path = ROOT / 'sutra-reader/japanese/manifest.json'
+
+    # Build extra-source texts (SA 301 / SN 12.15 under twelve-links; SA 1175 / SN 35.245 under city-simile)
+    extra_defs = [
+        ('sa301', 'sutra-reader/extra-sources/sa301-original.json', 'agama', 'twelve-links'),
+        ('sn12.15', 'sutra-reader/extra-sources/sn12.15.json', 'bilingual', 'twelve-links'),
+        ('sn12.15', 'sutra-reader/extra-sources/sn12.15-ja-kansai.json', 'japanese', 'twelve-links'),
+        ('sa1175', 'sutra-reader/extra-sources/sa1175-original.json', 'agama', 'city-simile'),
+        ('sn35.245', 'sutra-reader/extra-sources/sn35.245.json', 'bilingual', 'city-simile'),
+        ('sn35.245', 'sutra-reader/extra-sources/sn35.245-ja-kansai.json', 'japanese', 'city-simile'),
+    ]
     ja_editions = {}
+    for uid, rel_path, kind, topic_id in extra_defs:
+        inputs[rel_path] = digest((ROOT / rel_path).read_bytes())
+        if kind == 'agama':
+            zh_t, zh_b = _book_quotes_for(book_excerpts, parallel_excerpts, uid, uid_context[uid], 'zh-Hant')
+            text = _extra_original_text(rel_path, zh_t or zh_b, topic_id)
+            texts[text['id']] = text
+        elif kind == 'bilingual':
+            zh_t, zh_b = _book_quotes_for(book_excerpts, parallel_excerpts, uid, uid_context[uid], 'zh-Hant')
+            en_t, en_b = _book_quotes_for(book_excerpts, parallel_excerpts, uid, uid_context[uid], 'en')
+            text = bilingual_text(
+                rel_path, [],
+                expansions_manifest=expansions_manifest,
+                book_zh=zh_t or zh_b, book_en=en_t or en_b,
+            )
+            if not text.get('hasExcerptHighlights'):
+                text = bilingual_text(
+                    rel_path, [],
+                    expansions_manifest=expansions_manifest,
+                    book_zh=zh_b, book_en=en_b,
+                )
+            texts[text['id']] = text
+        elif kind == 'japanese':
+            text = jread(rel_path)
+            for p in text['paragraphs']:
+                p.pop('excerptSpans', None)
+            ja_t, ja_b = _book_quotes_for(book_excerpts, parallel_excerpts, uid, uid_context[uid], 'ja')
+            hl = annotate_ja_excerpt_spans(text['paragraphs'], ja_t)
+            if not hl and ja_b != ja_t:
+                hl = annotate_ja_excerpt_spans(text['paragraphs'], ja_b)
+            text['hasExcerptHighlights'] = hl > 0
+            texts[text['id']] = text
+            ja_editions[uid] = text
+
+    ja_manifest_path = ROOT / 'sutra-reader/japanese/manifest.json'
     ja_manifest = {}
     if ja_manifest_path.exists():
         ja_manifest = json.loads(ja_manifest_path.read_text())
@@ -397,14 +611,22 @@ def build():
             path = edition['path']
             text = jread(path)
             assert text['paragraphs'] and any(p.get('ja', '').strip() for p in text['paragraphs'])
+            for p in text['paragraphs']:
+                p.pop('excerptSpans', None)
             text['number'] = number(uid)
             text['title'] = titles(text.get('title', {}).get('ja', number(uid)), number(uid), text.get('title', {}).get('ja', number(uid)))
             text['japanese'] = {'verified': True, 'alignedEnglish': bool(text.get('alignment', {}).get('verified'))}
             text['availability'] = edition['availability']
             text['languages'] = ['ja']
+            ja_t, ja_b = _book_quotes_for(book_excerpts, parallel_excerpts, uid, uid_context[uid], 'ja')
+            hl = annotate_ja_excerpt_spans(text['paragraphs'], ja_t)
+            if not hl and ja_b != ja_t:
+                hl = annotate_ja_excerpt_spans(text['paragraphs'], ja_b)
+            text['hasExcerptHighlights'] = hl > 0
             texts[text['id']] = text
             ja_editions[uid] = text
             inputs[path] = digest((ROOT / path).read_bytes())
+
     original_ja_pending = {x['textId']: x for x in ja_manifest.get('originalWitnessPending', [])}
     topics = []
     for book in catalog:
@@ -431,6 +653,29 @@ def build():
                     entry['variants'].append(variant(texts[text_id], rel))
             if key in ja_editions and not any(v['kind'] == 'japanese' for v in entry['variants']):
                 entry['variants'].append(variant(ja_editions[key], mapping['relation']))
+        if book['id'] == 'twelve-links':
+            entries.append({
+                'id': 'sn12.15',
+                'sourceUid': 'sa301',
+                'title': {
+                    'zh-Hant': '《雜阿含經》第301經／《相應部》12.15〈迦旃延氏經〉',
+                    'zh-Hans': CC.convert('《雜阿含經》第301經／《相應部》12.15〈迦旃延氏經〉'),
+                    'en': 'SN 12.15 · Advice to Kaccānagotta (SA 301 Parallel)',
+                    'ja': '相応部12.15「カッチャーナゴッタの経」（雑阿含経 第301経）',
+                },
+                'number': 'SA 301 / SN 12.15',
+                'cardIds': ['sn12-15'],
+                'sourceRefs': [],
+                'relationMappings': [],
+                'variants': [
+                    variant(texts['sa301-original'], 'same'),
+                    variant(texts['sn12.15-bilingual'], 'parallel'),
+                    variant(texts['sn12.15-ja-kansai'], 'parallel'),
+                ],
+                'sources': unique_sources(texts['sa301-original']['sources'] + texts['sn12.15-bilingual']['sources']),
+                'extension': False,
+                'extraEntry': True,
+            })
         # Keep original recensions before their southern translations in the
         # version picker, independently of which source card was listed first.
         for entry in entries:
@@ -446,6 +691,50 @@ def build():
                        'image': covers['books'][book['id']]['image'],
                        'imageWidth': covers['books'][book['id']]['width'], 'imageHeight': covers['books'][book['id']]['height'],
                        'guideUrl': '/' + book['id'] + '/', 'entries': entries})
+
+    # Topic 15: The Mind City · Simile of the Border City (SA 1175 / SN 35.245)
+    city_entry = {
+        'id': 'sn35.245',
+        'sourceUid': 'sa1175',
+        'title': {
+            'zh-Hant': '《雜阿含經》第1175經／《相應部》35.245〈如緊叔迦經〉（城喻經）',
+            'zh-Hans': CC.convert('《雜阿含經》第1175經／《相應部》35.245〈如緊叔迦經〉（城喻經）'),
+            'en': 'SN 35.245 · The Simile of the Parrot Tree (SA 1175 Parallel)',
+            'ja': '相応部35.245「キンスカの経」（雑阿含経 第1175経 並行）',
+        },
+        'number': 'SA 1175 / SN 35.245',
+        'cardIds': ['sn35-245'],
+        'sourceRefs': [],
+        'relationMappings': [],
+        'variants': [
+            variant(texts['sa1175-original'], 'same'),
+            variant(texts['sn35.245-bilingual'], 'parallel'),
+            variant(texts['sn35.245-ja-kansai'], 'parallel'),
+        ],
+        'sources': unique_sources(texts['sa1175-original']['sources'] + texts['sn35.245-bilingual']['sources']),
+        'extension': False,
+        'extraEntry': True,
+        'availability': 'full',
+        'excerpt': False,
+        'japaneseAvailability': 'full',
+        'originalJapanesePending': [],
+    }
+    topics.append({
+        'id': 'city-simile',
+        'title': {
+            'zh-Hant': '心靈城池 城喻經',
+            'zh-Hans': '心灵城池 城喻经',
+            'en': 'The Mind City · Simile of the Border City',
+            'ja': '心の城・城喩経（キンスカの経）',
+        },
+        'number': 15,
+        'image': '/sutra-reader/covers/city-simile.webp',
+        'imageWidth': 320,
+        'imageHeight': 432,
+        'guideUrl': '/game_antigravity/city.html',
+        'entries': [city_entry],
+    })
+
     version = 'reader-' + digest(encode(inputs))[:16]
     output = {}
     text_manifest = {}
@@ -497,21 +786,21 @@ def coverage_report(index, texts, cards):
                                 'baseTextId': t['id'], 'paragraphIds': [p['id'] for p in t['paragraphs']],
                                 'sourceRefs': e['sourceRefs'], 'reason': 'No verified full modern Japanese edition in the selected local corpus.'})
     return {'schemaVersion': 1, 'version': index['version'],
-            'scope': 'All fourteen existing guide topics and their selected source cards; no fifteenth topic.',
+            'scope': 'All fourteen picture-book guide topics (plus SA 301 / SN 12.15) and fifteenth Mind City topic (SA 1175 / SN 35.245).',
             'sourceCardCount': len(cards), 'topicCount': len(topics), 'textCount': len(texts),
             'bilingualTextCount': sum(t['kind'] == 'bilingual' for t in texts.values()),
             'japaneseTextCount': sum(t['kind'] == 'japanese' for t in texts.values()),
             'japaneseEnglishAlignedTextCount': sum(t.get('japanese', {}).get('alignedEnglish', False) for t in texts.values()),
             'topics': topics, 'japanesePending': missing, 'conversion': {**CONVERSION, 'reviewedTerms': TERM_REVIEW},
-            'preservation': {'bilingual': 'All original unit IDs, characters, single-sided omissions, source mappings, supplementary source IDs, notes, licenses and paratext retained. Colophons appear at their original afterUnitId when supplied.',
+            'preservation': {'bilingual': 'All original unit IDs, characters, single-sided omissions, source mappings, supplementary source IDs, notes, licenses and paratext retained. Auditable Zhuang Chunjiang abbreviation expansions are marked in 〔 〕 with expandedFrom provenance. Colophons appear at their original afterUnitId when supplied.',
                              'original': 'Every canonical Āgama discourse is presented in full (from verified local transcriptions or pinned Taishō/CBETA HTML snapshots). Original guide-card quotations and DOM locators are retained in provenance and underlined in-text via excerptSpans. No picture-book narration is used.',
-                             'full': 'Full bilingual datasets are the previously audited complete datasets; all canonical Chinese Āgama discourses and T 251 are full texts with game-related excerpts underlined. Only the Kongō-ji academic citation (anban) and treatise extensions remain labeled excerpt.',
+                             'full': 'Full bilingual datasets are the previously audited complete datasets; all canonical Chinese Āgama discourses and T 251 are full texts with game-related excerpts underlined across all four UI languages. Only the Kongō-ji academic citation (anban) and treatise extensions remain labeled excerpt.',
                              'japanese': 'Only verified official full modern Japanese editions are readable. No inferred paragraph alignment with English; missing translations remain in the catalog.'}}
 
 
 def markdown_report(report):
-    rows = ['# 純粹讀經來源涵蓋表', '', f'資料版本：`{report["version"]}`。十四主題、{report["sourceCardCount"]} 張原來源卡全部納入；同經卡片合併目錄、保留原卡及關係證據。', '',
-            '所有正經漢譯阿含經皆收錄大正藏／CBETA 核實全文，並以底線標示本主題繪本與遊戲對應節錄段落；僅《安般守意經》金剛寺學術引文及延伸論書維持節錄標示。日譯不以繪本字幕替代。', '',
+    rows = ['# 純粹讀經來源涵蓋表', '', f'資料版本：`{report["version"]}`。十五主題（十四專頁 {report["sourceCardCount"]} 張原來源卡，另含《雜阿含301／相應部12.15》與〈心靈城池・城喻經〉《雜阿含1175／相應部35.245》）全部納入；同經卡片合併目錄、保留原卡及關係證據。', '',
+            '所有正經漢譯阿含經皆收錄大正藏／CBETA 核實全文，並於四語正文以底線標示本主題繪本與遊戲對應節錄段落；中英白話部分「（中略）」核心法數已依莊春江同部前經原譯句補全並以〔 〕與 `expandedFrom` 標示；僅《安般守意經》金剛寺學術引文及延伸論書維持節錄標示。日譯不以繪本字幕替代。', '',
             '| 主題 | 原卡 | 選經 | 全文 | 節錄 | 僅來源 | 現代日譯全文 | 日譯待備 | 延伸 |',
             '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |']
     for t in report['topics']:
@@ -519,10 +808,10 @@ def markdown_report(report):
         rows.append(f'| {t["title"]} | {t["sourceCards"]} | {t["scriptureEntries"]} | {c["full"]} | {c["excerpt"]} | {c["source-only"]} | {c["japaneseFull"]} | {c["japanesePreparing"]} | {c["extensions"]} |')
     rows += ['', f'共用正文 {report["textCount"]} 份：完整南傳中英 {report["bilingualTextCount"]} 篇、完整現代日譯 {report["japaneseTextCount"]} 篇。已核實日英同段對齊 {report["japaneseEnglishAlignedTextCount"]} 篇。日譯原段落無相同 Bilara ID，因此不按序號硬配。', '',
              f'另有 {report.get("originalScriptureJapanesePendingCount", 0)} 份實際漢譯經文底本尚未取得可核實的現代日語全文。上表日譯全文為該條目已核實的南傳平行／同經日譯，不能當作原阿含的日譯。每條目的 `originalJapanesePending`、本報告 `originalWitnessPending` 保留各漢譯底本與權威來源查核結果；SAT 漢文原典不標作現代日文。', '',
-             '## 來源與重跑', '', '正文由 `python3 -B scripts/build-sutra-reader.py` 從既有專頁原文、本地對讀 JSON 及固定提交之 `sutra-reader/agama/sources/` 大正藏漢譯原文擷取。依 `scripts/requirements-sutra-reader.txt` 安裝建置依賴；`--check` 驗證可重現。執行時只讀本站靜態 JSON。', '',
-             '- 十三專頁以 `scripture-bilingual/guide-map.json` 的每張卡為索引，四聖諦獨立來源研究及三份 JSON 另行納入。',
-             '- 原文、題記、省略、單邊缺段、MN10 內 DN22 英文補讀的逐段出處及既有授權全部保留。來源關係逐卡保留 same、parallel、related、none 及原有詳細證據；不依主題猜配。',
-             '- 漢譯阿含經皆收錄大正藏／CBETA 核實全文，並保留原來源卡精確節錄與 DOM 定位於 `provenance.sourceExcerpts`，同時於正文中以底線標示繪本／遊戲相關節錄段落。相同 UID 共用一份正文。直接南傳經卡只提供既有完整中英版，不重列同經節錄版。',
+             '## 來源與重跑', '', '正文由 `python3 -B scripts/build-sutra-reader.py` 從既有專頁原文、本地對讀 JSON、`sutra-reader/extra-sources/`、`sutra-reader/bilingual-expansions.json`、`sutra-reader/book-excerpts.json` 及固定提交之 `sutra-reader/agama/sources/` 大正藏漢譯原文擷取。依 `scripts/requirements-sutra-reader.txt` 安裝建置依賴；`--check` 驗證可重現。執行時只讀本站靜態 JSON。', '',
+             '- 十三專頁以 `scripture-bilingual/guide-map.json` 的每張卡為索引，四聖諦獨立來源研究及三份 JSON 另行納入；另納入《雜阿含301／相應部12.15》與第十五主題〈心靈城池・城喻經〉。',
+             '- 原文、題記、省略、單邊缺段、MN10 內 DN22 英文補讀的逐段出處及既有授權全部保留；中英白話補全處均保留於 `bilingual-expansions.json` 並以〔 〕與 `expandedFrom` 標記。來源關係逐卡保留 same、parallel、related、none 及原有詳細證據；不依主題猜配。',
+             '- 漢譯阿含經皆收錄大正藏／CBETA 核實全文，並保留原來源卡精確節錄與 DOM 定位於 `provenance.sourceExcerpts`，同時於繁、簡、英、日四語正文中以底線標示繪本／遊戲相關節錄段落。相同 UID 共用一份正文。直接南傳經卡只提供既有完整中英版，不重列同經節錄版。',
              '- 論書、研究論文列延伸資料；《心經》按原經名呈現。《安般守意經》金剛寺版仍以其實際經名列為漢譯節錄。',
              '- 簡體僅為 OpenCC 0.1.7 `t2s` 字形轉換顯示；繁體原字永遠保留。術語抽核記於 `coverage.json`，不是新增核定譯文。', '', '## 逐篇版本', '']
     for t in report['topics']:
@@ -536,43 +825,56 @@ def markdown_report(report):
 
 
 def validate(index, texts):
-    assert len(index['topics']) == 14
-    assert [t['number'] for t in index['topics']] == list(range(1,15))
+    assert len(index['topics']) == 15
+    assert [t['number'] for t in index['topics']] == list(range(1, 16))
+    expansions_manifest = jread('sutra-reader/bilingual-expansions.json')
+    exp_rules_by_uid = expansions_manifest.get('expansions', {})
     for text in texts.values():
         ids = [p['id'] for p in text['paragraphs']]
         assert len(ids) == len(set(ids)), (text['id'], 'duplicate paragraphs')
         assert any(any(p.get(k, '').strip() for k in ['zhHant','zhHans','en','ja']) for p in text['paragraphs'])
         if text['kind'] == 'bilingual':
             src = jread(text['provenance']['path'])
-            by_id = {p['id']:p for p in text['paragraphs']}
+            by_id = {p['id']: p for p in text['paragraphs']}
+            rules_by_unit = defaultdict(list)
+            for r in exp_rules_by_uid.get(text['uid'], []):
+                rules_by_unit[r['unitId']].append(r)
             for u in src['units']:
                 p = by_id[u['id']]
-                assert p.get('en') == u.get('en') and p.get('zhHant') == u.get('zh'), (text['id'],u['id'],'changed scripture')
-                for k,v in u.items():
-                    if k not in ('zh','en'):
-                        assert p.get(k) == v, (text['id'],u['id'],k)
+                assert p.get('en') == u.get('en'), (text['id'], u['id'], 'changed en scripture')
+                expected_zh = u.get('zh')
+                for r in rules_by_unit.get(u['id'], []):
+                    assert expected_zh and r['find'] in expected_zh, (text['id'], u['id'], 'bad expansion rule')
+                    expected_zh = expected_zh.replace(r['find'], r['replace'], 1)
+                assert p.get('zhHant') == expected_zh, (text['id'], u['id'], 'changed zh scripture')
+                if rules_by_unit.get(u['id']):
+                    assert p.get('expandedFrom'), (text['id'], u['id'], 'missing expandedFrom')
+                    assert p['zhHant'].count('〔') == p['zhHant'].count('〕') > 0, (text['id'], u['id'], 'unbalanced 〔〕')
+                for k, v in u.items():
+                    if k not in ('zh', 'en'):
+                        assert p.get(k) == v, (text['id'], u['id'], k)
         for p in text['paragraphs']:
             if p.get('zhHant'):
                 assert p['zhHans'] == CC.convert(p['zhHant'])
             if 'excerptSpans' in p:
-                for field in ('zhHant', 'zhHans'):
+                for field in ('zhHant', 'zhHans', 'en', 'ja'):
                     body = p.get(field, '')
                     prev_end = 0
                     for sp in p['excerptSpans'].get(field, []):
                         assert prev_end <= sp['start'] < sp['end'] <= len(body), (text['id'], p['id'], field, sp)
                         prev_end = sp['end']
-    mn=texts['mn10-bilingual']
+    mn = texts['mn10-bilingual']
     assert len([p for p in mn['paragraphs'] if p.get('enSourceUid') == 'dn22']) == 32
     for topic in index['topics']:
-        seen=set()
+        seen = set()
         for e in topic['entries']:
             for v in e['variants']:
                 assert v['textId'] not in seen, (topic['id'], v['textId'], 'duplicate reader entry')
                 seen.add(v['textId'])
                 assert v['textId'] in texts
-    assert next(t for t in index['topics'] if t['id']=='four-jhanas')['entries'][0]['variants'][0]['kind']=='bilingual'
-    sa322=next(e for t in index['topics'] if t['id']=='six-senses' for e in t['entries'] if e['sourceUid']=='sa322')
-    assert len(sa322['variants'])==1 and sa322['variants'][0]['kind']=='agama' and sa322['variants'][0]['availability']=='full'
+    assert next(t for t in index['topics'] if t['id'] == 'four-jhanas')['entries'][0]['variants'][0]['kind'] == 'bilingual'
+    sa322 = next(e for t in index['topics'] if t['id'] == 'six-senses' for e in t['entries'] if e['sourceUid'] == 'sa322')
+    assert len(sa322['variants']) == 1 and sa322['variants'][0]['kind'] == 'agama' and sa322['variants'][0]['availability'] == 'full'
 
 
 def main():

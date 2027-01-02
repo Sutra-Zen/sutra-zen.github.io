@@ -27,7 +27,18 @@
       "sourceAnchors": [
         "msdiv825"
       ],
-      "sourceTextSha256": "d3e78d2d6f013c09827a10190cce4616a6e17b3d0f5e9491a859a65f79bc5808"
+      "sourceTextSha256": "d3e78d2d6f013c09827a10190cce4616a6e17b3d0f5e9491a859a65f79bc5808",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 1,
+            "end": 402,
+            "topics": [
+              "iddhipada"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn51.13-ja-p002",
@@ -39,7 +50,18 @@
       "sourceParagraphIndex": 2,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "e3a4f3e920b1466ebc81d2f4c3ec686a171d57fc959a45a7558f59f6f89cfff3"
+      "sourceTextSha256": "e3a4f3e920b1466ebc81d2f4c3ec686a171d57fc959a45a7558f59f6f89cfff3",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 0,
+            "end": 57,
+            "topics": [
+              "iddhipada"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn51.13-ja-p003",
@@ -51,7 +73,18 @@
       "sourceParagraphIndex": 3,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "0f599652e3a832e8cd1264a4219ace26c3bc0a5dca935f44c4ec2e31ac78df6e"
+      "sourceTextSha256": "0f599652e3a832e8cd1264a4219ace26c3bc0a5dca935f44c4ec2e31ac78df6e",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 0,
+            "end": 55,
+            "topics": [
+              "iddhipada"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn51.13-ja-p004",
@@ -63,7 +96,18 @@
       "sourceParagraphIndex": 4,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "8c8a871e9630d1e3501b8b6f795d11685928b2c51ac4ecdcbb88b2e8fedd37b8"
+      "sourceTextSha256": "8c8a871e9630d1e3501b8b6f795d11685928b2c51ac4ecdcbb88b2e8fedd37b8",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 0,
+            "end": 57,
+            "topics": [
+              "iddhipada"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -109,6 +153,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

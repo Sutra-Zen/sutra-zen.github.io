@@ -39,7 +39,18 @@
       "sourceParagraphIndex": 2,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "17f40a3d5b077304d880acd8b099f8003e406a3a906a245912eccae15a82401c"
+      "sourceTextSha256": "17f40a3d5b077304d880acd8b099f8003e406a3a906a245912eccae15a82401c",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 316,
+            "end": 474,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn22.82-ja-p003",
@@ -87,7 +98,18 @@
       "sourceParagraphIndex": 6,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "7f3a0b65c8dd34e99036763bb94123de9fd8232198eead5a293bf6826932b359"
+      "sourceTextSha256": "7f3a0b65c8dd34e99036763bb94123de9fd8232198eead5a293bf6826932b359",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 197,
+            "end": 204,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn22.82-ja-p007",
@@ -111,7 +133,18 @@
       "sourceParagraphIndex": 8,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "0b2517fe05be309848f319b7b301a3932e2d69c65524ce21ba0f8aec1f3f58b0"
+      "sourceTextSha256": "0b2517fe05be309848f319b7b301a3932e2d69c65524ce21ba0f8aec1f3f58b0",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 317,
+            "end": 327,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn22.82-ja-p009",
@@ -135,7 +168,25 @@
       "sourceParagraphIndex": 10,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "091941b19764774e91c5facb61bf37ef0c99bf79090e5576e1869dd008861f6d"
+      "sourceTextSha256": "091941b19764774e91c5facb61bf37ef0c99bf79090e5576e1869dd008861f6d",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 185,
+            "end": 212,
+            "topics": [
+              "five-aggregates"
+            ]
+          },
+          {
+            "start": 406,
+            "end": 436,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn22.82-ja-p011",
@@ -183,7 +234,25 @@
       "sourceParagraphIndex": 14,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "5fbfe80e1c6158402f54ca01fec351c520b87f226a941fa64e1592090910fb57"
+      "sourceTextSha256": "5fbfe80e1c6158402f54ca01fec351c520b87f226a941fa64e1592090910fb57",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 363,
+            "end": 371,
+            "topics": [
+              "five-aggregates"
+            ]
+          },
+          {
+            "start": 385,
+            "end": 414,
+            "topics": [
+              "five-aggregates"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn22.82-ja-p015",
@@ -277,6 +346,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

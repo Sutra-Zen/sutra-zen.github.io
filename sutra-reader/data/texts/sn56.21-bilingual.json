@@ -57,8 +57,38 @@
         "sn56.21-zh-p003"
       ],
       "kind": "prose",
-      "zhHant": "「比丘們！因為對四聖諦的不隨覺、不通達，這樣，我與你們就流轉過這長途的輪迴，哪四個呢？比丘們！因為對苦聖諦的不隨覺、不通達，這樣，我與你們就流轉過這長途的輪迴；因為對苦集聖諦……（中略）因為對苦滅聖諦……（中略）因為對導向苦滅道跡聖諦的不隨覺、不通達，這樣，我與你們就流轉過這長途的輪迴。",
-      "zhHans": "「比丘们！因为对四圣谛的不随觉、不通达，这样，我与你们就流转过这长途的轮回，哪四个呢？比丘们！因为对苦圣谛的不随觉、不通达，这样，我与你们就流转过这长途的轮回；因为对苦集圣谛……（中略）因为对苦灭圣谛……（中略）因为对导向苦灭道迹圣谛的不随觉、不通达，这样，我与你们就流转过这长途的轮回。"
+      "zhHant": "「比丘們！因為對四聖諦的不隨覺、不通達，這樣，我與你們就流轉過這長途的輪迴，哪四個呢？比丘們！因為對苦聖諦的不隨覺、不通達，這樣，我與你們就流轉過這長途的輪迴；因為對苦集聖諦〔的不隨覺、不通達，這樣，我與你們就流轉過這長途的輪迴；〕因為對苦滅聖諦〔的不隨覺、不通達，這樣，我與你們就流轉過這長途的輪迴；〕因為對導向苦滅道跡聖諦的不隨覺、不通達，這樣，我與你們就流轉過這長途的輪迴。",
+      "zhHans": "「比丘们！因为对四圣谛的不随觉、不通达，这样，我与你们就流转过这长途的轮回，哪四个呢？比丘们！因为对苦圣谛的不随觉、不通达，这样，我与你们就流转过这长途的轮回；因为对苦集圣谛〔的不随觉、不通达，这样，我与你们就流转过这长途的轮回；〕因为对苦灭圣谛〔的不随觉、不通达，这样，我与你们就流转过这长途的轮回；〕因为对导向苦灭道迹圣谛的不随觉、不通达，这样，我与你们就流转过这长途的轮回。",
+      "expandedFrom": "sn56.21-u003",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 162,
+            "end": 304,
+            "topics": [
+              "four-truths"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 190,
+            "topics": [
+              "four-truths"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 190,
+            "topics": [
+              "four-truths"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn56.21-u004",
@@ -71,7 +101,36 @@
       ],
       "kind": "prose",
       "zhHant": "比丘們！這苦聖諦已隨覺、已通達，苦集聖諦已隨覺、已通達，苦滅聖諦已隨覺、已通達，導向苦滅道跡聖諦已隨覺、已通達，有的渴愛已被切斷，有之管道已盡，現在不再有再生。」",
-      "zhHans": "比丘们！这苦圣谛已随觉、已通达，苦集圣谛已随觉、已通达，苦灭圣谛已随觉、已通达，导向苦灭道迹圣谛已随觉、已通达，有的渴爱已被切断，有之管道已尽，现在不再有再生。」"
+      "zhHans": "比丘们！这苦圣谛已随觉、已通达，苦集圣谛已随觉、已通达，苦灭圣谛已随觉、已通达，导向苦灭道迹圣谛已随觉、已通达，有的渴爱已被切断，有之管道已尽，现在不再有再生。」",
+      "excerptSpans": {
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 81,
+            "topics": [
+              "four-truths"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 81,
+            "topics": [
+              "four-truths"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "start": 0,
+            "end": 225,
+            "topics": [
+              "four-truths"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn56.21-u005",
@@ -169,7 +228,7 @@
       }
     }
   ],
-  "hasExcerptHighlights": false,
+  "hasExcerptHighlights": true,
   "conversion": {
     "engine": "opencc-python-reimplemented",
     "version": "0.1.7",
@@ -310,6 +369,17 @@
     "sha256": "f647e33153baf5f43995742fa68764ad5eef638245cb7ff233a852e92d33eb75",
     "sourceExcerpts": []
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "abbreviationExpansion": {
+    "expanded": true,
+    "count": 1,
+    "ruleCount": 1,
+    "notice": {
+      "zh-Hant": "原文部分「（中略）」處，為便於閱讀已依莊春江譯本同部前經原句補全，並以〔 〕標示。",
+      "zh-Hans": "原文部分「（中略）」处，为便于阅读已依庄春江译本同部前经原句补全，并以〔 〕标示。",
+      "en": "Selected Chinese abbreviations (“……（中略）”) have been expanded for readability using Zhuang Chunjiang’s verbatim wording from earlier discourses in the same collection, marked in 〔 〕.",
+      "ja": "原文の一部「（中略）」箇所は、読みやすさのため荘春江訳の同部前経の原文により補完し、〔 〕で示しています。"
+    }
+  },
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

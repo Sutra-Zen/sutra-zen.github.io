@@ -132,7 +132,36 @@
       ],
       "kind": "prose",
       "zhHant": "而，這裡，已受教導的聖弟子無明被捨斷而生起明；以無明的褪去而明生起，他沒有『我是』、『我是這個』、『我將是』、『我將不是』、『我將是有色的』、『我將是無色的』、『我將是有想的』、『我必將是無想者』、『我必將是非想非非想的』［之觀念］。」",
-      "zhHans": "而，这里，已受教导的圣弟子无明被舍断而生起明；以无明的褪去而明生起，他没有『我是』、『我是这个』、『我将是』、『我将不是』、『我将是有色的』、『我将是无色的』、『我将是有想的』、『我必将是无想者』、『我必将是非想非非想的』［之观念］。」"
+      "zhHans": "而，这里，已受教导的圣弟子无明被舍断而生起明；以无明的褪去而明生起，他没有『我是』、『我是这个』、『我将是』、『我将不是』、『我将是有色的』、『我将是无色的』、『我将是有想的』、『我必将是无想者』、『我必将是非想非非想的』［之观念］。」",
+      "excerptSpans": {
+        "en": [
+          {
+            "start": 0,
+            "end": 365,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ],
+        "zhHant": [
+          {
+            "start": 0,
+            "end": 118,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ],
+        "zhHans": [
+          {
+            "start": 0,
+            "end": 118,
+            "topics": [
+              "twelve-links"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -188,7 +217,7 @@
       }
     }
   ],
-  "hasExcerptHighlights": false,
+  "hasExcerptHighlights": true,
   "conversion": {
     "engine": "opencc-python-reimplemented",
     "version": "0.1.7",
@@ -390,6 +419,6 @@
     "sha256": "ccc04675c58d02fbb5545861dd5da11ea36b2a9b25bd7b26e34e6795461c2921",
     "sourceExcerpts": []
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }

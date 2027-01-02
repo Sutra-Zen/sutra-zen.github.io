@@ -63,7 +63,18 @@
       "sourceParagraphIndex": 4,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "754dbf155798ed08df2e90e1b08ddbc4c085c192d42b940a39adf1fc835ce9e1"
+      "sourceTextSha256": "754dbf155798ed08df2e90e1b08ddbc4c085c192d42b940a39adf1fc835ce9e1",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 0,
+            "end": 172,
+            "topics": [
+              "five-roots-powers"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sn48.43-ja-p005",
@@ -75,7 +86,18 @@
       "sourceParagraphIndex": 5,
       "sourceTag": "p",
       "sourceAnchors": [],
-      "sourceTextSha256": "cc894e96454618d5b42ec37d7d686e0247c397d4630c73909d04ff9d6656560e"
+      "sourceTextSha256": "cc894e96454618d5b42ec37d7d686e0247c397d4630c73909d04ff9d6656560e",
+      "excerptSpans": {
+        "ja": [
+          {
+            "start": 0,
+            "end": 442,
+            "topics": [
+              "five-roots-powers"
+            ]
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -121,6 +143,7 @@
     "verified": true,
     "alignedEnglish": false
   },
-  "version": "reader-cec0bcbc647d7f77",
-  "contentVersion": "reader-cec0bcbc647d7f77"
+  "hasExcerptHighlights": true,
+  "version": "reader-1a6d8ac71c4b082f",
+  "contentVersion": "reader-1a6d8ac71c4b082f"
 }
