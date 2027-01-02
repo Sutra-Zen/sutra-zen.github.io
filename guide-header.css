@@ -2,9 +2,9 @@
 .guide-header {
   margin: 0;
   padding: 0;
-  border-bottom: 1px solid #d7dacc;
-  background: #fffdf7;
-  color: #234f41;
+  border-bottom: 1px solid #dfd3c0;
+  background: #fffcf6;
+  color: #3b2a1d;
   font-family: system-ui, -apple-system, "Noto Sans TC", sans-serif;
 }
 .guide-header .guide-header-inner {
@@ -19,7 +19,7 @@
 }
 .guide-header .guide-brand {
   flex: none;
-  color: #234f41;
+  color: #3b2a1d;
   font: 700 20px/1.5 Georgia, serif;
 }
 .guide-header .guide-return {
@@ -28,7 +28,7 @@
   min-height: 44px;
   padding-block: 8px;
   box-sizing: border-box;
-  color: #234f41;
+  color: #5c3f28;
   font: 400 14.4px/1.6 system-ui, -apple-system, "Noto Sans TC", sans-serif;
   text-align: right;
   text-decoration: underline;

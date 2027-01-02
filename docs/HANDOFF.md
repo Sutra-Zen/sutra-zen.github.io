@@ -1,3 +1,30 @@
+# 2027-01-01｜全站去墨綠換裝「溫潤宣紙＋胡桃木」（A 方案）與全 14 本繪本直橫式圖片位置鎖定
+
+接續 `main`（PR #269，`9bc39f4`），依作者核定與授權發佈指令（「A方案，然後範圍全換掉含首頁頂部導覽文字等等，另外七覺知繪本發現ipad橫式閱讀圖片會時上時下，要維持圖片位置不變，你全面檢視是否所有介面直式橫式的繪本圖片都能統一位置不要上下移動，可同時處理完發佈上線」），於分支 `theme/warm-paper-walnut-and-fixed-art-position` 完成全站配色改造與全 14 本繪本直／橫式垂直位置鎖定（`docs/mindfulness/assets/`、`game25D/`、三十七道品地圖紅橘黃綠四類語意色、`map-topic-resources.css` 薰衣草／藍／珊瑚三卡色、既有單例 `store.js`/`eligibility.js`/`selectors.js`/`no-zoom.js`/`sutra-modal.js` 與 `googlee0c995331ec518ae.html` 維持原樣）：
+
+## 修改內容
+1. **全站去墨綠換裝 A 方案「溫潤宣紙＋胡桃木」**
+   - **首頁、頂部導覽與 14 本專頁／雙語對讀**：更新 `shelf.css`、`index.html`、`guide-header.css`、`guide-ui.css`、`guide-reader.css`、`four-truths/index.html`、`five-aggregates/index.html`、`six-senses/index.html`、全部 11 個 `*/guide.css`（含《十二因緣》生命之輪互動區）、`anapana/study-flow.css`、`scripture-bilingual/{bilingual.css,attribution.html}` 與 `four-truths/{bilingual.css,bilingual/attribution.html}`；將原本墨綠／藍綠基底、按鈕、引文線與深綠書架底色全面改為宣紙暖白（`#f8f4eb`／`#f5efe3`／`#fffcf6`）搭配胡桃木墨（`#3b2a1d`／`#5c3f28`／`#8d5b28`）。保留三十七道品修道地圖語意四色與對話框三卡配色。
+   - **純粹讀經（`sutra-reader/`）**：`sutra-reader/reader.css` 日間紙色、純白與夜間模式全面統一為溫潤宣紙＋深胡桃木（夜間書架由墨綠 `#253830 → #17241f` 改為深胡桃 `#3a2b20 → #231912`），`RELEASE` 升版至 `sutra-reader-20270101-3`（同步 `index.html`/`reader.js`/`offline.js`/`sw.js`）。
+   - **佛陀的解憂之旅（`game_antigravity/`）與獨立繪本控制列（`reader-controls.css`）**：更新 `game_antigravity/shelf.html`（淺色宣紙漸層＋白紙書卡＋胡桃墨）、`game_antigravity/styles.css`（全遊戲面板、標牌、對話框、總覽／設定彈窗、時間軸與開場卡片統一為胡桃木與暖金）、`game_antigravity/reader.css`、`game_antigravity/reader.js`、`game_antigravity/reader-host.js`、`game_antigravity/city.html`（含心靈城池全部地標銘牌 `.mod-city__world-label` 與提示框）、`game_antigravity/index.html`、`game_antigravity/reader.html`、四語 `manifest*.webmanifest`（`#1e1610`）及 `reader-controls.css`（含橫式側邊按鈕與「關閉字幕」按鈕）。
+2. **全 14 本繪本直／橫式圖片垂直位置統一鎖定（零上下跳動）**
+   - **根除《七覺支》iPad 橫式 PWA 上下跳動（`seven-factors/book/{book.js,book.css}`）**：停用依每頁字幕高度動態重算中心線的 `syncDiagramArtPlacement()` 與 `data-book-diagram-fit` CSS 覆蓋（原在 iPad `1180×820` PWA 第 12 幕第 31→32 頁造成 `-31.5px` 跳動、第 11 幕造成 `±21px` 跳動），恢復統一垂直置中（`top: 78.0px, cy: 410.0px`, `0.0px` 位移），且全部動物標籤維持清晰不遮擋。
+   - **根除《四禪》橫式縮放位移（`four-jhanas/book/{book.js,book.css}`）**：停用 `syncOverviewArtPlacement()` 與 `data-overview-art-fit` CSS 覆蓋（原於手機橫式造成 `S06`–`S10` 最高 `36px` 位移與 `108.5px` 縮放），全 45 頁維持統一置中。
+   - **鎖定獨立網頁版直式插畫頂部基準（`reader-controls.css`）**：針對 `body.reader-unified-controls:not(.ag-inner-illustrated) .page.reader-stable-artwork .scene` 於 `@media (orientation: portrait)` 採用 flex 縱排並將 `#image-stage`／`#art-frame` 設為 `order: -1`，使全 14 本獨立閱讀器直式插畫鎖定於頂端（`dTop = 0.0px`），不因旁白字數長短或開關字幕上下跳動（原本 12/14 本有 `31–117px` 跳動）。
+   - **鎖定遊戲閱讀器直式圖面基準（`game_antigravity/reader.js`）**：`layoutInnerArtwork()` 直式上下界改以視窗與安全區決定性計算，不受「純賞圖」或殘餘時間元素顯隱影響。
+3. **全站快取版號與離線資產清單同步（`warm-paper-fixed-art-20270101-1`）**
+   - 同步更新 14 本專頁 `*/index.html`、14 本獨立閱讀器 `*/book/index.html`、`index.html`、`game_antigravity/{index,city,reader,shelf}.html`、`game_antigravity/{app,city,reader,shelf,reader-host}.js`（`reader-host.js` 全站 4 處引用維持單一版號）並重建 `guide-book-assets.json`（`book-covers-ffe521c7934037ab`）。
+
+## 驗證
+- **靜態與建置檢查**：全修改 JS `node --check`、四語 `manifest*.webmanifest` JSON 解析、`python3 -B scripts/build-seo.py --check`、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-book-reading-meta.py --check`、`python3 -B scripts/build-sutra-covers.py --check`、`node play/route/check-route.mjs`（16,384 子集＋14 本循序完讀）、單例版號一致性掃描及 `googlee0c995331ec518ae.html` SHA-256（`05359eab14af...`）全數通過。
+- **Playwright 雙引擎驗證（Linux Headless Chromium 與 WebKitGTK，0 JS／HTTP 錯誤）**：
+  - **獨立閱讀器（全 14 本 × iPad 橫式 `1180×820`／iPhone 橫式 `932×430`／iPhone 直式 `390×844`）**：全數通過；直式 `dTop = 0.0px`（含開關字幕 `dTog = 0.0px`、無旁白蓋圖或寬圖錯位）、橫式 `dCY ≤ 0.2px`。
+  - **遊戲閱讀器（全 14 本 × iPad PWA `1180×820`／iPad Mini PWA `1024×768`／iPhone 橫式 `932×430`／iPhone 直式 `390×844`）**：全數通過；實測重現《七覺支》iPad PWA 第 12 幕第 31→32 頁精準鎖定 `top: 78.0 → 78.0`、`cy: 410.0 → 410.0`（`0.0px` 跳動，原為 `-31.5px`），全 36 頁 `dCY = 0, dPure = 0`；《四禪》全 45 頁 `dCY ≤ 0.2, dPure = 0`。
+  - **WebKitGTK 視覺截圖逐張目視確認（22 張）**：涵蓋《七覺支》iPad PWA S12 第 31／32 頁、手機橫式中／英／日 S11／S12、《四禪》S05／S06、獨立閱讀器直式（四念處／七覺支／四聖諦），以及首頁頂欄與 14 本書架、安那般那專頁與閱讀路線、十二因緣生命之輪、純粹讀經日／夜間模式、遊戲書架、遊戲主畫面與心靈城池（含胡桃木色地標銘牌），均無殘留墨綠或對比異常。
+- **未驗證限制**：本次瀏覽器測試為 Linux Headless Chromium 與 WebKitGTK，非實體 iPhone／iPad Safari 或 iOS 主畫面 PWA 實機測試；發佈上線後仍建議於實體裝置複測。
+
+---
+
 # 2027-01-01｜《四念處》S07／S08／S15／S16 小貓眼神統一與 S08 站姿＋四顛倒上移、《安那般那》S01 柔和手繪重繪與封面快取同步
 
 接續 `main`（PR #268，`3046d92`），依作者回報與授權發佈指令（「這五張好了你更新發佈吧」），於分支 `art/mindfulness-eyes-s08-anapana-s01` 完成《四念處》4 張寬圖精準羽化鎖定合成與 `S08` 疊字上移，以及《安那般那》`S01` 全新 `2612×1080` 寬圖替換與全站封面同步（`docs/mindfulness/assets/`、`game25D/`、既有單例 `store.js`/`eligibility.js`/`selectors.js`/`no-zoom.js`/`sutra-modal.js` 與 `googlee0c995331ec518ae.html` 維持原樣）：

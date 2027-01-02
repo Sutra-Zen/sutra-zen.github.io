@@ -94,6 +94,12 @@ body.reader-unified-controls .page.reader-stable-artwork #outside-labels {
   position:static;inset:auto;margin:4px 0 0;padding:0;font-size:.92rem;line-height:1.5;
 }
 @media (orientation:portrait) {
+  body.reader-unified-controls:not(.ag-inner-illustrated) .page.reader-stable-artwork .scene {
+    display:flex;flex-direction:column;
+  }
+  body.reader-unified-controls:not(.ag-inner-illustrated) .page.reader-stable-artwork .scene > :is(#image-stage,#art-frame) {
+    order:-1;flex:none;
+  }
   body.reader-unified-controls .page.reader-stable-artwork .scene #image-stage {
     position:relative;inset:auto;display:block;width:100%;
   }
@@ -345,8 +351,8 @@ body.reader-unified-controls .page.reader-immersive #art-frame [data-reader-labe
   body.reader-side-controls #open-verse,
   body.reader-side-controls .reading-links a {
     box-sizing:border-box;min-width:44px;min-height:44px;
-    border:1px solid #c5c7c999;border-radius:9px;
-    background:rgb(29 31 34 / 94%);color:#fffdf8;text-decoration:none;
+    border:1px solid #d7c5a699;border-radius:9px;
+    background:rgb(42 32 24 / 94%);color:#fffdf8;text-decoration:none;
     white-space:normal;overflow-wrap:anywhere;word-break:normal;
     text-align:center;line-height:1.25;
   }
@@ -363,10 +369,10 @@ body.reader-unified-controls .page.reader-immersive #art-frame [data-reader-labe
     display:flex;flex-direction:column;align-items:center;justify-content:center;
     width:var(--reader-control-width,48px);height:auto;min-height:max(60px,8dvh);
     padding:7px 3px;pointer-events:auto;font-size:1.5rem;
-    background:rgb(14 20 26 / 66%);
+    background:rgb(32 24 18 / 72%);
   }
   body.reader-side-controls .controls :is(#previous,#next):hover:not(:disabled) {
-    background:rgb(24 34 42 / 86%);
+    background:rgb(52 39 29 / 88%);
   }
   body.reader-side-controls .controls #previous {top:50%;left:var(--reader-control-left,6px);right:auto}
   body.reader-side-controls .controls #next {top:50%;right:var(--reader-control-right,6px);left:auto}
@@ -454,8 +460,8 @@ body.reader-unified-controls .page.reader-immersive #art-frame [data-reader-labe
     position:absolute;inset:auto var(--reader-control-right,6px) var(--reader-subtitles-bottom,64px) auto;
     display:block;transform:none;
     width:var(--reader-control-width,48px);height:auto;min-width:44px;min-height:44px;
-    margin:0;padding:7px 3px;border:1px solid #c5c7c999;border-radius:9px;
-    background:rgb(29 31 34 / 94%);color:#fffdf8;pointer-events:auto;
+    margin:0;padding:7px 3px;border:1px solid #d7c5a699;border-radius:9px;
+    background:rgb(42 32 24 / 94%);color:#fffdf8;pointer-events:auto;
     font-size:clamp(.78rem,2.8dvh,.94rem);line-height:1.25;
     text-align:center;white-space:normal;overflow-wrap:anywhere;
   }

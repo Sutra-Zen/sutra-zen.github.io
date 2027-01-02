@@ -230,70 +230,7 @@ function diagramContentExtent(){
 }
 
 function syncDiagramArtPlacement(){
- let doc=document,view=window,embedded=false;try{if(parent!==window){doc=parent.document;view=parent;embedded=true;}}catch{return;}
- const sceneId=currentItem().scene;
- // The complete Japanese candy term and ruby also need room below S03's
- // creature on short native screens; contain the same plate and labels together.
- const nativeHindrances=sceneId==='S03'&&!embedded&&activeLang==='ja'&&innerHeight<=520;
- const active=derivedArtworkVisible()&&(['S11','S12'].includes(sceneId)||nativeHindrances)&&innerWidth>innerHeight&&!pureArt()&&!$('.page').classList.contains('reader-subtitles-hidden');
- if(!active){restoreDiagramArtPlacement();return;}
- const caption=embedded?doc.getElementById('ag-caption-content'):$('#caption'),capBand=embedded?doc.getElementById('ag-caption-band'):caption;
- const band=embedded?doc.getElementById('ag-scripture-band'):$('.scripture'),preview=embedded?doc.getElementById('ag-scripture-preview'):$('#verse .source-quotation')||$('#verse');
- if(!caption||!capBand||!band||!preview||!caption.getBoundingClientRect().width){restoreDiagramArtPlacement();return;}
- const capStyle=view.getComputedStyle(caption),capBandStyle=view.getComputedStyle(capBand),footer=view.getComputedStyle(band),bodyStyle=view.getComputedStyle(preview),line=parseFloat(bodyStyle.lineHeight);
- if(!Number.isFinite(line)||line<=0){restoreDiagramArtPlacement();return;}
- const cue=embedded?doc.querySelector('.ag-scripture-cue'):null,cueHeight=cue?.getClientRects().length?cue.getBoundingClientRect().height:0;
- const rows=embedded?Math.min(3,Number.parseInt(bodyStyle.webkitLineClamp,10)||3):3;
- const footPadding=(parseFloat(footer.paddingTop)||0)+(parseFloat(footer.paddingBottom)||0),gap=embedded?(parseFloat(footer.rowGap)||0):0;
- const viewport=view.visualViewport,visible=viewport&&Math.abs(viewport.scale-1)<.01?{top:viewport.offsetTop,bottom:Math.min(view.innerHeight,viewport.offsetTop+viewport.height)}:{top:0,bottom:view.innerHeight};
- const key=JSON.stringify([sceneId,activeLang,layoutRevision,view.innerWidth,view.innerHeight,caption.getBoundingClientRect().width,fontRevision,visible,diagramTypography.map(name=>capStyle.getPropertyValue(name)),['paddingTop','paddingRight','paddingBottom','paddingLeft','maxHeight'].map(name=>capStyle[name]),['paddingTop','paddingBottom'].map(name=>capBandStyle[name]),capBand.getBoundingClientRect().top,line,rows,footPadding,cueHeight,gap,footer.maxHeight,...(nativeHindrances?[band.getBoundingClientRect().top]:[])]);
- let reserve=diagramReserveCache.get(key);
- if(!reserve){
-  const captionInk=measureSceneCaption(doc,view,caption,pages[current].cues);
-  const captionBottom=capBand.getBoundingClientRect().top+captionInk+(embedded?(parseFloat(capBandStyle.paddingTop)||0):0);
-  const sourceHost=embedded?preview:$('.verse-body'),sourceStyle=view.getComputedStyle(sourceHost),hostCap=parseFloat(sourceStyle.maxHeight);
-  const sourceHeight=Math.min(rows*line,Number.isFinite(hostCap)?hostCap:Infinity,embedded?Infinity:Math.max(0,view.innerHeight*.4-footPadding));
-  // All six cues in each diagram use the same source heading. Preserve a
-  // conservative zero offset if a future scene ever mixes heading formats.
-  const headings=new Set(pages[current].cues.flatMap(cue=>cue.quotes.map(q=>q.source))),firstOffset=headings.size===1?firstSourceTextOffset(sourceHost):0;
-  // Native teaching-label avoidance reserves the whole scripture band. S03
-  // containment respects that same boundary, so ruby is not lifted onto candy.
-  const sourceTop=nativeHindrances?band.getBoundingClientRect().top:view.innerHeight-(parseFloat(footer.paddingBottom)||0)-cueHeight-gap-sourceHeight+firstOffset;
-  reserve={captionBottom,sourceTop,firstOffset,sourceHeight,content:diagramContentExtent()};diagramReserveCache.set(key,reserve);
- }
- const top=Math.max(visible.top,reserve.captionBottom)+6,bottom=Math.min(visible.bottom,reserve.sourceTop)-6,ratio=wideArt.naturalWidth/wideArt.naturalHeight;
- const a=reserve.content.top,b=reserve.content.bottom,start=visible.top,end=visible.bottom;
- if(!Number.isFinite(ratio)||ratio<=0||bottom<=top||!Number.isFinite(a)||!Number.isFinite(b)||b<=a){restoreDiagramArtPlacement();return;}
- // Maximize one coherent image subject to real text/important-object bounds.
- // Scenery may sit under the ordinary translucent bands; in the embedded game
- // reader, decorative wide wings fill left-to-right (never black side pillars)
- // while keeping the 16:9 core uncropped and lower diagram labels clear of scripture.
- const scale=scaleForCurrent();
- const maxWidthHeight=embedded?(view.innerWidth/(ratio/scale)):(view.innerWidth/ratio);
- let height=Math.min(maxWidthHeight,end-start,(bottom-top)/(b-a),b>0?(bottom-start)/b:Infinity,a<1?(end-top)/(1-a):Infinity);
- let imageTop;
- if(embedded){
-  const minFullWidthHeight=Math.min(maxWidthHeight,end-start,view.innerWidth/ratio);
-  if(height<minFullWidthHeight){
-   height=minFullWidthHeight;
-   const upper=Math.min(end-height,bottom-b*height);
-   imageTop=Math.max(start,Math.min((start+end-height)/2,upper));
-  }else{
-   const lower=Math.max(start,top-a*height),upper=Math.min(end-height,bottom-b*height);
-   if(lower>upper+.05){restoreDiagramArtPlacement();return;}
-   imageTop=Math.max(lower,Math.min((start+end-height)/2,upper));
-  }
- }else{
-  const lower=Math.max(start,top-a*height),upper=Math.min(end-height,bottom-b*height);
-  if(!Number.isFinite(height)||height<=0||lower>upper+.05){restoreDiagramArtPlacement();return;}
-  imageTop=Math.max(lower,Math.min((start+end-height)/2,upper));
- }
- if(!Number.isFinite(height)||height<=0){restoreDiagramArtPlacement();return;}
- const wideWidth=height*ratio,coreWidth=wideWidth/scale,center=imageTop+height/2;
- if(!diagramArtOwner)diagramArtOwner={styles:styleRecord(scenePanel,diagramArtProperties),marker:scenePanel.getAttribute('data-book-diagram-fit')};
- for(const[name,value]of[['--book-diagram-core-width',coreWidth],['--book-diagram-wide-width',wideWidth],['--book-diagram-height',height],['--book-diagram-center-y',center]])setStyle(scenePanel,name,value.toFixed(3)+'px');
- if(scenePanel.dataset.bookDiagramFit!==sceneId)scenePanel.dataset.bookDiagramFit=sceneId;
- document.body.classList.toggle('ag-diagram-letterbox',embedded&&height<(end-start)-2);
+ restoreDiagramArtPlacement();
 }
 
 function clearWideArt(){restoreDiagramArtPlacement();setHidden(wideArt,true);scenePanel.classList.remove('has-wide-art');document.body.classList.remove('ag-has-wide-art');renderSceneArtLabels(false);syncWideFocus();restorePortraitClearance();scheduleBookLayout();}

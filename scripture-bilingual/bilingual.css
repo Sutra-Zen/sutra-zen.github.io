@@ -2,30 +2,30 @@
 .topic-guide .bilingual-reading {
   min-width: 0;
   margin-top: 22px;
-  border: 1px solid #c8cec5;
+  border: 1px solid #d5c5ad;
   border-radius: 12px;
-  background: #fafbf5;
+  background: #fcf8f0;
   scroll-margin-top: 20px;
 }
 .topic-guide .bilingual-reading > summary {
   margin: 0;
   min-height: 48px;
   padding: 12px 16px;
-  color: #234f41;
+  color: #5c3f28;
   font-weight: 700;
   line-height: 1.55;
   overflow-wrap: anywhere;
   cursor: pointer;
 }
-.topic-guide .bilingual-reading > summary::marker { color: #54715f; }
-.topic-guide .bilingual-reading > summary:hover { background: #f0f2e9; }
+.topic-guide .bilingual-reading > summary::marker { color: #8d5b28; }
+.topic-guide .bilingual-reading > summary:hover { background: #f5ecdc; }
 .topic-guide .bilingual-reading > summary:focus-visible,
 .topic-guide .bilingual-toggle:focus-visible {
   outline: 3px solid #895927;
   outline-offset: 3px;
 }
 .topic-guide .bilingual-reading[open] > summary {
-  border-bottom: 1px solid #d7dacc;
+  border-bottom: 1px solid #dfd3c0;
 }
 .topic-guide .bilingual-reading-body {
   min-width: 0;
@@ -35,12 +35,12 @@
   margin: 0 0 8px;
   font-size: 1.12rem;
   line-height: 1.5;
-  color: #234f41;
+  color: #5c3f28;
 }
 .topic-guide .bilingual-relation,
 .topic-guide .bilingual-attribution {
   margin: 0 0 10px;
-  color: #526159;
+  color: #6d5948;
   font-size: .92rem;
   overflow-wrap: anywhere;
 }
@@ -51,7 +51,7 @@
   line-height: 1.6;
 }
 .topic-guide .bilingual-note {
-  color: #526159;
+  color: #6d5948;
   font-size: .9rem;
 }
 .topic-guide .bilingual-license { font-size: .8rem; }
@@ -68,31 +68,31 @@
   min-height: 44px;
   margin: 0;
   padding: 8px 16px;
-  border: 1px solid #9dad9c;
+  border: 1px solid #cbb99e;
   border-radius: 999px;
-  background: #fffdf7;
-  color: #234f41;
+  background: #fffcf6;
+  color: #5c3f28;
   font: 700 .96rem/1.5 system-ui, -apple-system, "Noto Sans TC", sans-serif;
   cursor: pointer;
   touch-action: manipulation;
 }
 .topic-guide .bilingual-toggle:hover { background: #edf2e9; }
 .topic-guide .bilingual-toggle[aria-pressed="false"] {
-  background: #234f41;
-  border-color: #234f41;
-  color: #fffdf7;
+  background: #5c3f28;
+  border-color: #5c3f28;
+  color: #fffcf6;
 }
 .topic-guide .bilingual-toggle[hidden],
 .topic-guide .bilingual-text [hidden] { display: none !important; }
 .topic-guide .bilingual-text {
   min-width: 0;
   max-width: 100%;
-  color: #24352d;
+  color: #3b2a1d;
 }
 .topic-guide .bilingual-unit {
   min-width: 0;
   padding: 15px 0;
-  border-top: 1px solid #d7dacc;
+  border-top: 1px solid #dfd3c0;
   scroll-margin-top: 20px;
 }
 .topic-guide .bilingual-unit:first-child { padding-top: 0; border-top: 0; }
@@ -109,12 +109,12 @@
 }
 .topic-guide .bilingual-unit .bilingual-zh {
   margin-top: 8px;
-  color: #526159;
+  color: #6d5948;
   line-height: 1.8;
 }
 .topic-guide .bilingual-colophon {
   padding-top: 16px;
-  color: #526159;
+  color: #6d5948;
   font-size: .92rem;
 }
 @media (max-width: 480px) {
@@ -128,8 +128,8 @@
 .topic-guide .bilingual-unit .bilingual-gap {
   font-family: system-ui, -apple-system, "Noto Sans TC", sans-serif;
   font-size: .9rem;
-  color: #526159;
-  border-left: 2px solid #a5b3a0;
+  color: #6d5948;
+  border-left: 2px solid #b89c78;
   padding-left: 10px;
 }
 .topic-guide .bilingual-unit .bilingual-source-note {
@@ -137,7 +137,7 @@
   padding: 8px 10px;
   border-left: 2px solid #b99c67;
   background: #f4f0e5;
-  color: #526159;
+  color: #6d5948;
   font-size: .9rem;
   line-height: 1.7;
 }

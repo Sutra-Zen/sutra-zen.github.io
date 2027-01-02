@@ -398,6 +398,7 @@ function restoreOverviewArtPlacement(){
  if(!overviewArtOwner.hadStyle&&!scenePanel.style.length)scenePanel.removeAttribute('style');overviewArtOwner=null;
 }
 function syncOverviewArtPlacement(){
+ restoreOverviewArtPlacement();return;
  let doc=document,view=window,embedded=false;try{if(parent!==window){doc=parent.document;view=parent;embedded=true;}}catch{return;}
  if(syncNativeLapBoardArtPlacement(embedded))return;
  const active=!wideLifecycleHidden&&!document.hidden&&pages[current]?.scene==='S10'&&pages[current]?.image&&innerWidth>innerHeight&&innerHeight<=520&&!wideArt.hidden&&wideArt.complete&&wideArt.naturalWidth&&doc.body.dataset.pure!=='true'&&!$('.page').classList.contains('reader-subtitles-hidden');
