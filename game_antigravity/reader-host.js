@@ -16,7 +16,7 @@ const SUTRA_READER_BASE = new URL('../sutra-reader/', import.meta.url);
 const SUTRA_READER_PATHS = new Set([SUTRA_READER_BASE.pathname, new URL('index.html', SUTRA_READER_BASE).pathname]);
 const MAP_PATH = new URL('index.html', BASE).pathname;
 const OWNER_KEY = 'sutrazenAGView';
-const READER_CACHE_VERSION = 'warm-paper-fixed-art-20270101-1';
+const READER_CACHE_VERSION = 'fruits-s02-align-20270102-1';
 
 export function connectReaderHost() {
   try {

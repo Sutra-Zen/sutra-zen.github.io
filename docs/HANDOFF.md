@@ -1,3 +1,21 @@
+# 2027-01-02｜《四向四果與十結》第 2 幕（S02）最上排左右金光與斷鏈局部精修對齊
+
+接續 `main`（PR #270，`aee6c41`），依作者回報與核准發佈指令（「可以发布上线」），於分支 `art/four-fruits-s02-top-fields-align` 以本地像素級水彩紋理與原畫斷鏈筆觸局部精修 `four-fruits-ten-fetters/book/images/wide/S02-top-fields-v4.webp`（未動用 AI 生圖，四語疊字座標零改動；`docs/mindfulness/assets/`、`game25D/`、既有單例 `store.js`/`eligibility.js`/`selectors.js`/`no-zoom.js`/`sutra-modal.js` 與 `googlee0c995331ec518ae.html` 維持原樣）：
+
+## 修改內容
+1. **《四向四果與十結》`S02-top-fields-v4.webp` 局部像素精修（`2048×847`，`26152cb0be07`）**
+   - 依原圖水彩紋理與岩壁／斷鏈筆觸，將左上、右上兩條伸入第 1 列文字框的鎖鏈沿原鏈軸向內縮切齊第 2 列斷口，並把最上排左右兩塊金光橢圓對齊下方 8 格直列中心（左 `x=450`、右 `x=1632`），徹底消除右上鎖鏈刺入「色愛」與左上「身見」偏左之錯位；中央小貓、下方 8 格與整體構圖 100% 像素鎖定。
+2. **快取版號與離線資產清單同步（`fruits-s02-align-20270102-1`）**
+   - 更新 `four-fruits-ten-fetters/book/{i18n.js,index.html}`（`S02-top-fields-v4.webp?v=fruits-s02-align-20270102-1-26152cb0be07`）、`game_antigravity/{reader-host,app,city,reader,shelf}.js`（`reader-host.js` 全站 4 處引用維持單一版號）與 `game_antigravity/{index,city,reader,shelf}.html`，並重建 `guide-book-assets.json`（`book-covers-bde8b5ba2bc10ac4`）。
+
+## 驗證
+- **靜態與建置檢查**：全修改 JS `node --check`、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-seo.py --check`、`python3 -B scripts/build-book-reading-meta.py --check`、`python3 -B scripts/build-sutra-covers.py --check`、`node play/route/check-route.mjs`（16,384 子集＋14 本循序完讀）、單例版號一致性掃描及 `googlee0c995331ec518ae.html` SHA-256（`05359eab14af...`）全數通過。
+- **Playwright 雙引擎實測（Linux Headless Chromium 與 WebKitGTK，0 JS／HTTP 錯誤）**：
+  - 驗證獨立閱讀器（iPad 橫式／iPhone 直式）與遊戲閱讀器四語（繁中 iPad PWA `1180×820`、簡／英／日 iPhone 橫式 `932×430`）皆載入新版 `S02-top-fields-v4.webp?v=fruits-s02-align-20270102-1-26152cb0be07`（`2048×847`），並目視確認 iPad PWA 繁／英／日與手機橫式簡／英／日實拍截圖全數置中無遮擋。
+- **未驗證限制**：本次瀏覽器測試為 Linux Headless Chromium 與 WebKitGTK，非實體 iPhone／iPad Safari 或 iOS 主畫面 PWA 實機測試；發佈上線後仍建議於實體裝置複測。
+
+---
+
 # 2027-01-01｜全站去墨綠換裝「溫潤宣紙＋胡桃木」（A 方案）與全 14 本繪本直橫式圖片位置鎖定
 
 接續 `main`（PR #269，`9bc39f4`），依作者核定與授權發佈指令（「A方案，然後範圍全換掉含首頁頂部導覽文字等等，另外七覺知繪本發現ipad橫式閱讀圖片會時上時下，要維持圖片位置不變，你全面檢視是否所有介面直式橫式的繪本圖片都能統一位置不要上下移動，可同時處理完發佈上線」），於分支 `theme/warm-paper-walnut-and-fixed-art-position` 完成全站配色改造與全 14 本繪本直／橫式垂直位置鎖定（`docs/mindfulness/assets/`、`game25D/`、三十七道品地圖紅橘黃綠四類語意色、`map-topic-resources.css` 薰衣草／藍／珊瑚三卡色、既有單例 `store.js`/`eligibility.js`/`selectors.js`/`no-zoom.js`/`sutra-modal.js` 與 `googlee0c995331ec518ae.html` 維持原樣）：
