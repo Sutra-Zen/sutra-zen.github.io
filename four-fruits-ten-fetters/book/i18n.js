@@ -8402,7 +8402,7 @@ window.FOUR_FRUITS_I18N = (() => {
     "image": "../../docs/four-fruits-ten-fetters/assets/s02.webp",
     "key": "S02",
     "ratio": 1.7903645833333333,
-    "wide": "images/wide/S02-top-fields-v4.webp?v=reader-music-labels-20261212-1"
+    "wide": "images/wide/S02-top-fields-v4.webp?v=fruits-s02-align-20270102-1-26152cb0be07"
   },
   {
     "image": "../../docs/four-fruits-ten-fetters/assets/s03.webp",
