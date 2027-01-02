@@ -1,3 +1,29 @@
+# 2027-01-02｜北境之海全島船隻避樹禁航、正念沙海色差接縫修復、iOS PWA 背景返回音樂恢復與繪本經文頂端開啟
+
+接續 `main`（PR #272，`6b211a2`），依作者回報與授權發佈指令（「修好可直接發佈上線」「排查完跟前面的可一起發佈上線」「另外閱讀繪本的時候，如果點選下面的經典進去閱讀電子書，應該要內定會從最上面開始」），於分支 `fix/boat-island-clearance-sandsea-seam` 完成四項修正（`game25D/`、`docs/mindfulness/assets/`、既有單例 `store.js`/`eligibility.js`/`selectors.js`/`no-zoom.js`/`sutra-modal.js` 與 `googlee0c995331ec518ae.html` 維持原樣）：
+
+## 修改內容
+1. **北境之海全五島＋雪山礁岩＋峽灣燈塔船隻禁航邊界與存檔自動復位（`game_antigravity/terrain-patch.js`）**
+   - 依實際海面畫作輪廓於 `game_antigravity/terrain-patch.js` 新增 5 座北境島嶼（`faith`、`mindfulness`、`energy`、`concentration`、`wisdom`）精準 28 頂點禁航多邊形（完整包覆樹冠、金塔、定島東側白花樹與岸岩，同時保留全 5 島碼頭入口與 `y=450` 北境航道 360° 迴轉淨空）、2 處雪山前伸礁岩（`northsea-snow-effort-rocks`、`northsea-snow-calm-rocks`），並收緊峽灣燈塔塔頂北緣 18px。
+   - 修正 `sample()` 禁航檢測（`pointNearRect` 邊距由 `64` 擴為 `76` 並改用 `.find()` 回傳合法 `fittedYaw`）與 `nearestWalkable()`／`recover()`（支援 `wantBoat` 與鬆弛航向螺旋搜尋），確保舊存檔停在重疊處時載入自動平順退至開闊海面。
+2. **正念沙海四古鏡間垂直沙地色差接縫修復（`game_antigravity/assets/sandsea-seam-patch.webp`、`game_antigravity/world.js`）**
+   - 針對圖集 `x=3165..3170`（補丁 `x=505..510`）左右沙面深橘金／淺米黃垂直斷層，於開闊沙面進行低頻水平色彩場均衡並融合自然沙紋，完全保留 4 面青銅古鏡、椰樹、岩石、綠洲與原羽化透明遮罩（零重影、零偏移）。
+3. **iOS／iPadOS 主畫面 Standalone PWA 切換 App 返回後背景音樂與音效恢復（`play/audio/music.js`、`game_antigravity/audio-fx.js`、`game_antigravity/reader-host.js`）**
+   - 修正 `play/audio/music.js`：切離前景後停止於非手勢生命週期重建 `AudioContext`；於 Apple 觸控 WebKit 略過 `pointerdown` 避免搶走 `touchend`/`click` 手勢解鎖權杖；在 iOS Standalone PWA 切背景返回後安全關閉失效的 Web Audio CoreAudio 管線，改以全新 `<audio>`（`replaceMediaElement()`）於下一次信任點擊內同步播放並重申 `navigator.audioSession = 'playback'`，搭配 950ms 播放時鐘看門狗；修正 `save()` 避免 `visibilitychange(hidden)` 緊接 `pagehide` 時將已存秒數覆寫為 `0`，並於 `sync({ gesture: true })` 清除殘留 `leaving` 旗標。
+   - 同步更新 `game_antigravity/reader-host.js`（子框架 `bindHostedGestures` 於 Apple 觸控 WebKit 同樣略過 `pointerdown` 並升版 `READER_CACHE_VERSION`）、`game_antigravity/audio-fx.js`（處理 `interrupted`/`closed` 狀態與切背景重置），以及全站 9 處 `play/audio/music.js`（`?v=pwa-audio-resume-20270102-1`）、3 處 `audio-fx.js` 與 4 處 `reader-host.js`（`?v=boat-island-sandsea-20270102-1`）單例版號。
+4. **從繪本／城池／片尾點入經文閱讀器預設從最頂端開始（`sutra-reader/reader.js`、`game_antigravity/reader.js`、`game_antigravity/reader.html`）**
+   - 於 `sutra-reader/reader.js` 新增 `startsFromTop()`（凡 `mode=ref` 參考模式皆忽略 `localStorage` 舊閱讀進度，一律由頂端 `scrollTop = 0`／`本經進度 0%` 開啟，且不覆蓋獨立「純粹讀經」書籤與「繼續閱讀」卡片；單次開啟內旋轉／調整字級仍依 `lastAnchor` 維持當前段落）；同步在 `game_antigravity/reader.js` 開啟底部經文抽屜 `#ag-scripture-sheet` 時重置 `#ag-sheet-verse.scrollTop = 0`，並將 `sutra-reader` 快取版號升至 `sutra-reader-20270102-2`（`index.html`、`reader.js`、`offline.js`、`sw.js`）。
+
+## 驗證
+- **靜態與完整性檢查**：全 16 支修改 JS `node --check`、`python3 -B scripts/build-seo.py --check`、`node scripts/build-guide-book-assets.cjs --check`、`python3 -B scripts/build-book-reading-meta.py --check`、`python3 -B scripts/build-sutra-covers.py --check`、`node play/route/check-route.mjs`（16,384 子集＋14 本循序完讀）、`terrain-patch.js` 全 8 碼頭 360° 淨空＋28/28 `transportLinks`＋9/9 跨區 A* 航線＋6/6 舊重疊存檔復位驗證、`music.js`/`audio-fx.js`/`reader-host.js`/`sutra-reader` 單例版號一致、`googlee0c995331ec518ae.html` SHA-256（`05359eab14af...`）與 `game25D/` 零修改確認，全數通過。
+- **Playwright 雙引擎實測（Linux WebKitGTK 模擬 iPad Standalone PWA 與 Headless Chromium，0 JS 錯誤）**：
+  - 逐張目視檢查全 8 處實拍截圖（定島北側、定島東側白花樹、信島北側、念島北側、精進島北側、慧島北側、定島南側碼頭「靠岸下船」、正念沙海四古鏡），確認全島船隻與樹冠／塔尖／礁岩間距充裕零破圖，沙海垂直色差完全消除且古鏡無重影。
+  - WebKitGTK 模擬 iPad Standalone PWA 音訊生命週期實測確認：`visibilitychange(hidden)`＋`pagehide` 完整保留播放秒數（`22.34s` 不歸零）、返回前景自動替換全新 `<audio>`（`replacedAudioElement: true`）、主地圖與託管子框架點擊後皆同步恢復播放（`playing: true, engine: 'media'`）。
+  - WebKitGTK 與 Chromium 經文捲動實測確認：獨立「純粹讀經」仍可正常續讀中段（`3280px`）；從繪本底部經文點進同篇《念住經》（`mode=ref&source=book`）首次與再次重開皆從頂端 `0px`（`本經進度 0%`）開始、經文抽屜重置為 `0px`、獨立「純粹讀經」書籤 100% 保留，且單次閱讀內視窗旋轉仍停留在當前位置（`500px`）。
+- **未驗證限制**：本次瀏覽器驗證為 Linux WebKitGTK（含模擬 iPad UA 與 `navigator.standalone = true`）與 Headless Chromium，非實體 iPad／iPhone Safari 或主畫面 PWA 實機測試；特別是 iOS `Web.app` CoreAudio／AVPlayer 背景掛起恢復表現，請於發佈後關閉重開主畫面 PWA 在實體裝置複測。
+
+---
+
 # 2027-01-02｜全站與遊戲殘留墨綠／藍灰介面全面排查與 iOS 捲軸去背修正
 
 接續 `main`（PR #271，`cead819`），依作者於實體 iPad PWA 回報之 3 張實拍截圖與「全面檢查」要求，並經作者核准發佈（「剛才改綠底那些可發佈上線」），於分支 `fix/theme-audit-loading-scroll-music-ending` 針對全站與遊戲全部靜態及動態注入樣式表進行逐色排查並完成修正（`game25D/`、`docs/mindfulness/assets/`、三十七道品地圖語意四色、`map-topic-resources.css` 三卡色、既有單例 `music.js`/`no-zoom.js`/`sutra-modal.js`/`reader-host.js`/`store.js`/`eligibility.js`/`selectors.js` 與 `googlee0c995331ec518ae.html` 均維持原樣）：

@@ -17,7 +17,7 @@ import { getLiveWorldProgress } from '../game25D/world/progression.js?v=singleto
 import { REGIONAL_LANDMARKS } from '../game25D/regions.js?v=title-north-books-1';
 import { CONTINUOUS_LAYOUT as L, CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
-import { createAntigravityTerrain } from './terrain-patch.js?v=anapana-art-20261227-1';
+import { createAntigravityTerrain } from './terrain-patch.js?v=boat-island-sandsea-20270102-1';
 import { resolveAcceleratedUrl, prewarmPreparedWebpCache } from './webp-accel.js?v=map-batch2-20261227-1';
 import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261213-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=harbor-approach-20261212-1';
@@ -32,7 +32,7 @@ import { NORTHSEA_BOAT_FOOTPRINT } from '../game25D/northsea/boat-model.js?v=tit
 import { createContinuousDisplayLandmarks, withContinuousDisplayAccess, getContinuousBoardingMarkers } from '../game25D/continuous/display-landmarks.js?v=title-north-books-1';
 import { getCoveredRegionView } from '../game25D/region-camera.js?v=faith-fjord-1';
 import { getRegionExitLabelPlacement } from '../game25D/region-wayfinding.js?v=edge-wayfinding-1';
-import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
+import { audioFx } from './audio-fx.js?v=boat-island-sandsea-20270102-1';
 import { loadPrefs } from './prefs.js?v=game-four-languages-20261212-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
 import { formatBookEstimate } from './book-reading-meta.js?v=anapana-art-20261227-1';
@@ -2589,7 +2589,7 @@ export function createWorldController({
       },
       {
         cls: 'ag-sandsea-seam',
-        url: new URL('./assets/sandsea-seam-patch.webp?v=map-phase1-20261226-2', import.meta.url).href,
+        url: new URL('./assets/sandsea-seam-patch.webp?v=boat-island-sandsea-20270102-1', import.meta.url).href,
         left: '2660px',
         top: '1900px',
         width: '1040px',

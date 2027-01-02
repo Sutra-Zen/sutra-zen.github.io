@@ -3,9 +3,9 @@
 import { store as localStore } from '../play/collection/store.js?v=seven-factors-polish-20261231-1';
 import { routeStatus } from '../play/route/selectors.js?v=seven-factors-polish-20261231-1';
 import { canReviewGameBook } from '../play/route/eligibility.js?v=seven-factors-polish-20261231-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20261227-1';
+import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20270102-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=fruits-s02-align-20270102-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=boat-island-sandsea-20270102-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=portrait-polish-20261224-1';
 import { formatBookEstimate } from './book-reading-meta.js?v=anapana-art-20261227-1';
 
