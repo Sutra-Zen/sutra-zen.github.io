@@ -1,7 +1,7 @@
 /* Approved Anapana guide flow. All selectors stay inside this component. */
 .anapana-flow {box-sizing:border-box;}
 .anapana-flow section, .anapana-flow p {margin:0;}
-.anapana-flow {--paper:#f7f4eb;--ink:#233e35;--muted:#596a60;--green:#306954;--border:#d9dfd1;--gold:#a27835;--gold-line:#c3a16b;--white:#fffdf7}
+.anapana-flow {--paper:#f8f3e8;--ink:#3b2a1d;--muted:#6d5948;--green:#6d4a26;--border:#dfd3c0;--gold:#a27835;--gold-line:#c3a16b;--white:#fffdf7}
 .anapana-flow * {box-sizing:border-box}
 .anapana-flow {margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.75}
 .anapana-flow a {color:inherit;text-underline-offset:4px}
@@ -24,23 +24,23 @@
 .anapana-flow .mind-link {grid-area:2/3}
 .anapana-flow .body-card {grid-area:3/1}
 .anapana-flow .mind-card {grid-area:3/3}
-.anapana-flow .main-card {min-height:350px;height:100%;border:1px solid #c7d7c5;border-top:4px solid var(--green);background:#f1f6ed;border-radius:13px;padding:19px 21px;position:relative}
+.anapana-flow .main-card {min-height:350px;height:100%;border:1px solid #ddd0ba;border-top:4px solid var(--green);background:#faf4e8;border-radius:13px;padding:19px 21px;position:relative}
 .anapana-flow .main-card h3 {margin:0 0 2px;font-size:22px;line-height:1.6}
-.anapana-flow .step {display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.07em;color:#688071;font-weight:700;margin-bottom:4px}
-.anapana-flow .step b {display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:#dce8d8;color:var(--green);font-size:13px}
-.anapana-flow .source {font-size:13px;color:#60715f;margin:0 0 13px}
+.anapana-flow .step {display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.07em;color:#7a624a;font-weight:700;margin-bottom:4px}
+.anapana-flow .step b {display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:#efe4cf;color:var(--green);font-size:13px}
+.anapana-flow .source {font-size:13px;color:#6d5948;margin:0 0 13px}
 .anapana-flow .prep-block {margin-top:12px}
 .anapana-flow .prep-block strong {display:block;font-size:15px;color:var(--green)}
 .anapana-flow .prep-block p {margin:2px 0;font-size:15px;line-height:1.8}
 .anapana-flow .main-link {height:100%;display:flex;align-items:center;justify-content:center;color:var(--green)}
 .anapana-flow .main-link svg {width:34px;height:22px;overflow:visible}
 .anapana-flow .tetrads {display:grid;grid-template-columns:1fr;gap:8px;margin-top:12px}
-.anapana-flow .tetrad {display:grid;grid-template-columns:62px 1fr;gap:10px;align-items:start;background:#fffdf7;border:1px solid #dbe3d4;border-radius:9px;padding:8px 11px}
+.anapana-flow .tetrad {display:grid;grid-template-columns:62px 1fr;gap:10px;align-items:start;background:#fffdf7;border:1px solid #e5dac7;border-radius:9px;padding:8px 11px}
 .anapana-flow .tetrad h4 {margin:0;font-size:17px;line-height:1.75}
-.anapana-flow .practice-chain {margin:0;font-size:15px;line-height:1.95;color:#3e5d4b}
+.anapana-flow .practice-chain {margin:0;font-size:15px;line-height:1.95;color:#543c29}
 .anapana-flow .practice-term {white-space:nowrap}
-.anapana-flow .translation-note {font-size:13px;line-height:1.8;color:#60715f;margin:12px 0 0;padding-top:9px;border-top:1px solid #d6e1d1}
-.anapana-flow .within {font-size:13px;margin:10px 0 0;color:#4d6859}
+.anapana-flow .translation-note {font-size:13px;line-height:1.8;color:#6d5948;margin:12px 0 0;padding-top:9px;border-top:1px solid #e2d6c2}
+.anapana-flow .within {font-size:13px;margin:10px 0 0;color:#664c36}
 .anapana-flow .support-link {display:flex;align-items:center;justify-content:center;gap:10px;color:#8b6c3b;font-size:13px}
 .anapana-flow .support-link svg {width:20px;height:49px;flex:0 0 20px}
 .anapana-flow .support-link .mobile-label {display:none}
@@ -57,11 +57,11 @@
 .anapana-flow .steps span {color:#ae956b;font-size:13px}
 .anapana-flow .extension {font-size:13px!important;margin-top:7px!important}
 .anapana-flow .mobile-support-heading {display:none}
-.anapana-flow .observation {margin-top:22px;background:#f1f4ed;border-radius:11px;padding:14px 18px;border-left:3px solid #94ac87}
+.anapana-flow .observation {margin-top:22px;background:#f6f0e4;border-radius:11px;padding:14px 18px;border-left:3px solid #b69362}
 .anapana-flow .observation strong {display:block;font-size:16px}
-.anapana-flow .observation p {font-size:14px;margin:4px 0;color:#526457}
-.anapana-flow .observation .citation {font-size:12px;margin-top:7px;color:#77816f}
-.anapana-flow .footnote {font-size:12px;color:#7c8377;margin:15px 0 0}
+.anapana-flow .observation p {font-size:14px;margin:4px 0;color:#5c4938}
+.anapana-flow .observation .citation {font-size:12px;margin-top:7px;color:#7b6855}
+.anapana-flow .footnote {font-size:12px;color:#7b6855;margin:15px 0 0}
 @media(max-width:800px) {
 .anapana-flow {padding:25px 23px}
 .anapana-flow .flows {grid-template-columns:1fr 35px 1fr;grid-template-rows:auto 51px auto}

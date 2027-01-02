@@ -1,5 +1,5 @@
 /* Offline support is deliberately limited to /sutra-reader/ clients. */
-const RELEASE = 'sutra-reader-20270101-2';
+const RELEASE = 'sutra-reader-20270101-3';
 const ROOT = new URL('./', self.location.href);
 const SHELL_CACHE = `sutrazen-reader-shell-${RELEASE}`;
 const DATA_CACHE = 'sutrazen-reader-verified-texts-v1';

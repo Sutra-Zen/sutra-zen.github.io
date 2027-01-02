@@ -13,7 +13,7 @@ import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/m
 import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20261227-1';
 import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=mindfulness-anapana-art-20270101-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=warm-paper-fixed-art-20270101-1';
 import { installNoZoomGuard } from './no-zoom.js?v=four-jhanas-polish-20261230-2';
 import { t, getLanguage } from './i18n.js?v=portrait-polish-20261224-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=anapana-art-20261227-1';
@@ -429,7 +429,7 @@ const INJECTED_CSS = `
     padding: 0 !important;
     width: 100% !important;
     height: 100% !important;
-    background: #0f1418 !important;
+    background: #1a140f !important;
     overflow: hidden !important;
     touch-action: manipulation !important;
     -webkit-text-size-adjust: 100% !important;
@@ -472,7 +472,7 @@ const INJECTED_CSS = `
     padding: 0 !important;
     border: 0 !important;
     border-radius: 0 !important;
-    background: #0f1418 !important;
+    background: #1a140f !important;
     overflow: hidden !important;
     display: flex !important;
     align-items: center !important;
@@ -588,7 +588,7 @@ const INJECTED_CSS = `
   /* Text-only / Heart Sutra / afterword / colophon scenes remain fully readable & clear of ALL floating controls */
   body.ag-inner-text-page {
     overflow-y: auto !important;
-    background: #141b21 !important;
+    background: #1f1812 !important;
   }
   body.ag-inner-text-page main.reader {
     width: 100% !important;
@@ -1499,23 +1499,13 @@ function layoutInnerArtwork() {
   frameDoc.body.classList.toggle('ag-landscape-letterbox', !isPortraitCohesive && h < vh - 4);
   if (isPortraitCohesive) {
     document.body.dataset.portraitCohesive = 'true';
-    const topbarBottom = Math.ceil(
-      Math.max(
-        backLink && !backLink.hidden ? backLink.getBoundingClientRect().bottom : 0,
-        tocBtn && !tocBtn.hidden ? tocBtn.getBoundingClientRect().bottom : 0,
-        68,
-      ) + 10,
-    );
-    const safeBottom =
-      parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--ag-effective-safe-bottom')) || 0;
-    // Stable bottom reservation matching Option B bottom bar + progress pill across all portrait sizes.
-    let controlsTop = Math.floor(vh - (vw >= 720 ? 104 : 92) - safeBottom);
-    const bottomButtons = [etaEl, autoToggle, pureToggle, prevBtn, nextBtn];
-    for (const btn of bottomButtons) {
-      if (!btn || btn.hidden) continue;
-      const r = btn.getBoundingClientRect();
-      if (r.height > 2) controlsTop = Math.min(controlsTop, Math.floor(r.top - 10));
-    }
+    const rootStyle = getComputedStyle(document.documentElement);
+    const safeTop = parseFloat(rootStyle.getPropertyValue('--ag-effective-safe-top')) || 0;
+    const safeBottom = parseFloat(rootStyle.getPropertyValue('--ag-effective-safe-bottom')) || 0;
+    // Fixed viewport-derived bounds keep artCenterY 100% stationary across pages,
+    // long/short chapter titles, scripture availability, and Pure Art toggles.
+    const topbarBottom = Math.ceil(Math.max(22, safeTop) + (vw >= 720 ? 64 : 58));
+    const controlsTop = Math.floor(vh - (vw >= 720 ? 116 : 104) - safeBottom);
     const availH = Math.max(h + 40, controlsTop - topbarBottom);
     const artCenterY = Math.round(topbarBottom + availH * 0.49);
     const artTop = Math.round(artCenterY - h / 2);
@@ -2319,7 +2309,7 @@ rawBookUrl.searchParams.delete('collectionReview');
 if (MULTILINGUAL_BOOKS.has(book.id) && activeLang !== 'zh-Hant') {
   rawBookUrl.searchParams.set('lang', activeLang);
 }
-rawBookUrl.searchParams.set('v', 'mindfulness-anapana-art-20270101-1');
+rawBookUrl.searchParams.set('v', 'warm-paper-fixed-art-20270101-1');
 
 frameEl.addEventListener('load', () => {
   try {

@@ -16,7 +16,7 @@ const SUTRA_READER_BASE = new URL('../sutra-reader/', import.meta.url);
 const SUTRA_READER_PATHS = new Set([SUTRA_READER_BASE.pathname, new URL('index.html', SUTRA_READER_BASE).pathname]);
 const MAP_PATH = new URL('index.html', BASE).pathname;
 const OWNER_KEY = 'sutrazenAGView';
-const READER_CACHE_VERSION = 'mindfulness-anapana-art-20270101-1';
+const READER_CACHE_VERSION = 'warm-paper-fixed-art-20270101-1';
 
 export function connectReaderHost() {
   try {
@@ -152,7 +152,7 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
     const isSutraReader = next.kind === 'sutra-reader';
     Object.assign(frame.style, {
       position: 'fixed', inset: '0', width: '100%', height: '100%', border: '0', zIndex: '10000',
-      background: isSutraReader ? '#f6f1e7' : '#071015',
+      background: isSutraReader ? '#f6f1e7' : '#1a140f',
       colorScheme: isSutraReader ? 'light dark' : 'dark',
     });
     if (CSS.supports('height', '100dvh')) frame.style.height = '100dvh';
