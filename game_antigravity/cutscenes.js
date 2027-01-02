@@ -4,7 +4,7 @@ import { PROLOGUE_PARAGRAPHS, PROLOGUE_TIMING } from '../play/prologue/data.js?v
 import { TRAIN_ART, TRAIN_SCENE_IDS, TRAIN_TIMING, TRAIN_UI } from '../play/opening/data.js?v=joy-walk-game-1';
 import { STORY_SCENES } from '../play/story/data.js?v=webp-sutra-20261216-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20261227-1';
+import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20270102-1';
 import { PROLOGUE_EVENTS } from '../play/story/handoff.js?v=webp-sutra-20261216-1';
 import { t, onLocaleChange } from './i18n.js?v=portrait-polish-20261224-1';
 import { getStoryText } from './story-i18n.js?v=portrait-polish-20261224-1';

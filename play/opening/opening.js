@@ -2,7 +2,7 @@ import {store} from '../collection/store.js?v=seven-factors-polish-20261231-1';
 import {storyStore} from '../story/store.js?v=joy-walk-game-1';
 import {STORY_SCENES} from '../story/data.js?v=joy-walk-game-1';
 import {OPENING_VERSION as V,TRAIN_ART,TRAIN_SCENE_IDS,TRAIN_UI as T,TRAIN_TIMING as C} from './data.js?v=joy-walk-game-1';
-import {initializeGameMusic} from '../audio/music.js?v=pwa-audio-resume-20261227-1';
+import {initializeGameMusic} from '../audio/music.js?v=pwa-audio-resume-20270102-1';
 
 // Story presentation only: finishing/skipping never opens or completes a book.
 export function canPlayTrainOpening(saved=store.get()){

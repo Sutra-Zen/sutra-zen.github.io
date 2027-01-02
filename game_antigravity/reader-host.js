@@ -16,7 +16,8 @@ const SUTRA_READER_BASE = new URL('../sutra-reader/', import.meta.url);
 const SUTRA_READER_PATHS = new Set([SUTRA_READER_BASE.pathname, new URL('index.html', SUTRA_READER_BASE).pathname]);
 const MAP_PATH = new URL('index.html', BASE).pathname;
 const OWNER_KEY = 'sutrazenAGView';
-const READER_CACHE_VERSION = 'fruits-s02-align-20270102-1';
+const READER_CACHE_VERSION = 'boat-island-sandsea-20270102-1';
+const IS_APPLE_TOUCH_WEBKIT = typeof navigator !== 'undefined' && (/iPhone|iPad|iPod/i.test(navigator.userAgent || '') || (/Macintosh/i.test(navigator.userAgent || '') && (navigator.maxTouchPoints || 0) > 1));
 
 export function connectReaderHost() {
   try {
@@ -30,9 +31,11 @@ export function connectReaderHost() {
 export function bindHostedGestures(session, targetDocument = document) {
   if (!session) return;
   const gesture = event => {
+    if (IS_APPLE_TOUCH_WEBKIT && event.type === 'pointerdown') return;
     if (event.isTrusted && !event.target.closest?.('[data-game-music-toggle]')) session.gesture();
   };
-  for (const type of ['pointerdown', 'touchend', 'click', 'keydown']) targetDocument.addEventListener(type, gesture, true);
+  const types = IS_APPLE_TOUCH_WEBKIT ? ['touchend', 'click', 'keydown'] : ['pointerdown', 'touchend', 'click', 'keydown'];
+  for (const type of types) targetDocument.addEventListener(type, gesture, true);
 }
 
 export function bindHostedNavigation(session, { beforeNavigate } = {}) {

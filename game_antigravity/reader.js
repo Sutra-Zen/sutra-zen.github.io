@@ -10,10 +10,10 @@ import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk
 import { entryComplete } from '../play/story/flow.js?v=singleton-store-20261220-2';
 import { issueFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
 import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/migrations.js?v=joy-walk-game-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20261227-1';
-import { audioFx } from './audio-fx.js?v=game-four-languages-20261212-1';
+import { initializeGameMusic } from '../play/audio/music.js?v=pwa-audio-resume-20270102-1';
+import { audioFx } from './audio-fx.js?v=boat-island-sandsea-20270102-1';
 import { normalizeLang } from './prefs.js?v=game-four-languages-20261212-1';
-import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=fruits-s02-align-20270102-1';
+import { connectReaderHost, bindHostedNavigation, bindHostedGestures } from './reader-host.js?v=boat-island-sandsea-20270102-1';
 import { installNoZoomGuard } from './no-zoom.js?v=four-jhanas-polish-20261230-2';
 import { t, getLanguage } from './i18n.js?v=portrait-polish-20261224-1';
 import { BOOK_READING_META, computeRemainingReading, formatRemainingReading } from './book-reading-meta.js?v=anapana-art-20261227-1';
@@ -2119,7 +2119,10 @@ scriptureBand.addEventListener('click', () => {
   audioFx.unlock();
   audioFx.playSoftUi();
   clearAutoTimer();
-  if (!sheetDialog.open) sheetDialog.showModal();
+  if (!sheetDialog.open) {
+    sheetDialog.showModal();
+    if (sheetVerse) sheetVerse.scrollTop = 0;
+  }
 });
 $('#ag-sheet-close')?.addEventListener('click', () => sheetDialog.close());
 $('#ag-sheet-done')?.addEventListener('click', () => sheetDialog.close());

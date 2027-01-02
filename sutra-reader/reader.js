@@ -1,8 +1,8 @@
-import { getLanguage, setLanguage, onLanguageChange, localized, t } from './i18n.js?v=sutra-reader-20270102-1';
-import { getState, setPrefs, getPosition, getResume, savePosition } from './state.js?v=sutra-reader-20270102-1';
-import { preloadGlossary, lookupWord, extractWordAtPoint, decoratePaliTerms, createGlossaryPopover } from './glossary.js?v=sutra-reader-20270102-1';
+import { getLanguage, setLanguage, onLanguageChange, localized, t } from './i18n.js?v=sutra-reader-20270102-2';
+import { getState, setPrefs, getPosition, getResume, savePosition } from './state.js?v=sutra-reader-20270102-2';
+import { preloadGlossary, lookupWord, extractWordAtPoint, decoratePaliTerms, createGlossaryPopover } from './glossary.js?v=sutra-reader-20270102-2';
 
-const RELEASE = 'sutra-reader-20270102-1';
+const RELEASE = 'sutra-reader-20270102-2';
 const SHELF_TONES = ['sz-gold', 'sz-blue', 'sz-blue', 'sz-ochre', 'sz-blue', 'sz-plum', 'sz-rust', 'sz-ochre', 'sz-rust', 'sz-blue', 'sz-plum', 'sz-sage', 'sz-blue', 'sz-rust'];
 function topicCoverUrl(topic) {
   return new URL(`./covers/${topic.id}.webp?v=${RELEASE}`, location.href).href;
@@ -33,6 +33,7 @@ const textCache = new Map();
 const routeParams = ['topic', 'entry', 'text', 'body'];
 const isEmbedded = () => window.parent !== window && new URLSearchParams(location.search).get('embedded') === '1';
 const isRefMode = () => isEmbedded() && new URLSearchParams(location.search).get('mode') === 'ref';
+const startsFromTop = () => new URLSearchParams(location.search).get('mode') === 'ref';
 const refSource = () => new URLSearchParams(location.search).get('source') || '';
 const refReturnLabel = () => {
   const src = refSource();
@@ -303,7 +304,7 @@ async function renderRoute(route = readRoute(), options = {}) {
     if (!readable) { renderUnavailable(topic, entry, route); return; }
     current = { topic, entry, variant, text, route }; renderArticle();
     const explicit = new URLSearchParams(location.search);
-    const saved = getPosition(text.id);
+    const saved = startsFromTop() ? null : getPosition(text.id);
     const anchor = options.anchor || (explicit.get('p') ? { paragraphId: explicit.get('p'), fraction: Number(explicit.get('fraction')) || 0 } : saved);
     if (anchor) await restoreAnchor(anchor); else scroll.scrollTop = 0;
     lastAnchor = captureAnchor(); persistPosition(); updateProgress();
@@ -552,10 +553,13 @@ function anchorInset() { return Math.min(90, scroll.clientHeight / 4); }
 function captureAnchor() {
   if (!current?.text) return null;
   const paragraphs = [...content.querySelectorAll('[data-paragraph-id]:not([hidden])')]; if (!paragraphs.length) return null;
+  if (scroll.scrollTop < 5) {
+    return { topicId: current.topic.id, entryId: current.entry.id, textId: current.text.id, paragraphId: paragraphs[0].dataset.paragraphId, fraction: 0 };
+  }
   const y = scroll.getBoundingClientRect().top + anchorInset();
   const paragraph = paragraphs.find(node => node.getBoundingClientRect().bottom > y) || paragraphs.at(-1);
   const rect = paragraph.getBoundingClientRect();
-  return { topicId: current.topic.id, entryId: current.entry.id, textId: current.text.id, paragraphId: paragraph.dataset.paragraphId, fraction: scroll.scrollTop < 5 ? 0 : Math.min(1, Math.max(0, (y - rect.top) / Math.max(1, rect.height))) };
+  return { topicId: current.topic.id, entryId: current.entry.id, textId: current.text.id, paragraphId: paragraph.dataset.paragraphId, fraction: Math.min(1, Math.max(0, (y - rect.top) / Math.max(1, rect.height))) };
 }
 async function restoreAnchor(anchor) {
   if (!current?.text || !anchor) return;
@@ -574,7 +578,11 @@ async function restoreAnchor(anchor) {
 }
 function persistPosition() {
   clearTimeout(scrollTimer); if (!current?.text || restoring) return;
-  const anchor = captureAnchor(); if (anchor) { lastAnchor = anchor; savePosition(anchor); }
+  const anchor = captureAnchor();
+  if (anchor) {
+    lastAnchor = anchor;
+    if (!startsFromTop()) savePosition(anchor);
+  }
 }
 function updateProgress() {
   if (!current?.text) return;
@@ -738,7 +746,7 @@ document.addEventListener('keydown', event => {
 window.addEventListener('popstate', () => { persistPosition(); closePanels(); renderRoute(readRoute()); });
 window.addEventListener('pagehide', persistPosition); document.addEventListener('visibilitychange', () => { if (document.hidden) persistPosition(); });
 let resizeTimer = 0;
-window.addEventListener('resize', () => { if (!current?.text || restoring) return; const anchor = lastAnchor || getPosition(current.text.id); clearTimeout(resizeTimer); resizeTimer = setTimeout(() => restoreAnchor(anchor), 100); });
+window.addEventListener('resize', () => { if (!current?.text || restoring) return; const anchor = lastAnchor || (startsFromTop() ? null : getPosition(current.text.id)); clearTimeout(resizeTimer); resizeTimer = setTimeout(() => restoreAnchor(anchor), 100); });
 onLanguageChange(() => { persistPosition(); closePanels(); renderRoute(readRoute()); });
 document.fonts?.ready.then(() => { if (current?.text && lastAnchor) restoreAnchor(lastAnchor); });
 async function boot() {

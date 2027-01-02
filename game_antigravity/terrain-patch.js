@@ -165,11 +165,51 @@ const BLOCKED_POLYGONS = [
 
 // Blocked water polygons in atlas pixel coordinates (never navigable by boat)
 const BLOCKED_WATER_POLYGONS = [
-  // Fjord: compact lighthouse roof peak (y~2334) & full-perimeter coastal reef shoals.
-  // Keeps open bay above compact lighthouse (y<=2335), harbor (879,2272), and faith-ferry (1345,2413) navigable.
+  // Fjord: compact lighthouse roof peak (y~2334, +12px finial clearance) & full-perimeter coastal reef shoals.
+  // Keeps open bay above compact lighthouse (y<=2305), harbor (879,2272), and faith-ferry (1345,2413) navigable.
   buildPoly('fjord-lighthouse-reef-shoal', 'fjord', [
-    [570, 2505], [660, 2425], [820, 2375], [960, 2358], [1015, 2340],
-    [1130, 2340], [1190, 2365], [1270, 2415], [1285, 2520], [1150, 2680], [570, 2680],
+    [570, 2505], [660, 2425], [820, 2375], [960, 2346], [1010, 2322],
+    [1135, 2322], [1190, 2354], [1270, 2415], [1285, 2520], [1150, 2680], [570, 2680],
+  ]),
+  // North Sea: pixel-accurate no-sail contours wrapping all 5 islands' actual painted tree crowns,
+  // stupa spire, pavilion roof, white-blossoming trees, and shoreline rocks, with clean dock entrance bays
+  // preserving full 360-degree safeWater clearance at every wooden pier and unobstructed north-sea-lane (y=450).
+  buildPoly('northsea-faith-no-sail', 'northsea', [
+    [2164, 782], [2149, 830], [2103, 859], [2072, 889], [2045, 914], [2005, 909], [1961, 909],
+    [1918, 909], [1874, 915], [1829, 932], [1778, 917], [1738, 883], [1717, 834], [1715, 782],
+    [1715, 731], [1722, 680], [1745, 634], [1781, 598], [1826, 575], [1871, 561], [1917, 560],
+    [1960, 570], [2001, 581], [2039, 598], [2073, 622], [2112, 648], [2141, 686], [2158, 732],
+  ]),
+  buildPoly('northsea-mindfulness-no-sail', 'northsea', [
+    [3978, 794], [3958, 868], [3910, 927], [3856, 975], [3780, 983], [3707, 940], [3661, 940],
+    [3613, 940], [3568, 941], [3521, 941], [3445, 947], [3377, 919], [3320, 866], [3298, 794],
+    [3307, 718], [3365, 661], [3432, 627], [3487, 605], [3536, 595], [3579, 590], [3617, 583],
+    [3661, 541], [3714, 535], [3766, 551], [3811, 582], [3860, 615], [3915, 658], [3965, 719],
+  ]),
+  buildPoly('northsea-energy-no-sail', 'northsea', [
+    [6243, 795], [6215, 866], [6167, 922], [6060, 914], [6006, 921], [5961, 924], [5922, 927],
+    [5883, 925], [5834, 920], [5774, 920], [5723, 920], [5684, 893], [5594, 864], [5565, 794],
+    [5562, 718], [5593, 648], [5652, 599], [5719, 572], [5780, 561], [5834, 561], [5885, 603],
+    [5918, 620], [5951, 616], [5991, 616], [6053, 606], [6113, 624], [6194, 654], [6240, 718],
+  ]),
+  buildPoly('northsea-concentration-no-sail', 'northsea', [
+    [8608, 792], [8584, 883], [8530, 959], [8440, 996], [8356, 1012], [8271, 981], [8217, 982],
+    [8160, 982], [8093, 983], [8024, 1005], [7936, 996], [7842, 962], [7793, 883], [7773, 791],
+    [7784, 699], [7846, 625], [7935, 585], [7987, 543], [8042, 512], [8101, 496], [8159, 490],
+    [8216, 496], [8269, 513], [8318, 537], [8365, 568], [8453, 578], [8549, 618], [8590, 699],
+  ]),
+  buildPoly('northsea-wisdom-no-sail', 'northsea', [
+    [10950, 779], [10946, 855], [10915, 925], [10856, 975], [10784, 996], [10702, 964], [10648, 951],
+    [10603, 929], [10547, 917], [10492, 917], [10440, 917], [10376, 899], [10337, 843], [10309, 778],
+    [10312, 707], [10342, 644], [10399, 601], [10468, 586], [10520, 576], [10558, 553], [10601, 538],
+    [10647, 542], [10703, 517], [10760, 527], [10813, 554], [10853, 599], [10893, 649], [10929, 708],
+  ]),
+  // North Sea: protruding snow-rock coastal headlands (well north of north-sea-lane y=450)
+  buildPoly('northsea-snow-effort-rocks', 'northsea', [
+    [5710, 300], [6430, 300], [6415, 366], [6250, 384], [6080, 384], [5880, 386], [5740, 370],
+  ]),
+  buildPoly('northsea-snow-calm-rocks', 'northsea', [
+    [7790, 300], [8590, 300], [8560, 372], [8420, 390], [8200, 392], [7980, 388], [7830, 366],
   ]),
 ];
 
@@ -392,18 +432,21 @@ export function createAntigravityTerrain(base) {
     const raw = base.sample(x, z, opts);
     if (raw.transport === 'boat') {
       const bp = raw.pixel || seaPixel(x, z);
+      let fittedYaw = null;
+      let checkedBlocked = false;
       for (const poly of BLOCKED_WATER_POLYGONS) {
-        if (pointNearRect(bp.x, bp.y, poly.bounds, 64)) {
+        if (pointNearRect(bp.x, bp.y, poly.bounds, 76)) {
+          checkedBlocked = true;
           const yaw = Number.isFinite(opts.boatYaw) ? opts.boatYaw : null;
-          const clear = yaw === null
-            ? [0, Math.PI/2, Math.PI, -Math.PI/2, Math.PI/4, -Math.PI/4, 3*Math.PI/4, -3*Math.PI/4].some(a => waterHullFits(x, z, a))
-            : waterHullFits(x, z, yaw);
-          if (!clear) {
-            return { ...raw, walkable: false, blockedReason: poly.id };
+          fittedYaw = yaw === null
+            ? [0, Math.PI/2, Math.PI, -Math.PI/2, Math.PI/4, -Math.PI/4, 3*Math.PI/4, -3*Math.PI/4].find(a => waterHullFits(x, z, a)) ?? null
+            : (waterHullFits(x, z, yaw) ? yaw : null);
+          if (fittedYaw === null) {
+            return { ...raw, walkable: false, blockedReason: poly.id, hullYaw: null };
           }
         }
       }
-      if (raw.walkable) return raw;
+      if (raw.walkable) return checkedBlocked && Number.isFinite(fittedYaw) && raw.hullYaw !== fittedYaw ? { ...raw, hullYaw: fittedYaw } : raw;
     }
     if (!raw.walkable && pointWater(x,z)) return waterSample(x,z,raw,opts);
     if (raw.transport === 'boat') return raw;
@@ -531,7 +574,7 @@ export function createAntigravityTerrain(base) {
   function nearestWalkable(point, opts = {}) {
     const check = sample(point.x, point.z, opts);
     if (check.walkable) return { ...point, y: check.height ?? point.y ?? 0, ...check };
-    const wantBoat = check.transport === 'boat';
+    const wantBoat = opts.wantBoat ?? (check.transport === 'boat');
     const baseNear = base.nearestWalkable(point, opts);
     if (baseNear) {
       const bnSample = sample(baseNear.x, baseNear.z, opts);
@@ -539,16 +582,19 @@ export function createAntigravityTerrain(base) {
         return baseNear;
       }
     }
-    // Spiral search around point if baseNear landed in a blocked roof/foliage/veranda/reef margin
+    // Spiral search around point if baseNear landed in a blocked roof/foliage/veranda/reef/island margin
     const maxR = opts.maxRadius ?? 5.0;
-    for (let r = 0.25; r <= maxR; r += 0.25) {
-      for (let a = 0; a < 16; a++) {
-        const ang = (a / 16) * Math.PI * 2;
-        const tx = point.x + Math.cos(ang) * r;
-        const tz = point.z + Math.sin(ang) * r;
-        const s = sample(tx, tz, opts);
-        if (s.walkable && (wantBoat ? s.transport === 'boat' : s.transport !== 'boat')) {
-          return { x: tx, z: tz, y: s.height ?? 0, ...s };
+    const probeOpts = wantBoat && Number.isFinite(opts.boatYaw) ? [opts, { ...opts, boatYaw: undefined }] : [opts];
+    for (const pOpts of probeOpts) {
+      for (let r = 0.25; r <= maxR; r += 0.25) {
+        for (let a = 0; a < 16; a++) {
+          const ang = (a / 16) * Math.PI * 2;
+          const tx = point.x + Math.cos(ang) * r;
+          const tz = point.z + Math.sin(ang) * r;
+          const s = sample(tx, tz, pOpts);
+          if (s.walkable && (wantBoat ? s.transport === 'boat' : s.transport !== 'boat')) {
+            return { x: tx, z: tz, y: s.height ?? 0, ...s };
+          }
         }
       }
     }
@@ -634,10 +680,18 @@ export function createAntigravityTerrain(base) {
     const cur = sample(saved.x, saved.z, opts);
     const reason = cur.blockedReason;
     if (reason === 'wisdom-bridge-water') return bridgePoint(saved);
-    if (!cur.walkable && cur.transport !== 'boat' && !cur.lockedLandmark && base.sample(saved.x, saved.z, opts).walkable) {
-      const nearby = nearestWalkable(saved, { ...opts, radius: .2, maxRadius: opts.maxRadius ?? 8 });
-      const legal = nearby && sample(nearby.x, nearby.z, { ...opts, radius: .2 });
-      if (legal?.walkable && legal.transport !== 'boat') return { ...saved, ...nearby, recoveredFrom: reason || 'ag-whitelist-offroad' };
+    if (!cur.walkable && !cur.lockedLandmark && (base.sample(saved.x, saved.z, opts).walkable || isExtraNavigableWaterPixel(saved.x * WATER_PPU, saved.z * WATER_PPU * WATER_SIN))) {
+      const wantBoat = cur.transport === 'boat' || base.isSailing(saved) || Boolean(isExtraNavigableWaterPixel(saved.x * WATER_PPU, saved.z * WATER_PPU * WATER_SIN));
+      const nearby = nearestWalkable(saved, { ...opts, wantBoat, radius: .2, maxRadius: opts.maxRadius ?? 8 });
+      const legal = nearby && sample(nearby.x, nearby.z, { ...opts, radius: .2, ...(wantBoat ? { boatYaw: undefined } : {}) });
+      if (legal?.walkable && (wantBoat ? legal.transport === 'boat' : legal.transport !== 'boat')) {
+        return {
+          ...saved,
+          ...nearby,
+          ...(wantBoat && Number.isFinite(legal.hullYaw) ? { yaw: legal.hullYaw } : {}),
+          recoveredFrom: reason || (wantBoat ? 'ag-blocked-water-margin' : 'ag-whitelist-offroad'),
+        };
+      }
     }
     return base[method]?.(saved, opts) ?? null;
   };
